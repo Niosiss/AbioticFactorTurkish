@@ -1,0 +1,888 @@
+{
+  "schema_version": 1,
+  "total_shards": 106,
+  "total_entries": 11637,
+  "total_words": 130723,
+  "waves": {
+    "wave_1_ui_core": {
+      "description": "Main Menu, Settings, HUD, Interactions, Errors, Notices, Tutorials & Mod UI",
+      "shard_count": 22,
+      "entry_count": 1532,
+      "word_count": 8971,
+      "shards": [
+        {
+          "file_id": "DT_AccessibilitySettings",
+          "path": "translations/tr/DT_AccessibilitySettings.json",
+          "namespace": "DT_AccessibilitySettings",
+          "part": null,
+          "entry_count": 73,
+          "word_count": 562
+        },
+        {
+          "file_id": "DT_AudioSettings",
+          "path": "translations/tr/DT_AudioSettings.json",
+          "namespace": "DT_AudioSettings",
+          "part": null,
+          "entry_count": 45,
+          "word_count": 580
+        },
+        {
+          "file_id": "DT_ControlSettings",
+          "path": "translations/tr/DT_ControlSettings.json",
+          "namespace": "DT_ControlSettings",
+          "part": null,
+          "entry_count": 38,
+          "word_count": 368
+        },
+        {
+          "file_id": "DT_ErrorMessages",
+          "path": "translations/tr/DT_ErrorMessages.json",
+          "namespace": "DT_ErrorMessages",
+          "part": null,
+          "entry_count": 4,
+          "word_count": 32
+        },
+        {
+          "file_id": "DT_GameplaySettings",
+          "path": "translations/tr/DT_GameplaySettings.json",
+          "namespace": "DT_GameplaySettings",
+          "part": null,
+          "entry_count": 48,
+          "word_count": 464
+        },
+        {
+          "file_id": "DT_KeybindSettings",
+          "path": "translations/tr/DT_KeybindSettings.json",
+          "namespace": "DT_KeybindSettings",
+          "part": null,
+          "entry_count": 90,
+          "word_count": 207
+        },
+        {
+          "file_id": "DT_MainMenuBackground",
+          "path": "translations/tr/DT_MainMenuBackground.json",
+          "namespace": "DT_MainMenuBackground",
+          "part": null,
+          "entry_count": 1,
+          "word_count": 1
+        },
+        {
+          "file_id": "DT_TutorialHints",
+          "path": "translations/tr/DT_TutorialHints.json",
+          "namespace": "DT_TutorialHints",
+          "part": null,
+          "entry_count": 15,
+          "word_count": 162
+        },
+        {
+          "file_id": "DT_TutorialPanelKeybindTips",
+          "path": "translations/tr/DT_TutorialPanelKeybindTips.json",
+          "namespace": "DT_TutorialPanelKeybindTips",
+          "part": null,
+          "entry_count": 24,
+          "word_count": 313
+        },
+        {
+          "file_id": "DT_TutorialPanelTips",
+          "path": "translations/tr/DT_TutorialPanelTips.json",
+          "namespace": "DT_TutorialPanelTips",
+          "part": null,
+          "entry_count": 14,
+          "word_count": 307
+        },
+        {
+          "file_id": "DT_UIKeybindActions",
+          "path": "translations/tr/DT_UIKeybindActions.json",
+          "namespace": "DT_UIKeybindActions",
+          "part": null,
+          "entry_count": 20,
+          "word_count": 56
+        },
+        {
+          "file_id": "DT_UIPopups",
+          "path": "translations/tr/DT_UIPopups.json",
+          "namespace": "DT_UIPopups",
+          "part": null,
+          "entry_count": 10,
+          "word_count": 164
+        },
+        {
+          "file_id": "DT_VideoSettings",
+          "path": "translations/tr/DT_VideoSettings.json",
+          "namespace": "DT_VideoSettings",
+          "part": null,
+          "entry_count": 54,
+          "word_count": 481
+        },
+        {
+          "file_id": "ST_ModioStaticLocData",
+          "path": "translations/tr/ST_ModioStaticLocData.json",
+          "namespace": "ST_ModioStaticLocData",
+          "part": null,
+          "entry_count": 86,
+          "word_count": 206
+        },
+        {
+          "file_id": "StringTable_Errors",
+          "path": "translations/tr/StringTable_Errors.json",
+          "namespace": "StringTable_Errors",
+          "part": null,
+          "entry_count": 29,
+          "word_count": 290
+        },
+        {
+          "file_id": "StringTable_HUD",
+          "path": "translations/tr/StringTable_HUD.json",
+          "namespace": "StringTable_HUD",
+          "part": null,
+          "entry_count": 187,
+          "word_count": 868
+        },
+        {
+          "file_id": "StringTable_Interactions",
+          "path": "translations/tr/StringTable_Interactions.json",
+          "namespace": "StringTable_Interactions",
+          "part": null,
+          "entry_count": 160,
+          "word_count": 377
+        },
+        {
+          "file_id": "StringTable_MenuText__part01",
+          "path": "translations/tr/StringTable_MenuText__part01.json",
+          "namespace": "StringTable_MenuText",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 840
+        },
+        {
+          "file_id": "StringTable_MenuText__part02",
+          "path": "translations/tr/StringTable_MenuText__part02.json",
+          "namespace": "StringTable_MenuText",
+          "part": 2,
+          "entry_count": 199,
+          "word_count": 1525
+        },
+        {
+          "file_id": "StringTable_Notices",
+          "path": "translations/tr/StringTable_Notices.json",
+          "namespace": "StringTable_Notices",
+          "part": null,
+          "entry_count": 20,
+          "word_count": 363
+        },
+        {
+          "file_id": "StringTable_Settings",
+          "path": "translations/tr/StringTable_Settings.json",
+          "namespace": "StringTable_Settings",
+          "part": null,
+          "entry_count": 54,
+          "word_count": 85
+        },
+        {
+          "file_id": "StringTable_UGC",
+          "path": "translations/tr/StringTable_UGC.json",
+          "namespace": "StringTable_UGC",
+          "part": null,
+          "entry_count": 161,
+          "word_count": 720
+        }
+      ]
+    },
+    "wave_2_items_craft": {
+      "description": "Items, Weapons, Gear, Food, Deployables, Craftables, Bench Upgrades & Inventory",
+      "shard_count": 34,
+      "entry_count": 4319,
+      "word_count": 28398,
+      "shards": [
+        {
+          "file_id": "DT_BenchUpgrades",
+          "path": "translations/tr/DT_BenchUpgrades.json",
+          "namespace": "DT_BenchUpgrades",
+          "part": null,
+          "entry_count": 22,
+          "word_count": 165
+        },
+        {
+          "file_id": "DT_ItemActions",
+          "path": "translations/tr/DT_ItemActions.json",
+          "namespace": "DT_ItemActions",
+          "part": null,
+          "entry_count": 33,
+          "word_count": 56
+        },
+        {
+          "file_id": "DT_ItemResearchFrames",
+          "path": "translations/tr/DT_ItemResearchFrames.json",
+          "namespace": "DT_ItemResearchFrames",
+          "part": null,
+          "entry_count": 9,
+          "word_count": 9
+        },
+        {
+          "file_id": "DT_ItemUseFlags",
+          "path": "translations/tr/DT_ItemUseFlags.json",
+          "namespace": "DT_ItemUseFlags",
+          "part": null,
+          "entry_count": 15,
+          "word_count": 139
+        },
+        {
+          "file_id": "DT_WeaponCoatings",
+          "path": "translations/tr/DT_WeaponCoatings.json",
+          "namespace": "DT_WeaponCoatings",
+          "part": null,
+          "entry_count": 20,
+          "word_count": 94
+        },
+        {
+          "file_id": "ItemTable_Craftables__part01",
+          "path": "translations/tr/ItemTable_Craftables__part01.json",
+          "namespace": "ItemTable_Craftables",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 2560
+        },
+        {
+          "file_id": "ItemTable_Craftables__part02",
+          "path": "translations/tr/ItemTable_Craftables__part02.json",
+          "namespace": "ItemTable_Craftables",
+          "part": 2,
+          "entry_count": 200,
+          "word_count": 972
+        },
+        {
+          "file_id": "ItemTable_Craftables__part03",
+          "path": "translations/tr/ItemTable_Craftables__part03.json",
+          "namespace": "ItemTable_Craftables",
+          "part": 3,
+          "entry_count": 135,
+          "word_count": 789
+        },
+        {
+          "file_id": "ItemTable_Deployables__part01",
+          "path": "translations/tr/ItemTable_Deployables__part01.json",
+          "namespace": "ItemTable_Deployables",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 1501
+        },
+        {
+          "file_id": "ItemTable_Deployables__part02",
+          "path": "translations/tr/ItemTable_Deployables__part02.json",
+          "namespace": "ItemTable_Deployables",
+          "part": 2,
+          "entry_count": 180,
+          "word_count": 832
+        },
+        {
+          "file_id": "ItemTable_Deployables_CraftingBenches",
+          "path": "translations/tr/ItemTable_Deployables_CraftingBenches.json",
+          "namespace": "ItemTable_Deployables_CraftingBenches",
+          "part": null,
+          "entry_count": 15,
+          "word_count": 105
+        },
+        {
+          "file_id": "ItemTable_Deployables_Small",
+          "path": "translations/tr/ItemTable_Deployables_Small.json",
+          "namespace": "ItemTable_Deployables_Small",
+          "part": null,
+          "entry_count": 200,
+          "word_count": 1197
+        },
+        {
+          "file_id": "ItemTable_FoodAndGibs__part01",
+          "path": "translations/tr/ItemTable_FoodAndGibs__part01.json",
+          "namespace": "ItemTable_FoodAndGibs",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 1607
+        },
+        {
+          "file_id": "ItemTable_FoodAndGibs__part02",
+          "path": "translations/tr/ItemTable_FoodAndGibs__part02.json",
+          "namespace": "ItemTable_FoodAndGibs",
+          "part": 2,
+          "entry_count": 200,
+          "word_count": 1367
+        },
+        {
+          "file_id": "ItemTable_FoodAndGibs__part03",
+          "path": "translations/tr/ItemTable_FoodAndGibs__part03.json",
+          "namespace": "ItemTable_FoodAndGibs",
+          "part": 3,
+          "entry_count": 200,
+          "word_count": 1018
+        },
+        {
+          "file_id": "ItemTable_FoodAndGibs__part04",
+          "path": "translations/tr/ItemTable_FoodAndGibs__part04.json",
+          "namespace": "ItemTable_FoodAndGibs",
+          "part": 4,
+          "entry_count": 200,
+          "word_count": 739
+        },
+        {
+          "file_id": "ItemTable_FoodAndGibs__part05",
+          "path": "translations/tr/ItemTable_FoodAndGibs__part05.json",
+          "namespace": "ItemTable_FoodAndGibs",
+          "part": 5,
+          "entry_count": 193,
+          "word_count": 1120
+        },
+        {
+          "file_id": "ItemTable_Gear__part01",
+          "path": "translations/tr/ItemTable_Gear__part01.json",
+          "namespace": "ItemTable_Gear",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 1995
+        },
+        {
+          "file_id": "ItemTable_Gear__part02",
+          "path": "translations/tr/ItemTable_Gear__part02.json",
+          "namespace": "ItemTable_Gear",
+          "part": 2,
+          "entry_count": 200,
+          "word_count": 1060
+        },
+        {
+          "file_id": "ItemTable_Gear__part03",
+          "path": "translations/tr/ItemTable_Gear__part03.json",
+          "namespace": "ItemTable_Gear",
+          "part": 3,
+          "entry_count": 200,
+          "word_count": 1586
+        },
+        {
+          "file_id": "ItemTable_Gear__part04",
+          "path": "translations/tr/ItemTable_Gear__part04.json",
+          "namespace": "ItemTable_Gear",
+          "part": 4,
+          "entry_count": 1,
+          "word_count": 2
+        },
+        {
+          "file_id": "ItemTable_Pets",
+          "path": "translations/tr/ItemTable_Pets.json",
+          "namespace": "ItemTable_Pets",
+          "part": null,
+          "entry_count": 79,
+          "word_count": 574
+        },
+        {
+          "file_id": "ItemTable_Pickups__part01",
+          "path": "translations/tr/ItemTable_Pickups__part01.json",
+          "namespace": "ItemTable_Pickups",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 2040
+        },
+        {
+          "file_id": "ItemTable_Pickups__part02",
+          "path": "translations/tr/ItemTable_Pickups__part02.json",
+          "namespace": "ItemTable_Pickups",
+          "part": 2,
+          "entry_count": 200,
+          "word_count": 1326
+        },
+        {
+          "file_id": "ItemTable_Pickups__part03",
+          "path": "translations/tr/ItemTable_Pickups__part03.json",
+          "namespace": "ItemTable_Pickups",
+          "part": 3,
+          "entry_count": 114,
+          "word_count": 1038
+        },
+        {
+          "file_id": "ItemTable_Plants",
+          "path": "translations/tr/ItemTable_Plants.json",
+          "namespace": "ItemTable_Plants",
+          "part": null,
+          "entry_count": 4,
+          "word_count": 19
+        },
+        {
+          "file_id": "ItemTable_RecipeSubstitutes",
+          "path": "translations/tr/ItemTable_RecipeSubstitutes.json",
+          "namespace": "ItemTable_RecipeSubstitutes",
+          "part": null,
+          "entry_count": 30,
+          "word_count": 158
+        },
+        {
+          "file_id": "ItemTable_Weapons__part01",
+          "path": "translations/tr/ItemTable_Weapons__part01.json",
+          "namespace": "ItemTable_Weapons",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 1760
+        },
+        {
+          "file_id": "ItemTable_Weapons__part02",
+          "path": "translations/tr/ItemTable_Weapons__part02.json",
+          "namespace": "ItemTable_Weapons",
+          "part": 2,
+          "entry_count": 108,
+          "word_count": 639
+        },
+        {
+          "file_id": "StringTable_Inventory__part01",
+          "path": "translations/tr/StringTable_Inventory__part01.json",
+          "namespace": "StringTable_Inventory",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 658
+        },
+        {
+          "file_id": "StringTable_Inventory__part02",
+          "path": "translations/tr/StringTable_Inventory__part02.json",
+          "namespace": "StringTable_Inventory",
+          "part": 2,
+          "entry_count": 79,
+          "word_count": 405
+        },
+        {
+          "file_id": "StringTable_Materials",
+          "path": "translations/tr/StringTable_Materials.json",
+          "namespace": "StringTable_Materials",
+          "part": null,
+          "entry_count": 8,
+          "word_count": 8
+        },
+        {
+          "file_id": "StringTable_Objects__part01",
+          "path": "translations/tr/StringTable_Objects__part01.json",
+          "namespace": "StringTable_Objects",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 512
+        },
+        {
+          "file_id": "StringTable_Objects__part02",
+          "path": "translations/tr/StringTable_Objects__part02.json",
+          "namespace": "StringTable_Objects",
+          "part": 2,
+          "entry_count": 74,
+          "word_count": 348
+        }
+      ]
+    },
+    "wave_3_systems_world": {
+      "description": "Gameplay Systems, Buffs/Debuffs, Skills, Traits, Quests, Locations, NPCs & Sandbox",
+      "shard_count": 24,
+      "entry_count": 1803,
+      "word_count": 11759,
+      "shards": [
+        {
+          "file_id": "DT_ArmorStandPose",
+          "path": "translations/tr/DT_ArmorStandPose.json",
+          "namespace": "DT_ArmorStandPose",
+          "part": null,
+          "entry_count": 8,
+          "word_count": 9
+        },
+        {
+          "file_id": "DT_Assaults",
+          "path": "translations/tr/DT_Assaults.json",
+          "namespace": "DT_Assaults",
+          "part": null,
+          "entry_count": 12,
+          "word_count": 45
+        },
+        {
+          "file_id": "DT_BuffsDebuffs__part01",
+          "path": "translations/tr/DT_BuffsDebuffs__part01.json",
+          "namespace": "DT_BuffsDebuffs",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 873
+        },
+        {
+          "file_id": "DT_BuffsDebuffs__part02",
+          "path": "translations/tr/DT_BuffsDebuffs__part02.json",
+          "namespace": "DT_BuffsDebuffs",
+          "part": 2,
+          "entry_count": 200,
+          "word_count": 799
+        },
+        {
+          "file_id": "DT_BuffsDebuffs__part03",
+          "path": "translations/tr/DT_BuffsDebuffs__part03.json",
+          "namespace": "DT_BuffsDebuffs",
+          "part": 3,
+          "entry_count": 200,
+          "word_count": 1465
+        },
+        {
+          "file_id": "DT_BuffsDebuffs__part04",
+          "path": "translations/tr/DT_BuffsDebuffs__part04.json",
+          "namespace": "DT_BuffsDebuffs",
+          "part": 4,
+          "entry_count": 62,
+          "word_count": 517
+        },
+        {
+          "file_id": "DT_Emotes",
+          "path": "translations/tr/DT_Emotes.json",
+          "namespace": "DT_Emotes",
+          "part": null,
+          "entry_count": 18,
+          "word_count": 61
+        },
+        {
+          "file_id": "DT_HolsterStates",
+          "path": "translations/tr/DT_HolsterStates.json",
+          "namespace": "DT_HolsterStates",
+          "part": null,
+          "entry_count": 4,
+          "word_count": 8
+        },
+        {
+          "file_id": "DT_NPCList",
+          "path": "translations/tr/DT_NPCList.json",
+          "namespace": "DT_NPCList",
+          "part": null,
+          "entry_count": 121,
+          "word_count": 212
+        },
+        {
+          "file_id": "DT_PhDs",
+          "path": "translations/tr/DT_PhDs.json",
+          "namespace": "DT_PhDs",
+          "part": null,
+          "entry_count": 7,
+          "word_count": 14
+        },
+        {
+          "file_id": "DT_Plants",
+          "path": "translations/tr/DT_Plants.json",
+          "namespace": "DT_Plants",
+          "part": null,
+          "entry_count": 31,
+          "word_count": 69
+        },
+        {
+          "file_id": "DT_QuestLines",
+          "path": "translations/tr/DT_QuestLines.json",
+          "namespace": "DT_QuestLines",
+          "part": null,
+          "entry_count": 3,
+          "word_count": 8
+        },
+        {
+          "file_id": "DT_Quests",
+          "path": "translations/tr/DT_Quests.json",
+          "namespace": "DT_Quests",
+          "part": null,
+          "entry_count": 165,
+          "word_count": 1544
+        },
+        {
+          "file_id": "DT_SandboxOptions",
+          "path": "translations/tr/DT_SandboxOptions.json",
+          "namespace": "DT_SandboxOptions",
+          "part": null,
+          "entry_count": 140,
+          "word_count": 1832
+        },
+        {
+          "file_id": "DT_SkillPerks",
+          "path": "translations/tr/DT_SkillPerks.json",
+          "namespace": "DT_SkillPerks",
+          "part": null,
+          "entry_count": 201,
+          "word_count": 1623
+        },
+        {
+          "file_id": "DT_TeleporterTags",
+          "path": "translations/tr/DT_TeleporterTags.json",
+          "namespace": "DT_TeleporterTags",
+          "part": null,
+          "entry_count": 27,
+          "word_count": 27
+        },
+        {
+          "file_id": "DT_TextureVariants",
+          "path": "translations/tr/DT_TextureVariants.json",
+          "namespace": "DT_TextureVariants",
+          "part": null,
+          "entry_count": 184,
+          "word_count": 1187
+        },
+        {
+          "file_id": "DT_Traits",
+          "path": "translations/tr/DT_Traits.json",
+          "namespace": "DT_Traits",
+          "part": null,
+          "entry_count": 71,
+          "word_count": 509
+        },
+        {
+          "file_id": "DT_Waypoints",
+          "path": "translations/tr/DT_Waypoints.json",
+          "namespace": "DT_Waypoints",
+          "part": null,
+          "entry_count": 4,
+          "word_count": 5
+        },
+        {
+          "file_id": "DT_WeatherEvents",
+          "path": "translations/tr/DT_WeatherEvents.json",
+          "namespace": "DT_WeatherEvents",
+          "part": null,
+          "entry_count": 12,
+          "word_count": 42
+        },
+        {
+          "file_id": "StringTable_Characters",
+          "path": "translations/tr/StringTable_Characters.json",
+          "namespace": "StringTable_Characters",
+          "part": null,
+          "entry_count": 14,
+          "word_count": 20
+        },
+        {
+          "file_id": "StringTable_Locations",
+          "path": "translations/tr/StringTable_Locations.json",
+          "namespace": "StringTable_Locations",
+          "part": null,
+          "entry_count": 66,
+          "word_count": 130
+        },
+        {
+          "file_id": "StringTable_Skills",
+          "path": "translations/tr/StringTable_Skills.json",
+          "namespace": "StringTable_Skills",
+          "part": null,
+          "entry_count": 38,
+          "word_count": 391
+        },
+        {
+          "file_id": "StringTable_Traits",
+          "path": "translations/tr/StringTable_Traits.json",
+          "namespace": "StringTable_Traits",
+          "part": null,
+          "entry_count": 15,
+          "word_count": 369
+        }
+      ]
+    },
+    "wave_4_lore_dialogue": {
+      "description": "Dialogue, NPC Conversations, E-Mails, Compendium & Journal Entries",
+      "shard_count": 26,
+      "entry_count": 3983,
+      "word_count": 81595,
+      "shards": [
+        {
+          "file_id": "Dialogue__part01",
+          "path": "translations/tr/Dialogue__part01.json",
+          "namespace": "Dialogue",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 450
+        },
+        {
+          "file_id": "Dialogue__part02",
+          "path": "translations/tr/Dialogue__part02.json",
+          "namespace": "Dialogue",
+          "part": 2,
+          "entry_count": 200,
+          "word_count": 3392
+        },
+        {
+          "file_id": "Dialogue__part03",
+          "path": "translations/tr/Dialogue__part03.json",
+          "namespace": "Dialogue",
+          "part": 3,
+          "entry_count": 108,
+          "word_count": 3990
+        },
+        {
+          "file_id": "Dialogue__part04",
+          "path": "translations/tr/Dialogue__part04.json",
+          "namespace": "Dialogue",
+          "part": 4,
+          "entry_count": 126,
+          "word_count": 3943
+        },
+        {
+          "file_id": "Dialogue__part05",
+          "path": "translations/tr/Dialogue__part05.json",
+          "namespace": "Dialogue",
+          "part": 5,
+          "entry_count": 200,
+          "word_count": 3495
+        },
+        {
+          "file_id": "Dialogue__part06",
+          "path": "translations/tr/Dialogue__part06.json",
+          "namespace": "Dialogue",
+          "part": 6,
+          "entry_count": 200,
+          "word_count": 3893
+        },
+        {
+          "file_id": "Dialogue__part07",
+          "path": "translations/tr/Dialogue__part07.json",
+          "namespace": "Dialogue",
+          "part": 7,
+          "entry_count": 192,
+          "word_count": 4000
+        },
+        {
+          "file_id": "Dialogue__part08",
+          "path": "translations/tr/Dialogue__part08.json",
+          "namespace": "Dialogue",
+          "part": 8,
+          "entry_count": 200,
+          "word_count": 3840
+        },
+        {
+          "file_id": "Dialogue__part09",
+          "path": "translations/tr/Dialogue__part09.json",
+          "namespace": "Dialogue",
+          "part": 9,
+          "entry_count": 137,
+          "word_count": 3920
+        },
+        {
+          "file_id": "Dialogue__part10",
+          "path": "translations/tr/Dialogue__part10.json",
+          "namespace": "Dialogue",
+          "part": 10,
+          "entry_count": 185,
+          "word_count": 3884
+        },
+        {
+          "file_id": "Dialogue__part11",
+          "path": "translations/tr/Dialogue__part11.json",
+          "namespace": "Dialogue",
+          "part": 11,
+          "entry_count": 138,
+          "word_count": 2716
+        },
+        {
+          "file_id": "DT_Compendium__part01",
+          "path": "translations/tr/DT_Compendium__part01.json",
+          "namespace": "DT_Compendium",
+          "part": 1,
+          "entry_count": 103,
+          "word_count": 3968
+        },
+        {
+          "file_id": "DT_Compendium__part02",
+          "path": "translations/tr/DT_Compendium__part02.json",
+          "namespace": "DT_Compendium",
+          "part": 2,
+          "entry_count": 59,
+          "word_count": 3973
+        },
+        {
+          "file_id": "DT_Compendium__part03",
+          "path": "translations/tr/DT_Compendium__part03.json",
+          "namespace": "DT_Compendium",
+          "part": 3,
+          "entry_count": 185,
+          "word_count": 4000
+        },
+        {
+          "file_id": "DT_Compendium__part04",
+          "path": "translations/tr/DT_Compendium__part04.json",
+          "namespace": "DT_Compendium",
+          "part": 4,
+          "entry_count": 200,
+          "word_count": 3383
+        },
+        {
+          "file_id": "DT_Compendium__part05",
+          "path": "translations/tr/DT_Compendium__part05.json",
+          "namespace": "DT_Compendium",
+          "part": 5,
+          "entry_count": 118,
+          "word_count": 3647
+        },
+        {
+          "file_id": "DT_Emails__part01",
+          "path": "translations/tr/DT_Emails__part01.json",
+          "namespace": "DT_Emails",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 3998
+        },
+        {
+          "file_id": "DT_Emails__part02",
+          "path": "translations/tr/DT_Emails__part02.json",
+          "namespace": "DT_Emails",
+          "part": 2,
+          "entry_count": 124,
+          "word_count": 3986
+        },
+        {
+          "file_id": "DT_Emails__part03",
+          "path": "translations/tr/DT_Emails__part03.json",
+          "namespace": "DT_Emails",
+          "part": 3,
+          "entry_count": 180,
+          "word_count": 3991
+        },
+        {
+          "file_id": "DT_Emails__part04",
+          "path": "translations/tr/DT_Emails__part04.json",
+          "namespace": "DT_Emails",
+          "part": 4,
+          "entry_count": 152,
+          "word_count": 3986
+        },
+        {
+          "file_id": "DT_Emails__part05",
+          "path": "translations/tr/DT_Emails__part05.json",
+          "namespace": "DT_Emails",
+          "part": 5,
+          "entry_count": 181,
+          "word_count": 3984
+        },
+        {
+          "file_id": "DT_Emails__part06",
+          "path": "translations/tr/DT_Emails__part06.json",
+          "namespace": "DT_Emails",
+          "part": 6,
+          "entry_count": 21,
+          "word_count": 197
+        },
+        {
+          "file_id": "DT_JournalEntries__part01",
+          "path": "translations/tr/DT_JournalEntries__part01.json",
+          "namespace": "DT_JournalEntries",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 3137
+        },
+        {
+          "file_id": "DT_JournalEntries__part02",
+          "path": "translations/tr/DT_JournalEntries__part02.json",
+          "namespace": "DT_JournalEntries",
+          "part": 2,
+          "entry_count": 76,
+          "word_count": 1271
+        },
+        {
+          "file_id": "DT_NPC_Conversations__part01",
+          "path": "translations/tr/DT_NPC_Conversations__part01.json",
+          "namespace": "DT_NPC_Conversations",
+          "part": 1,
+          "entry_count": 200,
+          "word_count": 372
+        },
+        {
+          "file_id": "DT_NPC_Conversations__part02",
+          "path": "translations/tr/DT_NPC_Conversations__part02.json",
+          "namespace": "DT_NPC_Conversations",
+          "part": 2,
+          "entry_count": 98,
+          "word_count": 179
+        }
+      ]
+    }
+  }
+}

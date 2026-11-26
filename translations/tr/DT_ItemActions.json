@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_ItemActions",
+  "namespace": "DT_ItemActions",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_ItemActions",
+      "key": "ShieldBlock_DisplayName",
+      "source_hash": "0x8605377B",
+      "source": "Block",
+      "target": "Blokla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "Fish_Cancel_DisplayName",
+      "source_hash": "0x38947156",
+      "source": "Cancel",
+      "target": "İptal",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "Fish_Cast_DisplayName",
+      "source_hash": "0x9E788882",
+      "source": "Cast",
+      "target": "Oltayı At",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "Detonate_DisplayName",
+      "source_hash": "0x526DBF2B",
+      "source": "Detonate",
+      "target": "Patlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "TrowelDig_DisplayName",
+      "source_hash": "0x91D34017",
+      "source": "Dig Up",
+      "target": "Kaz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "Holster_DisplayName",
+      "source_hash": "0xAF526119",
+      "source": "Holster",
+      "target": "Kılıfa Koy",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "Fish_Reel_DisplayName",
+      "source_hash": "0xFA485B2E",
+      "source": "Reel",
+      "target": "Çek",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "HoldBreath_DisplayName",
+      "source_hash": "0x085DA886",
+      "source": "Steady Aim",
+      "target": "Nişanı Sabitle",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "CanelCable_DisplayName",
+      "source_hash": "0xC6428F2C",
+      "source": "cancel",
+      "target": "iptal",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "DevPistol_DisplayName",
+      "source_hash": "0x027E7650",
+      "source": "change mode",
+      "target": "modu değiştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "UnderhandThrow_DisplayName",
+      "source_hash": "0x4C12F9FC",
+      "source": "change throw mode",
+      "target": "fırlatma modunu değiştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "ConnectCable_DisplayName",
+      "source_hash": "0x2273E370",
+      "source": "connect device",
+      "target": "cihazı bağla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "ConsumeSelf_DisplayName",
+      "source_hash": "0xD9DC6306",
+      "source": "consume",
+      "target": "tüket",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "DestroyFurniture_DisplayName",
+      "source_hash": "0x1067F56C",
+      "source": "destroy furniture",
+      "target": "mobilyayı yok et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "GunMode_DisplayName",
+      "source_hash": "0xC7A7EF30",
+      "source": "firing mode",
+      "target": "atış modu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "GiveOther_DisplayName",
+      "source_hash": "0x1DCE415E",
+      "source": "give other",
+      "target": "başkasına ver",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "HealOther_DisplayName",
+      "source_hash": "0x7CA6B3C6",
+      "source": "heal other",
+      "target": "başkasını iyileştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "HealSelf_DisplayName",
+      "source_hash": "0x035BD306",
+      "source": "heal self",
+      "target": "kendini iyileştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "Light_DisplayName",
+      "source_hash": "0xAC44DC60",
+      "source": "light",
+      "target": "yak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "SpectatorNext_DisplayName",
+      "source_hash": "0x90FA3304",
+      "source": "next player",
+      "target": "sonraki oyuncu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "Paint_DisplayName",
+      "source_hash": "0xC3F90F78",
+      "source": "paint",
+      "target": "boya",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "PlaceDeployable_DisplayName",
+      "source_hash": "0xBF1F1EF4",
+      "source": "place",
+      "target": "yerleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "DeployLantern_DisplayName",
+      "source_hash": "0xF86F2F8D",
+      "source": "place lantern",
+      "target": "fener yerleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "CableReroute_DisplayName",
+      "source_hash": "0x1A5C2456",
+      "source": "place reroute (1x Tech Scrap)",
+      "target": "yönlendirme kur (1x Teknoloji Hurdası)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "SpectatorPrevious_DisplayName",
+      "source_hash": "0x9018AE6E",
+      "source": "previous player",
+      "target": "önceki oyuncu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "PaintRemove_DisplayName",
+      "source_hash": "0x3FFECC8B",
+      "source": "remove paint",
+      "target": "boyayı sil",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "RepairFurniture_DisplayName",
+      "source_hash": "0xDA8A6DEC",
+      "source": "repair furniture",
+      "target": "mobilyayı onar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "RotateDeployable_DisplayName",
+      "source_hash": "0x1242BA43",
+      "source": "rotate",
+      "target": "döndür",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "StopSpectating_DisplayName",
+      "source_hash": "0x687DB659",
+      "source": "stop spectating",
+      "target": "izlemeyi bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "ThrowPrimary_DisplayName",
+      "source_hash": "0xF3FA0C7D",
+      "source": "throw",
+      "target": "fırlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "Throw_DisplayName",
+      "source_hash": "0xF3FA0C7D",
+      "source": "throw",
+      "target": "fırlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "ToggleDayNightBeep_DisplayName",
+      "source_hash": "0x15559F66",
+      "source": "toggle hour beep",
+      "target": "saat başı bip sesini aç/kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemActions",
+      "key": "Zoom_DisplayName",
+      "source_hash": "0x5D2F2CD0",
+      "source": "zoom",
+      "target": "yakınlaştır",
+      "status": "translated"
+    }
+  ]
+}

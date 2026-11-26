@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_TutorialPanelKeybindTips",
+  "namespace": "DT_TutorialPanelKeybindTips",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Crafting_KBM_Binds_ValueIndex0",
+      "source_hash": "0x4C71D3BE",
+      "source": "Access your CRAFTING menu.",
+      "target": "ÜRETİM menüne eriş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Crafting_Description",
+      "source_hash": "0xEDD7A862",
+      "source": "As a scientist, you find inspiration all around you! Gain new crafting Recipes and Ideas by picking up resources, interacting with items, packaging furniture, and the occasional email. Some Recipes are craftable right away, but Ideas must first be invented. You’ve learned the Recipe for THROW NETS - now craft some!",
+      "target": "Bir bilim insanı olarak ilhamı her yerde bulabilirsin! Kaynak toplayarak, eşyalarla etkileşime girerek, mobilyaları paketleyerek ve ara sıra gelen e-postaları okuyarak yeni üretim Tarifleri ve Fikirler edin. Bazı Tarifler hemen üretilebilir, ancak Fikirlerin önce icat edilmesi gerekir. FIRLATMA AĞLARI Tarifini öğrendin; şimdi birkaç tane üret!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_PunchCard_Title",
+      "source_hash": "0xE55F6539",
+      "source": "CHECK-IN TERMINALS",
+      "target": "KAYIT TERMİNALLERİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Crafting_Title",
+      "source_hash": "0x4D6F9194",
+      "source": "CRAFTING",
+      "target": "ÜRETİM",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_PunchCard_Description",
+      "source_hash": "0xC0C0C4C3",
+      "source": "Check-In Terminals are places where you can return to if you die - a respawn point. You can only save to one Check-In Terminal at a time. This respawn will be available alongside other options, such as respawning at your bed or other starting area.",
+      "target": "Kayıt Terminalleri, öldüğünde geri dönebileceğin yerlerdir; yani bir yeniden doğma noktasıdır. Aynı anda yalnızca tek bir Kayıt Terminaline kayıt yaptırabilirsin. Bu yeniden doğma noktası, yatağında veya başlangıç alanında yeniden doğma gibi diğer seçeneklerin yanında kullanılabilir olacaktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Dismantling_Title",
+      "source_hash": "0x1CBD721C",
+      "source": "DISMANTLING",
+      "target": "SÖKME",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Dismantling_KBM_Binds_ValueIndex0",
+      "source_hash": "0x724E33EC",
+      "source": "Hold to dismantle",
+      "target": "Sökmek için basılı tut",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Movement_Title",
+      "source_hash": "0x6B86029E",
+      "source": "MOVEMENT",
+      "target": "HAREKET",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Dismantling_Description",
+      "source_hash": "0x5560B68B",
+      "source": "Many objects can be dismantled for resources - either broken with a proper weapon, or taken apart. Vents can be destroyed or dismantled.",
+      "target": "Birçok nesne kaynak elde etmek için sökülebilir; uygun bir silahla kırılabilir veya parçalarına ayrılabilir. Havalandırmalar yok edilebilir veya sökülebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Movement_KBM_Binds_ValueIndex2",
+      "source_hash": "0x571BFADA",
+      "source": "Move Back",
+      "target": "Geri Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Movement_KBM_Binds_ValueIndex0",
+      "source_hash": "0x26CA43DB",
+      "source": "Move Forward",
+      "target": "İleri Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Movement_KBM_Binds_ValueIndex1",
+      "source_hash": "0x34057EA3",
+      "source": "Move Left",
+      "target": "Sola Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Movement_KBM_Binds_ValueIndex3",
+      "source_hash": "0x76C64017",
+      "source": "Move Right",
+      "target": "Sağa Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Movement_Gamepad_Binds_ValueIndex0",
+      "source_hash": "0x0B5ABFE3",
+      "source": "Move around",
+      "target": "Hareket et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Crafting_Gamepad_Binds_ValueIndex0",
+      "source_hash": "0xD383759D",
+      "source": "Open your inventory.",
+      "target": "Envanterini aç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_PortalWorlds_Title",
+      "source_hash": "0xADCFB507",
+      "source": "PORTAL WORLDS",
+      "target": "PORTAL DÜNYALARI",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_DumpSoup_Title",
+      "source_hash": "0x7529729D",
+      "source": "POUR ON GROUND",
+      "target": "YERE DÖK",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Radiation_Title",
+      "source_hash": "0xB928399B",
+      "source": "RADIATION",
+      "target": "RADYASYON",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Movement_Gamepad_Binds_ValueIndex1",
+      "source_hash": "0xA1ABF819",
+      "source": "Sprint",
+      "target": "Koş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Movement_KBM_Binds_ValueIndex4",
+      "source_hash": "0xA1ABF819",
+      "source": "Sprint",
+      "target": "Koş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Radiation_Description",
+      "source_hash": "0x590FE137",
+      "source": "When you encounter RADIATION, you will see small speckles or dots in your vision, increasing in intensity with the radiation strength. A little won't hurt, but long-term exposure will harm you without protection.",
+      "target": "RADYASYONA maruz kaldığında görüş alanında radyasyonun şiddetine göre yoğunlaşan küçük benekler veya noktalar görürsün. Az miktarı zarar vermez ama korumasız uzun süreli maruziyet sana zarar verecektir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_DumpSoup_Description",
+      "source_hash": "0xD46FB1F3",
+      "source": "Whether you've got a liquid container you no longer want, or you've made a bad soup that isn't worth eating, you can pour it on the ground by accessing the context menu on the item in your inventory. In the future, you should use your Soup recipe book in your Compendium to figure out better soups.",
+      "target": "Artık istemediğin bir sıvı kabın varsa ya da yemeye değmeyecek kötü bir çorba yaptıysan, envanterindeki eşyanın bağlam menüsünden onu yere dökebilirsin. İleride daha iyi çorbalar yapmak için Ansiklopedindeki Çorba tarif kitabını kullanmalısın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_Movement_Description",
+      "source_hash": "0x0994BA17",
+      "source": "You can move around and sprint. Sprinting consumes Stamina.",
+      "target": "Etrafta hareket edebilir ve koşabilirsin. Koşmak Kondisyon harcar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialPanelKeybindTips",
+      "key": "Tip_PortalWorlds_Description",
+      "source_hash": "0xE16DF15A",
+      "source": "You’re about to venture out of the Facility for a while. You’ll be able to return through a return portal, but you may want to do a little preparation, like bringing some food and ensuring you’re well rested. If you die in a portal world, you can choose to respawn at the Portal World entrance, or at another spawn point in the Facility.",
+      "target": "Bir süreliğine Tesisin dışına açılmak üzeresin. Dönüş portalı üzerinden geri dönebileceksin, ancak yanına biraz yiyecek almak ve iyice dinlenmiş olduğundan emin olmak gibi ufak bir hazırlık yapmak isteyebilirsin. Bir Portal Dünyasında ölürsen, Portal Dünyası girişinde veya Tesisteki başka bir doğma noktasında yeniden doğmayı seçebilirsin.",
+      "status": "translated"
+    }
+  ]
+}

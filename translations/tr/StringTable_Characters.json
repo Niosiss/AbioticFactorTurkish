@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_Characters",
+  "namespace": "StringTable_Characters",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "StringTable_Characters",
+      "key": "trader_chef",
+      "source_hash": "0x2D01C5AE",
+      "source": "Dr. Carson",
+      "target": "Dr. Carson",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "playervoice_male_a",
+      "source_hash": "0x7AD05CDA",
+      "source": "Dr. H",
+      "target": "Dr. H",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "playervoice_female_a",
+      "source_hash": "0x4574EB21",
+      "source": "Dr. R",
+      "target": "Dr. R",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "Facility",
+      "source_hash": "0x3D4C286F",
+      "source": "Facility",
+      "target": "Tesis",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "trader_grayson",
+      "source_hash": "0x5EC463B8",
+      "source": "Grayson",
+      "target": "Grayson",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "trader_jimmy",
+      "source_hash": "0x62262F66",
+      "source": "Jimmy",
+      "target": "Jimmy",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "Kylie",
+      "source_hash": "0xE446800C",
+      "source": "Kylie",
+      "target": "Kylie",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "trader_larva",
+      "source_hash": "0x5FE60D7C",
+      "source": "Larva",
+      "target": "Larva",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "trader_marion",
+      "source_hash": "0xCA5FCECC",
+      "source": "Marion",
+      "target": "Marion",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "Snowman",
+      "source_hash": "0x4EF50ADC",
+      "source": "Snowman",
+      "target": "Kardan Adam",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "trader_blacksmith",
+      "source_hash": "0x978180E4",
+      "source": "The Blacksmith",
+      "target": "Demirci",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "voice_unknown",
+      "source_hash": "0x55ADD92A",
+      "source": "Unknown Voice",
+      "target": "Bilinmeyen Ses",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "trader_warren",
+      "source_hash": "0x5248147A",
+      "source": "Warren",
+      "target": "Warren",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Characters",
+      "key": "pvp_abe",
+      "source_hash": "0x2D232987",
+      "source": "{teamcolor} Abe",
+      "target": "{teamcolor} Abe",
+      "status": "translated"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Plants",
+  "namespace": "ItemTable_Plants",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "ItemTable_Plants",
+      "key": "Plant_Dead_ItemDescription",
+      "source_hash": "0x3AD5BBE1",
+      "source": "A dead plant. Whatever it was, it was left unattended for too long.",
+      "target": "Ölü bir bitki. Her ne idiyse, çok uzun süre bakımsız bırakılmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Plants",
+      "key": "Plant_Antelight_GRN_ItemName",
+      "source_hash": "0xD2072DE3",
+      "source": "Antelight (Green)",
+      "target": "Anteışık (Yeşil)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Plants",
+      "key": "Plant_Dead_ItemName",
+      "source_hash": "0x1F7DCB76",
+      "source": "Dead Plant",
+      "target": "Ölü Bitki",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Plants",
+      "key": "Plant_Potato_ItemName",
+      "source_hash": "0xFA0F0FDD",
+      "source": "Potato Plant",
+      "target": "Patates Bitkisi",
+      "status": "translated"
+    }
+  ]
+}

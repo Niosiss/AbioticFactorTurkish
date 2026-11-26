@@ -1,0 +1,1128 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_SandboxOptions",
+  "namespace": "DT_SandboxOptions",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DeathPenalties_Options_Index5_Label",
+      "source_hash": "0x91944FA7",
+      "source": "All Items Are Destroyed",
+      "target": "Tüm Eşyalar Yok Olur",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "MaximizeEnemySpawns_DisplayDescription",
+      "source_hash": "0x6DE4BE77",
+      "source": "All spawn points for enemies will be enabled regardless of difficulty setting or how many players are in your world.",
+      "target": "Zorluk ayarından veya dünyadaki oyuncu sayısından bağımsız olarak tüm düşman doğma noktaları etkinleştirilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowCharacterReset_DisplayName",
+      "source_hash": "0xDC957FB0",
+      "source": "Allow Character Resets",
+      "target": "Karakter Sıfırlamaya İzin Ver",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "HomeWorlds_DisplayDescription",
+      "source_hash": "0xE238D1C5",
+      "source": "Allow Home Worlds to be used in this world. This setting will restrict access (for all scientists) to Home World portal worlds if disabled. This includes free or DLC Home Worlds, such as Torii.",
+      "target": "Bu dünyada Ana Dünyaların kullanılmasına izin verir. Devre dışı bırakılırsa (tüm bilim insanları için) Torii gibi ücretsiz veya DLC Ana Dünya portal dünyalarına erişim kısıtlanır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "HostAccessPlayerCorpses_DisplayName",
+      "source_hash": "0x55329A20",
+      "source": "Allow Host to Access Death Bags",
+      "target": "Kurucunun Ölüm Çantalarına Erişimine İzin Ver",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowIronMode_DisplayName",
+      "source_hash": "0xF3CB7A51",
+      "source": "Allow Iron Mode",
+      "target": "Demir Moda İzin Ver",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowLocalOnlyMods_DisplayName",
+      "source_hash": "0xAED02BC3",
+      "source": "Allow Local Only Mods",
+      "target": "Yalnızca Yerel Modlara İzin Ver",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowPagers_DisplayName",
+      "source_hash": "0x992A4DF7",
+      "source": "Allow Pagers",
+      "target": "Çağrı Cihazlarına İzin Ver",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowRecipeSharing_DisplayName",
+      "source_hash": "0xED58B28A",
+      "source": "Allow Recipe Sharing",
+      "target": "Tarif Paylaşımına İzin Ver",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowTransmog_DisplayName",
+      "source_hash": "0xC14E6299",
+      "source": "Allow Transmog",
+      "target": "Görünüm Dönüştürmeye İzin Ver",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DayNightCycleState_Options_Index1_Label",
+      "source_hash": "0x4B528D91",
+      "source": "Always Day",
+      "target": "Her Zaman Gündüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DayNightCycleState_Options_Index2_Label",
+      "source_hash": "0x27D0ADC6",
+      "source": "Always Night",
+      "target": "Her Zaman Gece",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "GameDifficulty_Options_Index2_Label",
+      "source_hash": "0x1051383C",
+      "source": "Apocalyptic",
+      "target": "Kıyamet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "BaseInventorySize_DisplayName",
+      "source_hash": "0x90DD0C21",
+      "source": "Base Inventory Size",
+      "target": "Temel Envanter Boyutu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "BonusPerkPoints_DisplayName",
+      "source_hash": "0x731DDF06",
+      "source": "Bonus Perk Points",
+      "target": "Ekstra Özellik Puanları",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "BridgeSupports_DisplayName",
+      "source_hash": "0xB6828B08",
+      "source": "Bridge Supports",
+      "target": "Köprü Destekleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "BridgeSupports_DisplayDescription",
+      "source_hash": "0x2F9974E6",
+      "source": "Bridges require a certain amount of support by default. If you want to just let bridges work with less or NO additional support (besides the initial location the bridge is placed) then you can lower this value.",
+      "target": "Köprüler varsayılan olarak belirli miktarda destek gerektirir. Köprülerin (yerleştirildiği ilk konum dışında) daha az veya HİÇ ek destek olmadan çalışmasını istiyorsan bu değeri düşürebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "PowerSocketsOffAtNight_DisplayDescription",
+      "source_hash": "0x66723AEE",
+      "source": "By default, power in the Facility is shut off at night, including power sockets. By setting this value to false, the game will become much easier as things like Batteries will not be required. Setting this false may also be required if the Day Night Cycle is set to Night Only.",
+      "target": "Varsayılan olarak Tesisteki elektrik, prizler de dahil olmak üzere gece kapatılır. Bu değeri kapatmak, Batarya gibi eşyalara gerek kalmayacağı için oyunu çok daha kolay hâle getirir. Gündüz Gece Döngüsü Yalnızca Gece olarak ayarlanmışsa bu ayarı kapatmak gerekebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ContinenceSpeedMultiplier_DisplayName",
+      "source_hash": "0x0466A012",
+      "source": "Continence (Toilet) Rate",
+      "target": "Boşaltım (Tuvalet) Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "WeatherFrequency_Options_Index4_Label",
+      "source_hash": "0xC761C0AF",
+      "source": "Daily",
+      "target": "Günlük",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DayNightCycleState_DisplayName",
+      "source_hash": "0x29E3D597",
+      "source": "Day Night Cycle",
+      "target": "Gündüz Gece Döngüsü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DayNightCycleSpeedMultiplier_DisplayName",
+      "source_hash": "0xEA35BDE9",
+      "source": "Day Night Cycle Speed",
+      "target": "Gündüz Gece Döngüsü Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyAccuracy_Options_Index2_Label",
+      "source_hash": "0x380F3E6F",
+      "source": "Default",
+      "target": "Varsayılan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FirstTimeStartingWeapon_Options_Index2_Label",
+      "source_hash": "0xBFE2407C",
+      "source": "Desk Leg",
+      "target": "Masa Bacağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "GameDifficulty_DisplayName",
+      "source_hash": "0x76F61B38",
+      "source": "Difficulty",
+      "target": "Zorluk",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "GameDifficulty_DisplayDescription",
+      "source_hash": "0xBE5B0EEF",
+      "source": "Difficulty will determine (for all players) how many enemies may be present in some areas, how aggressive they are, and how fast they react in combat. Setting this to a harder difficulty than Normal will also override dynamic difficulty, which will automatically increase aspects of difficulty when more players are present. If you want a harder challenge when alone in combat or playing singleplayer, increase this value. This can be changed later in the Sandbox Settings of your world save.",
+      "target": "Zorluk, (tüm oyuncular için) bazı bölgelerde kaç düşman bulunabileceğini, ne kadar agresif olduklarını ve çatışmada ne kadar hızlı tepki verdiklerini belirler. Bunu Normal'den daha zor bir seviyeye ayarlamak, daha fazla oyuncu olduğunda zorluğu otomatik olarak artıran dinamik zorluğu da geçersiz kılar. Çatışmada tek başınayken veya tek oyunculu oynarken daha zorlu bir deneyim istiyorsan bu değeri artır. Bu ayar daha sonra dünya kaydının Sandbox Ayarlarından değiştirilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DisableResearchMinigame_DisplayName",
+      "source_hash": "0xB42B72EC",
+      "source": "Disable Research Minigames",
+      "target": "Araştırma Mini Oyunlarını Devre Dışı Bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DurabilityLossOnDeathMultiplier_DisplayName",
+      "source_hash": "0x2A9F5C22",
+      "source": "Durability Loss on Respawn",
+      "target": "Yeniden Doğmada Sağlamlık Kaybı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ApocalypticAbilities_DisplayName",
+      "source_hash": "0xA50D0D35",
+      "source": "Enable Apocalyptic Enemy Abilities",
+      "target": "Kıyamet Düşman Yeteneklerini Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyAccuracy_DisplayName",
+      "source_hash": "0xD4F1818C",
+      "source": "Enemy Accuracy",
+      "target": "Düşman İsabeti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyDeployableDamageMultiplier_DisplayName",
+      "source_hash": "0x2D6CD411",
+      "source": "Enemy Damage to Deployables",
+      "target": "Düşmanların Yapılara Hasarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyPlayerDamageMultiplier_DisplayName",
+      "source_hash": "0xB452EA2B",
+      "source": "Enemy Damage to Player",
+      "target": "Düşmanların Oyuncuya Hasarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DetectionSpeedMultiplier_DisplayName",
+      "source_hash": "0xF4826A37",
+      "source": "Enemy Detection Speed",
+      "target": "Düşman Algılama Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyHealthMultiplier_DisplayName",
+      "source_hash": "0xD985334D",
+      "source": "Enemy Health",
+      "target": "Düşman Sağlığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemySpawnRate_DisplayName",
+      "source_hash": "0xC705E384",
+      "source": "Enemy Spawn Rate",
+      "target": "Düşman Doğma Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FatigueSpeedMultiplier_DisplayName",
+      "source_hash": "0xC9938E74",
+      "source": "Fatigue Drain Rate",
+      "target": "Yorgunluk Artış Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FoodSpoilSpeedMultiplier_DisplayName",
+      "source_hash": "0x5EE9EE15",
+      "source": "Food Spoil Rate",
+      "target": "Yiyecek Bozulma Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "WeatherFrequency_Options_Index3_Label",
+      "source_hash": "0xC8AA59A0",
+      "source": "Frequent",
+      "target": "Sık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DamageToAlliesMultiplier_DisplayName",
+      "source_hash": "0x15AE479B",
+      "source": "Friendly Fire",
+      "target": "Dost Ateşi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "GlobalRecipeUnlocks_DisplayName",
+      "source_hash": "0x8F30BD17",
+      "source": "Global Recipe Unlocks",
+      "target": "Küresel Tarif Açılımı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "GameDifficulty_Options_Index1_Label",
+      "source_hash": "0x5810F43E",
+      "source": "Hard",
+      "target": "Zor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "HardcoreMode_DisplayName",
+      "source_hash": "0xD2579FF7",
+      "source": "Hardcore Mode",
+      "target": "Hardcore Mod",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyAccuracy_Options_Index3_Label",
+      "source_hash": "0x20910237",
+      "source": "High",
+      "target": "Yüksek",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "HomeWorlds_DisplayName",
+      "source_hash": "0x3916685E",
+      "source": "Home Worlds",
+      "target": "Ana Dünyalar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "HungerSpeedMultiplier_DisplayName",
+      "source_hash": "0x3845B6C8",
+      "source": "Hunger Drain Rate",
+      "target": "Açlık Artış Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "HardcoreMode_DisplayDescription",
+      "source_hash": "0xE6E5E68D",
+      "source": "If enabled, characters only have one life and difficulty is forced to Apocalyptic. This is for those looking for a greater challenge. If a scientist dies, they can spectate other scientists or quit the game. Admins can choose to revive scientists if required.",
+      "target": "Etkinleştirilirse karakterlerin yalnızca bir canı olur ve zorluk Kıyamet seviyesine sabitlenir. Bu, daha büyük bir meydan okuma arayanlar içindir. Bir bilim insanı ölürse diğer bilim insanlarını izleyebilir veya oyundan çıkabilir. Yöneticiler gerekirse bilim insanlarını canlandırmayı seçebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowPagers_DisplayDescription",
+      "source_hash": "0x19B4EB94",
+      "source": "If false, Pagers will not be useable in inventory or via the emote wheel. Setting this to false will make it harder to find other players.",
+      "target": "Devre dışı bırakılırsa Çağrı Cihazları envanterde veya ifade çarkında kullanılamaz. Bu ayarı kapatmak diğer oyuncuları bulmayı zorlaştırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "StorageByTag_DisplayDescription",
+      "source_hash": "0xCFA1DB07",
+      "source": "If false, containers will no longer be restricted by item type. Some things, like refrigerators, can only accept food-type items when this option is true.",
+      "target": "Devre dışı bırakılırsa kaplar artık eşya türüne göre kısıtlanmaz. Buzdolabı gibi bazı eşyalar bu seçenek etkinken yalnızca yiyecek türü eşyaları kabul eder.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowTransmog_DisplayDescription",
+      "source_hash": "0x1B13A86D",
+      "source": "If false, players will be unable to transmogrify their armor to look like other pieces of armor using a certain piece of base equipment. This will limit customization but will not allow players to disguise their equipment as different equipment.",
+      "target": "Devre dışı bırakılırsa oyuncular belirli bir temel ekipman parçasını kullanarak zırhlarının görünümünü başka zırh parçalarına dönüştüremez. Bu durum özelleştirmeyi sınırlar ancak oyuncuların ekipmanlarını farklı ekipman gibi gizlemesine izin vermez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ShowDeathMessages_DisplayDescription",
+      "source_hash": "0x0DECF251",
+      "source": "If false, players will not be notified when someone is killed by something.",
+      "target": "Devre dışı bırakılırsa birisi bir şey tarafından öldürüldüğünde oyunculara bildirim gönderilmez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowRecipeSharing_DisplayDescription",
+      "source_hash": "0x9D9E6BF8",
+      "source": "If false, this will disable the ability to share item recipes with other players.",
+      "target": "Devre dışı bırakılırsa diğer oyuncularla eşya tarifi paylaşma özelliği devre dışı kalır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ApocalypticAbilities_DisplayDescription",
+      "source_hash": "0x8E0CCEB3",
+      "source": "If true, allows all enemies to use their apocalyptic abilities even if apocalyptic difficulty is not enabled.",
+      "target": "Etkinleştirilirse Kıyamet zorluğu açık olmasa bile tüm düşmanların kıyamet yeteneklerini kullanmasına izin verir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "MassDestructionFriendlyFire_DisplayDescription",
+      "source_hash": "0xB6A29560",
+      "source": "If true, certain extremely destructive anomalous weapons will damage allied characters and deployables.",
+      "target": "Etkinleştirilirse son derece yıkıcı bazı anomalili silahlar dost karakterlere ve konuşlandırılabilir yapılara hasar verir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ImmortalPets_DisplayDescription",
+      "source_hash": "0xC02EFF20",
+      "source": "If true, non-equipped pets will also enter a DBNO state if injured, rather than dying outright. ",
+      "target": "Etkinleştirilirse kuşanılmamış evcil hayvanlar da yaralandıklarında doğrudan ölmek yerine can çekişme (DBNO) durumuna girer. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "PlayerFurnitureDestruction_DisplayDescription",
+      "source_hash": "0xB3755993",
+      "source": "If true, player-built furniture will be destroyed when it reaches zero durability. If false, it will simply package, making it easier to rebuild after an attack.",
+      "target": "Etkinleştirilirse oyuncu yapımı mobilyalar sağlamlıkları sıfıra düştüğünde yok olur. Devre dışı bırakılırsa yalnızca paketlenir ve saldırı sonrası yeniden kurmayı kolaylaştırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "RadiationDealsDamage_DisplayDescription",
+      "source_hash": "0x5BD4DAD9",
+      "source": "If true, radiation will actively deal damage to health. This will greatly increase difficulty.",
+      "target": "Etkinleştirilirse radyasyon doğrudan sağlığa hasar verir. Bu durum zorluğu büyük ölçüde artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "InvisibleRadiation_DisplayDescription",
+      "source_hash": "0x76DD5DB9",
+      "source": "If true, radiation will not show any sort of screen effect, requiring scientists to use Geiger Counters to track radiation in an area. This will increase difficulty.",
+      "target": "Etkinleştirilirse radyasyon hiçbir ekran efekti göstermez; bilim insanlarının bir bölgedeki radyasyonu izlemek için Geiger Sayacı kullanması gerekir. Bu durum zorluğu artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "LootRespawnEnabled_DisplayDescription",
+      "source_hash": "0x30A8E7B1",
+      "source": "If true, resources will spontaneously respawn around the Facility. This will not respawn Furniture, however. This is a good setting for public servers, but can cause objects to intersect or float, and will make some resource gathering aspects of the game less important and very unbalanced.",
+      "target": "Etkinleştirilirse kaynaklar Tesis genelinde kendiliğinden yeniden doğar. Ancak bu ayar Mobilyaları yeniden doğurmaz. Genel sunucular için iyi bir ayardır ancak nesnelerin iç içe geçmesine veya havada süzülmesine neden olabilir ve oyunun bazı kaynak toplama yönlerini önemsizleştirip dengesizleştirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "TaintedSinkWater_DisplayDescription",
+      "source_hash": "0x46325169",
+      "source": "If true, sink (or similar) water sources that would be clean, drinkable water, will instead be tainted water. This will increase difficulty.",
+      "target": "Etkinleştirilirse normalde temiz ve içilebilir olacak lavabo (veya benzeri) su kaynakları bunun yerine kirli su olur. Bu durum zorluğu artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DisableResearchMinigame_DisplayDescription",
+      "source_hash": "0x2E9F5C6B",
+      "source": "If true, this will remove the Research Minigames when unlocking new recipes and simply unlock the recipe right away.",
+      "target": "Etkinleştirilirse yeni tariflerin kilidini açarken çıkan Araştırma Mini Oyunlarını kaldırır ve tarifin kilidini doğrudan açar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ImmortalPets_DisplayName",
+      "source_hash": "0xBDCCA7AB",
+      "source": "Immortal Pets",
+      "target": "Ölümsüz Evcil Hayvanlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "SinkRefillRate_DisplayDescription",
+      "source_hash": "0xF786A8F5",
+      "source": "In the world, sinks will passively refill over time, allowing players to drink from them. This value adjusts the time this takes. A higher value will make sinks refill more quickly, and a lower value will make them refill more slowly. Setting this value to zero will disable sink refill, making the game much more challenging.",
+      "target": "Dünyada lavabolar zamanla pasif olarak yeniden dolar ve oyuncuların su içmesine olanak tanır. Bu değer bunun ne kadar süreceğini ayarlar. Yüksek değer lavaboların daha hızlı, düşük değer ise daha yavaş dolmasını sağlar. Bu değeri sıfır yapmak lavabo dolumunu kapatarak oyunu çok daha zorlu hâle getirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "WeatherFrequency_Options_Index1_Label",
+      "source_hash": "0x21C3FD75",
+      "source": "Infrequent",
+      "target": "Seyrek",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "InvisibleRadiation_DisplayName",
+      "source_hash": "0x7E2DA3E0",
+      "source": "Invisible Radiation",
+      "target": "Görünmez Radyasyon",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ItemDurabilityMultiplier_DisplayName",
+      "source_hash": "0xFD68F0D8",
+      "source": "Item Durability",
+      "target": "Eşya Sağlamlığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ItemStackSizeMultiplier_DisplayName",
+      "source_hash": "0x56443457",
+      "source": "Item Stack Sizes",
+      "target": "Eşya Yığın Boyutları",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ItemWeightMultiplier_DisplayName",
+      "source_hash": "0x020A69FC",
+      "source": "Item Weight Multiplier",
+      "target": "Eşya Ağırlık Çarpanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DeathPenalties_Options_Index0_Label",
+      "source_hash": "0x26AB57E9",
+      "source": "Keep All Items",
+      "target": "Tüm Eşyaları Koru",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DeathPenalties_Options_Index1_Label",
+      "source_hash": "0x99632352",
+      "source": "Keep Equipped Items & Hotbar",
+      "target": "Kuşanılan Eşyaları ve Kısayol Çubuğunu Koru",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DeathPenalties_Options_Index3_Label",
+      "source_hash": "0xE9DC1CBC",
+      "source": "Keep Equipped Items Only",
+      "target": "Yalnızca Kuşanılan Eşyaları Koru",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DeathPenalties_Options_Index2_Label",
+      "source_hash": "0x7274A414",
+      "source": "Keep Hotbar Only",
+      "target": "Yalnızca Kısayol Çubuğunu Koru",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FirstTimeStartingWeapon_Options_Index3_Label",
+      "source_hash": "0xC7E1A03D",
+      "source": "Kitchen Knife",
+      "target": "Mutfak Bıçağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DeathPenalties_Options_Index4_Label",
+      "source_hash": "0x85CD4B07",
+      "source": "Lose All Items Including Hotbar",
+      "target": "Kısayol Çubuğu Dahil Tüm Eşyaları Kaybet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyAccuracy_Options_Index1_Label",
+      "source_hash": "0xB19F162C",
+      "source": "Low",
+      "target": "Düşük",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "MassDestructionFriendlyFire_DisplayName",
+      "source_hash": "0xA3DCC3D5",
+      "source": "Mass Destruction Friendly Fire",
+      "target": "Kitle İmha Dost Ateşi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "MaximizeEnemySpawns_DisplayName",
+      "source_hash": "0x52350CA1",
+      "source": "Maximize Enemy Spawns",
+      "target": "Düşman Doğmasını En Üst Düzeye Çıkar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "WeatherFrequency_Options_Index0_Label",
+      "source_hash": "0xF287C2B1",
+      "source": "Never",
+      "target": "Asla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "RefrigerationEffectivenessMultiplier_Options_Index3_Label",
+      "source_hash": "0x0B719FE1",
+      "source": "No Spoiling when Refrigerated",
+      "target": "Soğutucuda Bozulma Yok",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "BridgeSupports_Options_Index0_Label",
+      "source_hash": "0xED498E90",
+      "source": "No Support Required",
+      "target": "Destek Gerekmez",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FirstTimeStartingWeapon_Options_Index0_Label",
+      "source_hash": "0x71180DC5",
+      "source": "None",
+      "target": "Yok",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "GameDifficulty_Options_Index0_Label",
+      "source_hash": "0x373CCD45",
+      "source": "Normal",
+      "target": "Normal",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "WeatherFrequency_Options_Index2_Label",
+      "source_hash": "0x373CCD45",
+      "source": "Normal",
+      "target": "Normal",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyAccuracy_Options_Index0_Label",
+      "source_hash": "0xD5985378",
+      "source": "Pathetic",
+      "target": "Acınası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FirstTimeStartingWeapon_Options_Index5_Label",
+      "source_hash": "0xD0325B82",
+      "source": "Pipe Club",
+      "target": "Boru Sopa",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "PlayerFurnitureDestruction_DisplayName",
+      "source_hash": "0x3EF55CFF",
+      "source": "Player Furniture Destruction",
+      "target": "Oyuncu Mobilyası Yıkımı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "PowerSocketsOffAtNight_DisplayName",
+      "source_hash": "0x886DD77C",
+      "source": "Power Sockets Off at Night",
+      "target": "Gece Elektrik Prizleri Kapalı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyAccuracy_Options_Index4_Label",
+      "source_hash": "0x07D18828",
+      "source": "Precise",
+      "target": "Keskin",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowIronMode_DisplayDescription",
+      "source_hash": "0x7B8DB713",
+      "source": "REQUIRES HARDCORE MODE. If true, players will have access to a starting job called Iron Mode, which will make the game much more difficult, including few perk points, less perks, no health regen and cannot receive recipes from other players.",
+      "target": "HARDCORE MOD GEREKTİRİR. Etkinleştirilirse oyuncular daha az özellik puanı, daha az özellik, sıfır sağlık yenilenmesi ve diğer oyunculardan tarif alamama gibi oyunu çok daha zorlaştıran Demir Mod adlı bir başlangıç mesleğine erişebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "RadiationDealsDamage_DisplayName",
+      "source_hash": "0x80D22F15",
+      "source": "Radiation Deals Damage",
+      "target": "Radyasyon Hasar Verir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FirstTimeStartingWeapon_Options_Index6_Label",
+      "source_hash": "0x9B3EF96E",
+      "source": "Random",
+      "target": "Rastgele",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "RefrigerationEffectivenessMultiplier_DisplayName",
+      "source_hash": "0x191503DC",
+      "source": "Refrigeration Effectiveness",
+      "target": "Soğutma Etkinliği",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DeathPenalties_DisplayName",
+      "source_hash": "0x3B63ADD9",
+      "source": "Respawn Penalties",
+      "target": "Yeniden Doğma Cezaları",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "BaseInventorySize_DisplayDescription",
+      "source_hash": "0x36C7FB3A",
+      "source": "Set the default inventory size when no backpack is equipped. This can make low-end backpacks less useful, but weight reduction from backpacks will still apply.",
+      "target": "Sırt çantası kuşanılmadığında varsayılan envanter boyutunu ayarlar. Bu durum düşük seviyeli sırt çantalarını daha az kullanışlı yapabilir ancak sırt çantalarının ağırlık azaltma etkisi geçerli olmaya devam eder.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FirstTimeStartingWeapon_Options_Index1_Label",
+      "source_hash": "0xA28469E5",
+      "source": "Shiv",
+      "target": "El Yapımı Bıçak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ShowDeathMessages_DisplayName",
+      "source_hash": "0x08451149",
+      "source": "Show Death Messages in Chat",
+      "target": "Sohbette Ölüm Mesajlarını Göster",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "LootRespawnEnabled_DisplayName",
+      "source_hash": "0x9A9FB3F5",
+      "source": "Simple Loot Respawning",
+      "target": "Basit Ganimet Yeniden Doğması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "SinkRefillRate_DisplayName",
+      "source_hash": "0x7A7353CA",
+      "source": "Sink Refill Rate",
+      "target": "Lavabo Dolum Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DayNightCycleSpeedMultiplier_DisplayDescription",
+      "source_hash": "0xA62096B9",
+      "source": "Speed multiplier for the Day and Night cycle. A higher number will make clock time pass faster. This will NOT affect the speed of other cooldowns, respawn times, and so on.",
+      "target": "Gündüz ve Gece döngüsü için hız çarpanı. Yüksek bir sayı saatin daha hızlı akmasını sağlar. Bu ayar diğer bekleme sürelerinin, yeniden doğma sürelerinin vb. hızını ETKİLEMEZ.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FirstTimeStartingWeapon_Options_Index4_Label",
+      "source_hash": "0x066815E2",
+      "source": "Starter Baton",
+      "target": "Başlangıç Copu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FirstTimeStartingWeapon_DisplayName",
+      "source_hash": "0xCF7671BF",
+      "source": "Starting Weapon",
+      "target": "Başlangıç Silahı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "StorageByTag_DisplayName",
+      "source_hash": "0xE27530A4",
+      "source": "Storage by Tag",
+      "target": "Etikete Göre Depolama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "StructuralSupportLimit_DisplayName",
+      "source_hash": "0x88183F6F",
+      "source": "Structural Support Limit",
+      "target": "Yapısal Destek Sınırı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "TaintedSinkWater_DisplayName",
+      "source_hash": "0x9E6F6ACD",
+      "source": "Tainted Sink Water",
+      "target": "Kirli Lavabo Suyu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowCharacterReset_DisplayDescription",
+      "source_hash": "0x673F70D2",
+      "source": "There are some methods in the world to allow players to reset their jobs, skills, and traits later in the game. By disabling this, you remove the ability for scientists to change their mind later on.",
+      "target": "Dünyada oyuncuların oyunun ilerleyen kısımlarında mesleklerini, yeteneklerini ve özelliklerini sıfırlamasına olanak tanıyan bazı yöntemler vardır. Bunu devre dışı bırakarak bilim insanlarının sonradan fikirlerini değiştirme imkânını ortadan kaldırırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ThirstSpeedMultiplier_DisplayName",
+      "source_hash": "0x977FE321",
+      "source": "Thirst Drain Rate",
+      "target": "Susuzluk Artış Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ItemWeightMultiplier_DisplayDescription",
+      "source_hash": "0xAC1FF32C",
+      "source": "This is a multiplier affecting how heavy items are in your inventory. If an item normally weighs 5, a value of 2 would make that item weigh 10, or twice as heavy. If you want items to be lighter, set this value lower than 1.",
+      "target": "Envanterindeki eşyaların ne kadar ağır olduğunu etkileyen bir çarpan. Bir eşya normalde 5 ağırlığındaysa, 2 değeri o eşyayı 10 yani iki kat ağır yapar. Eşyaların daha hafif olmasını istiyorsan bu değeri 1'in altına ayarla.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ItemDurabilityMultiplier_DisplayDescription",
+      "source_hash": "0xEC82F23A",
+      "source": "This is a multiplier for item durability. If an item normally has 10 Durability, a value of 2 would make that item have 20 Durability, or double durability. If you want items to break faster, set this value below 1.",
+      "target": "Eşya sağlamlığı için bir çarpan. Bir eşyanın normalde 10 Sağlamlığı varsa, 2 değeri o eşyaya 20 Sağlamlık yani iki kat sağlamlık verir. Eşyaların daha hızlı kırılmasını istiyorsan bu değeri 1'in altına ayarla.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyHealthMultiplier_DisplayDescription",
+      "source_hash": "0x93C4A9AA",
+      "source": "This is a multiplier of enemy health. Lowering this value will make enemies easier to kill, and a higher value will mean enemies will take more damage to kill.",
+      "target": "Düşman sağlığı çarpanı. Bu değeri düşürmek düşmanları öldürmeyi kolaylaştırır, yükseltmek ise düşmanların ölmesi için daha fazla hasar alması gerektiği anlamına gelir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ItemStackSizeMultiplier_DisplayDescription",
+      "source_hash": "0xCBD14648",
+      "source": "This is a multiplier of how many times you can stack items in an inventory slot. Items that are not stackable are excluded from this. If an item stacks to 5 by default, a value of 2 will allow the item to stack up to 10.",
+      "target": "Bir envanter yuvasında eşyaları kaç kez üst üste yığabileceğini belirleyen çarpan. Yığınlanamayan eşyalar bunun dışındadır. Bir eşya varsayılan olarak 5'e kadar yığınlanıyorsa, 2 değeri eşyanın 10'a kadar yığınlanmasına izin verir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DetectionSpeedMultiplier_DisplayDescription",
+      "source_hash": "0x0CC389F9",
+      "source": "This multiplier will determine how fast enemies detect players. If set above 1, enemies will detect players faster than normal.",
+      "target": "Bu çarpan, düşmanların oyuncuları ne kadar hızlı fark edeceğini belirler. 1'in üzerine ayarlanırsa düşmanlar oyuncuları normalden daha hızlı fark eder.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyAccuracy_DisplayDescription",
+      "source_hash": "0xB6C26FF1",
+      "source": "This setting determines how accurate enemies are, on average. Higher accuracy primarily means the enemies will tend to group their shots tighter on their target.",
+      "target": "Bu ayar, düşmanların ortalama olarak ne kadar isabetli ateş ettiğini belirler. Yüksek isabet oranı, düşmanların atışlarını hedefin üzerinde daha sıkı toplama eğiliminde olması anlamına gelir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DayNightCycleState_DisplayDescription",
+      "source_hash": "0x634E26BD",
+      "source": "This setting will allow you to disable the Day Night Cycle. Time will continue to pass as normal, but there will be no transition from day to night or night to day. As some things only happen during day or night, this may cause unforseen consequences, such as an inability to acquire certain items. Change at your own risk.",
+      "target": "Bu ayar, Gündüz Gece Döngüsünü devre dışı bırakmana olanak tanır. Zaman normal şekilde akmaya devam eder ancak gündüzden geceye veya geceden gündüze geçiş olmaz. Bazı olaylar yalnızca gündüz veya gece gerçekleştiğinden bu durum belirli eşyaları elde edememek gibi öngörülemeyen sonuçlara yol açabilir. Kendi sorumluluğunda değiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "RefrigerationEffectivenessMultiplier_DisplayDescription",
+      "source_hash": "0x9D982C77",
+      "source": "This value determines how effective it is to refrigerate items. This also affects how effectively hot items (e.g. a cup of coffee) maintain their heat if the item prefers staying warm and are kept in a warm location.",
+      "target": "Bu değer, eşyaları soğutmanın ne kadar etkili olduğunu belirler. Ayrıca sıcak kalmayı tercih eden ve sıcak bir yerde tutulan sıcak eşyaların (ör. bir fincan kahve) ısısını ne kadar etkili koruduğunu da etkiler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FoodSpoilSpeedMultiplier_DisplayDescription",
+      "source_hash": "0xD08679F0",
+      "source": "This value determines how fast food spoils. By default, most food will eventually decay and turn into rotten food. You can slow, speed up, or stop this function entirely with these options.",
+      "target": "Bu değer yiyeceklerin ne kadar hızlı bozulduğunu belirler. Varsayılan olarak çoğu yiyecek zamanla çürür ve bozulmuş yiyeceğe dönüşür. Bu seçeneklerle bu işlevi yavaşlatabilir, hızlandırabilir veya tamamen durdurabilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemySpawnRate_DisplayDescription",
+      "source_hash": "0xFC039B41",
+      "source": "This value determines how frequently enemies respawn. A lower value will increase enemy respawn timers, whereas a higher value will cause enemies to respawn more quickly than normal.",
+      "target": "Bu değer düşmanların ne sıklıkla yeniden doğacağını belirler. Düşük bir değer düşman yeniden doğma sürelerini uzatırken, yüksek bir değer düşmanların normalden daha hızlı yeniden doğmasına neden olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ContinenceSpeedMultiplier_DisplayDescription",
+      "source_hash": "0xA2CB025F",
+      "source": "This value is a multiplier and determines how fast Continence drains. A higher number will mean players have to use the toilet more often.",
+      "target": "Bu değer bir çarpandır ve Boşaltım ihtiyacının ne kadar hızlı arttığını belirler. Yüksek bir sayı oyuncuların tuvaleti daha sık kullanması gerektiği anlamına gelir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FatigueSpeedMultiplier_DisplayDescription",
+      "source_hash": "0xE621E70F",
+      "source": "This value is a multiplier and determines how fast Fatigue increases. A higher number will mean players get sleepier more quickly.en.",
+      "target": "Bu değer bir çarpandır ve Yorgunluğun ne kadar hızlı arttığını belirler. Yüksek bir sayı oyuncuların daha çabuk uykusunun gelmesi anlamına gelir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "HungerSpeedMultiplier_DisplayDescription",
+      "source_hash": "0x911C0CD4",
+      "source": "This value is a multiplier and determines how fast Hunger increases. A higher number will mean players need to eat more often.",
+      "target": "Bu değer bir çarpandır ve Açlığın ne kadar hızlı arttığını belirler. Yüksek bir sayı oyuncuların daha sık yemek yemesi gerektiği anlamına gelir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ThirstSpeedMultiplier_DisplayDescription",
+      "source_hash": "0x374B1696",
+      "source": "This value is a multiplier and determines how fast Thirst increases. A higher number will mean players need to drink more often.",
+      "target": "Bu değer bir çarpandır ve Susuzluğun ne kadar hızlı arttığını belirler. Yüksek bir sayı oyuncuların daha sık su içmesi gerektiği anlamına gelir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "PlayerXPGainMultiplier_DisplayDescription",
+      "source_hash": "0xA79D4720",
+      "source": "This value is a multiplier and determines how fast XP is gained by players. Above 1 will cause XP to be gained at a higher rate, while below 1 will cause XP to be gained slower. Setting this to 0 will disable the ability for players to level up skills at all.",
+      "target": "Bu değer bir çarpandır ve oyuncuların ne kadar hızlı DP kazandığını belirler. 1'in üzeri DP'nin daha hızlı, 1'in altı ise daha yavaş kazanılmasını sağlar. Bunu 0'a ayarlamak oyuncuların yetenek seviyesi atlamasını tamamen devre dışı bırakır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyPlayerDamageMultiplier_DisplayDescription",
+      "source_hash": "0xFA1ABDB3",
+      "source": "This value will determine how damaging enemies are, as a multiplier of their damage. The default value is tuned for a fair and balanced experience. Lowering this value will make survivability easier, raising this value will make combat more challenging and enemies more lethal.",
+      "target": "Bu değer, düşmanların hasar çarpanı olarak ne kadar zarar verici olduğunu belirler. Varsayılan değer adil ve dengeli bir deneyim için ayarlanmıştır. Bu değeri düşürmek hayatta kalmayı kolaylaştırır, yükseltmek ise çatışmayı daha zorlu ve düşmanları daha ölümcül hâle getirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "EnemyDeployableDamageMultiplier_DisplayDescription",
+      "source_hash": "0x8B1BE72F",
+      "source": "This value will determine how much damage enemies do to deployables, as a multiplier of their damage. Setting this lower will make bases more resistant to enemy attacks.",
+      "target": "Bu değer, düşmanların konuşlandırılabilir yapılara hasar çarpanı olarak ne kadar hasar verdiğini belirler. Bunu düşürmek üsleri düşman saldırılarına karşı daha dirençli hâle getirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DamageToAlliesMultiplier_DisplayDescription",
+      "source_hash": "0x1E8255C5",
+      "source": "This value will determine how much damage players do to other players, as a proportion of normal damage. If a weapon deals 10 damage, a value of 10% will mean players receive 1 damage instead. If you want to allow players to engage in player vs. player combat, this value will need to be 100% or higher.",
+      "target": "Bu değer, oyuncuların diğer oyunculara normal hasarın oranı olarak ne kadar hasar verdiğini belirler. Bir silah 10 hasar veriyorsa, %10 değeri oyuncuların bunun yerine 1 hasar alacağı anlamına gelir. Oyuncuların birbirleriyle PvP çatışmasına girmesine izin vermek istiyorsan bu değerin %100 veya daha yüksek olması gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DurabilityLossOnDeathMultiplier_DisplayDescription",
+      "source_hash": "0xE42B4E74",
+      "source": "This value will determine how much durability is lost on weapons and items in the player's inventory when respawning.",
+      "target": "Bu değer, yeniden doğarken oyuncunun envanterindeki silahlarda ve eşyalarda ne kadar sağlamlık kaybedileceğini belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "StructuralSupportLimit_DisplayDescription",
+      "source_hash": "0x0D64EFD3",
+      "source": "This value will determine how much furniture and other deployables can be stacked until a limit is reached. There are key balance reasons for this, but a lower number can limit some structural creativity. 0 will remove this requirement entirely.",
+      "target": "Bu değer, bir sınıra ulaşılana kadar ne kadar mobilya ve diğer konuşlandırılabilir yapının üst üste yığılabileceğini belirler. Bunun temel denge nedenleri vardır ancak düşük bir sayı yapısal yaratıcılığı biraz sınırlayabilir. 0 bu gereksinimi tamamen kaldırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "BonusPerkPoints_DisplayDescription",
+      "source_hash": "0x77B2CF07",
+      "source": "This will determine how many additional perk points are available on top of the points given by each selected job. Negative values will deduct available points.",
+      "target": "Bu ayar, seçilen her mesleğin verdiği puanlara ek olarak kaç ekstra özellik puanı verileceğini belirler. Negatif değerler mevcut puanlardan düşer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "WeatherFrequency_DisplayDescription",
+      "source_hash": "0x73B03255",
+      "source": "This will determine how often weather events are triggered. Even frequent weather still requires the correct progression to trigger, however.",
+      "target": "Bu ayar, hava durumu olaylarının ne sıklıkla tetikleneceğini belirler. Ancak sık hava durumu bile tetiklenmek için doğru ilerlemeyi gerektirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "DeathPenalties_DisplayDescription",
+      "source_hash": "0xD5315776",
+      "source": "This will determine what penalties the player receives for respawning after death (or by using the Unstick option.)",
+      "target": "Bu ayar, oyuncunun ölümden sonra (veya Kurtul seçeneğini kullanarak) yeniden doğduğunda hangi cezaları alacağını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "RefrigerationEffectivenessMultiplier_Options_Index2_Label",
+      "source_hash": "0xE1E9FECD",
+      "source": "Very Effective",
+      "target": "Çok Etkili",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "WeatherFrequency_DisplayName",
+      "source_hash": "0x2806E7B1",
+      "source": "Weather Frequency",
+      "target": "Hava Durumu Sıklığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "FirstTimeStartingWeapon_DisplayDescription",
+      "source_hash": "0x549CBAF6",
+      "source": "When spawning into the world for the first time, this is the weapon players will receive. This is in addition to starting items from their selected Job.",
+      "target": "Dünyaya ilk kez doğarken oyuncuların alacağı silah budur. Seçtikleri Meslekten gelen başlangıç eşyalarına ek olarak verilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "GlobalRecipeUnlocks_DisplayDescription",
+      "source_hash": "0x376B9BC5",
+      "source": "When true, all players will share the same recipe list instead of unlocking recipes individually.",
+      "target": "Etkinleştirilirse tüm oyuncular tarifleri tek tek açmak yerine aynı tarif listesini paylaşır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowLocalOnlyMods_DisplayDescription",
+      "source_hash": "0x60CD6A86",
+      "source": "When true, players can join with their own local only cosmetic mods enabled.",
+      "target": "Etkinleştirilirse oyuncular kendi yalnızca yerel kozmetik modları etkinken katılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "HostAccessPlayerCorpses_DisplayDescription",
+      "source_hash": "0xEBC2769F",
+      "source": "When true, the host will be able to access the inventory items found in Death Bags, which are typically dropped by players on death. This may vary depending on other Sandbox settings.",
+      "target": "Etkinleştirilirse kurucu, genellikle oyuncular öldüğünde düşen Ölüm Çantalarındaki envanter eşyalarına erişebilir. Bu durum diğer Sandbox ayarlarına bağlı olarak değişebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "PlayerXPGainMultiplier_DisplayName",
+      "source_hash": "0x1A657763",
+      "source": "XP Gain Speed",
+      "target": "DP Kazanma Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "AllowLocalOnlyMods_SubCategory",
+      "source_hash": "0xDC9E3B13",
+      "source": "{hidden}",
+      "target": "{hidden}",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "GameDifficulty_SubCategory",
+      "source_hash": "0xDC9E3B13",
+      "source": "{hidden}",
+      "target": "{hidden}",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "HardcoreMode_SubCategory",
+      "source_hash": "0xDC9E3B13",
+      "source": "{hidden}",
+      "target": "{hidden}",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "ImmortalPets_SubCategory",
+      "source_hash": "0xDC9E3B13",
+      "source": "{hidden}",
+      "target": "{hidden}",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SandboxOptions",
+      "key": "MassDestructionFriendlyFire_SubCategory",
+      "source_hash": "0xDC9E3B13",
+      "source": "{hidden}",
+      "target": "{hidden}",
+      "status": "translated"
+    }
+  ]
+}

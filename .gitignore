@@ -1,0 +1,26 @@
+# Extracted / copyrighted game assets & binaries (NEVER commit)
+extracted/
+staging/
+tools/repak/
+dist/
+*.pak
+*.locres
+*.locmeta
+*.zip
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo

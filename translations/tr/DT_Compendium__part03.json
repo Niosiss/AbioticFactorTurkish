@@ -1,0 +1,1488 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_Compendium__part03",
+  "namespace": "DT_Compendium",
+  "part": 3,
+  "entries": [
+    {
+      "namespace": "DT_Compendium",
+      "key": "PowerLeech_Sections_Index0_SectionText",
+      "source_hash": "0xB2D3AE6C",
+      "source": "DESIGNATION: Solutus (EN/EX/IN)\r\n\r\nCONTAINMENT PROTOCOLS: All previous attempts at containing this denizen of Anteverse 23 have proved fruitless, and little practical research has been accomplished - or even made possible.\r\n\r\nObservations have shown IS-0211 has been able to unmoor itself from physical space, resulting in even more evasive behavior than IS-0139.\r\n\r\nCommenting on the two creatures' apparently similar crystalline morphology, Dr. Peters offered two possible theories. The first suggests potentially parallel evolutionary tracks, although she notes that behavioral similarities are largely superficial.\r\n\r\nDr. Peters favors her second theory, which proposes that both subjects are infected with an extremely aggressive, and as-yet unidentified pathogen that drastically transforms their physiology, drawing into question the nature of Anteverse 23 and its apparent crystalline inclination.",
+      "target": "SINIFLANDIRMA: Solutus (EN/EX/IN)\r\n\r\nMUHAFAZA PROTOKOLLERİ: Anteverse 23'ün bu sakinini muhafaza etmeye yönelik önceki tüm girişimler sonuçsuz kalmış ve neredeyse hiç pratik araştırma yapılamamıştır — hatta mümkün dahi olmamıştır.\r\n\r\nGözlemler, IS-0211'in kendini fiziksel uzaydan çözebildiğini ve bunun da IS-0139'dan bile daha kaçamak bir davranışa yol açtığını göstermiştir.\r\n\r\nİki yaratığın görünüşte benzer kristal morfolojisi üzerine yorum yapan Dr. Peters iki olası kuram sunmuştur. İlki potansiyel olarak paralel evrimsel izleklere işaret etmektedir; ancak Dr. Peters davranışsal benzerliklerin büyük ölçüde yüzeysel olduğunu belirtmektedir.\r\n\r\nDr. Peters, her iki öznenin de fizyolojilerini kökten değiştiren, son derece saldırgan ve henüz tanımlanmamış bir patojenle enfekte olduğunu öne süren ikinci kuramını daha olası görmektedir; bu da Anteverse 23'ün doğasını ve belirgin kristal eğilimini sorgulatmaktadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TapeWisp_Sections_Index0_SectionText",
+      "source_hash": "0x97A5EF72",
+      "source": "DESIGNATION: Solutus (EN/IN/CA)\r\n\r\nCONTAINMENT PROTOCOL: Under no circumstances is the tape containing IS-0235 to be brought into contact with a video cassette recorder. It must not be played, viewed or displayed. The subject is to be considered contained until further notice.",
+      "target": "SINIFLANDIRMA: Solutus (EN/IN/CA)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0235'i içeren kaset hiçbir koşulda bir video kaset oynatıcı ile temas ettirilmemelidir. Oynatılmamalı, izlenmemeli veya görüntülenmemelidir. İkinci bir duyuruya kadar özne muhafaza altında kabul edilecektir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LIbrary_Sections_Index0_SectionText",
+      "source_hash": "0x81B21D5B",
+      "source": "DESIGNATION: Solutus (EX)\r\n\r\nPROTOCOLS: While several putative modes of accession to IS-0028 have been theorized, current data provides no co-ordinates or points of entry.",
+      "target": "SINIFLANDIRMA: Solutus (EX)\r\n\r\nPROTOKOLLER: IS-0028'e erişimin birkaç varsayımsal yolu kuramsallaştırılmış olsa da mevcut veriler hiçbir koordinat veya giriş noktası sunmamaktadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LostDog_Sections_Index0_SectionText",
+      "source_hash": "0xFB93E2F6",
+      "source": "DESIGNATION: Solutus (IV/HL/LC)\r\n\r\nCONTAINMENT PROTOCOLS: IS-0042 is to be hung on a wall measuring at least 2x2m. It can be viewed safely by GATE personnel, but no works of creative art are to be brought within 20 meters of the subject.\r\n\r\nThis includes, but is not limited to works executed in paint; hard materials; digital mediums; drawings; and any other format or media employed by any artist previously or now living regardless of whether the item in question has any perceived or agreed artistic merit or explicitly features or represents animals that may or may not resemble dogs.",
+      "target": "SINIFLANDIRMA: Solutus (IV/HL/LC)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0042, en az 2x2 m boyutlarında bir duvara asılacaktır. GATE personeli tarafından güvenle incelenebilir; ancak öznenin 20 metre yakınına hiçbir yaratıcı sanat eseri getirilmemelidir.\r\n\r\nBuna, söz konusu nesnenin algılanan veya kabul gören bir sanatsal değeri olup olmadığına ya da açıkça köpeklere benzeyebilecek veya benzemeyebilecek hayvanları tasvir edip etmediğine bakılmaksızın; boyayla yapılmış işler, sert malzemeler, dijital mecralar, çizimler ve geçmişte veya günümüzde yaşamış herhangi bir sanatçı tarafından kullanılan diğer tüm biçim ve mecralar dâhildir ancak bunlarla sınırlı değildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LeyakPest_Sections_Index0_SectionText",
+      "source_hash": "0x0DE033FE",
+      "source": "DESIGNATION: Thela (AG/AV)\r\n\r\nCONTAINMENT PROTOCOL: In the aftermath of events at [DATA REDACTED], new standards for containing IS-0173-L were instituted under GISP 3.2.\r\n\r\nBasic IS-0173 and IS-0091 containment protocols continue to be essential, but all IS-0173-L entities are deemed to require the following attendant precautions:\r\n\r\n- Full prismatic 'Scarecrow' apprehension apparatus for all researchers engaged in any visual assessment of IS-0173-L\r\n- A complete prohibition on gamelan music or performances featuring such instruments within 300 meters.",
+      "target": "SINIFLANDIRMA: Thela (AG/AV)\r\n\r\nMUHAFAZA PROTOKOLÜ: [VERİ SANSÜRLENDİ] konumundaki olayların ardından, IS-0173-L'nin muhafazasına yönelik yeni standartlar GISP 3.2 kapsamında yürürlüğe konmuştur.\r\n\r\nTemel IS-0173 ve IS-0091 muhafaza protokolleri geçerliliğini korumakla birlikte, tüm IS-0173-L varlıkları için aşağıdaki ek önlemlerin gerekli olduğu kararlaştırılmıştır:\r\n\r\n- IS-0173-L üzerinde herhangi bir görsel değerlendirme yapan tüm araştırmacılar için tam prizmatik 'Korkuluk' yakalama aygıtı\r\n- 300 metre yarıçap içinde gamelan müziğinin veya bu tür enstrümanları içeren performansların tamamen yasaklanması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ElectroPeccary_Sections_Index0_SectionText",
+      "source_hash": "0xC96285A3",
+      "source": "DESIGNATION: Thela (AG/EH)\r\n\r\nCONTAINMENT PROTOCOL: Combining general precautions for IS-0178 variants, and specific provisions for IS-0173-B, containment structures for IS-0178-D require:\r\n\r\n- Entirely non-metallic environmental construction and full electric insulation on all surfaces\r\n- All study equipment, tools and protective clothing to be electrically grounded to a 2MV rating\r\n- A total containment area of no more than 3x3m square preventing entity velocities higher than 5m/s\r\n- GISP-standard blast shielding on all walls, doors and floors\r\n\r\nFurther, acoustic baffling is recommended as IS-0178-D is highly reactive to sound in the 10Hz-30kHz range.",
+      "target": "SINIFLANDIRMA: Thela (AG/EH)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0178 varyantları için genel önlemleri ve IS-0173-B için özel hükümleri birleştiren IS-0178-D muhafaza yapıları şunları gerektirir:\r\n\r\n- Tamamen metal olmayan çevre inşası ve tüm yüzeylerde tam elektrik yalıtımı\r\n- Tüm inceleme ekipmanlarının, aletlerin ve koruyucu giysilerin 2 MV değerinde elektrik topraklamasına sahip olması\r\n- Varlığın 5 m/sn'den yüksek hızlara ulaşmasını önleyecek şekilde en fazla 3x3 m karelik toplam muhafaza alanı\r\n- Tüm duvarlarda, kapılarda ve zeminlerde GISP standartlarında patlama kalkanlaması\r\n\r\nAyrıca IS-0178-D, 10 Hz-30 kHz aralığındaki seslere karşı son derece tepkili olduğundan akustik yalıtım önerilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "HeavyPeccary_Sections_Index0_SectionText",
+      "source_hash": "0x30266580",
+      "source": "DESIGNATION: Thela (AG/IN)\r\n\r\nCONTAINMENT PROTOCOL: Precautions for containing IS-0178-C are similar to those for it its progenitor, but require higher grade reinforcement to withstand the creature's increased strength and immense physical resilience.\r\n\r\nA by-product of the Jotun programme, this entity was initially treated as a curious miscegenation, rather than a subject of serious study because of its low intelligence and extreme belligerence.",
+      "target": "SINIFLANDIRMA: Thela (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0178-C'nin muhafazasına yönelik önlemler atasınınkilerle benzerdir; ancak yaratığın artan gücüne ve muazzam fiziksel dayanıklılığına karşı koyabilmek için daha yüksek dereceli takviye gerektirir.\r\n\r\nJotun programının bir yan ürünü olan bu varlık, düşük zekâsı ve aşırı saldırganlığı nedeniyle başlangıçta ciddi bir inceleme konusu olmaktan ziyade tuhaf bir melezleme olarak ele alınmıştır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Symphonist_Sections_Index0_SectionText",
+      "source_hash": "0xC9E7D743",
+      "source": "DESIGNATION: Thela (AG/IN)\r\n\r\nCONTAINMENT PROTOCOLS: Rarely observed and largely undocumented, IS-0407 has no known containment procedures at this time.\r\n\r\nTR reports remain inconclusive, but suggest an entity that is largely or entirely sightless, with morphic similarities to IS-0064. Although attendant meteorological conditions have impeded observation during its few alleged encounters, reports note its bedraggled, contorted form.",
+      "target": "SINIFLANDIRMA: Thela (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLLERİ: Nadiren gözlemlenen ve büyük ölçüde belgelenmemiş olan IS-0407 için şu anda bilinen bir muhafaza prosedürü yoktur.\r\n\r\nTR raporları kesin olmamakla birlikte, büyük ölçüde veya tamamen kör, IS-0064 ile biçimsel benzerlikler taşıyan bir varlığa işaret etmektedir. Eşlik eden meteorolojik koşullar birkaç sözde karşılaşma sırasında gözlemi engellemiş olsa da raporlar varlığın perişan ve bükülmüş biçiminden söz etmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AlphaPeccary_Sections_Index0_SectionText",
+      "source_hash": "0xAC452586",
+      "source": "DESIGNATION: Thela (AG/PY)\r\n\r\nCONTAINMENT PROTOCOL: While basic IS-0178 variant containment is acceptable for IS-0178-E, some researchers have argued that its increased size demands containment larger than 3x3m. The case for 'ethical' IS containment remains a relatively new and contentious trend within GATE study frameworks.",
+      "target": "SINIFLANDIRMA: Thela (AG/PY)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0178-E için temel IS-0178 varyant muhafazası kabul edilebilir olsa da bazı araştırmacılar artan boyutunun 3x3 m'den daha büyük bir muhafaza alanı gerektirdiğini savunmuştur. 'Etik' IS muhafazası meselesi, GATE çalışma çerçeveleri içinde nispeten yeni ve tartışmalı bir eğilim olmayı sürdürmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ShadowCreature_Sections_Index0_SectionText",
+      "source_hash": "0x973EBBF7",
+      "source": "DESIGNATION: Thela (AV/AG/EH)\r\n\r\nCONTAINMENT PROTOCOL: At all times when IS-0122 is not being directly studied, the subject is to be kept in total darkness.\r\n\r\nContainment sites are required to be entirely unadorned with no decoration, furniture or excresences of any kind. Spheroid construction is a known risk-reducing factor. All walls, floors and ceilings should be polished to a micro-topographical variance of no more than 500 microns.\r\n\r\nDuring phases of research, ensure all containment sites for the entity are lit with a diffuse illumination of less than 5 watts per square radian. Avoid all direct lighting or any other shadow-casting sources. All personnel must wear mouth and nose coverings, as well as one-piece seamless body wear.",
+      "target": "SINIFLANDIRMA: Thela (AV/AG/EH)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0122 doğrudan incelenmediği her anda zifirî karanlıkta tutulacaktır.\r\n\r\nMuhafaza sahaları hiçbir süsleme, mobilya veya herhangi bir çıkıntı olmaksızın tamamen sade olmalıdır. Küremsi inşa risk azaltıcı bilinen bir etkendir. Tüm duvarlar, zeminler ve tavanlar 500 mikrondan fazla olmayan bir mikro-topografik sapmayla cilalanmalıdır.\r\n\r\nAraştırma aşamaları sırasında, varlığın tüm muhafaza sahalarının steradyan başına 5 vattan az dağınık aydınlatmayla ışıklandırılmasını sağlayınız. Her türlü doğrudan aydınlatmadan veya gölge düşüren diğer kaynaklardan kaçınınız. Tüm personel ağız ve burun örtülerinin yanı sıra tek parça dikişsiz vücut giysisi giymelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Train_Sections_Index0_SectionText",
+      "source_hash": "0xBC59D143",
+      "source": "DESIGNATION: Thela (EH/EN/R)\r\n\r\nCONTAINMENT PROTOCOL: A recursive, superpositioned meta-location, IS-0138 is theorized to be held together at the atomic level by the Train's ongoing momentum. Although untested, mathematical modelling suggests that if the train were to stop, the energy released would be 10 to power 55 joules.",
+      "target": "SINIFLANDIRMA: Thela (EH/EN/R)\r\n\r\nMUHAFAZA PROTOKOLÜ: Özyinelemeli, süperpozisyonlu bir meta-konum olan IS-0138'in, atomik düzeyde Tren'in süregelen momentumu tarafından bir arada tutulduğu kuramsallaştırılmaktadır. Test edilmemiş olmakla birlikte, matematiksel modellemeler trenin durması hâlinde açığa çıkacak enerjinin 10 üzeri 55 joule olacağını öngörmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LovePotion_Sections_Index0_SectionText",
+      "source_hash": "0x4AC0F33F",
+      "source": "DESIGNATION: Thela (EH/IF/IN)\r\n\r\nCONTAINMENT PROTOCOL: IS-0102 is to be stored under extreme infectious pathogen protocols, in secure containment within a fully hermetic outer housing. This housing must be flooded with hyper-pressurized, non-expanding flammable gas within 2.5 seconds of an alert with complete ignition and burn complete within 10 seconds.\r\n\r\nAll researchers must wear complete biohazard protection with independent air systems. Security personnel must be present during all live investigations. In the advent of exposure to the pathogen by any member of staff, security personnel are to prevent those exposed from leaving containment. Live fire is authorized.",
+      "target": "SINIFLANDIRMA: Thela (EH/IF/IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0102, tam hermetik bir dış muhafaza kabı içinde, güvenli muhafaza altında aşırı bulaşıcı patojen protokollerine göre saklanacaktır. Bu kabın, bir alarmın ardından 2,5 saniye içinde aşırı basınçlı, genleşmeyen yanıcı gazla doldurulması ve 10 saniye içinde tam ateşleme ve yanmanın tamamlanması zorunludur.\r\n\r\nTüm araştırmacılar bağımsız hava sistemlerine sahip eksiksiz biyolojik tehlike koruması giymelidir. Tüm canlı incelemeler sırasında güvenlik personeli hazır bulunmalıdır. Herhangi bir personelin patojene maruz kalması durumunda güvenlik personeli, maruz kalanların muhafaza alanından çıkmasını engelleyecektir. Gerçek mermi kullanımı yetkilendirilmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PoolRoom_Sections_Index0_SectionText",
+      "source_hash": "0x37357D2B",
+      "source": "DESIGNATION: Thela (KV)\r\n\r\nCONTAINMENT PROTOCOL: IS-0031 is off-limits to all GATE personnel, unless accompanied by tactical TR teams equipped in accordance with manifest GCRF-ISP-0018A, including IR and low-light observation equipment, or approved Gatekeeper staff.\r\n\r\nHydrophobic protective wear is encouraged and, pursuant to GISP provisions, all returning persons must submit to full-spectrum decontamination until to further notice.",
+      "target": "SINIFLANDIRMA: Thela (KV)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0031, kızılötesi ve düşük ışık gözlem ekipmanı dâhil olmak üzere GCRF-ISP-0018A manifestosuna uygun biçimde donatılmış taktik TR ekipleri veya onaylı Geçit Bekçisi personeli eşlik etmediği sürece tüm GATE personeline yasaklıdır.\r\n\r\nHidrofobik koruyucu giysi kullanımı teşvik edilir ve GISP hükümleri uyarınca geri dönen tüm kişiler ikinci bir duyuruya kadar tam spektrumlu arındırmaya tabi tutulmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TimeBomb_Sections_Index0_SectionText",
+      "source_hash": "0xC2C99782",
+      "source": "DESIGNATION:Thela (AG/IV/TL)\r\n\r\nCONTAINMENT PROTOCOLS: None.\r\n\r\nFirst documented in Djenne, Mali, in 200 B.C., the so-called Time Bomb was discovered in 1933 to be growing at a rate of approximately 0.1% per year. Current theories believe that it was a weapon, designed to destroy the universe, however it was deployed by an aggressor from Anteverse 12 who miscalculated the relative differences in time speed between our universes. \r\n\r\nIn roughly 40,000 years this indestructible device will be large enough to pose a threat to our galaxy. As such, GATE launched the unit into space in 1985, trusting that, by this time, humanity will have discovered a way to return the weapon to its creator, or destroy it. Failing that, it will, at least, be considerably further away.",
+      "target": "SINIFLANDIRMA: Thela (AG/IV/TL)\r\n\r\nMUHAFAZA PROTOKOLLERİ: Yok.\r\n\r\nİlk kez MÖ 200 yılında Mali'deki Cenne kentinde belgelenen sözde Zaman Bombası'nın, 1933 yılında yılda yaklaşık %0,1 oranında büyüdüğü keşfedilmiştir. Mevcut kuramlar bunun evreni yok etmek üzere tasarlanmış bir silah olduğuna inanmaktadır; ancak evrenlerimiz arasındaki göreli zaman hızı farklarını yanlış hesaplayan Anteverse 12'li bir saldırgan tarafından konuşlandırılmıştır.\r\n\r\nYaklaşık 40.000 yıl içinde bu yok edilemez aygıt galaksimiz için tehdit oluşturacak kadar büyüyecektir. Bu nedenle GATE, o zamana dek insanlığın silahı yaratıcısına geri göndermenin veya yok etmenin bir yolunu bulmuş olacağı umuduyla birimi 1985 yılında uzaya fırlatmıştır. Bu başarılamazsa bile en azından çok daha uzakta olacaktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "DarkwaterBeast_Subtitle",
+      "source_hash": "0x4188E384",
+      "source": "Darkwater Beast",
+      "target": "Karanlıksu Canavarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MShepherd_Subtitle",
+      "source_hash": "0xDB469EF5",
+      "source": "Data Scientist",
+      "target": "Veri Bilimci",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "DefenseBot_Subtitle",
+      "source_hash": "0x2BA08594",
+      "source": "Defense Bot",
+      "target": "Savunma Robotu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AHong_Subtitle",
+      "source_hash": "0x54B59AA7",
+      "source": "Defense Team",
+      "target": "Savunma Ekibi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "CAhmed_Subtitle",
+      "source_hash": "0x54B59AA7",
+      "source": "Defense Team",
+      "target": "Savunma Ekibi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "JConti_Subtitle",
+      "source_hash": "0x54B59AA7",
+      "source": "Defense Team",
+      "target": "Savunma Ekibi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SecurityBot_Sections_Index0_SectionText",
+      "source_hash": "0x8DCC8170",
+      "source": "Designed to protect GATE Facilities from internal threats, the GATE Automated Security Sentience (G.A.S.S.) program was initiated in 1985 after the infamous Torii Facility 'Decompression' event.\r\n\r\nThe aim of the project remains to create fully sentient artificial intelligence, but at present the robots are best suited to patrol operations in low-security sectors and keeping the vending machines well-stocked.",
+      "target": "GATE Tesislerini iç tehditlere karşı korumak üzere tasarlanan GATE Otomatik Güvenlik Bilinci (G.A.S.S.) programı, 1985 yılında kötü şöhretli Torii Tesisi 'Basınç Düşmesi' olayının ardından başlatılmıştır.\r\n\r\nProjenin amacı tamamen bilinçli bir yapay zekâ yaratmak olmayı sürdürse de robotlar şu anda en çok düşük güvenlikli sektörlerdeki devriye operasyonlarına ve otomatların dolu tutulmasına uygundur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "STengku_Sections_Index0_SectionText",
+      "source_hash": "0xE2627B7F",
+      "source": "Discoverer of a new, hyperluminal form of bosonic matter she hopes to name the 'Tengkuon'.",
+      "target": "'Tengkuon' adını vermeyi umduğu yeni, ışık ötesi bir bozonik madde biçiminin kâşifi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Distillation_Title",
+      "source_hash": "0x30ABA29D",
+      "source": "Distillations",
+      "target": "Damıtmalar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ACahn_Title",
+      "source_hash": "0x9BBDE106",
+      "source": "Dr. A. Cahn",
+      "target": "Dr. A. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AStern_Title",
+      "source_hash": "0x3E05C9D4",
+      "source": "Dr. Abe Stern",
+      "target": "Dr. Abe Stern",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ACahn_Sections_Index1_SectionText",
+      "source_hash": "0x157E4319",
+      "source": "Dr. Albert Cahn was the mind behind many of GATE's early successes.\r\n\r\nWhether helping Dr. Stern isolate growth factors from Anteverse 42 entities, refining our understanding of IS-0017's behavior, or ejecting IS-0107 into interstellar space, Dr. Cahn's inquiring mind and incisive intellect earned him a respected position among the pure science staff at the GATE Cascade Research Facility.\r\n\r\nHe will always be with us.\r\n\r\n- Dr. D. Manse",
+      "target": "Dr. Albert Cahn, GATE'in ilk başarılarının çoğunun ardındaki beyindi.\r\n\r\nİster Dr. Stern'in Anteverse 42 varlıklarından büyüme faktörlerini yalıtmasına yardım etsin, ister IS-0017'nin davranışına dair anlayışımızı inceltsin, isterse IS-0107'yi yıldızlararası uzaya fırlatsın; Dr. Cahn'ın sorgulayıcı zihni ve keskin zekâsı ona GATE Cascade Araştırma Tesisi'ndeki saf bilim kadrosu arasında saygın bir yer kazandırmıştı.\r\n\r\nHer zaman bizimle olacak.\r\n\r\n- Dr. D. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AMayfield_Title",
+      "source_hash": "0x32516D1C",
+      "source": "Dr. Alice Mayfield",
+      "target": "Dr. Alice Mayfield",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AGarrick_Title",
+      "source_hash": "0x8A668CC6",
+      "source": "Dr. Annette Garrick",
+      "target": "Dr. Annette Garrick",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "CJagger_Title",
+      "source_hash": "0x43DA973B",
+      "source": "Dr. Chris Jagger",
+      "target": "Dr. Chris Jagger",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "DHoff_Title",
+      "source_hash": "0x6E001B70",
+      "source": "Dr. David Hoff",
+      "target": "Dr. David Hoff",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "DManse_Title",
+      "source_hash": "0xB64C39F7",
+      "source": "Dr. Derek Manse",
+      "target": "Dr. Derek Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "DManse_Sections_Index0_SectionText",
+      "source_hash": "0xF4266DC4",
+      "source": "Dr. Derek Manse became Director of Research at the GATE Cascade Research Facility, after his predecessor went on to become administrator of the GATE Latch Containment Facility in Tajikstan.",
+      "target": "Dr. Derek Manse, selefinin Tacikistan'daki GATE Latch Muhafaza Tesisi'nin yöneticisi olmasının ardından GATE Cascade Araştırma Tesisi'nin Araştırma Direktörü olmuştur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ENewman_Title",
+      "source_hash": "0xCADE6153",
+      "source": "Dr. Elanor Newman",
+      "target": "Dr. Elanor Newman",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "HDixon_Title",
+      "source_hash": "0xE16EA0AC",
+      "source": "Dr. Hilda V. Dixon",
+      "target": "Dr. Hilda V. Dixon",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "DrHud_Title",
+      "source_hash": "0xBC8F473E",
+      "source": "Dr. Hudson",
+      "target": "Dr. Hudson",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "JRoss_Title",
+      "source_hash": "0x8A5CDED3",
+      "source": "Dr. Janet Ross",
+      "target": "Dr. Janet Ross",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "KHill_Title",
+      "source_hash": "0xE7ED68E6",
+      "source": "Dr. K. Hill",
+      "target": "Dr. K. Hill",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "KPendleton_Title",
+      "source_hash": "0x3D3ADE70",
+      "source": "Dr. Katherine Pendleton",
+      "target": "Dr. Katherine Pendleton",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LRiggs_Title",
+      "source_hash": "0x9BF830C9",
+      "source": "Dr. Lenora Riggs",
+      "target": "Dr. Lenora Riggs",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MKesey_Title",
+      "source_hash": "0x0AE83E24",
+      "source": "Dr. Mark Kesey",
+      "target": "Dr. Mark Kesey",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MShepherd_Title",
+      "source_hash": "0xFB854E62",
+      "source": "Dr. Moira Shepherd",
+      "target": "Dr. Moira Shepherd",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ENewman_Sections_Index1_SectionText",
+      "source_hash": "0x647FACAB",
+      "source": "Dr. Newman has been involved with perforation research since its inception, and is personally responsible for much of GATE's critical progress in this field.\r\n\r\nFollowing the success of GATE's Flathill experiments, Dr. Newman spearheaded Cascade Facility's first on-site perforations in Reactor Sector in 1988. The location of these first portal systems close to the Hydroplant and the prototype Fusion reactor reflected the immense power demands of GATE's early systems.\r\n\r\nFollowing Dr. Newman's invention of the Dark Lens and subsequent improvements in portal dynamics, these older systems were largely abandoned. They remain, in theory, functional in the depths of the Reactor Sector.",
+      "target": "Dr. Newman, perforasyon araştırmalarına başlangıcından beri dâhil olmuş olup GATE'in bu alandaki kritik ilerlemesinin büyük bölümünden şahsen sorumludur.\r\n\r\nGATE'in Flathill deneylerinin başarısının ardından Dr. Newman, 1988 yılında Reaktör Sektörü'nde Cascade Tesisi'nin ilk saha içi perforasyonlarına öncülük etmiştir. Bu ilk portal sistemlerinin Hidro Santral'e ve prototip Füzyon reaktörüne yakın konumlandırılması, GATE'in erken dönem sistemlerinin muazzam güç gereksinimlerini yansıtmaktaydı.\r\n\r\nDr. Newman'ın Karanlık Mercek'i icat etmesi ve ardından portal dinamiklerinde sağlanan gelişmelerin ardından bu eski sistemler büyük ölçüde terk edilmiştir. Kuramsal olarak Reaktör Sektörü'nün derinliklerinde hâlâ işler durumdadırlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "RMoyer_Title",
+      "source_hash": "0x675F12A5",
+      "source": "Dr. Richard K. Moyer",
+      "target": "Dr. Richard K. Moyer",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "JRoss_Sections_Index1_SectionText",
+      "source_hash": "0xBE71A5CD",
+      "source": "Dr. Ross has stated, on more than one occasion, her unwavering position that every event has a cause which can, under the correct conditions, be clearly documented. It is axiomatic that something cannot come from nothing. It follows that magic and the like are simply processes for which we do not yet fully grasp the causal links.\r\n\r\nShe also has expressed doubts about quantum uncertainty, suggesting that it says more about the limits of our perception, than the true boundaries of knowledge, let alone causation.",
+      "target": "Dr. Ross, her olayın doğru koşullar altında açıkça belgelenebilecek bir nedeni olduğu yönündeki sarsılmaz tutumunu birden fazla kez dile getirmiştir. Hiçten bir şey doğamayacağı aksiyomatiktir. Buradan hareketle büyü ve benzeri şeyler, nedensellik bağlarını henüz tam olarak kavrayamadığımız süreçlerden ibarettir.\r\n\r\nAyrıca kuantum belirsizliği hakkında kuşkularını ifade etmiş; bunun nedensellikten ziyade bilginin gerçek sınırlarından çok algımızın sınırları hakkında bir şeyler söylediğini öne sürmüştür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "RTang_Title",
+      "source_hash": "0xF121A709",
+      "source": "Dr. Ru Tang",
+      "target": "Dr. Ru Tang",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SHouston_Title",
+      "source_hash": "0xF23FBD2A",
+      "source": "Dr. Siobhan Houston",
+      "target": "Dr. Siobhan Houston",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SSukov_Title",
+      "source_hash": "0xB596CF2C",
+      "source": "Dr. Steven Stewart",
+      "target": "Dr. Steven Stewart",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SWakeman_Title",
+      "source_hash": "0x5CA82A88",
+      "source": "Dr. Stewart Wakeman",
+      "target": "Dr. Stewart Wakeman",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "STengku_Title",
+      "source_hash": "0x3383D1BC",
+      "source": "Dr. Suan Tengku",
+      "target": "Dr. Suan Tengku",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "STengku_Sections_Index1_SectionText",
+      "source_hash": "0xB64AE890",
+      "source": "Dr. Suan Tengku is arguably the smartest person at the GATE Cascade Research Facility. Sometimes referred to as \"the Woman Who Invented Time Travel\", Dr. Tengku has revolutionized our understanding of the physical universe.\r\n\r\nAn over-achieving American scientist headhunted by GATE to spearhead their temporal research, one could almost suspect she traveled back in time to shape this future, because it's looking particularly bright for her.",
+      "target": "Dr. Suan Tengku, tartışmasız GATE Cascade Araştırma Tesisi'ndeki en zeki kişidir. Bazen \"Zaman Yolculuğunu İcat Eden Kadın\" olarak anılan Dr. Tengku, fiziksel evrene dair anlayışımızda devrim yaratmıştır.\r\n\r\nGATE tarafından zamansal araştırmalarına öncülük etmesi için özellikle transfer edilen aşırı başarılı bir Amerikalı bilim insanı olan Tengku'nun, bu geleceği şekillendirmek için zamanda geriye yolculuk ettiğinden neredeyse şüphelenilebilir; zira gelecek onun için özellikle parlak görünmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "UThule_Title",
+      "source_hash": "0xC86FA363",
+      "source": "Dr. Ulrich Thule",
+      "target": "Dr. Ulrich Thule",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Tarasque_Sections_Index2_SectionText",
+      "source_hash": "0x142240B4",
+      "source": "Due to an immense disjunction in scale, the Tarasque - like IS-0023 - is a near-microscopic entity in its home of Anteverse 42, but a giant in A0, and continuing to grow. The full extent of its growth is not yet known.\r\n\r\nA variant - IS-0121-B or the Behemoth - was observed, and later recovered, from Anteverse XLII by the Requited. While distinct in patterning, the entity likewise shows no signs of slowing its growth.",
+      "target": "Devasa bir ölçek uyuşmazlığı nedeniyle Tarasque — tıpkı IS-0023 gibi — ana yurdu Anteverse 42'de neredeyse mikroskobik bir varlıktır; ancak A0'da bir devdir ve büyümeye devam etmektedir. Büyümesinin nihai sınırı henüz bilinmemektedir.\r\n\r\nBir varyantı — IS-0121-B ya da Behemoth — Requited tarafından Anteverse XLII'de gözlemlenmiş ve daha sonra ele geçirilmiştir. Desenlenme bakımından farklılık gösterse de bu varlığın büyümesinde de hiçbir yavaşlama belirtisi yoktur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Signal_Subtitle",
+      "source_hash": "0x3B7EE616",
+      "source": "Dunkeltaler National Park",
+      "target": "Dunkeltaler Millî Parkı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ElectroPeccary_Subtitle",
+      "source_hash": "0xFC13BC7F",
+      "source": "Electro-Peccary",
+      "target": "Elektro-Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ElectroPest_Subtitle",
+      "source_hash": "0x9784F251",
+      "source": "Electro-Pest",
+      "target": "Elektro-Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PowerServices_Subtitle",
+      "source_hash": "0xD72CB46E",
+      "source": "Energy Generation and Distribution",
+      "target": "Enerji Üretimi ve Dağıtımı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Manufacturing_Subtitle",
+      "source_hash": "0xCD5BB13A",
+      "source": "Engineering and Fabrication",
+      "target": "Mühendislik ve İmalat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "EnlightenedPest_Subtitle",
+      "source_hash": "0x36EA6F3B",
+      "source": "Enlightened Pest",
+      "target": "Aydınlanmış Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AnteverseFlower_Subtitle",
+      "source_hash": "0xDC8BF748",
+      "source": "Entropy Flower",
+      "target": "Entropi Çiçeği",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "RTang_Subtitle",
+      "source_hash": "0x6B86A2EC",
+      "source": "Exo-biologist",
+      "target": "Ekzo-biyolog",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Exor_Subtitle",
+      "source_hash": "0x52274DB3",
+      "source": "Exor",
+      "target": "Exor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ExorPikeman_Subtitle",
+      "source_hash": "0x4F4A3BF6",
+      "source": "Exor Cha",
+      "target": "Exor Cha",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ExorChief_Subtitle",
+      "source_hash": "0x0268A560",
+      "source": "Exor Chief",
+      "target": "Exor Şefi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ExorMonk_Subtitle",
+      "source_hash": "0x279F1A12",
+      "source": "Exor Monk",
+      "target": "Exor Keşişi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "CorruptBot_Subtitle",
+      "source_hash": "0x730C81D7",
+      "source": "Expedition Assistant Bot",
+      "target": "Keşif Asistanı Robotu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "JRoss_Subtitle",
+      "source_hash": "0x56C15AC8",
+      "source": "Experimental Physicist",
+      "target": "Deneysel Fizikçi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "KMuir_Subtitle",
+      "source_hash": "0x559839A0",
+      "source": "Experimental Subject",
+      "target": "Deneysel Özne",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "NIbbles_Subtitle",
+      "source_hash": "0x559839A0",
+      "source": "Experimental Subject",
+      "target": "Deneysel Özne",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "JRoss_Sections_Index0_SectionText",
+      "source_hash": "0x2BF323F6",
+      "source": "Experimental physicist specializing in exotic materials. Friend, collaborator and unofficial minder of Abe Stern.\r\n\r\nSkeptic.",
+      "target": "Egzotik materyaller konusunda uzmanlaşmış deneysel fizikçi. Abe Stern'in dostu, çalışma arkadaşı ve gayriresmî göz kulakçısı.\r\n\r\nŞüpheci.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "KPendleton_Sections_Index0_SectionText",
+      "source_hash": "0xE2ED5E03",
+      "source": "Expert on Anteverse 2, responsible more than any other researcher for GATE's growing understanding of that strange and exceptional realm.\r\n\r\nDr. Pendleton believes, but cannot yet conclusively prove, that there are secrets in Anteverse 2 - a force or even a consciousness that her team were on the brink of understanding ...",
+      "target": "Anteverse 2 uzmanı ve GATE'in bu tuhaf ve olağanüstü diyara dair büyüyen anlayışından diğer tüm araştırmacılardan daha fazla sorumlu kişi.\r\n\r\nDr. Pendleton, Anteverse 2'de sırlar olduğuna — ekibinin anlamak üzere olduğu bir güç, hatta bir bilinç bulunduğuna — inanmakta ancak bunu henüz kesin olarak kanıtlayamamaktadır ...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OrderMedic_Sections_Index1_SectionText",
+      "source_hash": "0xFE46107B",
+      "source": "Exsurgo must be ready to provide care under any conditions imaginable. A new conflict may see them confronted with crystalline claw wounds, psychic assault traumas, razor tentacle injuries and a panoply of other barely conceivable harms. \r\n\r\nUntil they have demonstrated this capacity, aspirants are designated as Refectio. Only when satisfied that a candidate has the requisite ability to both heal and defend under almost any circumstances, does the Princeps Medicus bestow the title 'Exsurgo'.",
+      "target": "Exsurgo'lar akla gelebilecek her koşulda bakım sunmaya hazır olmalıdır. Yeni bir çatışmada kendilerini kristal pençe yaraları, psişik saldırı travmaları, jilet dokunaç yaralanmaları ve güçlükle hayal edilebilecek bir dizi başka zararla karşı karşıya bulabilirler.\r\n\r\nBu yetkinliği kanıtlayana dek adaylar Refectio olarak adlandırılır. Princeps Medicus, yalnızca bir adayın neredeyse her koşulda hem iyileştirme hem de savunma yapabilecek gerekli beceriye sahip olduğuna ikna olduğunda 'Exsurgo' unvanını bahşeder.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Blacksmith_Subtitle",
+      "source_hash": "0xE9AF4395",
+      "source": "F.O.R.G.E.",
+      "target": "F.O.R.G.E.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Blacksmith_Sections_Index0_SectionText",
+      "source_hash": "0xF1ABAF34",
+      "source": "Fabrication expert, engineering genius and all-round mechanical mastermind, the Blacksmith is rumored to be able to perform parametric modeling in his head. The fact that he is never seen without full-body protective wear is now an accepted fact.\r\n\r\nA subject of rampant speculation among the Manufacturing Sector team, no-one is entirely sure how he was recruited to GATE. This much is known: he was hired by Frake. Any more than that, she's not saying.\r\n\r\nDr. Jenik Veltman has secretly recorded the Blacksmith's speech, and observed that his vocal patterns are strikingly unique, even singular, matching no precise linguistic heritage he is aware of.",
+      "target": "Üretim uzmanı, mühendislik dâhisi ve her yönüyle mekanik deha olan Demirci'nin, zihninde parametrik modelleme yapabildiği söylenir. Tam vücut koruyucu giysisi olmadan asla görülmemesi artık kanıksanmış bir gerçektir.\r\n\r\nİmalat Sektörü ekibi arasında hararetli spekülasyonların konusu olan Demirci'nin GATE'e nasıl alındığından kimse tam olarak emin değildir. Bilinen şu kadardır: Frake tarafından işe alınmıştır. Bundan fazlasını ise Frake söylememektedir.\r\n\r\nDr. Jenik Veltman, Demirci'nin konuşmasını gizlice kaydetmiş ve ses örüntülerinin şaşırtıcı derecede benzersiz, hatta tekil olduğunu ve bildiği hiçbir kesin dilsel kökene uymadığını gözlemlemiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Anteverse2A_Subtitle",
+      "source_hash": "0x57BC8314",
+      "source": "Far Garden",
+      "target": "Uzak Bahçe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "HDixon_Subtitle",
+      "source_hash": "0xF054C05F",
+      "source": "Field Researcher",
+      "target": "Saha Araştırmacısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "VolatilePeccary_Sections_Index0_OptionalLockedText",
+      "source_hash": "0xC1D16B8A",
+      "source": "Field notes suggest IS-0178-A is drawn to substances derived from its later, rarer metamorphic stages.",
+      "target": "Saha notları, IS-0178-A'nın kendi daha geç, daha nadir metamorfik evrelerinden türetilen maddelere çekildiğini göstermektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "NightRealm_Sections_Index0_SectionText",
+      "source_hash": "0x7B62684A",
+      "source": "First brought to GATE's attention in 1991 following the initial appearance of IS-0059 in the Cascade Research Facility, little is known about the origins or purpose of Anteverse 39, or the precise nature of its connection to IS-0059.\r\n\r\nDue in part to the unpredictability of access, there have been no successful TransRecon or Gatekeeper expeditions to this location, and while ██ personnel are believed to have been translocated there by IS-0059, none have subsequently returned.\r\n\r\nIn the absence of substantive or reliable data, research remains speculative. Dr. Hammond suggests Anteverse 39 is not one but a series of 'psycho-nests', however his theories have received little support among other GATE staff. At this time, all of Dr. Hammond's proposed sleep studies have been denied.",
+      "target": "İlk kez 1991 yılında IS-0059'un Cascade Araştırma Tesisi'nde ortaya çıkmasının ardından GATE'in dikkatini çeken Anteverse 39'un kökenleri, amacı ya da IS-0059 ile bağlantısının kesin doğası hakkında pek az şey bilinmektedir.\r\n\r\nKısmen erişimin öngörülemezliği nedeniyle bu konuma başarılı hiçbir TransRecon veya Geçit Bekçisi keşif gezisi düzenlenememiştir ve ██ personelin IS-0059 tarafından oraya aktarıldığına inanılsa da sonradan hiçbiri geri dönmemiştir.\r\n\r\nSomut veya güvenilir verilerin yokluğunda araştırmalar spekülatif kalmaktadır. Dr. Hammond, Anteverse 39'un tek bir yer değil bir dizi 'psiko-yuva' olduğunu öne sürmektedir; ancak kuramları diğer GATE personeli arasında pek destek görmemiştir. Şu aşamada Dr. Hammond'ın önerdiği tüm uyku çalışmaları reddedilmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GKHeavy_KillRequirementSection_SectionText",
+      "source_hash": "0x54D94217",
+      "source": "First to utilize the hyper-generative biomaterials recovered from Anteverse 42, the Jotun were developed after GATE ran a series of experiments designed to ‘productively enhance’ human size and strength.\r\n\r\nAfter some brief entity testing, they proceeded rapidly towards attempting the procedures on the largest Neophyte volunteers. The treatment program was traumatic, but it swiftly became obvious that certain individuals possessed specific growth factors that often carried them safely through the transition in muscle mass, height and stamina.\r\n\r\nTo certain ways of thinking, the experiments are - and continue to be - a travesty. To Neophytes, eager to excel within Gatekeeper ranks, to assert their force on an immense and equally violent universe, it is an advantage they would give anything to achieve, even if it may be only for a shorter time.",
+      "target": "Anteverse 42'den elde edilen aşırı üretken biyomateryalleri ilk kez kullanan Jotun'lar, GATE'in insan boyutunu ve gücünü 'verimli biçimde artırmak' amacıyla yürüttüğü bir dizi deneyin ardından geliştirilmiştir.\r\n\r\nKısa süreli bazı varlık testlerinin ardından prosedürleri hızla en iri Neofit gönüllüler üzerinde denemeye geçmişlerdir. Tedavi programı travmatikti; ancak belirli bireylerin kas kütlesi, boy ve kondisyon geçişini çoğu zaman güvenle atlatmalarını sağlayan özgül büyüme faktörlerine sahip olduğu kısa sürede açıkça ortaya çıkmıştır.\r\n\r\nBazı bakış açılarına göre bu deneyler bir garabettir — ve öyle olmayı sürdürmektedir. Geçit Bekçisi saflarında öne çıkmaya, güçlerini devasa ve bir o kadar şiddet dolu bir evrene dayatmaya hevesli Neofitler içinse bu, daha kısa bir süre için bile olsa uğruna her şeyi verecekleri bir avantajdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Fishing_Title",
+      "source_hash": "0x9FC34C21",
+      "source": "Fishing",
+      "target": "Balıkçılık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Fishing_Sections_Index1_SectionText",
+      "source_hash": "0x4D50ACAD",
+      "source": "Fishing is easy enough to get the hang of. With a proper fishing rod equipped, wind up the rod and release it to cast. The longer wind up, the further your cast will be.\r\n\r\nFishing is about focus and patience - you'll need to wait until you get something on the hook, and you shouldn't try and multi-task during this process.\r\n\r\nWhen you have a bite, move about to pull in the opposite direction the fish swims in order to tire it out. When the catch tires, reel it in! Repeat this process until the bobber draws near.\r\n\r\nYou may not always catch a fish, but you'll generally catch something. Crafting different baits increases the chance of catching certain fish, and can attract their rarer variants. Bait can be added to your rod by holding reload.\r\n\r\nAs your skills grow, you'll even learn to recognize fishing hotspots, but it takes practice and a keen eye.\r\n\r\nFish can be taken to a proper Chef Counter to be butchered into their constituent parts.",
+      "target": "Balıkçılığa alışmak oldukça kolaydır. Uygun bir olta kuşanmış hâldeyken oltayı geriye çekip bırakarak atış yapabilirsiniz. Ne kadar uzun süre gererseniz atışınız o kadar uzağa gider.\r\n\r\nBalıkçılık odaklanma ve sabır işidir — oltaya bir şey takılana kadar beklemeniz gerekir ve bu süreçte başka işlerle uğraşmamalısınız.\r\n\r\nBalık vurduğunda, onu yormak için balığın yüzdüğü yönün tersine doğru hareket ederek çekiniz. Av yorulduğunda makarayı sarınız! Şamandıra yaklaşana dek bu işlemi tekrarlayınız.\r\n\r\nHer zaman balık yakalamayabilirsiniz ama genellikle bir şeyler tutarsınız. Farklı yemler üretmek belirli balıkları yakalama şansını artırır ve daha nadir varyantlarını çekebilir. Şarjör değiştirme tuşunu basılı tutarak oltanıza yem takabilirsiniz.\r\n\r\nYetenekleriniz geliştikçe verimli balık tutma noktalarını tanımayı bile öğreneceksiniz; ancak bu pratik ve keskin bir göz gerektirir.\r\n\r\nBalıklar, bileşen parçalarına ayrılmak üzere uygun bir Şef Tezgâhı'na götürülebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "FlameRat_Subtitle",
+      "source_hash": "0xCE645A25",
+      "source": "Flame Rat",
+      "target": "Alev Faresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Flathill_Title",
+      "source_hash": "0xA48569DD",
+      "source": "Flathill",
+      "target": "Flathill",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "CAhmed_Sections_Index0_SectionText",
+      "source_hash": "0xEBBA3BCE",
+      "source": "Focusing on off-site data protection and advanced privacy delivery, Celine Ahmed occupies a trusted position in the upper echelons of the GATE Defense Team.\r\n\r\nShe's near blind without her glasses, though.",
+      "target": "Tesis dışı veri koruma ve gelişmiş gizlilik sağlama konularına odaklanan Celine Ahmed, GATE Savunma Ekibi'nin üst kademelerinde güvenilir bir konuma sahiptir.\r\n\r\nYine de gözlüğü olmadan neredeyse kördür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "FogPeccary_Subtitle",
+      "source_hash": "0xF375B598",
+      "source": "Fog Peccary",
+      "target": "Sis Pekarisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Weather_Fog_Title",
+      "source_hash": "0xB2FE4FD0",
+      "source": "Fog Phenomenon",
+      "target": "Sis Olgusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Pillager_Subtitle",
+      "source_hash": "0x7FFB5C3E",
+      "source": "Follower of the Path of Petrae",
+      "target": "Petrae Yolu'nun Takipçisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SnowPeccary_KillRequirementSection_SectionText",
+      "source_hash": "0xA6DADDF4",
+      "source": "Following a fleeting and impromptu autopsy on IS-0178-H, Dr. Derek Manse's field notes recorded a 'spontaneous and wholesale reworking of its physiology to endure - and exploit - cold weather existence.'\r\n\r\nHe was shortly overtaken by extraneous events, but finished his ad hoc report with a note that 'even now, the mysteries of Anteverse 2 continue to astonish me'.",
+      "target": "IS-0178-H üzerinde yapılan kısa ve doğaçlama bir otopsinin ardından Dr. Derek Manse'in saha notları, 'soğuk hava yaşamına dayanmak — ve ondan yararlanmak — için fizyolojisinin kendiliğinden ve toptan yeniden şekillendiğini' kaydetmiştir.\r\n\r\nKısa süre sonra dış etkenlerden kaynaklanan olayların ortasında kalsa da doğaçlama raporunu 'şimdi bile Anteverse 2'nin gizemleri beni hayrete düşürmeye devam ediyor' notuyla tamamlamıştır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Weather_ColdSnap_Sections_Index0_SectionText",
+      "source_hash": "0x41D81519",
+      "source": "Following exploration of the ultra-frigid Anteverse 67 by TransRecon Team 2, Dr. Kesey reported a curious phenomenon: the area surrounding the perforation equipment was plunged into an 'unmeasurably low temperature state', exceeding anything otherwise achievable in our universe.\r\n\r\nThis state mirrored the hyper-cryogenic state of A67, and was corroborated by the technical team managing the perforation telemetry. Closure of the portal quickly rectified the situation.\r\n\r\nHowever, Dr. Tengku has speculated that even a small leak could cause immensely cold conditions to supervene throughout the facility for an unknown amount of time. Further, she has demonstrated that the risk of such leaks increases - due to 'entropic pressure buildup' - with every re-entry to Anteverse 67.",
+      "target": "TransRecon 2. Ekibi tarafından aşırı soğuk Anteverse 67'nin keşfinin ardından Dr. Kesey tuhaf bir olgu bildirmiştir: perforasyon ekipmanının çevresindeki alan, evrenimizde başka türlü ulaşılabilecek her şeyin ötesinde 'ölçülemeyecek kadar düşük bir sıcaklık durumuna' sürüklenmiştir.\r\n\r\nBu durum A67'nin aşırı kriyojenik hâlini yansıtıyordu ve perforasyon telemetrisini yöneten teknik ekip tarafından da doğrulandı. Portalın kapatılması durumu hızla düzeltti.\r\n\r\nAncak Dr. Tengku, küçük bir sızıntının bile tesis genelinde bilinmeyen bir süre boyunca muazzam soğuk koşulların ortaya çıkmasına yol açabileceğini öngörmüştür. Dahası, 'entropik basınç birikimi' nedeniyle Anteverse 67'ye her yeniden girişte bu tür sızıntıların riskinin arttığını göstermiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Weather_Rad_Sections_Index0_SectionText",
+      "source_hash": "0x8DAA6FC0",
+      "source": "Following the introduction of fusion reactor testing in the Plant sector of the Cascade Research Facility, GATE installed sensitive radiation detection apparatus, heavy duty air scrubbers and ventilation. Radiation 'events' are an ever-present health risk, but as long as the reactors remain stable, the danger remains low.\r\n\r\nRecent revisions to the Gate Immurement Security Protocols (GISP) noted, however, that on-site perforation experiments will elevate this risk considerably if not carefully controlled.\r\n\r\nAs such, GISP stipulates Level 2 hazard-wear and frequent iodine supplements for all staff working in the vicinity of these reactors. Internal GATE researchers are also exploring other ingestible substances to mitigate radiation effects.\r\n\r\nAs a precaution, GATE technicians have installed a Rapid Ventilation switch in the Manufacturing West Shipping Control Tower, which may help clear the effects of a Radiation Leak Event. It is the GATE Safety Committee's understanding that this would have a negligible impact on surface wildlife over the next 10 years.",
+      "target": "Cascade Araştırma Tesisi'nin Santral sektöründe füzyon reaktörü testlerinin başlatılmasının ardından GATE, hassas radyasyon tespit aygıtları, ağır hizmet tipi hava temizleyiciler ve havalandırma sistemleri kurmuştur. Radyasyon 'olayları' her zaman mevcut bir sağlık riskidir; ancak reaktörler kararlı kaldığı sürece tehlike düşük kalır.\r\n\r\nBununla birlikte GATE Tecrit Güvenlik Protokolleri'nde (GISP) yapılan son revizyonlar, tesis içi perforasyon deneylerinin dikkatle kontrol edilmediği takdirde bu riski önemli ölçüde artıracağını belirtmiştir.\r\n\r\nBu doğrultuda GISP, bu reaktörlerin yakınında çalışan tüm personel için 2. Düzey tehlike giysisi ve sık iyot takviyesi şart koşmaktadır. Kurum içi GATE araştırmacıları radyasyon etkilerini hafifletmek için yutulabilir başka maddeleri de araştırmaktadır.\r\n\r\nÖnlem olarak GATE teknisyenleri, Batı İmalat Sevkiyat Kontrol Kulesi'ne bir Radyasyon Sızıntısı Olayı'nın etkilerini temizlemeye yardımcı olabilecek bir Hızlı Havalandırma anahtarı yerleştirmiştir. GATE Güvenlik Komitesi'nin kanaati bunun önümüzdeki 10 yıl içinde yüzeydeki yaban hayatı üzerinde ihmal edilebilir bir etki yaratacağı yönündedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "FlameRat_Sections_Index0_SectionText",
+      "source_hash": "0xE2C8D193",
+      "source": "For some, deployment to the Purgati is a blessing - a chance to cleanse the world of threats in the rawest, most literal sense. For others, it is closer to purgatory - strapped to a tank of a strange diesel mixture and pressed toward the frontline.",
+      "target": "Kimileri için Purgati'ye konuşlandırılmak bir lütuftur — dünyayı tehditlerden en ham, en gerçek anlamıyla temizleme şansıdır. Diğerleri içinse tuhaf bir dizel karışımı tankına bağlanıp cephe hattına sürülmekle araftan pek farkı yoktur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Signal_Sections_Index0_SectionText",
+      "source_hash": "0x3BC3DDC6",
+      "source": "Founded in Dunkeltaler, Switzerland in the early 1970s, the Alpen Signal Observatorium is an advanced astronomical research center. Inexplicably shuttered at the end of the 1980s, it reopened a few years later with reduced operations, and a single staff member at any one time. Its precise research goals have not been made public.",
+      "target": "1970'lerin başında İsviçre'nin Dunkeltaler kentinde kurulan Alpen Signal Observatorium, gelişmiş bir astronomi araştırma merkezidir. 1980'lerin sonunda açıklanamaz biçimde kapatılmış, birkaç yıl sonra ise azaltılmış operasyonlarla ve her seferinde tek bir personelle yeniden açılmıştır. Kesin araştırma hedefleri kamuoyuna açıklanmamıştır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AGarrick_Sections_Index0_SectionText",
+      "source_hash": "0x35FF4708",
+      "source": "Founder and CEO of Garrick Advanced Technology Enterprises (est. 1967).\r\n\r\nResponsible for overseeing the growth of a small applied research unit into a thriving international technology and research consortium, Garrick has been an unwavering source of focus and directives.\r\n\r\nPrecisely where she derives her priorities and sometimes astonishing insights remains a subject of speculation and near mythological awe among her employees and colleagues.",
+      "target": "Garrick Advanced Technology Enterprises'ın (kur. 1967) kurucusu ve CEO'su.\r\n\r\nKüçük bir uygulamalı araştırma biriminin gelişen uluslararası bir teknoloji ve araştırma konsorsiyumuna dönüşmesini yönetmekten sorumlu olan Garrick, sarsılmaz bir odak ve yönlendirme kaynağı olmuştur.\r\n\r\nÖnceliklerini ve zaman zaman hayret uyandıran öngörülerini tam olarak nereden aldığı, çalışanları ve meslektaşları arasında hâlâ bir spekülasyon ve neredeyse mitolojik bir hayranlık konusudur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SFrake_Sections_Index1_SectionText",
+      "source_hash": "0x3182D3DA",
+      "source": "Frake achieved her position in GATE by demonstrating two qualities: astonishing capability coupled with immense flexibility. At her best in situations where there are no rules, she is equally comfortable in the depths of a known but novel engineering problem, of which the GATE Cascade Research Facility abounds. \r\n\r\nShe understands that the world can sometimes be reduced to a series of equations, but that it just as frequently refuses to submit to simple analysis.\r\n\r\nHer genius - and her reputation for arriving at workable answers before anyone else - lies in recognizing that in both cases, there is usually only one path of action. Whether that means replacing a gasket or blowing up a particle accelerator, it's clear what needs to happen.",
+      "target": "Frake, GATE'deki konumunu iki niteliğini kanıtlayarak elde etmiştir: muazzam esneklikle birleşen şaşırtıcı bir yetkinlik. Hiçbir kuralın bulunmadığı durumlarda en iyi performansını sergileyen Frake, GATE Cascade Araştırma Tesisi'nde bolca bulunan, bilinen ama alışılmadık mühendislik sorunlarının derinliklerinde de aynı ölçüde rahattır.\r\n\r\nDünyanın bazen bir dizi denkleme indirgenebileceğini, ancak bir o kadar sık biçimde basit analizlere boyun eğmeyi reddettiğini iyi bilir.\r\n\r\nDehası — ve uygulanabilir yanıtlara herkesten önce ulaşma ünü — her iki durumda da genellikle tek bir hareket tarzı bulunduğunu fark etmesinde yatar. Bu ister bir contayı değiştirmek ister bir parçacık hızlandırıcıyı havaya uçurmak olsun, ne yapılması gerektiği açıktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PetTaming_Subtitle",
+      "source_hash": "0x3DA822ED",
+      "source": "Friends from Enemies",
+      "target": "Düşmanlardan Dostlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AStern_Sections_Index2_SectionText",
+      "source_hash": "0xF177EAEE",
+      "source": "Fundamentally, Dr. Stern is intrigued by new technology and its possibilities.\r\n\r\nWhile he understands that unchecked sharing of information runs counter to the precepts of a private research facility like Cascade, his enthusiasm for the so-called 'Internet' was intense from the first DARPA proposals.\r\n\r\nShortly after receiving an invitation to test an early version of the 'World Wide Web' from his friend Tim Berners-Lee, he began experimenting with the system on his own private network. Certain that free and open access to knowledge is essential to human evolution, Dr. Stern now needs only to throw a switch to access the vast 'info-ocean'.",
+      "target": "Özünde Dr. Stern yeni teknolojilere ve sunduğu olanaklara büyük ilgi duymaktadır.\r\n\r\nBilginin kontrolsüz paylaşımının Cascade gibi özel bir araştırma tesisinin ilkelerine aykırı olduğunu anlasa da sözde 'İnternet'e olan coşkusu ilk DARPA önerilerinden beri yoğun olmuştur.\r\n\r\nArkadaşı Tim Berners-Lee'den 'World Wide Web'in erken bir sürümünü test etme daveti aldıktan kısa süre sonra kendi özel ağında sistemle deneyler yapmaya başlamıştır. Bilgiye özgür ve açık erişimin insan evrimi için elzem olduğundan emin olan Dr. Stern'in uçsuz bucaksız 'bilgi okyanusu'na ulaşmak için artık yalnızca bir anahtarı çevirmesi gerekmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "DefenseBot_Title",
+      "source_hash": "0xA8DE9BE5",
+      "source": "G.A.D.D.",
+      "target": "G.A.D.D.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ContainmentBot_Title",
+      "source_hash": "0xE974D7D8",
+      "source": "G.A.I.A.",
+      "target": "G.A.I.A.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SecurityBot_Title",
+      "source_hash": "0xC57E653C",
+      "source": "G.A.S.S.",
+      "target": "G.A.S.S.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "CorruptBot_Title",
+      "source_hash": "0x0155E000",
+      "source": "G.E.A.R.",
+      "target": "G.E.A.R.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GISP_Title",
+      "source_hash": "0x0A3F306C",
+      "source": "G.I.S.P. 3.2",
+      "target": "G.I.S.P. 3.2",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TheWall_Title",
+      "source_hash": "0x3554AFC9",
+      "source": "GATE Arch Defense Facility",
+      "target": "GATE Kemer Savunma Tesisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AGarrick_Subtitle",
+      "source_hash": "0x643BB780",
+      "source": "GATE CEO",
+      "target": "GATE CEO'su",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Flathill_Subtitle",
+      "source_hash": "0x7EF90DF4",
+      "source": "GATE Crown Control Facility\r\n\r\nPerforation Site Zero",
+      "target": "GATE Taç Kontrol Tesisi\r\n\r\nSıfır Numaralı Perforasyon Sahası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SouthIsland_Title",
+      "source_hash": "0xEB726272",
+      "source": "GATE Finial Observation Facility",
+      "target": "GATE Finial Gözlem Tesisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TEnderson_Subtitle",
+      "source_hash": "0x2A298088",
+      "source": "GATE Immurement Manager",
+      "target": "GATE Tecrit Müdürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Shadowgate_Title",
+      "source_hash": "0x3E72CC92",
+      "source": "GATE Intrados Containment Facility",
+      "target": "GATE Intrados Muhafaza Tesisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Rise_Subtitle",
+      "source_hash": "0x8678ECFB",
+      "source": "GATE Rise Bio-Laboratory",
+      "target": "GATE Rise Biyo-Laboratuvarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "HDixon_Sections_Index0_SectionText",
+      "source_hash": "0xE311A54D",
+      "source": "GATE TR Operator and Field Researcher.",
+      "target": "GATE TR Operatörü ve Saha Araştırmacısı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Torii_Subtitle",
+      "source_hash": "0x97CCAA17",
+      "source": "GATE Torii Facility",
+      "target": "GATE Torii Tesisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Voussoir_Subtitle",
+      "source_hash": "0x809C62D8",
+      "source": "GATE Voussoir Facility",
+      "target": "GATE Voussoir Tesisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Shadowgate_Sections_Index0_SectionText",
+      "source_hash": "0xCD8AF5B9",
+      "source": "GATE gained ownership of this location in [the late 1980s] after [DATA REDACTED]. It was immediately purposed as a center for Gatekeeper operations, due to its transpositional nature and access to [DATA REDACTED]. Gatekeepers were instrumental in [DATA REDACTED] the jurisdictional issues regarding the Intrados Facility.\r\n\r\nPrecise data on entities immured there, or specific activities within its walls are limited to Keystone clearance or higher. All records of the Intrados Facility can be requested through the Section Three office at Keystone, but it is the opinion of this documentation author that you are unlikely to get any satisfactory response.",
+      "target": "GATE bu konumun mülkiyetini [1980'lerin sonu] döneminde [VERİ SANSÜRLENDİ] sonrasında edinmiştir. Yer değiştirici doğası ve [VERİ SANSÜRLENDİ] erişimi nedeniyle derhâl Geçit Bekçisi operasyonları için bir merkez olarak tahsis edilmiştir. Geçit Bekçileri, Intrados Tesisi'ne ilişkin yetki alanı sorunlarının [VERİ SANSÜRLENDİ] sürecinde belirleyici rol oynamıştır.\r\n\r\nOrada tecrit edilen varlıklara veya duvarları içindeki özgül faaliyetlere dair kesin veriler Keystone yetki düzeyi ve üzeriyle sınırlıdır. Intrados Tesisi'ne ait tüm kayıtlar Keystone'daki Üçüncü Bölüm ofisi aracılığıyla talep edilebilir; ancak bu belgenin yazarının kanaati tatmin edici bir yanıt alma ihtimalinizin düşük olduğu yönündedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SFrake_Sections_Index0_SectionText",
+      "source_hash": "0x7F23A5B3",
+      "source": "GATE's Chief of Fabrication and Engineering Services.",
+      "target": "GATE İmalat ve Mühendislik Hizmetleri Şefi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GISP_Subtitle",
+      "source_hash": "0xF2F04C47",
+      "source": "Gate Immurement Security Protocols",
+      "target": "GATE Tecrit Güvenlik Protokolleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GKChieftain_Subtitle",
+      "source_hash": "0x9713CEC9",
+      "source": "Gatekeeper Chieftain",
+      "target": "Geçit Bekçisi Şefi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GKHeavy_Subtitle",
+      "source_hash": "0xAC6FE20F",
+      "source": "Gatekeeper Jotun",
+      "target": "Geçit Bekçisi Jotun",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GKMage_Subtitle",
+      "source_hash": "0xA300718D",
+      "source": "Gatekeeper Mystagogue",
+      "target": "Geçit Bekçisi Mistagogu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GKPhyter_Subtitle",
+      "source_hash": "0x3B4815EB",
+      "source": "Gatekeeper Neophyte",
+      "target": "Geçit Bekçisi Neofiti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GKWitch_Subtitle",
+      "source_hash": "0x36D64113",
+      "source": "Gatekeeper Witch",
+      "target": "Geçit Bekçisi Cadısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "DHoff_Subtitle",
+      "source_hash": "0x91967BC9",
+      "source": "Generalist",
+      "target": "Genel Uzman",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Weather_Fog_Sections_Index0_SectionText",
+      "source_hash": "0x17F6C763",
+      "source": "Generally contained to Flathill and its surrounding area, the 'fog' phenomenon associated with Anteverse 1 occasionally leaks into the GATE Cascade Research Facility via open primary perforations.\r\n\r\nWhile the fog phenomenon is a harmless water vapor with no known ill-effects on those exposed to it, GATE researchers believe it emanates directly from entities (e.g. IS-0064) and the atmospheres of all known locations in Anteverse 1.\r\n\r\nDr. Stern has theorized a hypothetical \"mass micro-perforation event\" could cause large influxes of this fog. Therefore, the fog's presence in the Facility, even briefly, may indicate a more significant containment concern.\r\n\r\nAs a precaution, GATE staff have installed a rapid ventilation override switch in Silo 3, which can help resolve a Fog Event sooner, though it's not entirely clear what the effect might be on the surface.",
+      "target": "Genellikle Flathill ve çevresindeki alanla sınırlı kalan Anteverse 1 ilişkili 'sis' olgusu, açık birincil perforasyonlar aracılığıyla zaman zaman GATE Cascade Araştırma Tesisi'ne sızmaktadır.\r\n\r\nSis olgusu maruz kalanlar üzerinde bilinen hiçbir olumsuz etkisi olmayan zararsız bir su buharı olsa da GATE araştırmacıları bunun doğrudan varlıklardan (ör. IS-0064) ve Anteverse 1'deki bilinen tüm konumların atmosferlerinden yayıldığına inanmaktadır.\r\n\r\nDr. Stern, varsayımsal bir \"kitlesel mikro-perforasyon olayının\" bu sisten büyük akınlara neden olabileceğini kuramsallaştırmıştır. Dolayısıyla sisin Tesiste kısa süreliğine bile bulunması daha ciddi bir muhafaza sorununa işaret edebilir.\r\n\r\nÖnlem olarak GATE personeli Silo 3'e bir Sis Olayı'nı daha hızlı giderebilecek hızlı havalandırma geçersiz kılma anahtarı yerleştirmiştir; ancak bunun yüzeydeki etkisinin ne olabileceği tam olarak açık değildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AStern_Sections_Index0_SectionText",
+      "source_hash": "0x4AFBF936",
+      "source": "Genius, empiricist, creator of the Pocket Dimension, fan of Kizz Cola",
+      "target": "Dâhi, ampirist, Cep Boyutu'nun yaratıcısı, Kizz Cola hayranı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GKHeavy_Sections_Index0_SectionText",
+      "source_hash": "0x0F653FA2",
+      "source": "Given the panoply of traditions that Gatekeepers draw from, the origin of ‘Jotun’ title remains unspecified. Regardless, the title lends its name to both this echelon of Gatekeeper and the clandestine bio-enhancement program run by Synaptic Labs that produces these living titans.",
+      "target": "Geçit Bekçileri'nin beslendiği geleneklerin çeşitliliği düşünüldüğünde 'Jotun' unvanının kökeni belirsizliğini korumaktadır. Her hâlükârda bu unvan, hem Geçit Bekçisi'nin bu kademesine hem de bu yaşayan devleri üreten, Synaptic Labs tarafından yürütülen gizli biyolojik güçlendirme programına adını vermektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GlowingShard_Subtitle",
+      "source_hash": "0x4CC26389",
+      "source": "Glowing Shard",
+      "target": "Parlayan Parça",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MKesey_Sections_Index0_SectionText",
+      "source_hash": "0x90657AE8",
+      "source": "Gone fishin'.",
+      "target": "Balığa çıktı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TempleOfStone_Subtitle",
+      "source_hash": "0xAC5DF12C",
+      "source": "Gorgon's Garden",
+      "target": "Gorgon'un Bahçesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GravityCube_Subtitle",
+      "source_hash": "0xCFB35EC4",
+      "source": "Gravity Dampener",
+      "target": "Yerçekimi Sönümleyici",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GIsling_Title",
+      "source_hash": "0xA456AA6A",
+      "source": "Grayson Isling",
+      "target": "Grayson Isling",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GIsling_Sections_Index0_SectionText",
+      "source_hash": "0x7DB8A738",
+      "source": "Grayson's talent for cajoling metals and other materials to perform in new and unusual ways has made him an indispensable member of GATE's mechanical engineering team.\r\n\r\nIt is an eternal truth of the laboratory that those who create equipment and those who use it do not always see eye to eye, but Grayson is always focused on the job at hand, with very little interest in professional politics.\r\n\r\nThere may come a time, however, when politics will not be ignored.",
+      "target": "Grayson'ın metalleri ve diğer malzemeleri yeni ve alışılmadık biçimlerde işlemeye ikna etme yeteneği, onu GATE'in makine mühendisliği ekibinin vazgeçilmez bir üyesi hâline getirmiştir.\r\n\r\nEkipmanı üretenlerle kullananların her zaman aynı fikirde olmaması laboratuvarın ezelî bir gerçeğidir; ancak Grayson mesleki politikalara pek ilgi duymadan her zaman elindeki işe odaklanır.\r\n\r\nYine de politikanın görmezden gelinemeyeceği bir zaman gelebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Anteverse2C_Sections_Index0_SectionText",
+      "source_hash": "0x657E0E00",
+      "source": "Grouped around an object of unknown provenance, the Exor settlement displays clear signs of design and craftsmanship, indicating more clearly than ever that - at least some of - IS-0178 and its many variants possess intelligence.\r\n\r\nThe artifact at its core remains an obdurate mystery, although several TransRecon members have noted that it appears to be venerated by the Exor that surround it.",
+      "target": "Kökeni bilinmeyen bir nesnenin etrafında kümelenen Exor yerleşkesi, belirgin tasarım ve zanaatkârlık izleri sergileyerek IS-0178 ve birçok varyantının — en azından bir kısmının — zekâ sahibi olduğunu her zamankinden daha açık biçimde göstermektedir.\r\n\r\nMerkezdeki eser inatçı bir gizem olarak kalmayı sürdürse de çeşitli TransRecon üyeleri, etrafını saran Exor'lar tarafından esere saygı gösteriliyor gibi göründüğünü kaydetmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OrderGrunt_Subtitle",
+      "source_hash": "0x1E7A78D4",
+      "source": "Grunt",
+      "target": "Piyade",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "HKettle_Title",
+      "source_hash": "0xB4C04CD6",
+      "source": "Hank Kettle",
+      "target": "Hank Kettle",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "HastaTria_Title",
+      "source_hash": "0x4FA86C53",
+      "source": "Hasta Tria",
+      "target": "Hasta Tria",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SFrake_Subtitle",
+      "source_hash": "0xF260F6AA",
+      "source": "Head Engineer",
+      "target": "Baş Mühendis",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Breacher_Sections_Index0_SectionText",
+      "source_hash": "0x00D3882A",
+      "source": "Held in disdain by their bretheren for lapses of honor or, worse, spiritual failing, the Exulum are forced into the role of shock troops as penance.\r\n\r\nTheir barred helmets represent their position as pariahs, forced to take the frontline until they have redeemed themselves in battle. Their ferocity reflects a faith that admits no further failure.",
+      "target": "Onur kusurları ya da daha kötüsü ruhani yetersizlikleri nedeniyle kardeşleri tarafından hor görülen Exulum'lar, kefaret olarak şok birlikleri rolüne zorlanırlar.\r\n\r\nParmaklıklı miğferleri, savaşta kendilerini temize çıkarana dek ön cepheye sürülmeye mahkûm edilmiş dışlanmışlar olarak konumlarını simgeler. Vahşetleri, artık hiçbir başarısızlığı kabul etmeyen bir inancı yansıtır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "HastaTria_Subtitle",
+      "source_hash": "0xADC3F0E6",
+      "source": "High Inquisitor",
+      "target": "Baş Engizisyoncu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GKWitch_KillRequirementSection_SectionText",
+      "source_hash": "0xB8D452BF",
+      "source": "Humanity is rife with adepts, most of whom are blithely unaware of their talents. Some note a tendency to anticipate the general outline of events, or sooth with the tone of their voice, and suspect there may be more to existence. Others run into initiates of one kind or another, who assist them to cultivate those talents.\r\n\r\nRarer are those who, cultivating those talents, seek out the deepest fonts of knowledge. Some find their way to The GATE Cascade Synaptic Labs, where they are taught the origins of their abilities, and receive training and enhancement from myriad realms, becoming something a little more than human.",
+      "target": "İnsanlık yeteneklerinin çoğu zaman farkında bile olmayan mahir kişilerle doludur. Kimileri olayların genel akışını önceden sezme veya ses tonlarıyla yatıştırma eğilimi fark eder ve varoluşta bundan fazlası olabileceğinden kuşkulanır. Diğerleri ise bu yetenekleri geliştirmelerine yardımcı olan şu veya bu türden inisiyelerle karşılaşır.\r\n\r\nBu yetenekleri geliştirip bilginin en derin kaynaklarını arayanlar daha da nadirdir. Bazıları GATE Cascade Synaptic Labs'e giden yolu bulur; burada yeteneklerinin kökeni kendilerine öğretilir, sayısız diyardan eğitim ve güçlendirme alarak insandan biraz daha fazlasına dönüşürler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Dam_Title",
+      "source_hash": "0x6E4EF067",
+      "source": "Hydroplant Sector",
+      "target": "Hidro Santral Sektörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GlowingShard_Title",
+      "source_hash": "0x106C87FF",
+      "source": "IS-0010",
+      "target": "IS-0010",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TubofBlood_Title",
+      "source_hash": "0x02D92811",
+      "source": "IS-0013",
+      "target": "IS-0013",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Timebrake_Title",
+      "source_hash": "0x9F0E10A8",
+      "source": "IS-0014",
+      "target": "IS-0014",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Threshold_Title",
+      "source_hash": "0x8DBBBF46",
+      "source": "IS-0017",
+      "target": "IS-0017",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "RedChair_Title",
+      "source_hash": "0xD5D8AF10",
+      "source": "IS-0018",
+      "target": "IS-0018",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "DarkwaterBeast_Title",
+      "source_hash": "0x8C562FF2",
+      "source": "IS-0023",
+      "target": "IS-0023",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LIbrary_Title",
+      "source_hash": "0x5B57A8F3",
+      "source": "IS-0028",
+      "target": "IS-0028",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PoolRoom_Title",
+      "source_hash": "0xEAF5E7E7",
+      "source": "IS-0031",
+      "target": "IS-0031",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LostDog_Title",
+      "source_hash": "0xF2854110",
+      "source": "IS-0042",
+      "target": "IS-0042",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GravityCube_Title",
+      "source_hash": "0x3E2F418E",
+      "source": "IS-0052",
+      "target": "IS-0052",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "KizzCola_Title",
+      "source_hash": "0x869326EB",
+      "source": "IS-0053",
+      "target": "IS-0053",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Reaper_Title",
+      "source_hash": "0xE92EC68F",
+      "source": "IS-0059",
+      "target": "IS-0059",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SecretProject_Title",
+      "source_hash": "0x1AA98EE6",
+      "source": "IS-0060",
+      "target": "IS-0060",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Composer_Title",
+      "source_hash": "0x95CB19B1",
+      "source": "IS-0064",
+      "target": "IS-0064",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ArcadeMachine_Title",
+      "source_hash": "0x1D96333A",
+      "source": "IS-0083",
+      "target": "IS-0083",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "VWinter_Title",
+      "source_hash": "0x87388E2B",
+      "source": "IS-0083-H",
+      "target": "IS-0083-H",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Leyak_Title",
+      "source_hash": "0x7B35FB2F",
+      "source": "IS-0091",
+      "target": "IS-0091",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LeyakB_Title",
+      "source_hash": "0xAAD66141",
+      "source": "IS-0091-B",
+      "target": "IS-0091-B",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Lodestone_Title",
+      "source_hash": "0x698054C1",
+      "source": "IS-0092",
+      "target": "IS-0092",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "BeliefVirus_Title",
+      "source_hash": "0xD13C33A4",
+      "source": "IS-0093",
+      "target": "IS-0093",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "CreepingCrystal_Title",
+      "source_hash": "0x4CEB0B1D",
+      "source": "IS-0094",
+      "target": "IS-0094",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Shotgun_Title",
+      "source_hash": "0xBE81D3C0",
+      "source": "IS-0099",
+      "target": "IS-0099",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SunDisk_Title",
+      "source_hash": "0xFFDFAC6B",
+      "source": "IS-0101",
+      "target": "IS-0101",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LovePotion_Title",
+      "source_hash": "0xED6A0385",
+      "source": "IS-0102",
+      "target": "IS-0102",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Snowglobe_Title",
+      "source_hash": "0x70BD3B3C",
+      "source": "IS-0105",
+      "target": "IS-0105",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TimeBomb_Title",
+      "source_hash": "0xDAB4F3B7",
+      "source": "IS-0107",
+      "target": "IS-0107",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TheMinder_Title",
+      "source_hash": "0x3375ACF5",
+      "source": "IS-0111",
+      "target": "IS-0111",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TheShadow_Title",
+      "source_hash": "0x161EF329",
+      "source": "IS-0117",
+      "target": "IS-0117",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Tarasque_Title",
+      "source_hash": "0xBDFAAB16",
+      "source": "IS-0121",
+      "target": "IS-0121",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ShadowCreature_Title",
+      "source_hash": "0xAF4F04F8",
+      "source": "IS-0122",
+      "target": "IS-0122",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Snowman_Title",
+      "source_hash": "0x9891F4CA",
+      "source": "IS-0127",
+      "target": "IS-0127",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Snowman_Sections_Index1_SectionText",
+      "source_hash": "0xD268017A",
+      "source": "IS-0127 is, at first glance, little more than a particularly unappetizing carrot. However, analysis by GATE scientists indicates a complex crystalline matrix within, hinting at a dense informational structure - a fact believed to account for its unusual weight. \r\n\r\nDuring field study in Anteverse 188, TransRecon Team 4 conjoined IS-0127 to the cranial area of a 2.7 meter tall frozen humanoid form consisting of three spheres tapering upwards, followed by a brief adjustment of the headwear sitting atop the configuration. A rapid physical transformation began to occur before the entity was 'aggressively withdrawn' by Gatekeeper Aspen attached to TR 4.\r\n\r\nThe resulting specimen was transported to the Cascade Research Facility and held in cold storage. It is strongly believed that this 'icy incunabulum' (in the words of Dr. Daria Kale) represents a transitional phase in an unsettling - and potentially lethal - metamorphisis.",
+      "target": "IS-0127 ilk bakışta özellikle iştah açıcı olmayan bir havuçtan pek de fazlası değildir. Ancak GATE bilim insanlarının yaptığı analizler, içinde yoğun bir bilgi yapısına işaret eden karmaşık bir kristal matris bulunduğunu göstermektedir — ki bu durumun alışılmadık ağırlığını açıkladığına inanılmaktadır.\r\n\r\nAnteverse 188'deki saha çalışması sırasında TransRecon 4. Ekibi, IS-0127'yi yukarı doğru daralan üç küreden oluşan 2,7 metre boyundaki donmuş insansı bir formun kafatası bölgesine birleştirmiş, ardından yapının tepesindeki şapka düzeltilmiştir. TR 4'e bağlı Geçit Bekçisi Aspen tarafından varlık 'sert biçimde geri çekilmeden' önce hızlı bir fiziksel dönüşüm başlamıştır.\r\n\r\nOrtaya çıkan örnek Cascade Araştırma Tesisi'ne nakledilmiş ve soğuk depoda tutulmuştur. Bu 'buzlu inkunabulanın' (Dr. Daria Kale'in deyişiyle) rahatsız edici — ve potansiyel olarak ölümcül — bir metamorfozun geçiş evresini temsil ettiğine güçlü biçimde inanılmaktadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Skink_Title",
+      "source_hash": "0x1A76E4C5",
+      "source": "IS-0128-A",
+      "target": "IS-0128-A",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MagmaSkink_Sections_Index0_OptionalLockedText",
+      "source_hash": "0xD0EFCB60",
+      "source": "IS-0128-A exhibits a curious appetite for Anteverse 2 accelerants. ",
+      "target": "IS-0128-A, Anteverse 2 hızlandırıcılarına karşı tuhaf bir iştah sergilemektedir. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "VerdantSkink_Sections_Index0_OptionalLockedText",
+      "source_hash": "0x8321D442",
+      "source": "IS-0128-A reacts intriguingly to ingesting fungi.",
+      "target": "IS-0128-A, mantar yuttuğunda ilgi çekici bir tepki verir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MagmaSkink_Title",
+      "source_hash": "0x08C34B2B",
+      "source": "IS-0128-B",
+      "target": "IS-0128-B",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "VerdantSkink_Title",
+      "source_hash": "0xB07F2C4E",
+      "source": "IS-0128-C",
+      "target": "IS-0128-C",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Yeti_Title",
+      "source_hash": "0xB11438D5",
+      "source": "IS-0134-A",
+      "target": "IS-0134-A",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Train_Title",
+      "source_hash": "0x0C58E402",
+      "source": "IS-0138",
+      "target": "IS-0138",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Assassin_Title",
+      "source_hash": "0xB4E48367",
+      "source": "IS-0139",
+      "target": "IS-0139",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "142_Title",
+      "source_hash": "0x69200D7F",
+      "source": "IS-0142",
+      "target": "IS-0142",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ShadowgateAnomalies_Title",
+      "source_hash": "0x80E1523D",
+      "source": "IS-0154",
+      "target": "IS-0154",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AnteverseFlower_Title",
+      "source_hash": "0x79201D5E",
+      "source": "IS-0155-A",
+      "target": "IS-0155-A",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Paperweight_Title",
+      "source_hash": "0xA4679D55",
+      "source": "IS-0166",
+      "target": "IS-0166",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Debris_Title",
+      "source_hash": "0xFC048D03",
+      "source": "IS-0169",
+      "target": "IS-0169",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Carbuncle_Title",
+      "source_hash": "0xFD860342",
+      "source": "IS-0171-A",
+      "target": "IS-0171-A",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MushroomCarbuncle_Title",
+      "source_hash": "0xEF33ACAC",
+      "source": "IS-0171-B",
+      "target": "IS-0171-B",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Artefact_Title",
+      "source_hash": "0xE7AF0A9C",
+      "source": "IS-0172",
+      "target": "IS-0172",
+      "status": "translated"
+    }
+  ]
+}

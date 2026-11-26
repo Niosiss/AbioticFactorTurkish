@@ -1,0 +1,616 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_JournalEntries__part02",
+  "namespace": "DT_JournalEntries",
+  "part": 2,
+  "entries": [
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_SpillwayComputer_Title",
+      "source_hash": "0xF5C5D09B",
+      "source": "REBOOT THE SPILLWAY COMPUTER",
+      "target": "DOLUSAVAK BİLGİSAYARINI YENİDEN BAŞLAT",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Blacksmith_01_Title",
+      "source_hash": "0xF3EDA54F",
+      "source": "REPLACEMENT PARTS",
+      "target": "YEDEK PARÇALAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_PowerSystem_Title",
+      "source_hash": "0x00FFD62F",
+      "source": "RESET THE POWER SYSTEM",
+      "target": "GÜÇ SİSTEMİNİ SIFIRLA",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_WakemanEmail_Title",
+      "source_hash": "0x9AD124B7",
+      "source": "ROBODY",
+      "target": "ROBOT BEDEN",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Pens_KH3_Title",
+      "source_hash": "0x45FBC697",
+      "source": "SEARCH CAREFULLY",
+      "target": "DİKKATLİCE ARA",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Cahn_02_Title",
+      "source_hash": "0xFA65AA3A",
+      "source": "SEARCH THE CONTAINMENT BLOCK",
+      "target": "MUHAFAZA BLOĞUNDA ARAMA YAP",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Abe_WakemansThermalCell_Title",
+      "source_hash": "0x0CC761D9",
+      "source": "SECRET PROJECTS",
+      "target": "GİZLİ PROJELER",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Jimmy_Title",
+      "source_hash": "0x18EA02FE",
+      "source": "SHIFT WORK",
+      "target": "VARDİYALI ÇALIŞMA",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Receptionist_Title",
+      "source_hash": "0x2E441648",
+      "source": "SHOOTERS",
+      "target": "SALDIRGANLAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Winter_Fili_Title",
+      "source_hash": "0x5A992B84",
+      "source": "SICK CROWNS",
+      "target": "HASTA TAÇLAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Crucible_Title",
+      "source_hash": "0x3322AC85",
+      "source": "SPILL THE CRUCIBLE",
+      "target": "POTAYI DEVİR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_01_Title",
+      "source_hash": "0x850AD1A1",
+      "source": "SUB PROBLEM",
+      "target": "TRAFO SORUNU",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Sec_SurfaceElevator_Title",
+      "source_hash": "0x26286461",
+      "source": "SURFACE ELEVATOR",
+      "target": "YÜZEY ASANSÖRÜ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Jonas_Title",
+      "source_hash": "0x29F6DADC",
+      "source": "SURVIVORS?",
+      "target": "SAĞ KALANLAR?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Neutrino_Detector_Title",
+      "source_hash": "0x1E89EFB5",
+      "source": "SWIM GOOD",
+      "target": "İYİ YÜZÜCÜ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_03_Note",
+      "source_hash": "0x3EAD057C",
+      "source": "Signals received by the array are experiencing heavy interference from an unknown cause.\r\n\r\nDr. Hud mentioned there may be useful research on signal interference in Dr. Sun's abandoned office.",
+      "target": "Dizi tarafından alınan sinyaller bilinmeyen bir nedenden ötürü yoğun parazite maruz kalıyor.\r\n\r\nDr. Hud, Dr. Sun'ın terk edilmiş ofisinde sinyal paraziti üzerine faydalı araştırmalar bulunabileceğinden bahsetti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "IntrO_Security_Note",
+      "source_hash": "0x3FAEABAB",
+      "source": "Sounds like someone in the Research Division is conducting an investigation into security at Cascade.",
+      "target": "Görünüşe göre Araştırma Bölümü'nden biri Cascade'deki güvenlik hakkında bir soruşturma yürütüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "NATOProblems_Note",
+      "source_hash": "0xAF67DFD7",
+      "source": "Sounds like someone powerful has wanted to shut the Cascade Facility down for quite some time.",
+      "target": "Görünüşe göre güçlü biri epeydir Cascade Tesisi'ni kapatmak istiyormuş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "VignettesReset_Title",
+      "source_hash": "0x7E58797D",
+      "source": "TEMPORAL TETHERING?",
+      "target": "ZAMANSAL BAĞLANMA MI?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_02_Title",
+      "source_hash": "0x1BC055A5",
+      "source": "TERMINAL ISSUE",
+      "target": "TERMİNAL SORUNU",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Witch_Title",
+      "source_hash": "0xAB731784",
+      "source": "THE DANCE",
+      "target": "DANS",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "End_Cahn_02_Title",
+      "source_hash": "0x43775E75",
+      "source": "THE LONG CAHN",
+      "target": "UZUN CAHN",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Shadowgate_Cahn_01_Title",
+      "source_hash": "0xF1DAE01F",
+      "source": "THE ONLY WAY",
+      "target": "TEK YOL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Thule_Vents_Title",
+      "source_hash": "0x9DA19793",
+      "source": "THE VENTS?",
+      "target": "HAVALANDIRMALAR?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Newman_Title",
+      "source_hash": "0xA435F7B8",
+      "source": "THROUGH THE LOOKING GLASS",
+      "target": "AYNANIN İÇİNDEN",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Frake_Minion_2_Title",
+      "source_hash": "0x23A6CE77",
+      "source": "THROUGH THE MINES",
+      "target": "MADENLERİN İÇİNDEN",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Plant_Waterbot_Title",
+      "source_hash": "0xEE252E56",
+      "source": "THROUGH THE PORTAL",
+      "target": "PORTALDAN GEÇ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Residences_Witch_Title",
+      "source_hash": "0x3F70974D",
+      "source": "TIME TO GO",
+      "target": "GİTME VAKTİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Witch_Title",
+      "source_hash": "0x494825BE",
+      "source": "TWISTED SISTER",
+      "target": "ÇARPITILMIŞ KARDEŞ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_01_Note",
+      "source_hash": "0x55100559",
+      "source": "The ASO Substation is malfunctioning, and Dr. Hud apparently thinks I'm here to help fix it.\r\n\r\nCouldn't hurt to try.\r\n\r\nAccording to Dr. Hud, the Substation is up the path at the righthand corner of the car park.",
+      "target": "ASO Trafo Merkezi arızalanıyor ve görünüşe göre Dr. Hud onu tamir etmeye yardım etmek için burada olduğumu sanıyor.\r\n\r\nDenemekten zarar gelmez.\r\n\r\nDr. Hud'a göre Trafo Merkezi, otoparkın sağ köşesindeki patikanın yukarısında.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Blacksmith_01_Note",
+      "source_hash": "0x829FC46B",
+      "source": "The Blacksmith can make the parts we need to fix the electron pumps, but he wants to trade some materials:\r\n\r\n-- DIODE -- trade for GREASE\r\n-- FIBREOPTIC CABLE -- trade for SOLDER (melt SILVER and METAL SCRAP in a soup pot with water)\r\n-- OPTIC LENS -- trade for REINFORCED HOSE\r\n\r\nThe Blacksmith also heard that a portal has opened in the Tram station. He gave me specs for a 'Tram Key' to open the station, so I can investigate the portal, which may lead to useful materials.",
+      "target": "Demirci elektron pompalarını onarmamız için gereken parçaları yapabilir ama karşılığında bazı malzemeler takas etmek istiyor:\r\n\r\n-- DİYOT -- GRES YAĞI karşılığında takas\r\n-- FİBER OPTİK KABLO -- LEHİM karşılığında takas (su dolu çorba tenceresinde GÜMÜŞ ve METAL HURDASI erit)\r\n-- OPTİK MERCEK -- TAKVİYELİ HORTUM karşılığında takas\r\n\r\nDemirci ayrıca Tramvay istasyonunda bir portal açıldığını duymuş. İstasyonu açıp portalı inceleyebilmem için bana bir 'Tramvay Anahtarı' şeması verdi; bu da faydalı malzemelere ulaşmamı sağlayabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Jonas_Note",
+      "source_hash": "0xFDA255BC",
+      "source": "The Defense Team officer, Jonas, thinks there could be survivors of the Order attack in the Electrical Station.\r\n\r\nIf anyone knows this sector, it's going to be them.",
+      "target": "Savunma Ekibi subayı Jonas, Elektrik İstasyonu'nda Düzen saldırısından sağ kurtulanlar olabileceğini düşünüyor.\r\n\r\nBu sektörü bilen biri varsa onlar da onlardır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "FindFrake_Note",
+      "source_hash": "0x78B59D8E",
+      "source": "The Engineer holed up in the crane said the soldiers have set up a beachhead at the Crossroads. Maybe I should find a way around them ... through the Garages?",
+      "target": "Vinçte saklanan Mühendis, askerlerin Kavşak'ta bir köprübaşı kurduğunu söyledi. Belki etraflarından dolanmanın bir yolunu bulmalıyım... Garajlardan geçerek?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_CraneGuy_Note",
+      "source_hash": "0x78B59D8E",
+      "source": "The Engineer holed up in the crane said the soldiers have set up a beachhead at the Crossroads. Maybe I should find a way around them ... through the Garages?",
+      "target": "Vinçte saklanan Mühendis, askerlerin Kavşak'ta bir köprübaşı kurduğunu söyledi. Belki etraflarından dolanmanın bir yolunu bulmalıyım... Garajlardan geçerek?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_HastaTria_Note",
+      "source_hash": "0x8A8D08BA",
+      "source": "The Order Inquisitor, Hasta Tria, is encouraging me to make my way through the Praetorium to the so-called Sun Disk. \r\n\r\nHe claims interaction with the Sun Disk will help me survive the absolute zero chill in the Residence Sector.\r\n\r\nShould I trust this strange, wheezing conspirator?",
+      "target": "Düzen Engizisyoncusu Hasta Tria, beni Praetorium'dan geçip sözde Güneş Diski'ne ulaşmaya teşvik ediyor. \r\n\r\nGüneş Diski ile etkileşime girmenin Konut Sektörü'ndeki mutlak sıfır soğuğunda hayatta kalmama yardımcı olacağını iddia ediyor.\r\n\r\nBu tuhaf, hırıltılı komplocuya güvenmeli miyim?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Security_VisitCanaan_Note",
+      "source_hash": "0xBCCB117C",
+      "source": "The Order believe GATE is on the brink of discovering something called a 'Lodestone' via a 'rift' in the Particle Lab. \r\n\r\nThey seem desperate to gain possession of it, but have not yet succeeded.",
+      "target": "Düzen, GATE'in Parçacık Laboratuvarı'ndaki bir 'yarık' aracılığıyla 'Mıknatıs Taşı' denen bir şeyi keşfetmenin eşiğinde olduğuna inanıyor. \r\n\r\nOnu ele geçirmek için can atıyor gibi görünüyorlar ama henüz başaramamışlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "End_UnlostSister_Note",
+      "source_hash": "0x175C0265",
+      "source": "The Unlost SIster says 'all that was persists'.\r\n\r\nAm I supposed to feel better?",
+      "target": "Kaybolmayanların Rahibesi 'var olan her şey sürer' diyor.\r\n\r\nKendimi daha iyi mi hissetmem gerekiyor?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Plant_Waterbot_Note",
+      "source_hash": "0xFC115643",
+      "source": "The Waterbot says the exit from Power Services to Reactors is blocked by a strange fungal bloom. It has seen other GATE staff escape through the portal in the center. I don't know where that leads, but it may be my only option ...",
+      "target": "Su robotu, Güç Hizmetleri'nden Reaktörler'e çıkan yolun tuhaf bir mantar patlamasıyla kapandığını söylüyor. Diğer GATE personelinin merkezdeki portaldan kaçtığını görmüş. Nereye çıktığını bilmiyorum ama tek seçeneğim bu olabilir...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_02_Note",
+      "source_hash": "0xE5411901",
+      "source": "The console on Satellite Dish M has some kind of problem. Dr. Hud sounds spooked and wants me to take a look.\r\n\r\nIt's on the other side of the river from the base, up on the hill, to the west of the wind turbines.",
+      "target": "M Uydu Çanağı'ndaki konsolda bir tür sorun var. Dr. Hud ürkmüş görünüyor ve gidip bir bakmamı istiyor.\r\n\r\nÜssün nehrin diğer yakasında, tepenin üzerinde, rüzgâr türbinlerinin batısında.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dam_Witch_Note",
+      "source_hash": "0x7298754D",
+      "source": "The cryptic Gatekeeper made one thing clear: the way is open.",
+      "target": "Gizemli Geçit Bekçisi tek bir şeyi netleştirdi: Yol açık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "GruntOutsideFlathill_Note",
+      "source_hash": "0x8DCC5E19",
+      "source": "The dying soldier said opening portals is a bad idea. Then he died.",
+      "target": "Ölmekte olan asker portal açmanın kötü bir fikir olduğunu söyledi. Sonra da öldü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_VentMinionJulia_Note",
+      "source_hash": "0x712A44E3",
+      "source": "The engineer, Julia, says that someone called 'Frake' has a plan to get out of here, and it involves ... the Blacksmith, apparently.",
+      "target": "Mühendis Julia, 'Frake' adlı birinin buradan çıkmak için bir planı olduğunu ve bunun... görünüşe göre Demirci'yi içerdiğini söyledi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "GetThroughMines_Note",
+      "source_hash": "0xC81356E9",
+      "source": "The engineer, Kovak, talked about spies and sects?! I don't know what to believe, but he said the Surface Tunnel is the way out - if I can disable the security doors somehow.",
+      "target": "Mühendis Kovak casuslardan ve tarikatlardan mı bahsetti?! Neye inanacağımı bilmiyorum ama bir şekilde güvenlik kapılarını devre dışı bırakabilirsem çıkış yolunun Yüzey Tüneli olduğunu söyledi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Frake_Minion_2_Note",
+      "source_hash": "0xC81356E9",
+      "source": "The engineer, Kovak, talked about spies and sects?! I don't know what to believe, but he said the Surface Tunnel is the way out - if I can disable the security doors somehow.",
+      "target": "Mühendis Kovak casuslardan ve tarikatlardan mı bahsetti?! Neye inanacağımı bilmiyorum ama bir şekilde güvenlik kapılarını devre dışı bırakabilirsem çıkış yolunun Yüzey Tüneli olduğunu söyledi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "GoToLevel2Security_Note",
+      "source_hash": "0x370A9452",
+      "source": "The facility PA told me to evacuate, but first I need to get out of the Cafeteria.",
+      "target": "Tesis anonsu tahliye olmamı söyledi, ama önce Kafeterya'dan çıkmam gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_No_Power_At_Night_Note",
+      "source_hash": "0x7859098F",
+      "source": "The facility's power and lights turn off at night. I'm going to need to find a way to deal with that.",
+      "target": "Tesisin elektriği ve ışıkları geceleri kapanıyor. Bununla başa çıkmanın bir yolunu bulmam gerekecek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Salem_BurnedScientist_Note",
+      "source_hash": "0x6FCD551D",
+      "source": "The faintly discernable remains of an ID card in the ashes appear to say \"Dr. Felicia Mitter - TransRecon 2.\"",
+      "target": "Küllerin arasında zar zor seçilebilen kimlik kartı kalıntısında \"Dr. Felicia Mitter - TransRecon 2\" yazıyor gibi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Salem_Fisherman_Note",
+      "source_hash": "0xD974AB88",
+      "source": "The folksy fisherman is actually a stranded GATE scientist! He came here to study the area, but it seems his team was attacked and several of them killed.\r\n\r\nDr. Riggs could still be alive, and may even know how to get out of here. But if so, getting to her in the swamp sounds ... complicated, although he didn't say why. He's scared to blow his cover, and didn't want to talk long.",
+      "target": "O babacan balıkçı aslında mahsur kalmış bir GATE bilim insanıymış! Bölgeyi incelemek için gelmiş ama görünüşe göre ekibi saldırıya uğramış ve birkaçı öldürülmüş.\r\n\r\nDr. Riggs hâlâ hayatta olabilir, hatta buradan nasıl çıkılacağını bile biliyor olabilir. Ama öyleyse bile bataklıkta ona ulaşmak... karmaşık görünüyor, gerçi nedenini söylemedi. Kimliğini açık etmekten korkuyor ve uzun konuşmak istemedi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MetWarren_Note",
+      "source_hash": "0x427BEDEC",
+      "source": "The plaza security guard, Warren, says we have to evacuate via the main tunnel in Manufacturing Sector, on Level 2.",
+      "target": "Meydan güvenlik görevlisi Warren, 2. Seviye'deki İmalat Sektörü'nde bulunan ana tünel üzerinden tahliye olmamız gerektiğini söylüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Receptionist_02_Note",
+      "source_hash": "0x896282C3",
+      "source": "The receptionist hiding in the closet seems to think there are power cells on Level 3 ... but maybe the soldiers, whoever they are, want the technology too?",
+      "target": "Dolapta saklanan resepsiyonist 3. Seviye'de güç hücreleri olduğunu düşünüyor gibi... ama belki de kimlerse o askerler de teknolojiyi istiyordur?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Receptionist_Note",
+      "source_hash": "0x246F397A",
+      "source": "The receptionist was hysterical, but said something about people shooting ... ?",
+      "target": "Resepsiyonist histeri krizindeydi ama birilerinin ateş açtığından falan bahsetti...?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "GoToManufacturing_Note",
+      "source_hash": "0xBFDCD6BB",
+      "source": "The scientists who explored Flathill, Abe and Janet, barely survived. Janet says that Manufacturing Sector is our best hope of escape ...",
+      "target": "Flathill'i keşfeden bilim insanları Abe ve Janet zar zor hayatta kalmış. Janet kaçış için en iyi umudumuzun İmalat Sektörü olduğunu söylüyor...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Intro_ECP_Note",
+      "source_hash": "0x22D57959",
+      "source": "The sheer range of specimens and entities researched here the GATE Cascade Research Facility, means all staff MUST be familiar with Emergency Containment Protocols.",
+      "target": "Burada, GATE Cascade Araştırma Tesisi'nde araştırılan örnek ve varlıkların akıl almaz çeşitliliği, tüm personelin Acil Muhafaza Protokolleri'ne aşina olmasını ZORUNLU kılıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Frake_03_Note",
+      "source_hash": "0xB8A67379",
+      "source": "The singularity opened an exit to Labs Sector, and Frake's sure there is a way out. Looks like I'm going to have to find it. She's going to round up her team and follow.",
+      "target": "Tekillik Laboratuvar Sektörü'ne bir çıkış açtı ve Frake bir çıkış yolu olduğundan emin. Görünüşe göre onu benim bulmam gerekecek. Ekibini toplayıp arkamdan gelecek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "SiloScientist_Note",
+      "source_hash": "0xF8CD806E",
+      "source": "The technologist outside Silo 3 thinks we could build a hacking device to break in there. But we'd have to harvest CPUs from Security Bots. How hard could it be?",
+      "target": "Silo 3'ün dışındaki teknisyen oraya girmek için bir hackleme cihazı yapabileceğimizi düşünüyor. Ama bunun için Güvenlik Robotları'ndan işlemci sökmemiz gerekecekmiş. Ne kadar zor olabilir ki?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Residences_AbeandJanet_02_Note",
+      "source_hash": "0x7CA0922D",
+      "source": "The upper reaches of Residences is engulfed in a lethally cold perforation storm. Abe and Janet suggest there may be equipment to help penetrate the ice wall somewhere in the Residence Sector, but first, we need to complete the portal suppression device in the Athletics area.",
+      "target": "Konutlar'ın üst kısımları ölümcül derecede soğuk bir perforasyon fırtınasıyla kaplanmış durumda. Abe ve Janet, Konut Sektörü'nde bir yerlerde buz duvarını aşmaya yardımcı olacak ekipmanlar olabileceğini öne sürüyor; ama önce Atletizm alanındaki portal bastırma cihazını tamamlamamız gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Xray_Door_Note",
+      "source_hash": "0x95EF0A73",
+      "source": "The way forward is blocked by some kind of physical \"X-RAY+\" field. I may be able to jam the system by putting in something that responds abnormally to x-ray.",
+      "target": "İlerideki yol bir tür fiziksel \"X-IŞINI+\" alanıyla kapatılmış. X-ışınına anormal tepki veren bir şey yerleştirerek sistemi bozabilirim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Forklift_Warning_Note",
+      "source_hash": "0x9289A2BF",
+      "source": "The wounded forklift operator told me to find a powercell, so we could use the forklift to open Manufacturing Sector. He also said there's military units in the Facility, but not Gatekeepers or regular army ...",
+      "target": "Yaralı forklift operatörü İmalat Sektörü'nü açmak için forklifti kullanabilmemiz adına bir güç hücresi bulmamı söyledi. Ayrıca Tesiste askerî birlikler olduğunu da söyledi, ama Geçit Bekçileri ya da düzenli ordu değilmiş...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "ManufacDanger_Note",
+      "source_hash": "0xD3F9D81B",
+      "source": "There's SOLDIERS in the facility? But we can activate the forklift and access Manufacturing Sector using a POWER CELL ... if I can find one.",
+      "target": "Tesiste ASKERLER mi var? Ama bir GÜÇ HÜCRESİ kullanarak forklifti çalıştırabilir ve İmalat Sektörü'ne erişebiliriz... tabii bir tane bulabilirsem.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "WarningMFPrepare_Note",
+      "source_hash": "0xD3F9D81B",
+      "source": "There's SOLDIERS in the facility? But we can activate the forklift and access Manufacturing Sector using a POWER CELL ... if I can find one.",
+      "target": "Tesiste ASKERLER mi var? Ama bir GÜÇ HÜCRESİ kullanarak forklifti çalıştırabilir ve İmalat Sektörü'ne erişebiliriz... tabii bir tane bulabilirsem.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_04_Note",
+      "source_hash": "0x5329AA95",
+      "source": "There's unknown activity near Satellite Dish F, directly east of the base.",
+      "target": "Üssün tam doğusundaki F Uydu Çanağı yakınlarında bilinmeyen bir hareketlilik var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Shadowgate_Cahn_01_Note",
+      "source_hash": "0x363A8BBA",
+      "source": "Things just get weirder and weirder, but this much is clear: there's only one way forward, and that's through the Intrados - er, Shadowgate - facility. Maybe I need to prepare for this and find a way to bring down their shielding.",
+      "target": "İşler gittikçe tuhaflaşıyor ama şu kadarı net: İlerlemenin tek bir yolu var, o da Intrados — şey, Shadowgate — tesisinden geçmek. Belki buna hazırlanmam ve kalkanlarını indirmenin bir yolunu bulmam gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "LABS_Pens_RT_01_Note",
+      "source_hash": "0xC3112226",
+      "source": "To judge by the research tape, IS-0091 - the Leyak - is elusive and unstoppable without some kind of x-ray weapon or defense. Unfortunately, it seems to have escaped when the containment system lost power. That could be a problem.",
+      "target": "Araştırma kasetine bakılırsa IS-0091 — yani Leyak — yakalanması zor ve bir tür X-ışını silahı ya da savunması olmadan durdurulamaz bir varlık. Ne yazık ki muhafaza sistemi gücü kaybettiğinde kaçmış gibi görünüyor. Bu bir sorun olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_FlowValves_Title",
+      "source_hash": "0x2E4B4227",
+      "source": "UNLOCK THE FLOW VALES",
+      "target": "AKIŞ VANALARININ KİLİDİNİ AÇ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dam_Witch_Title",
+      "source_hash": "0x31FB4BF7",
+      "source": "UNLOST, FOUND",
+      "target": "KAYBOLMAYAN, BULUNAN",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_FlowValves_Note",
+      "source_hash": "0x2CA42A29",
+      "source": "Unlocking the Flow Valves means finding a way out to the neutrino detector tower in the Reservoir ...",
+      "target": "Akış Vanalarının kilidini açmak, Rezervuar'daki nötrino dedektörü kulesine ulaşmanın bir yolunu bulmak demek...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Tengku_Title",
+      "source_hash": "0x5FE5D4C6",
+      "source": "WAIT ... AWHILE",
+      "target": "BEKLE... BİRAZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Security_Cahn_Entry_Title",
+      "source_hash": "0xD63D4B8D",
+      "source": "WHAT LIES BEYOND",
+      "target": "ÖTEDE NE VAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_VentMinionJulia_Title",
+      "source_hash": "0xF74E769D",
+      "source": "WHO IS FRAKE?",
+      "target": "FRAKE KİM?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "NATOProblems_Title",
+      "source_hash": "0xDDB0057F",
+      "source": "WHO IS THE ORDER?",
+      "target": "DÜZEN KİM?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "IntrO_Security_Title",
+      "source_hash": "0x7625D4AA",
+      "source": "WHO'S WATCHING?",
+      "target": "KİM İZLİYOR?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_08_Note",
+      "source_hash": "0x2CA37D01",
+      "source": "Whatever Dr. Hud was expecting when he took on this job, I'm fairly sure it wasn't this ... whatever 'this' was.",
+      "target": "Dr. Hud bu işi kabul ettiğinde ne bekliyorduysa, bunun o olmadığından oldukça eminim... artık 'bu' her neydiyse.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Guardhouse_Note",
+      "source_hash": "0x90290CFA",
+      "source": "Whatever this place is ... it looks like someone wasn't getting the help they needed ... ",
+      "target": "Burası her neresiyse... görünüşe göre birileri ihtiyaç duyduğu yardımı alamamış... ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Xray_Door_Title",
+      "source_hash": "0xB22CB353",
+      "source": "X-RAY FORCE FIELDS",
+      "target": "X-IŞINI KUVVET ALANLARI",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Megalight_Title",
+      "source_hash": "0x65F8E87E",
+      "source": "X-RAY POWER",
+      "target": "X-IŞINI GÜCÜ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Alps_Dupont_Title",
+      "source_hash": "0xD79706E4",
+      "source": "YETI?",
+      "target": "YETİ?",
+      "status": "translated"
+    }
+  ]
+}

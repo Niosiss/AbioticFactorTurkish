@@ -1,0 +1,1600 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_MenuText__part02",
+  "namespace": "StringTable_MenuText",
+  "part": 2,
+  "entries": [
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_createnewworld",
+      "source_hash": "0x3175A0D6",
+      "source": "New Game",
+      "target": "Yeni Oyun",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_serverbrowser_newscientist_title",
+      "source_hash": "0xB3BB0607",
+      "source": "New Scientist",
+      "target": "Yeni Bilim İnsanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_nosessions",
+      "source_hash": "0x77686CC9",
+      "source": "No sessions found!",
+      "target": "Oturum bulunamadı!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_textinput_nospecialcharacters",
+      "source_hash": "0x8B89517B",
+      "source": "No special characters. Only A-Z, 1-9, 0 and Spaces",
+      "target": "Özel karakter kullanılamaz. Yalnızca A-Z, 1-9, 0 ve Boşluk",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_popup_traitselect_cancel",
+      "source_hash": "0x3B9E9CBC",
+      "source": "No, I want to change something!",
+      "target": "Hayır, bir şeyi değiştirmek istiyorum!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "Menu_popup_nopassword_cancel",
+      "source_hash": "0xCBF46DBC",
+      "source": "No, I'll go set a password.",
+      "target": "Hayır, gidip şifre koyayım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_nostay",
+      "source_hash": "0x07D8B787",
+      "source": "No, Stay",
+      "target": "Hayır, Kal",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_serverbrowser_modified_1_title",
+      "source_hash": "0x7BB53326",
+      "source": "Non-Standard Ruleset",
+      "target": "Standart Dışı Kural Seti",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_traitselect_traitblocked",
+      "source_hash": "0x97E79BE4",
+      "source": "Not useable with Trait: {0}",
+      "target": "Şu özellikle birlikte kullanılamaz: {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_healthscreen_noissues",
+      "source_hash": "0x2144A814",
+      "source": "Nothing to report.",
+      "target": "Bildirilecek bir şey yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_limitedprivileges_onlineplay",
+      "source_hash": "0x1CC97087",
+      "source": "ONLINE PLAY",
+      "target": "ÇEVRİMİÇİ OYUN",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_openbrowser_question",
+      "source_hash": "0x7F2C001F",
+      "source": "OPEN WEB BROWSER?",
+      "target": "WEB TARAYICISI AÇILSIN MI?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_goingoffline_title",
+      "source_hash": "0xC5B8AD2B",
+      "source": "Offline",
+      "target": "Çevrimdışı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_goingoffline_desc",
+      "source_hash": "0x55BDA383",
+      "source": "Offline play allows single player mode only, and disables all online services except game invitations. Do you want to play Offline?",
+      "target": "Çevrimdışı oyun yalnızca tek oyunculu moda izin verir ve oyun davetleri dışındaki tüm çevrimiçi hizmetleri devre dışı bırakır. Çevrimdışı oynamak istiyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_world_openfolder",
+      "source_hash": "0x9E84DF2A",
+      "source": "Open Save Folder",
+      "target": "Kayıt Klasörünü Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_twitterbutton_tooltip_2",
+      "source_hash": "0xEC94F2BB",
+      "source": "Or whatever it's called these days.",
+      "target": "Ya da bugünlerde adı her neyse.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "password_issue",
+      "source_hash": "0x02C36194",
+      "source": "PASSWORD ISSUE",
+      "target": "ŞİFRE SORUNU",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_join_passwordrequired",
+      "source_hash": "0xCACBFEFB",
+      "source": "PASSWORD REQUIRED",
+      "target": "ŞİFRE GEREKLİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_characters",
+      "source_hash": "0xAA138BC0",
+      "source": "PEOPLE",
+      "target": "KİŞİLER",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browser_title_ping",
+      "source_hash": "0xB3FCBE0B",
+      "source": "PING",
+      "target": "PİNG",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_playerhosted",
+      "source_hash": "0xE9F7108B",
+      "source": "PLAYER HOSTED",
+      "target": "OYUNCU SUNUCUSU",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browser_title_players",
+      "source_hash": "0x484170D0",
+      "source": "PLAYERS",
+      "target": "OYUNCULAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_playerlist_players",
+      "source_hash": "0x484170D0",
+      "source": "PLAYERS",
+      "target": "OYUNCULAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_admin_profilebutton",
+      "source_hash": "0x3D66151B",
+      "source": "PROFILE",
+      "target": "PROFİL",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_password",
+      "source_hash": "0x963F1399",
+      "source": "Password",
+      "target": "Şifre",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "password_noquestionmarks",
+      "source_hash": "0xFA04DC29",
+      "source": "Password can't contain ? symbol",
+      "target": "Şifre ? sembolünü içeremez",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_ping",
+      "source_hash": "0xF289A89B",
+      "source": "Ping",
+      "target": "Ping",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_customization_playvoice",
+      "source_hash": "0x171EA44F",
+      "source": "Play Voice",
+      "target": "Sesi Çal",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_world_playedtime",
+      "source_hash": "0x8457F696",
+      "source": "Played Time: {h}h {m}m",
+      "target": "Oynama Süresi: {h} sa {m} dk",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_character_management",
+      "source_hash": "0xEF1290FB",
+      "source": "Player Character Management",
+      "target": "Oyuncu Karakter Yönetimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_escape_players",
+      "source_hash": "0x994CAAAD",
+      "source": "Player Management",
+      "target": "Oyuncu Yönetimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_players",
+      "source_hash": "0xFA21B34C",
+      "source": "Players",
+      "target": "Oyuncular",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_port",
+      "source_hash": "0x740CD16E",
+      "source": "Port",
+      "target": "Port",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_traitselect_positive",
+      "source_hash": "0x85DCC93C",
+      "source": "Positive Traits",
+      "target": "Olumlu Özellikler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compiling_shaders",
+      "source_hash": "0x701148F8",
+      "source": "Precompiling Shaders - Remaining:",
+      "target": "Gölgelendiriciler Ön Derleniyor - Kalan:",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compiling_shadersremaining",
+      "source_hash": "0xC124311D",
+      "source": "Precompiling Shaders - Remaining: {RemainingNumber}",
+      "target": "Gölgelendiriciler Ön Derleniyor - Kalan: {RemainingNumber}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_ps5_press",
+      "source_hash": "0x698984DD",
+      "source": "Press",
+      "target": "Bas",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "splash_pressanykey",
+      "source_hash": "0x3FBBF860",
+      "source": "Press anything to begin",
+      "target": "Başlamak için herhangi bir tuşa bas",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_quicksettings",
+      "source_hash": "0x21621E06",
+      "source": "Quick Settings",
+      "target": "Hızlı Ayarlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_quit",
+      "source_hash": "0x1D9A681F",
+      "source": "Quit",
+      "target": "Çık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_quitgame",
+      "source_hash": "0x5B994EF1",
+      "source": "Quit Game",
+      "target": "Oyundan Çık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_registry",
+      "source_hash": "0x8684EA8A",
+      "source": "REGISTRY",
+      "target": "KAYIT DEFTERİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_admin_report",
+      "source_hash": "0xE4FD7F05",
+      "source": "REPORT",
+      "target": "BİLDİR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_resetvoip",
+      "source_hash": "0x4C0CCF6B",
+      "source": "RESET VOIP SYSTEM",
+      "target": "VOIP SİSTEMİNİ SIFIRLA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_confirm_restorebackup",
+      "source_hash": "0xCEE3B4BB",
+      "source": "RESTORE BACKUP",
+      "target": "YEDEĞİ GERİ YÜKLE",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_admin_reportreason",
+      "source_hash": "0xAECDC972",
+      "source": "Reason for report",
+      "target": "Bildirim nedeni",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_refresh",
+      "source_hash": "0x5A4F4DC1",
+      "source": "Refresh",
+      "target": "Yenile",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_rename_pet",
+      "source_hash": "0x74F8D37D",
+      "source": "Rename Pet",
+      "target": "Evcili Adlandır",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "repair_itemrequired",
+      "source_hash": "0x77D9FDC4",
+      "source": "Repair With Item",
+      "target": "Eşya ile Onar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_tutorial",
+      "source_hash": "0x202F4170",
+      "source": "Replay Introduction",
+      "target": "Girişi Tekrar Oyna",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_reportbug",
+      "source_hash": "0x715F7683",
+      "source": "Report a Bug",
+      "target": "Hata Bildir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_resetcharacter_confirm",
+      "source_hash": "0x2ADAC02C",
+      "source": "Reset Character",
+      "target": "Karakteri Sıfırla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_resetkeybinds",
+      "source_hash": "0xAB96C1C3",
+      "source": "Reset Keybinds",
+      "target": "Tuş Atamalarını Sıfırla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_resetsandboxsettings",
+      "source_hash": "0x72305F15",
+      "source": "Reset Sandbox Settings",
+      "target": "Sandbox Ayarlarını Sıfırla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_resettutorialpopups",
+      "source_hash": "0xF4C6FCD0",
+      "source": "Reset Tutorial Popups",
+      "target": "Öğretici Pencerelerini Sıfırla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_settings_reset",
+      "source_hash": "0xCDAB38F9",
+      "source": "Reset all settings",
+      "target": "Tüm ayarları sıfırla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_button_reset",
+      "source_hash": "0x5F6C5A92",
+      "source": "Reset to default",
+      "target": "Varsayılana sıfırla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_world_restorebackup",
+      "source_hash": "0x59F7B5E2",
+      "source": "Restore Backup",
+      "target": "Yedeği Geri Yükle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_resume",
+      "source_hash": "0x2A92E0F1",
+      "source": "Resume",
+      "target": "Devam Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_save_settings",
+      "source_hash": "0x996F9E12",
+      "source": "SAVE",
+      "target": "KAYDET",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_title_savecorrupt",
+      "source_hash": "0x7902BC9A",
+      "source": "SAVE CORRUPTED",
+      "target": "KAYIT BOZUK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_serverbrowser_searching",
+      "source_hash": "0x95A1C028",
+      "source": "SEARCHING",
+      "target": "ARANIYOR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_settings_menubackground",
+      "source_hash": "0x1F599327",
+      "source": "SELECT BACKGROUND SCENE",
+      "target": "ARKA PLAN SAHNESİ SEÇ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browser_title_server",
+      "source_hash": "0x20DC8FC2",
+      "source": "SERVER",
+      "target": "SUNUCU",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_admin_serverconsole",
+      "source_hash": "0x74263DDE",
+      "source": "SERVER CONSOLE",
+      "target": "SUNUCU KONSOLU",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_server_profile",
+      "source_hash": "0x3EC62EFC",
+      "source": "SERVER PROFILE",
+      "target": "SUNUCU PROFİLİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "customization_skinalbedo",
+      "source_hash": "0x9C62E116",
+      "source": "SKIN ALBEDO",
+      "target": "TEN RENGİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_souprecipes",
+      "source_hash": "0x337AB2BD",
+      "source": "SOUP RECIPES",
+      "target": "ÇORBA TARİFLERİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_traitselect_job_startingpoints",
+      "source_hash": "0x2FB7925F",
+      "source": "STARTING POINTS",
+      "target": "BAŞLANGIÇ PUANI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_serverbrowser_status",
+      "source_hash": "0x42AE5D1C",
+      "source": "STATUS",
+      "target": "DURUM",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_title_saveconflict",
+      "source_hash": "0x7ED43A08",
+      "source": "STEAM CLOUD CONFLICT",
+      "target": "STEAM CLOUD ÇAKIŞMASI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browser_title_progress",
+      "source_hash": "0x4FFAD1F1",
+      "source": "STORY PROGRESS",
+      "target": "HİKÂYE İLERLEMESİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_customization_savechanges",
+      "source_hash": "0x9068C6A8",
+      "source": "Save Changes",
+      "target": "Değişiklikleri Kaydet",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_customization_savepreset",
+      "source_hash": "0x8BE53797",
+      "source": "Save Preset",
+      "target": "Ön Ayarı Kaydet",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "worldname_alreadyexists",
+      "source_hash": "0xD2FB510A",
+      "source": "Save already exists with the same world name",
+      "target": "Aynı dünya adıyla bir kayıt zaten mevcut",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browser_searchhint",
+      "source_hash": "0xFFF1644E",
+      "source": "Search Servers...",
+      "target": "Sunucu Ara...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_searchfailed",
+      "source_hash": "0x591573F2",
+      "source": "Search failed",
+      "target": "Arama başarısız",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_searchfailed_offline",
+      "source_hash": "0xEDB81D8B",
+      "source": "Search failed (reason: you are offline)",
+      "target": "Arama başarısız (neden: çevrimdışısın)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_dedicatedserver_tooltip",
+      "source_hash": "0x46192C6A",
+      "source": "Search for Dedicated Servers",
+      "target": "Adanmış Sunucuları Ara",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_playerhosted_tooltip",
+      "source_hash": "0xE21FAC15",
+      "source": "Search for Player Hosted Servers",
+      "target": "Oyuncu Kurulumlu Sunucuları Ara",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browsersearching",
+      "source_hash": "0x1E7E9DC7",
+      "source": "Searching Internet",
+      "target": "İnternette Aranıyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browsersearch_lan",
+      "source_hash": "0x37D98006",
+      "source": "Searching LAN",
+      "target": "LAN'da Aranıyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_serverbrowser_lobbycodesearch",
+      "source_hash": "0x1BD7BF37",
+      "source": "Searching Lobby Code...",
+      "target": "Lobi Kodu Aranıyor...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_worldselect",
+      "source_hash": "0x609A3AFC",
+      "source": "Select Facility Save",
+      "target": "Tesis Kaydı Seç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_continuegame_title",
+      "source_hash": "0xF2480776",
+      "source": "Select World Save",
+      "target": "Dünya Kaydı Seç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_analytics_optin",
+      "source_hash": "0xB2BF88C2",
+      "source": "Send data to help the developers improve the game",
+      "target": "Geliştiricilerin oyunu iyileştirmesine yardımcı olmak için veri gönder",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_service_offline_title",
+      "source_hash": "0x268BAFCB",
+      "source": "Server Browser Offline",
+      "target": "Sunucu Tarayıcısı Çevrimdışı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_filter_servername",
+      "source_hash": "0x73F54386",
+      "source": "Server Name",
+      "target": "Sunucu Adı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_servername",
+      "source_hash": "0x73F54386",
+      "source": "Server Name",
+      "target": "Sunucu Adı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_crossplay_incompatibility_desc",
+      "source_hash": "0x355398CB",
+      "source": "Server has crossplay enabled. You will need to enable crossplay to join.",
+      "target": "Sunucuda çapraz platform etkin. Katılmak için çapraz platformu etkinleştirmen gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_settings",
+      "source_hash": "0x2D3EAA85",
+      "source": "Settings",
+      "target": "Ayarlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "customization_category_shirtcolor",
+      "source_hash": "0x4010FA83",
+      "source": "Shirt Color",
+      "target": "Gömlek Rengi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "customization_category_shoes",
+      "source_hash": "0x84579D68",
+      "source": "Shoes",
+      "target": "Ayakkabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browser_showdedi",
+      "source_hash": "0x21D93440",
+      "source": "Show Dedicated",
+      "target": "Adanmışları Göster",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browser_showmod",
+      "source_hash": "0x760DA348",
+      "source": "Show Modified",
+      "target": "Değiştirilmişleri Göster",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browser_showpassworded",
+      "source_hash": "0x968FECE9",
+      "source": "Show Passworded",
+      "target": "Şifrelileri Göster",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_singleplayer",
+      "source_hash": "0x5D86B8B3",
+      "source": "Singleplayer Only",
+      "target": "Yalnızca Tek Oyunculu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_npc",
+      "source_hash": "0x3FD48C66",
+      "source": "Someone in the Facility may know more about this topic.",
+      "target": "Tesisteki biri bu konu hakkında daha fazla bilgiye sahip olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_startgame",
+      "source_hash": "0xAFC875BE",
+      "source": "Start Game",
+      "target": "Oyunu Başlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_hostgame",
+      "source_hash": "0xC8A06A80",
+      "source": "Start New Game",
+      "target": "Yeni Oyun Başlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_stay",
+      "source_hash": "0x2010C27B",
+      "source": "Stay",
+      "target": "Kal",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browser_switch_to",
+      "source_hash": "0x94392EFC",
+      "source": "Switch to {0}",
+      "target": "Şuna geç: {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_theories",
+      "source_hash": "0xBD02E83B",
+      "source": "THEORIES",
+      "target": "TEORİLER",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_traitselect_toomanypoints",
+      "source_hash": "0xAAEA66DE",
+      "source": "TOO MANY POINTS",
+      "target": "ÇOK FAZLA PUAN",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_tutorial_popup_confirm",
+      "source_hash": "0xFA866648",
+      "source": "Take me there!",
+      "target": "Beni oraya götür!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_mods_enabledlistissue_desc",
+      "source_hash": "0x30A5EE7A",
+      "source": "The currently enabled mods have issues that need to be resolved. Please review the mod load order for issues.",
+      "target": "Şu anda etkin olan modlarda çözülmesi gereken sorunlar var. Lütfen sorunlar için mod yükleme sırasını gözden geçir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_mods_serverdifferent_desc",
+      "source_hash": "0x4B51E0D4",
+      "source": "The mods previously used by this save have issues. Please review the mod load order for issues and save changes.",
+      "target": "Bu kayıtta daha önce kullanılan modlarda sorunlar var. Lütfen sorunlar için mod yükleme sırasını gözden geçir ve değişiklikleri kaydet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_mods_joinpopup_localonlymods_desc",
+      "source_hash": "0xB797D0E0",
+      "source": "The server does not allow Local Only Mods, you will need to disable them before joining.\r\n\r\nLocal Only Mods can be disabled through the Customization menu.",
+      "target": "Sunucu Yalnızca Yerel Modlara izin vermiyor; katılmadan önce bunları devre dışı bırakman gerekir.\r\n\r\nYalnızca Yerel Modlar Özelleştirme menüsünden devre dışı bırakılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_mods_joinpopup_incompatible_desc",
+      "source_hash": "0xEF5A5A48",
+      "source": "The server has mods that aren't compatible with your system.",
+      "target": "Sunucuda sisteminle uyumlu olmayan modlar var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_mods_joinpopup_extraserver_desc",
+      "source_hash": "0xF0A78FBE",
+      "source": "The server has mods that you don't, you will need to download and install these to proceed.\r\n\r\nWould you like to install these mods and continue?",
+      "target": "Sunucuda sende olmayan modlar var; devam etmek için bunları indirip yüklemen gerekecek.\r\n\r\nBu modları yükleyip devam etmek istiyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_tiktokbutton_tooltip_2",
+      "source_hash": "0xF421CE6B",
+      "source": "The youth can still appreciate art.",
+      "target": "Gençler hâlâ sanattan anlayabiliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_email",
+      "source_hash": "0xD080AA8A",
+      "source": "There is likely more information about this topic in the GATE email system.",
+      "target": "Muhtemelen GATE e-posta sisteminde bu konu hakkında daha fazla bilgi vardır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_immunity",
+      "source_hash": "0x93870A56",
+      "source": "This entity is immune to all forms of {0} damage.",
+      "target": "Bu varlık her türlü {0} hasarına karşı bağışıktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_resistance",
+      "source_hash": "0xD8410AAC",
+      "source": "This entity is less affected by {0} damage.",
+      "target": "Bu varlık {0} hasarından daha az etkilenir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_weakness",
+      "source_hash": "0x597D19BF",
+      "source": "This entity is weak against {0} damage.",
+      "target": "Bu varlık {0} hasarına karşı zayıftır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_resetvoip_desc",
+      "source_hash": "0x12125A39",
+      "source": "This may fix voice/microphone issues.",
+      "target": "Bu işlem ses/mikrofon sorunlarını çözebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "blockedplayerdetected_connectedtoserver",
+      "source_hash": "0x4DFCC0FC",
+      "source": "This server has a player in your block list actively playing on it. ",
+      "target": "Bu sunucuda engelleme listendeki bir oyuncu aktif olarak oynuyor. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_blockedplayerdetected",
+      "source_hash": "0xE75A0C4B",
+      "source": "This server has a player in your block list actively playing on it. Are you sure you want to join?",
+      "target": "Bu sunucuda engelleme listendeki bir oyuncu aktif olarak oynuyor. Katılmak istediğinden emin misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "characterreset_disable",
+      "source_hash": "0x16537D81",
+      "source": "This server has disabled character resets. No amnesia has occurred.",
+      "target": "Bu sunucu karakter sıfırlamayı devre dışı bırakmış. Amnezi yaşanmadı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_wishlist_popup",
+      "source_hash": "0x4A26AA82",
+      "source": "This will open the Steam store page.",
+      "target": "Bu işlem Steam mağaza sayfasını açacak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browserwarning",
+      "source_hash": "0x380600F1",
+      "source": "This will open your web browser.",
+      "target": "Bu işlem web tarayıcını açacak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_customization_togglezoom",
+      "source_hash": "0xE49B1FAF",
+      "source": "Toggle Zoom",
+      "target": "Yakınlaş / Uzaklaş",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_youtubebutton_tooltip_2",
+      "source_hash": "0xD4ED924F",
+      "source": "Tons of hidden lore and more!",
+      "target": "Tonlarca gizli hikâye ve daha fazlası!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "customization_category_top",
+      "source_hash": "0x265CB597",
+      "source": "Top",
+      "target": "Üst Giyim",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_textinput_hinttext",
+      "source_hash": "0xC62AAA40",
+      "source": "Type here...",
+      "target": "Buraya yaz...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_admin_unbanbutton",
+      "source_hash": "0xBD3984E2",
+      "source": "UNBAN",
+      "target": "YASAĞI AÇ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_admin_unblock",
+      "source_hash": "0x6A44BD50",
+      "source": "UNBLOCK",
+      "target": "ENGELİ KALDIR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "mods_uninstall",
+      "source_hash": "0x083B720A",
+      "source": "UNINSTALL MOD",
+      "target": "MODU KALDIR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_admin_unmute",
+      "source_hash": "0xC01F932D",
+      "source": "UNMUTE",
+      "target": "SESİNİ AÇ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_worldsave_upgrade",
+      "source_hash": "0x991B199D",
+      "source": "UPGRADE",
+      "target": "YÜKSELT",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_worldsave_upgradev4",
+      "source_hash": "0xA0464118",
+      "source": "UPGRADE & CREATE BACKUP",
+      "target": "YÜKSELT VE YEDEK OLUŞTUR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_server_uptime",
+      "source_hash": "0x277729A3",
+      "source": "UPTIME: {time}",
+      "target": "ÇALIŞMA SÜRESİ: {time}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_limitedprivileges_mods",
+      "source_hash": "0xDDD612D5",
+      "source": "USER GENERATED CONTENT (MODS)",
+      "target": "KULLANICI İÇERİĞİ (MODLAR)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_mods_offline_desc",
+      "source_hash": "0x2FE3848F",
+      "source": "Unable to connect to the mods service. Would you like to retry?",
+      "target": "Mod hizmetine bağlanılamıyor. Tekrar denemek ister misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_service_offline_desc",
+      "source_hash": "0x3F807F27",
+      "source": "Unable to connect to the server browser service. Would you like to retry?\r\n\r\nIf you don't, Single Player and LAN play are the only options that will be available.",
+      "target": "Sunucu tarayıcı hizmetine bağlanılamıyor. Tekrar denemek ister misin?\r\n\r\nDenemezsen yalnızca Tek Oyunculu ve LAN oyunu seçenekleri kullanılabilir olacak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_joinfailed_charactercreate",
+      "source_hash": "0x6ACABDA7",
+      "source": "Unable to join another player's game until character has been created.",
+      "target": "Karakter oluşturulmadan başka bir oyuncunun oyununa katılınamaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "men_understood",
+      "source_hash": "0x7DF25A36",
+      "source": "Understood!",
+      "target": "Anlaşıldı!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_customization_notunlocked",
+      "source_hash": "0x86AFD118",
+      "source": "Unlock by exploring the Facility",
+      "target": "Tesisi keşfederek aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_killlocked",
+      "source_hash": "0xB151350E",
+      "source": "Unlock the other entries first.",
+      "target": "Önce diğer kayıtları aç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_unstick",
+      "source_hash": "0x9AB6B3D6",
+      "source": "Unstick (Respawn)",
+      "target": "Kurtul (Yeniden Doğ)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_world_viewsettings",
+      "source_hash": "0x65F19B72",
+      "source": "View Settings",
+      "target": "Ayarları Görüntüle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "customization_category_voice",
+      "source_hash": "0x0E041126",
+      "source": "Voice",
+      "target": "Ses",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_notice_saveconflict",
+      "source_hash": "0x498E80D6",
+      "source": "WARNING! SAVE IS OLDER THAN BACKUP!\r\n\r\nYour local save backup conflicts with the main save. This may have been caused by Steam Cloud.\r\n\r\nMain Save Playtime: {MainTime}\r\nBackup Save Playtime: {BackupTime}\r\n\r\nIf there is a large difference in play time, we recommend restoring the backup.",
+      "target": "UYARI! KAYIT YEDEKTEN DAHA ESKİ!\r\n\r\nYerel kayıt yedeğin ana kayıtla çakışıyor. Bunun nedeni Steam Cloud olabilir.\r\n\r\nAna Kayıt Oynama Süresi: {MainTime}\r\nYedek Kayıt Oynama Süresi: {BackupTime}\r\n\r\nOynama süresinde büyük bir fark varsa yedeği geri yüklemeni öneririz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "sandbox_modifywarning",
+      "source_hash": "0xF4924FFD",
+      "source": "WARNING: SANDBOX OPTIONS CANNOT BE MODIFIED AFTER STARTING GAME",
+      "target": "UYARI: SANDBOX SEÇENEKLERİ OYUN BAŞLADIKTAN SONRA DEĞİŞTİRİLEMEZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "worldname_issue",
+      "source_hash": "0x0A2E4C90",
+      "source": "WORLD NAME ISSUE",
+      "target": "DÜNYA ADI SORUNU",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_world_corruptsave",
+      "source_hash": "0xC5284E46",
+      "source": "WORLD SAVE CORRUPT",
+      "target": "DÜNYA KAYDI BOZUK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_server_worldsave",
+      "source_hash": "0xB445C1E4",
+      "source": "WORLD SAVE: {WorldSave}",
+      "target": "DÜNYA KAYDI: {WorldSave}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_world_upgradereq",
+      "source_hash": "0xCE52318D",
+      "source": "WORLD UPGRADE REQUIRED",
+      "target": "DÜNYA YÜKSELTMESİ GEREKLİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_serverbrowser_modified_1_desc",
+      "source_hash": "0x168C2027",
+      "source": "Warning! You are joining a server using non-standard rules for gameplay. This could result in unbalanced gameplay. This is not recommended for first-time players or players who want to experience the game as intended by the developers. Are you sure you want to join this server?",
+      "target": "Uyarı! Oynanış için standart dışı kurallar kullanan bir sunucuya katılıyorsun. Bu durum dengesiz bir oynanışa yol açabilir. İlk kez oynayanlar veya oyunu geliştiricilerin tasarladığı şekilde deneyimlemek isteyenler için önerilmez. Bu sunucuya katılmak istediğinden emin misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_youtubebutton_popup",
+      "source_hash": "0x2C2E481B",
+      "source": "Watch our trailers and shorts on YouTube!",
+      "target": "Fragmanlarımızı ve kısa videolarımızı YouTube'da izle!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_serverbrowser_newscientist_desc",
+      "source_hash": "0xDD55483F",
+      "source": "We have detected that your profile is new to Abiotic Factor. Please consider carefully before joining random public servers as your first-time experience may differ wildly. We recommend new players play singleplayer or with friends for the first time, from the beginning of the game, in order to experience the story and progression as intended without spoilers or confusing unexplained mechanics.\r\n\r\nThat said, we trust you to make the right decision. That's why you work at GATE, after all.",
+      "target": "Profilinin Abiotic Factor'da yeni olduğunu tespit ettik. İlk deneyimin çok farklı olabileceğinden rastgele herkese açık sunuculara katılmadan önce dikkatlice düşünmeni rica ederiz. Yeni oyuncuların hikâyeyi ve ilerlemeyi spoiler yemeden veya açıklanmamış kafa karıştırıcı mekaniklerle karşılaşmadan, tasarlandığı şekilde deneyimleyebilmeleri için ilk kez tek oyunculu veya arkadaşlarıyla oyunun başından itibaren oynamalarını öneririz.\r\n\r\nYine de doğru kararı vereceğine güveniyoruz. Sonuçta bu yüzden GATE'te çalışıyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_demonotice_fulltext",
+      "source_hash": "0xFAD3B0EF",
+      "source": "We hope you enjoy Abiotic Factor.\r\n\r\nTo help improve it, we're collecting some anonymous gameplay data, such as what players craft and kill, and how long it takes to reach certain areas.",
+      "target": "Umarız Abiotic Factor'ı beğenirsin.\r\n\r\nOyunu geliştirmemize yardımcı olmak için oyuncuların neler ürettiği, neleri öldürdüğü ve belirli bölgelere ulaşmasının ne kadar sürdüğü gibi bazı anonim oynanış verileri topluyoruz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_wishliststeam",
+      "source_hash": "0xB1DAA6E4",
+      "source": "Wishlist on Steam",
+      "target": "Steam'de İstek Listesine Ekle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_ps5_worldlimitreached_title",
+      "source_hash": "0x14984E90",
+      "source": "World Capacity Reached",
+      "target": "Dünya Kapasitesine Ulaşıldı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_ps5_worldcount",
+      "source_hash": "0x64C3BE01",
+      "source": "World Count: {0} / {1}",
+      "target": "Dünya Sayısı: {0} / {1}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_worldname",
+      "source_hash": "0xEF52BE2E",
+      "source": "World Name",
+      "target": "Dünya Adı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "worldname_noquestionmarks",
+      "source_hash": "0x2EFDAD07",
+      "source": "World name can't contain ? symbol",
+      "target": "Dünya adı ? sembolünü içeremez",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "worldname_noblank",
+      "source_hash": "0x6A6159D5",
+      "source": "World name cannot be blank.",
+      "target": "Dünya adı boş bırakılamaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "notice_crossplay_desc",
+      "source_hash": "0xF856AC5E",
+      "source": "Would you like to enable crossplay with other platforms?",
+      "target": "Diğer platformlarla çapraz platform özelliğini etkinleştirmek istiyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "notice_mods_desc",
+      "source_hash": "0x15DA1DFD",
+      "source": "Would you like to enable user-generated content (mods)?",
+      "target": "Kullanıcı tarafından oluşturulan içerikleri (modları) etkinleştirmek istiyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_tutorial_replaynotice",
+      "source_hash": "0x82943384",
+      "source": "Would you like to re-experience your introduction to the GATE Cascade Research Facility?\r\n\r\nDon't worry, this will not affect your world or character save data in other worlds.",
+      "target": "GATE Cascade Araştırma Tesisi'ne giriş bölümünü yeniden deneyimlemek ister misin?\r\n\r\nMerak etme, bu işlem diğer dünyalardaki dünya veya karakter kayıt verilerini etkilemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_yes",
+      "source_hash": "0x62C2CA37",
+      "source": "YES",
+      "target": "EVET",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "os_email_notice",
+      "source_hash": "0xF7BCBF7D",
+      "source": "YOU ARE ACCESSING A GATE INTRANET E-MAIL SERVER. \r\n\r\nFOR EMPLOYEE EYES ONLY.",
+      "target": "BİR GATE İNTRANET E-POSTA SUNUCUSUNA ERİŞİYORSUNUZ. \r\n\r\nYALNIZCA ÇALIŞANLARIN GÖRMESİ İÇİNDİR.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_traitselect_job_title",
+      "source_hash": "0xA7BE9C19",
+      "source": "YOUR JOB AT GATE",
+      "target": "GATE'TEKİ GÖREVİN",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_yes_capital",
+      "source_hash": "0x3B86075F",
+      "source": "Yes",
+      "target": "Evet",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "Menu_popup_nopassword_confirm",
+      "source_hash": "0x454CD1D5",
+      "source": "Yes, I want to host a public server.",
+      "target": "Evet, herkese açık bir sunucu kurmak istiyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_popup_traitselect_confirm",
+      "source_hash": "0x8FFAEF40",
+      "source": "Yes, I'm ready!",
+      "target": "Evet, hazırım!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_yesquit",
+      "source_hash": "0x7E0654FB",
+      "source": "Yes, Quit",
+      "target": "Evet, Çık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_unstick_yes",
+      "source_hash": "0x19FBFA57",
+      "source": "Yes, respawn.",
+      "target": "Evet, yeniden doğ.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_worldsave_upgradev4_blocked",
+      "source_hash": "0x1779C337",
+      "source": "You already have an upgraded world save for this backup.\r\nIf you want to restore this backup from before the last major update, please delete your upgraded world save first.\r\nYour upgraded save will match this backup's name but without the \"-Backup\" appended on the end.",
+      "target": "Bu yedek için zaten yükseltilmiş bir dünya kaydın var.\r\nSon büyük güncellemeden önceki bu yedeği geri yüklemek istiyorsan lütfen önce yükseltilmiş dünya kaydını sil.\r\nYükseltilmiş kaydın, sonunda \"-Backup\" eki olmadan bu yedeğin adıyla aynı olacaktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_unstick_warning",
+      "source_hash": "0x2FBA4A59",
+      "source": "You are about to perform a force respawn. This will count as a death, and your corpse will remain at this location. This will allow you to respawn at your last viable spawn point.\r\n\r\nThis is not recommended unless you're REALLY stuck! Please report stuck locations to the developers so they can be fixed.\r\n\r\nAre you sure you want to perform a force respawn?",
+      "target": "Zorla yeniden doğma işlemi gerçekleştirmek üzeresin. Bu işlem ölüm sayılacak ve cesedin bu konumda kalacaktır. Böylece en son geçerli doğma noktasında yeniden doğabileceksin.\r\n\r\nGERÇEKTEN sıkışmadıysan bu önerilmez! Lütfen sıkıştığın yerleri düzeltilebilmeleri için geliştiricilere bildir.\r\n\r\nZorla yeniden doğmak istediğinden emin misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_joinfailed_offline",
+      "source_hash": "0x18E52E76",
+      "source": "You are currently Offline. Do you want to go Online and join this game?",
+      "target": "Şu anda Çevrimdışısın. Çevrimiçi olup bu oyuna katılmak istiyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_popup_lan_desc",
+      "source_hash": "0xDC354F39",
+      "source": "You are hosting a LAN server. This will mean your world cannot be joined by scientists from all across the world and can only join if they are on your local network. Did you mean to host with LAN enabled? ",
+      "target": "Bir LAN sunucusu kuruyorsun. Bu, dünyana dünyanın dört bir yanındaki bilim insanlarının katılamayacağı, yalnızca yerel ağındakilerin katılabileceği anlamına gelir. LAN etkinken mi kurmak istemiştin? ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_popup_nopassword_subtext",
+      "source_hash": "0xC74764EF",
+      "source": "You are hosting a public server without a password. Abiotic Factor is a co-operative game. Did you intend to start a sever that anyone can join?",
+      "target": "Şifresiz, herkese açık bir sunucu kuruyorsun. Abiotic Factor eşli (co-op) bir oyundur. Herkesin katılabileceği bir sunucu mu başlatmak istemiştin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_serverbrowser_hardcorewarn_desc",
+      "source_hash": "0x6FBD5772",
+      "source": "You are joining a Hardcore server. If your character dies, you will not be able to continue your journey but you will be able to spectate other scientists. Are you sure you want to join this Hardcore server?",
+      "target": "Bir Hardcore sunucuya katılıyorsun. Karakterin ölürse yolculuğuna devam edemezsin ancak diğer bilim insanlarını izleyebilirsin. Bu Hardcore sunucuya katılmak istediğinden emin misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_mods_joinpopup_modsnotallowed_desc",
+      "source_hash": "0x9B7158C4",
+      "source": "You are unable to join a server with mods enabled.",
+      "target": "Modların etkin olduğu bir sunucuya katılamazsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "repair_youcantrepair",
+      "source_hash": "0xCC2B0418",
+      "source": "You can't repair this.",
+      "target": "Bunu onaramazsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "repair_youcantscrap",
+      "source_hash": "0x696FC5CD",
+      "source": "You can't salvage this.",
+      "target": "Bunu parçalayamazsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_nochemistry",
+      "source_hash": "0x1B96E014",
+      "source": "You don't know any chemistry recipes. Experiment with the Chemistry Bench to learn new chemistry recipes.",
+      "target": "Hiç kimya tarifi bilmiyorsun. Yeni kimya tarifleri öğrenmek için Kimya Tezgâhı ile deneyler yap.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_nodistillations",
+      "source_hash": "0x9DDEFEDA",
+      "source": "You don't know any distillations. Experiment with the Distillation Bench to learn new distillations.",
+      "target": "Hiç damıtma tarifi bilmiyorsun. Yeni damıtmalar öğrenmek için Damıtma Tezgâhı ile deneyler yap.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_nosoup",
+      "source_hash": "0xAEA72E36",
+      "source": "You don't know any soup recipes. Experiment with cooking to learn new soup recipes.",
+      "target": "Hiç çorba tarifi bilmiyorsun. Yeni çorba tarifleri öğrenmek için yemek pişirme deneyleri yap.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_mods_joinpopup_extralocal_desc",
+      "source_hash": "0x82646C6A",
+      "source": "You have extra mods installed and enabled that the server doesn't, these will need to be disabled before joining.\r\n\r\nWould you like to disable these mods and continue?",
+      "target": "Sende sunucuda olmayan fazladan modlar yüklü ve etkin; katılmadan önce bunların devre dışı bırakılması gerekir.\r\n\r\nBu modları devre dışı bırakıp devam etmek istiyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_mods_joinpopup_extralocalserver_desc",
+      "source_hash": "0x80FAE9A1",
+      "source": "You have extra mods installed and enabled that the server doesn't, these will need to be disabled before joining. Additionally the server has mods that you don't, you will need to download and install these to proceed.\r\n\r\nWould you like to install these mods and continue?",
+      "target": "Sende sunucuda olmayan fazladan modlar yüklü ve etkin; katılmadan önce bunların devre dışı bırakılması gerekir. Ayrıca sunucuda sende olmayan modlar var; devam etmek için bunları indirip yüklemen gerekecek.\r\n\r\nBu modları yükleyip devam etmek istiyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_ps5_worldlimitreached_description",
+      "source_hash": "0x803439CF",
+      "source": "You have reached the available world limit ({0}). Please delete an existing world save in order to create a new one.",
+      "target": "Kullanılabilir dünya sınırına ({0}) ulaştın. Yeni bir dünya oluşturmak için lütfen mevcut bir dünya kaydını sil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_fishunknown",
+      "source_hash": "0x84B7ED9F",
+      "source": "You haven't encountered this fish.",
+      "target": "Bu balıkla henüz karşılaşmadın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_mods_tos_desc",
+      "source_hash": "0xDDA6C425",
+      "source": "You must accept the privacy policy and terms of service to access mods.\r\n\r\n{0}\r\n{1}",
+      "target": "Modlara erişmek için gizlilik politikasını ve hizmet koşullarını kabul etmelisin.\r\n\r\n{0}\r\n{1}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_kickedreason_default",
+      "source_hash": "0x09558864",
+      "source": "You were kicked by an admin.",
+      "target": "Bir yönetici tarafından atıldın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_limitedprivileges_desc",
+      "source_hash": "0xE448CA7D",
+      "source": "Your account is limited from certain online features and will be unable to participate in the following:",
+      "target": "Hesabın bazı çevrimiçi özellikler için kısıtlanmış durumda ve şunlara katılamayacak:",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_mods_joinpopup_matchserver_desc",
+      "source_hash": "0x68691DA7",
+      "source": "Your list of enabled mods does not match the server, these will need to match to continue.\r\n\r\nWould you like to install these mods and continue?",
+      "target": "Etkin mod listen sunucuyla eşleşmiyor; devam etmek için bunların eşleşmesi gerekir.\r\n\r\nBu modları yükleyip devam etmek istiyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_servername_playername",
+      "source_hash": "0xBE0CD356",
+      "source": "Your player name will be the server name.",
+      "target": "Oyuncu adın sunucu adı olarak kullanılacak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_jobselect",
+      "source_hash": "0xD3398E94",
+      "source": "Your science skills will grow over time, but your chosen profession gives you an immediate skill advantage. Ask yourself: What kind of scientist are you? Hover over a job to learn more.",
+      "target": "Bilim yeteneklerin zamanla gelişecek ancak seçtiğin meslek sana anında bir yetenek avantajı sağlar. Kendine sor: Nasıl bir bilim insanısın? Daha fazla bilgi için bir mesleğin üzerine gel.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_worldsave_upgradev4_complete",
+      "source_hash": "0xD0174C86",
+      "source": "Your world save has successfully upgraded, and the backup world has been created.",
+      "target": "Dünya kaydın başarıyla yükseltildi ve yedek dünya oluşturuldu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_worldsave_upgradev4_warning",
+      "source_hash": "0x34E5DCFB",
+      "source": "Your world save needs to be upgraded to be compatible with the latest version of Abiotic Factor.\r\nUpgrading will create a new compatible copy of this save, while this current save will become a Backup.\r\nIf anything goes wrong, you'll still have this backup save to attempt the upgrade again.\r\n\r\nWe HIGHLY recommended that you keep this backup save if you're planning on playing with any mods enabled.",
+      "target": "Dünya kaydının Abiotic Factor'ın en son sürümüyle uyumlu olması için yükseltilmesi gerekiyor.\r\nYükseltme işlemi bu kaydın uyumlu yeni bir kopyasını oluşturacak, mevcut kayıt ise Yedek haline gelecektir.\r\nBir sorun çıkarsa yükseltmeyi yeniden denemek için bu yedek kayda hâlâ sahip olacaksın.\r\n\r\nModlarla oynamayı planlıyorsan bu yedek kaydı saklamanı ÖNEMLE tavsiye ederiz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_compendium_dataredacted",
+      "source_hash": "0xAE4ABE63",
+      "source": "[ DATA REDACTED ]",
+      "target": "[ VERİ SANSÜRLENDİ ]",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_os_from",
+      "source_hash": "0x8E9D2D94",
+      "source": "from",
+      "target": "kimden",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_os_replyfrom",
+      "source_hash": "0xC6A3310C",
+      "source": "reply from",
+      "target": "yanıtlayan:",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_ps5_playoffline",
+      "source_hash": "0xAB06CFC9",
+      "source": "to play offline...",
+      "target": "çevrimdışı oynamak için...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_ps5_playonline",
+      "source_hash": "0x8BB4C8FD",
+      "source": "to play online...",
+      "target": "çevrimiçi oynamak için...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_MenuText",
+      "key": "menu_browser_foundcount",
+      "source_hash": "0xBB3A5A08",
+      "source": "{0} FOUND",
+      "target": "{0} BULUNDU",
+      "status": "translated"
+    }
+  ]
+}

@@ -1,0 +1,696 @@
+{
+  "schema_version": 1,
+  "file_id": "ST_ModioStaticLocData",
+  "namespace": "ST_ModioStaticLocData",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioSortFieldType::Alphabetical",
+      "source_hash": "0x36AE48A3",
+      "source": "Alphabetical",
+      "target": "Alfabetik",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::UserAlreadyAuthenticatedError",
+      "source_hash": "0xB4A4D978",
+      "source": "Already authenticated",
+      "target": "Kimlik doğrulaması zaten yapılmış",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::AlreadySubscribed",
+      "source_hash": "0x95A56D90",
+      "source": "Already subscribed to mod",
+      "target": "Moda zaten abone olundu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioSortDirection::Ascending",
+      "source_hash": "0x3360AE32",
+      "source": "Ascending",
+      "target": "Artan",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::UserNotAuthenticatedError",
+      "source_hash": "0x0E2B8B1C",
+      "source": "Authentication failure",
+      "target": "Kimlik doğrulama hatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "B",
+      "source_hash": "0x10594FAA",
+      "source": "B",
+      "target": "B",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModManagementEventType::BeginInstall",
+      "source_hash": "0x0D6C1F9C",
+      "source": "Begin Install",
+      "target": "Kurulumu Başlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModManagementEventType::BeginUninstall",
+      "source_hash": "0x146DDED2",
+      "source": "Begin Uninstall",
+      "target": "Kaldırmayı Başlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModManagementEventType::BeginUpdate",
+      "source_hash": "0x1D29F96E",
+      "source": "Begin Update",
+      "target": "Güncellemeyi Başlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModManagementEventType::BeginUpload",
+      "source_hash": "0x0BECED15",
+      "source": "Begin Upload",
+      "target": "Yüklemeyi Başlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ModCannotAddDependencyMonetized",
+      "source_hash": "0x34A8E428",
+      "source": "Cannot add dependency to monetized mod",
+      "target": "Ücretli moda bağımlılık eklenemez",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ModCannotAllowDependencyMonetized",
+      "source_hash": "0x8B209185",
+      "source": "Cannot allow dependencies for monetized mod",
+      "target": "Ücretli mod için bağımlılıklara izin verilemez",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ModCannotDeleteDependency",
+      "source_hash": "0xD9990412",
+      "source": "Cannot delete mod with dependencies",
+      "target": "Bağımlılıkları olan mod silinemez",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModProgressState::Compressing",
+      "source_hash": "0x361A196D",
+      "source": "Compressing",
+      "target": "Sıkıştırılıyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ConfigurationError",
+      "source_hash": "0xE7407410",
+      "source": "Configuration Error",
+      "target": "Yapılandırma Hatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioReportType::DMCA",
+      "source_hash": "0x3C82BD60",
+      "source": "DMCA",
+      "target": "DMCA",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioSortFieldType::DateMarkedLive",
+      "source_hash": "0x63966441",
+      "source": "Date Marked Live",
+      "target": "Yayınlanma Tarihi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioSortFieldType::DateUpdated",
+      "source_hash": "0x68D4D823",
+      "source": "Date Updated",
+      "target": "Güncelleme Tarihi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioSortDirection::Descending",
+      "source_hash": "0x2466FB9D",
+      "source": "Descending",
+      "target": "Azalan",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModProgressState::Downloading",
+      "source_hash": "0x1E1D5D5D",
+      "source": "Downloading",
+      "target": "İndiriliyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModState::Downloading",
+      "source_hash": "0x1E1D5D5D",
+      "source": "Downloading",
+      "target": "İndiriliyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioSortFieldType::DownloadsToday",
+      "source_hash": "0x52FBA24F",
+      "source": "Downloads Today",
+      "target": "Bugünkü İndirmeler",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioSortFieldType::DownloadsTotal",
+      "source_hash": "0x3924E81E",
+      "source": "Downloads Total",
+      "target": "Toplam İndirmeler",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::EmailExchangeCodeAlreadyRedeemed",
+      "source_hash": "0x8C98E6DC",
+      "source": "Email code already redeemed",
+      "target": "E-posta kodu zaten kullanılmış",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModProgressState::Extracting",
+      "source_hash": "0x2CECAE9E",
+      "source": "Extracting",
+      "target": "Çıkarılıyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModState::Extracting",
+      "source_hash": "0x2CECAE9E",
+      "source": "Extracting",
+      "target": "Çıkarılıyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioReportType::FalseInformation",
+      "source_hash": "0xD46BB537",
+      "source": "False Information",
+      "target": "Yanıltıcı Bilgi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::FilesystemError",
+      "source_hash": "0x9B359427",
+      "source": "Filesystem Error",
+      "target": "Dosya Sistemi Hatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "GB",
+      "source_hash": "0x7767842B",
+      "source": "GB",
+      "target": "GB",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioReportType::Generic",
+      "source_hash": "0x828D2BB0",
+      "source": "Generic",
+      "target": "Genel",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioSortFieldType::ID",
+      "source_hash": "0x4786C9C5",
+      "source": "ID",
+      "target": "ID",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioReportType::IllegalContent",
+      "source_hash": "0x90AC9D0C",
+      "source": "Illegal Content",
+      "target": "Yasa Dışı İçerik",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::IncorrectPrice",
+      "source_hash": "0xDF1447D7",
+      "source": "Incorrect mod price",
+      "target": "Hatalı mod fiyatı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModProgressState::Initializing",
+      "source_hash": "0x13EDF3A7",
+      "source": "Initializing",
+      "target": "Başlatılıyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModState::InstallationPending",
+      "source_hash": "0xFE6497C1",
+      "source": "Installation Pending",
+      "target": "Kurulum Bekleniyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModManagementEventType::Installed",
+      "source_hash": "0x003CBA2D",
+      "source": "Installed",
+      "target": "Kuruldu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModState::Installed",
+      "source_hash": "0x003CBA2D",
+      "source": "Installed",
+      "target": "Kuruldu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::InsufficientPermissions",
+      "source_hash": "0x91F34A59",
+      "source": "Insufficient permissions",
+      "target": "Yetersiz izinler",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::InsufficientSpace",
+      "source_hash": "0xD9C7848D",
+      "source": "Insufficient storage space",
+      "target": "Yetersiz depolama alanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::InternalError",
+      "source_hash": "0x5C8B6F79",
+      "source": "Internal SDK Error",
+      "target": "Dahili SDK Hatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::InvalidArgsError",
+      "source_hash": "0xCD6F9C3B",
+      "source": "Invalid Parameter",
+      "target": "Geçersiz Parametre",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::EmailLoginCodeInvalid",
+      "source_hash": "0x27ADB4B4",
+      "source": "Invalid email login code",
+      "target": "Geçersiz e-posta giriş kodu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ItemAlreadyOwned",
+      "source_hash": "0x8B11A53E",
+      "source": "Item already owned",
+      "target": "Öğe zaten sahip olunanlar arasında",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::EntityNotFoundError",
+      "source_hash": "0xE655128E",
+      "source": "Item not found",
+      "target": "Öğe bulunamadı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "KB",
+      "source_hash": "0x20C89164",
+      "source": "KB",
+      "target": "KB",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "Largest",
+      "source_hash": "0x089FAF3B",
+      "source": "Largest",
+      "target": "En Büyük",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "MB",
+      "source_hash": "0xE6A798E3",
+      "source": "MB",
+      "target": "MB",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::MetricsSessionIsActive",
+      "source_hash": "0xB4DB1653",
+      "source": "Metrics session active",
+      "target": "Ölçüm oturumu etkin",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::MetricsSessionAlreadyInitialized",
+      "source_hash": "0xEB9E8323",
+      "source": "Metrics session already initialized",
+      "target": "Ölçüm oturumu zaten başlatıldı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::MetricsSessionNotInitialized",
+      "source_hash": "0x451595CF",
+      "source": "Metrics session not initialized",
+      "target": "Ölçüm oturumu başlatılmadı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::MetricsSessionIsNotActive",
+      "source_hash": "0xBD030D0D",
+      "source": "Metrics session not started",
+      "target": "Ölçüm oturumu başlatılmamış",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ModDependenciesNotAllowed",
+      "source_hash": "0xC2C8E66D",
+      "source": "Mod dependencies not allowed",
+      "target": "Mod bağımlılıklarına izin verilmiyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::InstallOrUpdateCancelled",
+      "source_hash": "0xC7C61967",
+      "source": "Mod install/update canceled",
+      "target": "Mod kurulumu/güncellemesi iptal edildi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ModBeingProcessed",
+      "source_hash": "0x02363550",
+      "source": "Mod is being processed",
+      "target": "Mod işleniyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ModIsDependency",
+      "source_hash": "0xB73A1F0B",
+      "source": "Mod is currently a dependency",
+      "target": "Mod şu anda bir bağımlılık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ModManagementAlreadyEnabled",
+      "source_hash": "0xA2B7B530",
+      "source": "Mod management already enabled",
+      "target": "Mod yönetimi zaten etkin",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ModManagementDisabled",
+      "source_hash": "0x99C0B843",
+      "source": "Mod management disabled",
+      "target": "Mod yönetimi devre dışı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::UploadCancelled",
+      "source_hash": "0x6EAF1B19",
+      "source": "Mod upload canceled",
+      "target": "Mod yüklemesi iptal edildi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::MonetizationOperationError",
+      "source_hash": "0x8DA7BFE7",
+      "source": "Monetization operation failed",
+      "target": "Gelir elde etme işlemi başarısız",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::NetworkError",
+      "source_hash": "0x3FD8F407",
+      "source": "Network Error",
+      "target": "Ağ Hatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ApiErrorRefSuccess",
+      "source_hash": "0x2CBCEF5B",
+      "source": "No Error",
+      "target": "Hata Yok",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::NoError",
+      "source_hash": "0x2CBCEF5B",
+      "source": "No Error",
+      "target": "Hata Yok",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::MetricsSessionHasNoMods",
+      "source_hash": "0x11671FF8",
+      "source": "No mods in metrics session",
+      "target": "Ölçüm oturumunda mod yok",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioReportType::NotWorking",
+      "source_hash": "0x98B71793",
+      "source": "Not Working",
+      "target": "Çalışmıyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::OperationCanceled",
+      "source_hash": "0x1088BC00",
+      "source": "Operation canceled",
+      "target": "İşlem iptal edildi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioReportType::Other",
+      "source_hash": "0x3A86681A",
+      "source": "Other",
+      "target": "Diğer",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::ParentalControlRestrictions",
+      "source_hash": "0x3D0EF38E",
+      "source": "Parental controls blocked",
+      "target": "Ebeveyn denetimleri tarafından engellendi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::PaymentTransactionFailed",
+      "source_hash": "0x81344FC2",
+      "source": "Payment transaction failed",
+      "target": "Ödeme işlemi başarısız",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::PremiumFeatureNotAvailable",
+      "source_hash": "0x9E4BF304",
+      "source": "Premium feature unavailable",
+      "target": "Premium özellik kullanılamıyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::RateLimited",
+      "source_hash": "0x107D361C",
+      "source": "Rate limit exceeded",
+      "target": "İstek sınırı aşıldı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioSortFieldType::Rating",
+      "source_hash": "0xB4129CC8",
+      "source": "Rating",
+      "target": "Puan",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::SubmitReportError",
+      "source_hash": "0x61402ECC",
+      "source": "Report submission error",
+      "target": "Rapor gönderme hatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioReportType::RudeContent",
+      "source_hash": "0xC8E31FBA",
+      "source": "Rude Content",
+      "target": "Kaba İçerik",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::SDKAlreadyInitialized",
+      "source_hash": "0x1987E2C3",
+      "source": "SDK already initialized",
+      "target": "SDK zaten başlatıldı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::SDKNotInitialized",
+      "source_hash": "0xD83EBE4C",
+      "source": "SDK not initialized",
+      "target": "SDK başlatılmadı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioReportType::StolenContent",
+      "source_hash": "0xF11B57F8",
+      "source": "Stolen Content",
+      "target": "Çalıntı İçerik",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioSortFieldType::SubscriberCount",
+      "source_hash": "0xC74EBF5F",
+      "source": "Subscriber Count",
+      "target": "Abone Sayısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::SystemError",
+      "source_hash": "0x49277827",
+      "source": "System Error",
+      "target": "Sistem Hatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::TempModSetNotInitialized",
+      "source_hash": "0x5DFBD914",
+      "source": "Temporary mod set not initialized",
+      "target": "Geçici mod kümesi başlatılmadı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioErrorCondition::UserTermsOfUseError",
+      "source_hash": "0xB6DFDCEB",
+      "source": "Terms of Use not accepted",
+      "target": "Kullanım Koşulları kabul edilmedi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModState::UninstallPending",
+      "source_hash": "0xAE06CB77",
+      "source": "Uninstall Pending",
+      "target": "Kaldırma Bekleniyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModManagementEventType::Uninstalled",
+      "source_hash": "0x4FAE2432",
+      "source": "Uninstalled",
+      "target": "Kaldırıldı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModState::UpdatePending",
+      "source_hash": "0x44667640",
+      "source": "Update Pending",
+      "target": "Güncelleme Bekleniyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModManagementEventType::Updated",
+      "source_hash": "0xAB90E0B0",
+      "source": "Updated",
+      "target": "Güncellendi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModManagementEventType::Uploaded",
+      "source_hash": "0x115109A8",
+      "source": "Uploaded",
+      "target": "Yüklendi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ST_ModioStaticLocData",
+      "key": "EModioModProgressState::Uploading",
+      "source_hash": "0x5D61076D",
+      "source": "Uploading",
+      "target": "Yükleniyor",
+      "status": "translated"
+    }
+  ]
+}

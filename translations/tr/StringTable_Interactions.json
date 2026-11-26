@@ -1,0 +1,1288 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_Interactions",
+  "namespace": "StringTable_Interactions",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "tamed_pest_req",
+      "source_hash": "0xB459EA25",
+      "source": "A tamed Pest must be present to operate.",
+      "target": "Çalıştırmak için evcilleştirilmiş bir Haşere bulunmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_DamPump1",
+      "source_hash": "0x16CBB8E4",
+      "source": "Activate Electrical Station",
+      "target": "Elektrik İstasyonunu Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "button_startreactor",
+      "source_hash": "0xA859B925",
+      "source": "Activate Reactor",
+      "target": "Reaktörü Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_add_object_soup",
+      "source_hash": "0x2EF207AA",
+      "source": "Add {objectname} to pot of soup",
+      "target": "Çorba tenceresine ekle: {objectname}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_warning_ingestion",
+      "source_hash": "0x4B6E29BA",
+      "source": "Are you sure you want to ingest this?",
+      "target": "Bunu yutmak istediğinden emin misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_usescrewdriver",
+      "source_hash": "0x6ABD2BB2",
+      "source": "Attack furniture with screwdriver to build.",
+      "target": "İnşa etmek için mobilyaya tornavidayla vur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_broken_repairhammer",
+      "source_hash": "0x945E9584",
+      "source": "Broken - repair with hammer",
+      "target": "Kırık - çekiçle onar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_cannotopendoor",
+      "source_hash": "0x4A9E1E23",
+      "source": "Cannot open door from this side.",
+      "target": "Kapı bu taraftan açılamıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_warning_enterportal",
+      "source_hash": "0xAD8009C8",
+      "source": "Enter this portal?",
+      "target": "Bu portala girilsin mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_tram_move",
+      "source_hash": "0xFE65CA0D",
+      "source": "Move Tram",
+      "target": "Tramvayı Sür",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_mustbuilt",
+      "source_hash": "0xCE87A82E",
+      "source": "Must be built",
+      "target": "İnşa edilmeli",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "noitemdescription",
+      "source_hash": "0x8F44AE9F",
+      "source": "No Description.",
+      "target": "Açıklama Yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_DamPump3",
+      "source_hash": "0xA2B64D44",
+      "source": "Open Dam Flow Valves",
+      "target": "Baraj Akış Vanalarını Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_DamSpillwayOpen",
+      "source_hash": "0xFFFEF734",
+      "source": "Open Spillway",
+      "target": "Dolusavağı Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_pickupidea",
+      "source_hash": "0x2CDE403D",
+      "source": "Pick this up to potentially unlock new ideas!",
+      "target": "Yeni fikirlerin kilidini açma şansı için bunu al!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "deploy_reroute_materialmissing",
+      "source_hash": "0x02F18EB3",
+      "source": "Plug reroute requires 1 Tech Scrap",
+      "target": "Fiş yönlendirmesi 1 Teknoloji Hurdası gerektirir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_DamPump2",
+      "source_hash": "0x956956A4",
+      "source": "Reboot Spillway Computer",
+      "target": "Dolusavak Bilgisayarını Yeniden Başlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "recall_vehicle",
+      "source_hash": "0x7AE64F73",
+      "source": "Recall Vehicle",
+      "target": "Aracı Geri Çağır",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_recovercarts",
+      "source_hash": "0xB157AF7C",
+      "source": "Recover All Platform Carts",
+      "target": "Tüm Platform Arabalarını Kurtar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_reloadweapon",
+      "source_hash": "0x4B63CEE2",
+      "source": "Reload",
+      "target": "Doldur",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_rename",
+      "source_hash": "0xCAE14AB5",
+      "source": "Rename",
+      "target": "Ad Değiştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "requirement_antifungal",
+      "source_hash": "0x03E69221",
+      "source": "Requires Anti-Fungal Gelatin",
+      "target": "Mantar Önleyici Jelatin gerektirir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "requirement_nightrealm",
+      "source_hash": "0xE24155DA",
+      "source": "Requires destruction of a Nightsphere",
+      "target": "Bir Gece Küresi'nin yok edilmesini gerektirir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "requires_highintensityburn",
+      "source_hash": "0x98607A00",
+      "source": "Requires high-intensity chemical burn",
+      "target": "Yüksek yoğunluklu kimyasal yanık gerektirir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_requiresscrewdriver",
+      "source_hash": "0x1F6A8D22",
+      "source": "Requires screwdriver to package.",
+      "target": "Paketlemek için tornavida gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "requirement_burning",
+      "source_hash": "0x6A611410",
+      "source": "Requires sustained flame",
+      "target": "Sürekli alev gerektirir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "requirement_xray",
+      "source_hash": "0xB2F799C8",
+      "source": "Requires x-ray emitter",
+      "target": "X-ışını yayıcı gerektirir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_replenishcont",
+      "source_hash": "0x85B4014A",
+      "source": "Restore Containment",
+      "target": "Muhafazayı Yenile",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_warning_ropeshort",
+      "source_hash": "0x4E73C2C7",
+      "source": "Rope doesn't reach floor, are you sure?",
+      "target": "Halat zemine ulaşmıyor, emin misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_tmogdresser_option",
+      "source_hash": "0x122D0E8F",
+      "source": "Select an option on the dresser",
+      "target": "Dolaptan bir seçenek seç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "chemistrybench_addtoflask",
+      "source_hash": "0x465E7A61",
+      "source": "add to flask",
+      "target": "erlene ekle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_adjusthat",
+      "source_hash": "0x088A24DB",
+      "source": "adjust top hat",
+      "target": "silindir şapkayı düzelt",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_allowcageret",
+      "source_hash": "0x246B208B",
+      "source": "allow cage return",
+      "target": "kafes dönüşüne izin ver",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_analyze",
+      "source_hash": "0x3CB4A02D",
+      "source": "analyze",
+      "target": "analiz et",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_ascend",
+      "source_hash": "0x4BD84D8A",
+      "source": "ascend",
+      "target": "yukarı çık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_bagup",
+      "source_hash": "0xBB9558D9",
+      "source": "bag up",
+      "target": "torbala",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_bandage",
+      "source_hash": "0x3F59FC55",
+      "source": "bandage",
+      "target": "bandajla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "chemistrybench_start",
+      "source_hash": "0xC082B9B6",
+      "source": "begin distillation",
+      "target": "damıtmayı başlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_buy_coffee",
+      "source_hash": "0xEDA23BDF",
+      "source": "buy a coffee ( ${cost} )",
+      "target": "kahve satın al ( ${cost} )",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_buy_slushie",
+      "source_hash": "0xF177D68F",
+      "source": "buy a slushie ( ${cost} )",
+      "target": "buzlu içecek satın al ( ${cost} )",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_cancelrecording",
+      "source_hash": "0xBCE1E30D",
+      "source": "cancel recording",
+      "target": "kaydı iptal et",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_capture",
+      "source_hash": "0x1AB03658",
+      "source": "capture",
+      "target": "yakala",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_change_mode",
+      "source_hash": "0x027E7650",
+      "source": "change mode",
+      "target": "modu değiştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_editsign",
+      "source_hash": "0x10A4BAEF",
+      "source": "change text",
+      "target": "metni değiştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_timer_mode",
+      "source_hash": "0x2A2A1649",
+      "source": "change timer mode ({mode})",
+      "target": "zamanlayıcı modunu değiştir ({mode})",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_charge",
+      "source_hash": "0xF55C0572",
+      "source": "charge {objectname}",
+      "target": "şarj et: {objectname}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_close",
+      "source_hash": "0x65FA1A2E",
+      "source": "close",
+      "target": "kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_collect",
+      "source_hash": "0x8AE8831A",
+      "source": "collect",
+      "target": "topla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_connect",
+      "source_hash": "0xC786D0F5",
+      "source": "connect",
+      "target": "bağla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_cook_item",
+      "source_hash": "0xF841E62B",
+      "source": "cook {objectname}",
+      "target": "pişir: {objectname}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_testtarget_damageovertime",
+      "source_hash": "0xD2437329",
+      "source": "current mode: Damage over time",
+      "target": "mevcut mod: Zamanla hasar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_testtarget_single",
+      "source_hash": "0x906339F0",
+      "source": "current mode: Single hit",
+      "target": "mevcut mod: Tek vuruş",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_testtarget_total",
+      "source_hash": "0x3DBA8EE3",
+      "source": "current mode: Total damage",
+      "target": "mevcut mod: Toplam hasar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_descend",
+      "source_hash": "0x5C787E88",
+      "source": "descend",
+      "target": "aşağı in",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_removeplant",
+      "source_hash": "0x63EFF496",
+      "source": "destroy plant",
+      "target": "bitkiyi yok et",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_disconnect",
+      "source_hash": "0x7D0FF925",
+      "source": "disconnect",
+      "target": "bağlantıyı kes",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_dismantle_objectname",
+      "source_hash": "0x7ADEB3E6",
+      "source": "dismantle",
+      "target": "sök",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_drink",
+      "source_hash": "0xC6EDC597",
+      "source": "drink {liquidtype}",
+      "target": "iç: {liquidtype}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_vehicledriver",
+      "source_hash": "0xE5C6DF0C",
+      "source": "drive",
+      "target": "sür",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_drop_ladder",
+      "source_hash": "0x16E4C752",
+      "source": "drop ladder",
+      "target": "merdiveni indir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_change",
+      "source_hash": "0xAF0EC0E8",
+      "source": "edit",
+      "target": "düzenle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_tmogdresser_armor",
+      "source_hash": "0xD8A053D3",
+      "source": "edit armor appearance",
+      "target": "zırh görünümünü düzenle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_tmogdress_customize",
+      "source_hash": "0x9C6A0D05",
+      "source": "edit character customization",
+      "target": "karakter özelleştirmesini düzenle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_equip",
+      "source_hash": "0x622774EF",
+      "source": "equip",
+      "target": "kuşan",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_swapgear",
+      "source_hash": "0xD232C7DB",
+      "source": "exchange gear",
+      "target": "ekipman değiştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_vehicledriver_exit",
+      "source_hash": "0xB88BD8A0",
+      "source": "exit vehicle",
+      "target": "araçtan in",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_leavezipline",
+      "source_hash": "0xA7AE2940",
+      "source": "exit zipline",
+      "target": "halattan in",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_feed",
+      "source_hash": "0x1AD57AA5",
+      "source": "feed",
+      "target": "besle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_fertilize",
+      "source_hash": "0x063ECE25",
+      "source": "fertilize",
+      "target": "gübrele",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_fill_from",
+      "source_hash": "0x9F183D32",
+      "source": "fill from",
+      "target": "buradan doldur",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "liquid_container_fillobject",
+      "source_hash": "0xD52291D1",
+      "source": "fill {object}",
+      "target": "doldur: {object}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_execute",
+      "source_hash": "0x9E56B54C",
+      "source": "finish off",
+      "target": "işini bitir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_flip",
+      "source_hash": "0x0FA895B3",
+      "source": "flip",
+      "target": "çevir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_pet_follow",
+      "source_hash": "0xD4754977",
+      "source": "follow",
+      "target": "takip et",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_vehiclepassenger",
+      "source_hash": "0x4966C65C",
+      "source": "get in",
+      "target": "bin",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_glass_off",
+      "source_hash": "0x98FAD5B9",
+      "source": "glass tint off",
+      "target": "cam karartma kapalı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_glass_on",
+      "source_hash": "0x43E775B8",
+      "source": "glass tint on",
+      "target": "cam karartma açık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_grab",
+      "source_hash": "0x6D1CBE61",
+      "source": "grab",
+      "target": "kap",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_harvest",
+      "source_hash": "0x70B857E0",
+      "source": "harvest",
+      "target": "hasat et",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_hold_word",
+      "source_hash": "0xCF2F7F44",
+      "source": "hold",
+      "target": "basılı tut",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_sleep_dreamjump",
+      "source_hash": "0xDA8A8886",
+      "source": "jump in dream",
+      "target": "rüyada zıpla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_kick",
+      "source_hash": "0x88996CAC",
+      "source": "kick",
+      "target": "tekmele",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_kickoutofbed",
+      "source_hash": "0xC927C3D0",
+      "source": "kick out of bed",
+      "target": "yataktan at",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_liedown",
+      "source_hash": "0x739669CC",
+      "source": "lie down",
+      "target": "uzan",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_milk",
+      "source_hash": "0x022817E4",
+      "source": "milk",
+      "target": "sağ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_offer_item",
+      "source_hash": "0xA8CCF0F2",
+      "source": "offer",
+      "target": "sun",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_open",
+      "source_hash": "0x3CA80EF3",
+      "source": "open",
+      "target": "aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_package_objectname",
+      "source_hash": "0x1FD6B628",
+      "source": "package",
+      "target": "paketle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_pet",
+      "source_hash": "0x23C9DE8F",
+      "source": "pet",
+      "target": "sev",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_pickup_objectname",
+      "source_hash": "0x3F44E0F2",
+      "source": "pick up",
+      "target": "al",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_place",
+      "source_hash": "0xBF1F1EF4",
+      "source": "place",
+      "target": "yerleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_potsink",
+      "source_hash": "0xD421A7FE",
+      "source": "place in sink",
+      "target": "lavaboya koy",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_place_item",
+      "source_hash": "0xBFC9515B",
+      "source": "place {objectname}",
+      "target": "yerleştir: {objectname}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "primary_deploy",
+      "source_hash": "0xBFC9515B",
+      "source": "place {objectname}",
+      "target": "yerleştir: {objectname}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_plant",
+      "source_hash": "0xCCBF3BDF",
+      "source": "plant",
+      "target": "ek",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_0083",
+      "source_hash": "0xC7C827D5",
+      "source": "play arcade game",
+      "target": "atari oyunu oyna",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_playrecording",
+      "source_hash": "0x15283ADF",
+      "source": "play recording",
+      "target": "kaydı oynat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_pour_into",
+      "source_hash": "0xF8E848EA",
+      "source": "pour into",
+      "target": "içine dök",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "liquid_container_pourobject",
+      "source_hash": "0x0E0A0F0B",
+      "source": "pour {object} into",
+      "target": "içine dök: {object}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_press_word",
+      "source_hash": "0x7375D4D6",
+      "source": "press",
+      "target": "bas",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_push",
+      "source_hash": "0x53794737",
+      "source": "push",
+      "target": "it",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_read",
+      "source_hash": "0xAC890646",
+      "source": "read",
+      "target": "oku",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_tram_recall",
+      "source_hash": "0x448A2D63",
+      "source": "recall tram from {Station}",
+      "target": "tramvayı geri çağır: {Station}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_release",
+      "source_hash": "0xD1576B16",
+      "source": "release",
+      "target": "bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_clear_ownership",
+      "source_hash": "0xB91C6845",
+      "source": "relinquish ownership",
+      "target": "sahipliği bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_remove",
+      "source_hash": "0xD51FFE5E",
+      "source": "remove",
+      "target": "çıkar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "stove_removefood",
+      "source_hash": "0xFE3D02E6",
+      "source": "remove food",
+      "target": "yemeği al",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_removepotsink",
+      "source_hash": "0xF93FB900",
+      "source": "remove from sink",
+      "target": "lavabodan al",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_removestove",
+      "source_hash": "0xE8FA6964",
+      "source": "remove from stove",
+      "target": "ocaktan al",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_remove_item",
+      "source_hash": "0x1A5BFB5F",
+      "source": "remove {objectname}",
+      "target": "çıkar: {objectname}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_repairwith",
+      "source_hash": "0xBB161D26",
+      "source": "repair",
+      "target": "onar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_repeatconversation",
+      "source_hash": "0x73109546",
+      "source": "repeat conversation",
+      "target": "konuşmayı tekrarla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_replayhologram",
+      "source_hash": "0x9005228C",
+      "source": "replay holotape",
+      "target": "holokaseti tekrar oynat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_reset",
+      "source_hash": "0x66432CB8",
+      "source": "reset",
+      "target": "sıfırla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_resupply",
+      "source_hash": "0x5E8B8C5C",
+      "source": "resupply",
+      "target": "ikmal yap",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_retrievecartridge",
+      "source_hash": "0x32F5888D",
+      "source": "retrieve cartridge",
+      "target": "kartuşu al",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_retrieveitems",
+      "source_hash": "0x946F5275",
+      "source": "retrieve items",
+      "target": "eşyaları al",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_revive",
+      "source_hash": "0x86DE4E9D",
+      "source": "revive",
+      "target": "canlandır",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_ride",
+      "source_hash": "0x59DF22C6",
+      "source": "ride",
+      "target": "bin",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_ring",
+      "source_hash": "0x6216F685",
+      "source": "ring",
+      "target": "çal",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "rotate_generic",
+      "source_hash": "0x1242BA43",
+      "source": "rotate",
+      "target": "döndür",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "rotate_object",
+      "source_hash": "0xB30873C3",
+      "source": "rotate blueprint",
+      "target": "şablonu döndür",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_scoop_up",
+      "source_hash": "0xFBD96EF9",
+      "source": "scoop up",
+      "target": "al",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_search",
+      "source_hash": "0xA79E4331",
+      "source": "search",
+      "target": "ara",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_selectitem",
+      "source_hash": "0x676F6879",
+      "source": "select item",
+      "target": "eşya seç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_tram_send",
+      "source_hash": "0xE48C3259",
+      "source": "send tram",
+      "target": "tramvayı gönder",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_tram_send_to_station",
+      "source_hash": "0xF2E362FF",
+      "source": "send tram to {Station}",
+      "target": "tramvayı gönder: {Station}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_respawnpoint_set",
+      "source_hash": "0x2C680113",
+      "source": "set respawn point",
+      "target": "yeniden doğma noktası ayarla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_set_teleporter",
+      "source_hash": "0x650A9E23",
+      "source": "set teleporter tag",
+      "target": "ışınlayıcı etiketi ayarla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_shake",
+      "source_hash": "0x1762040C",
+      "source": "shake",
+      "target": "salla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_off",
+      "source_hash": "0x5FA9E089",
+      "source": "shut off",
+      "target": "kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_sit",
+      "source_hash": "0x03F81930",
+      "source": "sit",
+      "target": "otur",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_sleep",
+      "source_hash": "0xB218C66B",
+      "source": "sleep",
+      "target": "uyu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "sound_off",
+      "source_hash": "0x084B6810",
+      "source": "sound off",
+      "target": "sesi kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "sound_on",
+      "source_hash": "0x8E30B9F9",
+      "source": "sound on",
+      "target": "sesi aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_speak",
+      "source_hash": "0xF04FF559",
+      "source": "speak",
+      "target": "konuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_spin",
+      "source_hash": "0x2A02F6EA",
+      "source": "spin",
+      "target": "çevir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_standup",
+      "source_hash": "0xD1CE6BCB",
+      "source": "stand up",
+      "target": "ayağa kalk",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_steer",
+      "source_hash": "0x8D25AF31",
+      "source": "steer",
+      "target": "yönlendir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_stomp",
+      "source_hash": "0x1EFE946E",
+      "source": "stomp",
+      "target": "ez",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "chemistrybench_stop",
+      "source_hash": "0xB1642ED6",
+      "source": "stop distillation",
+      "target": "damıtmayı durdur",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_pet_stopfollowing",
+      "source_hash": "0x302A5C7E",
+      "source": "stop following",
+      "target": "takibi bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_sync",
+      "source_hash": "0xC4F42961",
+      "source": "sync Personal Teleporter with",
+      "target": "Kişisel Işınlayıcı'yı eşitle:",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_takemap",
+      "source_hash": "0x7E5878DE",
+      "source": "take a map",
+      "target": "harita al",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "chemistrybench_takeitem",
+      "source_hash": "0xCBEBB089",
+      "source": "take item",
+      "target": "eşyayı al",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_to_word",
+      "source_hash": "0x2E7DA756",
+      "source": "to",
+      "target": "->",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_toggle",
+      "source_hash": "0x2DF3ED01",
+      "source": "toggle",
+      "target": "aç/kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "toggle_grid_snap",
+      "source_hash": "0x25BEADC6",
+      "source": "toggle grid snap",
+      "target": "ızgara hizalamayı aç/kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "toggle_tilt_rotation",
+      "source_hash": "0x58D00F67",
+      "source": "toggle wall tilt",
+      "target": "duvar eğimini aç/kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_touch",
+      "source_hash": "0x254E4F01",
+      "source": "touch",
+      "target": "dokun",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_trade",
+      "source_hash": "0x3D923481",
+      "source": "trade",
+      "target": "takas yap",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_on",
+      "source_hash": "0x5FB68960",
+      "source": "turn on",
+      "target": "aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_unlock",
+      "source_hash": "0xAC998BBC",
+      "source": "unlock",
+      "target": "kilidi aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_use_objectname",
+      "source_hash": "0xE91BA1C9",
+      "source": "use",
+      "target": "kullan",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interaction_wakeup",
+      "source_hash": "0x54190F06",
+      "source": "wake up",
+      "target": "uyan",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_wash",
+      "source_hash": "0x9A7541F9",
+      "source": "wash yourself",
+      "target": "yıkan",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_material",
+      "source_hash": "0x34925BBB",
+      "source": "{0}\r\nMATERIAL: {mat}",
+      "target": "{0}\r\nMALZEME: {mat}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "farming_soilstate",
+      "source_hash": "0x8B50F633",
+      "source": "{State}Soil",
+      "target": "{State}Toprak",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_package_breakchance",
+      "source_hash": "0x5F022C37",
+      "source": "{action} ({chance} chance to break)",
+      "target": "{action} ({chance} kırılma ihtimali)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Interactions",
+      "key": "interact_sink_placeremove_container",
+      "source_hash": "0xA7A7D757",
+      "source": "{placeremove} {container} in the sink",
+      "target": "Lavabo: {container} ({placeremove})",
+      "status": "translated"
+    }
+  ]
+}

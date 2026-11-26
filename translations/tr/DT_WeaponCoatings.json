@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_WeaponCoatings",
+  "namespace": "DT_WeaponCoatings",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_acid_CoatingName",
+      "source_hash": "0x7BD2B710",
+      "source": "Acid Coating",
+      "target": "Asit Kaplaması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_bounce_CoatingName",
+      "source_hash": "0x88352EF8",
+      "source": "Bounce Coating",
+      "target": "Sekme Kaplaması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_disruptor_CoatingName",
+      "source_hash": "0xF6285C3C",
+      "source": "Disruptor Coating",
+      "target": "Bozucu Kaplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_electromagnetic_CoatingName",
+      "source_hash": "0x75EF0B50",
+      "source": "Electromagnetic Coating",
+      "target": "Elektromanyetik Kaplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_foggy_CoatingName",
+      "source_hash": "0x9889ADF4",
+      "source": "Foggy Coating",
+      "target": "Sisli Kaplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_holy_CoatingName",
+      "source_hash": "0x986B1D3A",
+      "source": "Hallowed Coating",
+      "target": "Kutsal Kaplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_electromagnetic_Description",
+      "source_hash": "0x4F08AA29",
+      "source": "Melee attacks recharge batteries that you're holding and deal bonus electricity damage.",
+      "target": "Yakın dövüş saldırıları elinde tuttuğun pilleri şarj eder ve ilave elektrik hasarı verir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_quantum_CoatingName",
+      "source_hash": "0x3EDBB623",
+      "source": "Quantum Coating",
+      "target": "Kuantum Kaplaması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_reforging_CoatingName",
+      "source_hash": "0xBE17072F",
+      "source": "Reforge Coating",
+      "target": "Yeniden Dövme Kaplaması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_somnivorous_CoatingName",
+      "source_hash": "0xC281D07A",
+      "source": "Somnivorous Coating",
+      "target": "Can Emici Kaplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_thermal_CoatingName",
+      "source_hash": "0xE374F692",
+      "source": "Thermal Coating",
+      "target": "Termal Kaplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_disruptor_Description",
+      "source_hash": "0x1D40C098",
+      "source": "Weapon breaks hardlight shields very easily.",
+      "target": "Silah, sert ışık kalkanlarını çok kolay kırar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_acid_Description",
+      "source_hash": "0x6E221D8F",
+      "source": "Weapon deals bonus acid damage.",
+      "target": "Silah ilave asit hasarı verir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_somnivorous_Description",
+      "source_hash": "0x600A1524",
+      "source": "Weapon drains life from enemies to heal you.",
+      "target": "Silah seni iyileştirmek için düşmanlardan can emer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_reforging_Description",
+      "source_hash": "0x1EC623E7",
+      "source": "Weapon gradually recovers durability automatically.",
+      "target": "Silah zamanla sağlamlığını otomatik olarak yeniler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_quantum_Description",
+      "source_hash": "0xB0085941",
+      "source": "Weapon has a chance to not expend ammo or energy on each attack.",
+      "target": "Silahın her saldırıda cephane veya enerji harcamama şansı olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_holy_Description",
+      "source_hash": "0xC4A8142F",
+      "source": "Weapon ignites enemies with \"holy\" fire.",
+      "target": "Silah düşmanları \"kutsal\" ateşle tutuşturur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_foggy_Description",
+      "source_hash": "0xE1D5B1B7",
+      "source": "Weapon ignores enemy damage resistances.",
+      "target": "Silah düşmanların hasar direncini yok sayar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_bounce_Description",
+      "source_hash": "0xC7058B2E",
+      "source": "Weapon knocks enemies back.",
+      "target": "Silah düşmanları geri savurur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeaponCoatings",
+      "key": "coating_thermal_Description",
+      "source_hash": "0x0AA446BC",
+      "source": "Weapon produces a warming effect and deals bonus fire damage.",
+      "target": "Silah ısıtıcı bir etki oluşturur ve ilave ateş hasarı verir.",
+      "status": "translated"
+    }
+  ]
+}

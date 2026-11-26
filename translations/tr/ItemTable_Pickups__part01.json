@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Pickups__part01",
+  "namespace": "ItemTable_Pickups",
+  "part": 1,
+  "entries": [
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_eggplant_ItemName",
+      "source_hash": "0x59376DD0",
+      "source": "\"Egg\" Plant Seed",
+      "target": "\"Yumurta\" Bitkisi Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "shieldgen_broken_ItemFlavorText",
+      "source_hash": "0x71A799C9",
+      "source": "\"GATE's Synaptic Labs have been given incredible leeway in their pursuit of R&D. The results speak for themselves, but make me no less nervous. They have not simply torn through the red tape, they have repurposed it to bind demons from hell itself. Or so they like to say at the Christmas party.\" - Dr. Derek Manse",
+      "target": "\"GATE'in Synaptic Labs birimine Ar-Ge çalışmalarında inanılmaz bir serbestlik tanındı. Sonuçlar kendini gösteriyor ama beni daha az endişelendirmiyor. Sadece bürokrasiyi yırtıp atmakla kalmadılar, onu bizzat cehennemden gelen iblisleri bağlamak için yeniden kullandılar. Ya da Noel partisinde öyle söylemeyi seviyorlar.\" - Dr. Derek Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_04_ItemFlavorText",
+      "source_hash": "0x3A9EF77D",
+      "source": "... Watching him weep and renounce his faith, I saw the failing of all flesh, the evil of its fetters, forged by the Enemy in the far past. I glimpsed the release that we seek, and knew in that instant I was being called. Beyond the flesh, a faint light in the darkness. A Paradise that beckons. And as he spoke further of his falling, this wretch revealed another truth when he told me of the gifts he carried, which he could now neither return to his Order nor rid himself of. The artefact that so terrified him, that planted the seed of his unravelling, would be the very key to Paradise. I felt no shame when I tracked him outside, and relieved him of his burden and a few further trinkets. His purpose was achieved. He was freed.",
+      "target": "... Onun ağlayıp inancını inkâr edişini izlerken tüm etin zaafını, çok geçmişte Düşman tarafından dövülen prangalarının kötülüğünü gördüm. Aradığımız kurtuluşu bir anlığına gördüm ve o anda çağrıldığımı anladım. Etin ötesinde, karanlıkta soluk bir ışık. Bizi çağıran bir Cennet. Ve bu sefil, düşüşünü anlatmaya devam ettikçe taşıdığı armağanlardan söz ederek bir gerçeği daha açığa vurdu; artık ne Düzeni'ne geri dönebilir ne de onlardan kurtulabilirdi. Onu böylesine dehşete düşüren, çözülüşünün tohumunu eken o eser, Cennet'in ta kendisinin anahtarı olacaktı. Onu dışarıda takip edip yükünden ve birkaç ıvır zıvırdan kurtardığımda hiç utanç duymadım. Amacına ulaştı. Özgür kaldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_308_ItemName",
+      "source_hash": "0x5E3D4A4A",
+      "source": ".308 Ammo",
+      "target": ".308 Cephane",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_Magnum_ItemName",
+      "source_hash": "0x4B819420",
+      "source": ".357 Magnum Ammo",
+      "target": ".357 Magnum Cephane",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_12g_ItemName",
+      "source_hash": "0xB17A18ED",
+      "source": "12g Buckshot",
+      "target": "12 Kalibre Saçma",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_40mm_ItemName",
+      "source_hash": "0xB366AD61",
+      "source": "40mm High Explosive",
+      "target": "40mm Yüksek Patlayıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_556_ItemName",
+      "source_hash": "0xB073C07C",
+      "source": "5.56 Ammo",
+      "target": "5.56 Cephane",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_9mm_ItemName",
+      "source_hash": "0x9BBA19B9",
+      "source": "9mm Ammo",
+      "target": "9mm Cephane",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cementbag_ItemDescription",
+      "source_hash": "0x36CED629",
+      "source": "A bag of cement powder.",
+      "target": "Bir torba çimento tozu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "soilbag_ItemDescription",
+      "source_hash": "0x90A316AC",
+      "source": "A bag of healthy, fertile soil.",
+      "target": "Bir torba sağlıklı, verimli toprak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_plastic_ItemDescription",
+      "source_hash": "0x8D6F6C16",
+      "source": "A bag of plastic odds and ends.",
+      "target": "Bir torba plastik ıvır zıvır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "rubberbands_ItemDescription",
+      "source_hash": "0xA737A0C4",
+      "source": "A ball of rubber bands. Someone spent a lot of time making this.",
+      "target": "Bir lastik bant topu. Biri bunu yapmak için epey zaman harcamış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "bandage_ItemDescription",
+      "source_hash": "0xC4B507A9",
+      "source": "A basic bandage that will stop one instance of bleeding. Does NOT restore health.",
+      "target": "Tek bir kanamayı durduran temel bir bandaj. Can YENİLEMEZ.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "phone_ItemDescription",
+      "source_hash": "0x14718936",
+      "source": "A basic desk phone.",
+      "target": "Basit bir masa telefonu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "stapler_ItemDescription",
+      "source_hash": "0x9048549A",
+      "source": "A basic office stapler. Contains springs.",
+      "target": "Basit bir ofis zımbası. Yay içerir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "woodplank_ItemDescription",
+      "source_hash": "0xA4F71227",
+      "source": "A basic piece of wood, used in crafting.",
+      "target": "Üretimde kullanılan temel bir tahta parçası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gravitycube_ItemDescription",
+      "source_hash": "0x5C952048",
+      "source": "A blue, anomalous cube. It appears to affect the gravity of anyone holding it.",
+      "target": "Mavi, anomalili bir küp. Onu tutan kişinin yerçekimini etkiliyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "screws_ItemDescription",
+      "source_hash": "0xC8D15C1A",
+      "source": "A box of screws, useable in crafting.",
+      "target": "Üretimde kullanılabilen bir kutu vida.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salt_ItemDescription",
+      "source_hash": "0x4534290C",
+      "source": "A bunch of sodium, useable in crafting.",
+      "target": "Üretimde kullanılabilen bir miktar sodyum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "magazines_ItemDescription",
+      "source_hash": "0x96636A48",
+      "source": "A bundle of magazines.",
+      "target": "Bir deste dergi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "pens_ItemDescription",
+      "source_hash": "0xAC365506",
+      "source": "A bundle of office pens. You can think of a few clever ways to utilize these.",
+      "target": "Bir deste ofis kalemi. Bunları kullanmanın birkaç akıllıca yolunu bulabilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_order_ItemDescription",
+      "source_hash": "0xAB9617AE",
+      "source": "A bundle of random high-tier Order electronics and other pilfered curio. Might be useful in recipes.",
+      "target": "Yüksek seviye rastgele Düzen elektroniklerinden ve yürütülmüş diğer nadide parçalardan oluşan bir yığın. Tariflerde işe yarayabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_military_ItemDescription",
+      "source_hash": "0xCB71FF35",
+      "source": "A bundle of random military-grade electronics. Nothing too helpful by itself.",
+      "target": "Rastgele askerî sınıf elektroniklerden oluşan bir yığın. Tek başına pek bir işe yaramaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "oil_ItemDescription",
+      "source_hash": "0xDB491462",
+      "source": "A can of petroleum-based oil. Used for repair and crafting.",
+      "target": "Bir teneke petrol bazlı yağ. Onarım ve üretim için kullanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "key_gatekeeper_ItemDescription",
+      "source_hash": "0x7C07B767",
+      "source": "A carved rune in the shape of the GATE company logo, or something very near it.",
+      "target": "GATE şirket logosu şeklinde — ya da ona çok yakın bir biçimde — oyulmuş bir rün.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "batterycharger_ItemDescription",
+      "source_hash": "0xA97447A6",
+      "source": "A charging kit for regular car batteries. Perhaps it can be repurposed...",
+      "target": "Normal araba aküleri için bir şarj kiti. Belki başka bir amaçla kullanılabilir...",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gigaglue_ItemDescription",
+      "source_hash": "0x0F5BA9F7",
+      "source": "A common adhesive used to bind things together.",
+      "target": "Şeyleri birbirine yapıştırmak için kullanılan yaygın bir yapıştırıcı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "casefan_ItemDescription",
+      "source_hash": "0xB9794D3D",
+      "source": "A computer case fan, used in crafting advanced electronics.",
+      "target": "Gelişmiş elektroniklerin üretiminde kullanılan bir bilgisayar kasa fanı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "circuitboard_ItemDescription",
+      "source_hash": "0x53B553A0",
+      "source": "A computer circuit board, used in crafting advanced electronics.",
+      "target": "Gelişmiş elektroniklerin üretiminde kullanılan bir bilgisayar devre kartı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "harddrive_ItemDescription",
+      "source_hash": "0x0B00080A",
+      "source": "A computer hard drive, used in crafting advanced electronics.",
+      "target": "Gelişmiş elektroniklerin üretiminde kullanılan bir bilgisayar sabit diski.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "keyboard_ItemDescription",
+      "source_hash": "0xC8900C02",
+      "source": "A computer keyboard.",
+      "target": "Bir bilgisayar klavyesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "powersupply_ItemDescription",
+      "source_hash": "0x27338694",
+      "source": "A computer power supply unit, used in crafting advanced electronics.",
+      "target": "Gelişmiş elektroniklerin üretiminde kullanılan bir bilgisayar güç kaynağı birimi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gunpowder_ItemDescription",
+      "source_hash": "0xE6FA5FB7",
+      "source": "A concoction of lightly powdered explosive material, best for propelling projectiles.",
+      "target": "Mermileri fırlatmak için en uygun, hafif toz halinde bir patlayıcı madde karışımı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "coil_ItemDescription",
+      "source_hash": "0xD7A4D1D2",
+      "source": "A copper coiling, useable in crafting.",
+      "target": "Üretimde kullanılabilen bir bakır sargı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "royal_crown_ItemFlavorText",
+      "source_hash": "0xA80B7DBB",
+      "source": "A crown, much like any royal authority, is as real as those around it agree it to be.",
+      "target": "Bir taç, tıpkı herhangi bir kraliyet otoritesi gibi, yalnızca çevresindekilerin kabul ettiği kadar gerçektir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "beaker_ItemFlavorText",
+      "source_hash": "0xBF4FFD89",
+      "source": "A crucible of science.",
+      "target": "Bilimin potası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "shieldgen_broken_ItemDescription",
+      "source_hash": "0xFFE31659",
+      "source": "A damaged Gatekeeper Shield Generator. If restored, it may provide personal protection of an entirely different sort.",
+      "target": "Hasarlı bir Geçit Bekçisi Kalkan Jeneratörü. Onarılırsa bambaşka türden kişisel bir koruma sağlayabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "oil_black_ItemDescription",
+      "source_hash": "0x157514E3",
+      "source": "A dark, oleaginous liquid extracted from IS-0207.",
+      "target": "IS-0207'den çıkarılmış koyu, yağlı bir sıvı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "censer_ItemDescription",
+      "source_hash": "0xC1A45DBF",
+      "source": "A deeply ornate censer used in some sort of dark or otherwise unseemly arts. It may have some technology inside, but you can't get it open without breaking it. However, the powdery substance that shakes out of it leaves a warm, tingling sensation upon your skin.",
+      "target": "Bir tür karanlık ya da pek de hoş olmayan ayinlerde kullanılan, son derece süslü bir buhurdan. İçinde bir miktar teknoloji olabilir ama kırmadan açamazsın. Yine de içinden dökülen tozlu madde teninde sıcak, karıncalandırıcı bir his bırakıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "neutrinomapper_ItemDescription",
+      "source_hash": "0x3EA35E69",
+      "source": "A device containing a chart of particle locational data, tuned to a specific frequency. Collected by the astronomers of the GATE Voussoir Facility.",
+      "target": "Belirli bir frekansa ayarlanmış parçacık konum verilerinin çizelgesini içeren bir cihaz. GATE Voussoir Tesisi gökbilimcileri tarafından toplanmıştır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "burner_ItemDescription",
+      "source_hash": "0x5A4A82F7",
+      "source": "A device used for heating up chemicals. Useable in crafting.",
+      "target": "Kimyasalları ısıtmak için kullanılan bir cihaz. Üretimde kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "royal_coin_ItemDescription",
+      "source_hash": "0xC060F999",
+      "source": "A digital coin, made manifest.",
+      "target": "Somutlaşmış dijital bir madeni para.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_disc_ItemDescription",
+      "source_hash": "0x29D20792",
+      "source": "A disc with a very sharp edge.",
+      "target": "Kenarı çok keskin bir disk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sg_book_03_ItemDescription",
+      "source_hash": "0xDE51A65D",
+      "source": "A dog-eared notebook filled with a tiny, elegant script.",
+      "target": "Küçük, zarif bir el yazısıyla dolu, kulakçıkları kıvrılmış bir defter.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "key_gatekeeper_ItemFlavorText",
+      "source_hash": "0x52A585DF",
+      "source": "A familiar shape, but one that takes up more space around it than your eyes can perceive.",
+      "target": "Tanıdık bir şekil ama gözlerinin algılayabileceğinden daha fazla yer kaplıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_02_ItemDescription",
+      "source_hash": "0x4DD377FD",
+      "source": "A few pages from a larger journal, no doubt.",
+      "target": "Hiç şüphesiz daha büyük bir günlükten birkaç sayfa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "fireextinguisher_ItemDescription",
+      "source_hash": "0x45299237",
+      "source": "A fire extinguisher consisting of a compressed air can.",
+      "target": "Basınçlı hava tüpünden oluşan bir yangın söndürücü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "essence_frozen_ItemDescription",
+      "source_hash": "0xE9B86E43",
+      "source": "A frigid residue left behind by IS-0091-B when bathed in high-energy x-rays.",
+      "target": "IS-0091-B yüksek enerjili X-ışınlarına maruz kaldığında geride kalan dondurucu bir kalıntı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gel_ItemDescription",
+      "source_hash": "0x05310898",
+      "source": "A gel from the Anteverse with extremely unstable properties.",
+      "target": "Anteverse'ten gelen, son derece kararsız özelliklere sahip bir jel.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "beaker_ItemDescription",
+      "source_hash": "0xEDBC77B5",
+      "source": "A glass tube used for experiments.",
+      "target": "Deneyler için kullanılan bir cam tüp.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cpu_gold_ItemDescription",
+      "source_hash": "0xB07ED017",
+      "source": "A gold-plated CPU, recovered from a mobile artillery unit.",
+      "target": "Mobil bir topçu biriminden kurtarılan altın kaplama bir işlemci.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "geigercounter_ItemDescription",
+      "source_hash": "0x4656B00A",
+      "source": "A hand-held radiation detector. Point it at yourself to check your own radiation level.",
+      "target": "Elde taşınan bir radyasyon dedektörü. Kendi radyasyon düzeyini kontrol etmek için kendine doğrult.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_tech_ItemDescription",
+      "source_hash": "0x9E83D865",
+      "source": "A handful of random technological junk.",
+      "target": "Bir avuç rastgele teknolojik hurda.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "lcd_screen_ItemDescription",
+      "source_hash": "0x13A131F0",
+      "source": "A handy display for electronic devices.",
+      "target": "Elektronik cihazlar için kullanışlı bir ekran.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "book_ItemDescription",
+      "source_hash": "0xDDF359E6",
+      "source": "A hard cover book, sturdy.",
+      "target": "Sert kapaklı, sağlam bir kitap.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "organ_ItemDescription",
+      "source_hash": "0x90B31F7C",
+      "source": "A hard-shelled gas apparatus that can produce noises audible far beyond its size and shape would imply.",
+      "target": "Boyutunun ve şeklinin ima ettiğinden çok daha uzaklardan duyulabilen sesler çıkarabilen, sert kabuklu bir gaz aygıtı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "digital_gold_ItemDescription",
+      "source_hash": "0x8A86D57E",
+      "source": "A hardy alloy with properties that place it squarely between the physical and the digital spaces of our universe.",
+      "target": "Evrenimizin fiziksel ve dijital alanları arasına tam olarak oturan özelliklere sahip dayanıklı bir alaşım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "tablet_wax_01_ItemDescription",
+      "source_hash": "0xA1AB8191",
+      "source": "A hastily etched wax tablet.",
+      "target": "Aceleyle kazınmış bir balmumu tablet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_bio_ItemDescription",
+      "source_hash": "0x4680D63F",
+      "source": "A heap of biological scrap. Might come in handy.",
+      "target": "Bir yığın biyolojik hurda. İşe yarayabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "capacitor_ItemDescription",
+      "source_hash": "0xA8879CBC",
+      "source": "A heavy device used for storing or discharging energy.",
+      "target": "Enerji depolamak veya boşaltmak için kullanılan ağır bir cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "anvil_ItemDescription",
+      "source_hash": "0xB6890F78",
+      "source": "A heavy object, useful for acting as a giant paperweight. Might also be helpful in repairing stuff too, with the right additions.",
+      "target": "Dev bir kâğıt ağırlığı olarak işe yarayan ağır bir nesne. Doğru eklemelerle eşyaları onarmakta da faydalı olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "aircompressor_ItemDescription",
+      "source_hash": "0xF6F642C0",
+      "source": "A high pressure air transfer unit, might be useful for things that require copious amounts of air power.",
+      "target": "Yüksek basınçlı bir hava aktarım ünitesi; bol miktarda hava gücü gerektiren şeyler için işe yarayabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "aircanister_ItemDescription",
+      "source_hash": "0xBC63A044",
+      "source": "A high pressure canister.",
+      "target": "Yüksek basınçlı bir tüp.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "receptor_ItemDescription",
+      "source_hash": "0x12A0FFF9",
+      "source": "A high-end optical detector for registering photon emission.",
+      "target": "Foton yayılımını kaydetmek için üst düzey bir optik dedektör.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cpu_ItemDescription",
+      "source_hash": "0x811D8E63",
+      "source": "A high-tech CPU, recovered from something extraordinary.",
+      "target": "Olağanüstü bir şeyden kurtarılan yüksek teknolojili bir işlemci.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cable_fibre_ItemDescription",
+      "source_hash": "0x0120AC06",
+      "source": "A high-tech fibre optic cable, useable in crafting.",
+      "target": "Üretimde kullanılabilen yüksek teknolojili bir fiber optik kablo.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "diode_ItemDescription",
+      "source_hash": "0xADAB73B3",
+      "source": "A high-tech laser diode, used in crafting.",
+      "target": "Üretimde kullanılan yüksek teknolojili bir lazer diyotu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "key_security_ItemDescription",
+      "source_hash": "0xF213734F",
+      "source": "A high-tech security key clearly used to keep important things locked up tight.",
+      "target": "Önemli şeyleri sıkıca kilitli tutmak için kullanıldığı belli olan yüksek teknolojili bir güvenlik anahtarı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "infrared_emitter_ItemDescription",
+      "source_hash": "0x6D547B67",
+      "source": "A high-tech, high-powered infrared emitter.",
+      "target": "Yüksek teknolojili, yüksek güçlü bir kızılötesi verici.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "headlamp_NVG_t2_broken_ItemDescription",
+      "source_hash": "0x98BE9F00",
+      "source": "A highly-advanced image processing apparatus that has seen better days. Perhaps it could be restored to its former operational status.",
+      "target": "Daha iyi günler görmüş, son derece gelişmiş bir görüntü işleme aygıtı. Belki eski çalışma durumuna döndürülebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "core_fragment_ItemDescription",
+      "source_hash": "0xBA5136A8",
+      "source": "A humming piece of simple stone.",
+      "target": "Uğuldayan, sade bir taş parçası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "anomaly_ItemDescription",
+      "source_hash": "0xD992D0A7",
+      "source": "A indecipherable entity that appears to respond to glass and has a peculiar attraction to plant life.",
+      "target": "Cama tepki verdiği görülen ve bitki yaşamına tuhaf bir çekim duyan, çözülemeyen bir varlık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "key_inq_ItemDescription",
+      "source_hash": "0x910CFD26",
+      "source": "A key to many secrets, if not simply a key to a very hefty chest.",
+      "target": "Pek çok sırrın anahtarı — ya da sadece çok ağır bir sandığın anahtarı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "key_porcelain_ItemDescription",
+      "source_hash": "0x0ABC4C26",
+      "source": "A large ceramic key of misty origin.",
+      "target": "Sisli kökenli büyük bir seramik anahtar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "saltrock_ItemDescription",
+      "source_hash": "0xE1C7E2D7",
+      "source": "A large lump of salt, perhaps salvageable into a useable product.",
+      "target": "Büyük bir tuz kütlesi; belki parçalanarak kullanılabilir bir ürüne dönüştürülebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cookingpot_ItemDescription",
+      "source_hash": "0xB345E100",
+      "source": "A large stock pot.",
+      "target": "Büyük bir çorba tenceresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "votv_journal_01_ItemFlavorText",
+      "source_hash": "0x588DE712",
+      "source": "A late entry reads: I believe I have finally located the origin of the secondary signal, which was buried in the interference that continues to plague our reception. RDF tracking clearly indicated a source just east of Dish F, but I surveyed the area and found nothing. It is as if the secondary signal is being generated fom thin air.",
+      "target": "Geç tarihli bir kayıtta şöyle yazıyor: Alımımızı rahatsız etmeye devam eden parazitin içine gömülü ikincil sinyalin kaynağını sonunda tespit ettiğime inanıyorum. RDF takibi açıkça F Çanağı'nın hemen doğusunda bir kaynağı işaret ediyordu, ancak bölgeyi taradım ve hiçbir şey bulamadım. Sanki ikincil sinyal yoktan var ediliyormuş gibi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_05_ItemDescription",
+      "source_hash": "0x899D8CBE",
+      "source": "A ledger consisting of honorifics and last names, denoting a personal knowledge of who they refer to. One item stands out as unique, with far more detail than the rest.",
+      "target": "Unvanlar ve soyadlarından oluşan, bahsedilen kişilere dair şahsi bir tanışıklığı gösteren bir kayıt defteri. Bir madde, diğerlerinden çok daha fazla ayrıntıyla öne çıkıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "canteen_ItemDescription",
+      "source_hash": "0xD843AD94",
+      "source": "A lightweight drinking vessel.",
+      "target": "Hafif bir içme kabı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sydyk_book_01_ItemDescription",
+      "source_hash": "0x965B75B6",
+      "source": "A loosely bound notebook of some vintage.",
+      "target": "Oldukça eski, gevşek ciltli bir defter.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "organ_partial_ItemDescription",
+      "source_hash": "0xCF6ABD42",
+      "source": "A lump of structured tissue and something reminiscent of pottery, harmoniously intertwined.",
+      "target": "Uyum içinde iç içe geçmiş, yapılı doku ve çömleği andıran bir şeyden oluşan bir kütle.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cpu_purple_ItemDescription",
+      "source_hash": "0x6844E7C4",
+      "source": "A modified CPU, recovered from an automoton that is as incredible as it is aggressive.",
+      "target": "Saldırgan olduğu kadar inanılmaz da olan bir otomattan kurtarılan, değiştirilmiş bir işlemci.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sg_book_01_ItemDescription",
+      "source_hash": "0xF5CB0699",
+      "source": "A much-thumbed notebook scrawled with delicate handwriting.",
+      "target": "Sayfaları epey çevrilmiş, zarif bir el yazısıyla karalanmış bir defter.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sensor_ItemDescription",
+      "source_hash": "0xE2DF2CE3",
+      "source": "A multi-band EM sensor.",
+      "target": "Çok bantlı bir elektromanyetik sensör.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "powderedcrystal_ItemDescription",
+      "source_hash": "0x6628EA5E",
+      "source": "A mysterious powdered crystal residue. Tiny arachnids crawl through the sandy substance.",
+      "target": "Gizemli bir toz kristal kalıntısı. Kumlu maddenin içinde minik örümceğimsiler geziniyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_metal_ItemDescription",
+      "source_hash": "0x791FBF32",
+      "source": "A pile of metal. Definitely useful for crafting.",
+      "target": "Bir yığın metal. Üretim için kesinlikle kullanışlı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_arcane_ItemDescription",
+      "source_hash": "0xBE0B838B",
+      "source": "A pile of odd baubles, tokens, and paraphernalia from the Gatekeepers.",
+      "target": "Geçit Bekçileri'nden kalma tuhaf süsler, nişanlar ve teçhizattan oluşan bir yığın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "emptymug_ItemDescription",
+      "source_hash": "0x19C303DE",
+      "source": "A porcelain mug, bereft of any sustenance. ",
+      "target": "İçinde hiçbir besin bulunmayan porselen bir kupa. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "pressuregauge_ItemDescription",
+      "source_hash": "0xB3F1D3A2",
+      "source": "A pressure gauge, used for crafting things of SCIENCE.",
+      "target": "BİLİMSEL şeyler üretmek için kullanılan bir basınç göstergesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "brick_cpu_ItemDescription",
+      "source_hash": "0xD2AD1BF1",
+      "source": "A purpose-made CPU housing, used for crafting electronics that need a little brain inside them.",
+      "target": "İçinde küçük bir beyin gerektiren elektroniklerin üretiminde kullanılan, amaca özel üretilmiş bir işlemci yuvası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "brick_memory_ItemDescription",
+      "source_hash": "0x728B20BE",
+      "source": "A purpose-made data housing, used for crafting electronics that require memory.",
+      "target": "Bellek gerektiren elektroniklerin üretiminde kullanılan, amaca özel üretilmiş bir veri yuvası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "brick_power_ItemDescription",
+      "source_hash": "0x27E3FD35",
+      "source": "A purpose-made power housing, used for crafting electronics that require power.",
+      "target": "Güç gerektiren elektroniklerin üretiminde kullanılan, amaca özel üretilmiş bir güç yuvası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_gunk_ItemDescription",
+      "source_hash": "0x2778EB05",
+      "source": "A putrid, tarry substance.",
+      "target": "Kokuşmuş, katranımsı bir madde.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "pipe_hydro_ItemDescription",
+      "source_hash": "0x0316C15E",
+      "source": "A reinforced pipe capable of withstanding massive pressure, useable in crafting.",
+      "target": "Devasa basınca dayanabilen güçlendirilmiş bir boru; üretimde kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "coal_ItemDescription",
+      "source_hash": "0xEF7DF85B",
+      "source": "A sad lump of soot-covered coal.",
+      "target": "İsle kaplı, hüzünlü bir kömür parçası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_lettuce_ItemDescription",
+      "source_hash": "0x189AE504",
+      "source": "A seed from strange plant.",
+      "target": "Tuhaf bir bitkiden gelen bir tohum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "exorquill_ItemDescription",
+      "source_hash": "0x4B4C5D17",
+      "source": "A sharp biological quill with strange properties. Might be a useful ingredient.",
+      "target": "Tuhaf özelliklere sahip keskin bir biyolojik tüy. Kullanışlı bir malzeme olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "transcendium_ItemDescription",
+      "source_hash": "0x36780C44",
+      "source": "A shimmering proto-crystalline ore with swirling patterns and geometric oddities.",
+      "target": "Dönen desenlere ve geometrik tuhaflıklara sahip, parıldayan bir ön-kristal cevheri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sugarcrystal_ItemDescription",
+      "source_hash": "0x633703C1",
+      "source": "A shiny gem composed of a sugar-like substance. Must be salvaged into a useable form.",
+      "target": "Şeker benzeri bir maddeden oluşan parlak bir mücevher. Kullanılabilir bir forma dönüştürmek için parçalanmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gloweye_ItemDescription",
+      "source_hash": "0x2EAEFB66",
+      "source": "A single, still-glowing eye from a Darkwater denizen.",
+      "target": "Bir Karanlıksu sakininden alınan, hâlâ parlayan tek bir göz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "eel_fat_ItemDescription",
+      "source_hash": "0xFBB26953",
+      "source": "A slice of hearty, now-dormant fat from an electrically-inclined water creature.",
+      "target": "Elektriğe yatkın bir su canlısından alınan, artık uyuşuk durumdaki doyurucu bir yağ dilimi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "feces_skink_ItemDescription",
+      "source_hash": "0x4797135E",
+      "source": "A small bag of alien feces. Might make good fertilizer.",
+      "target": "Küçük bir torba uzaylı dışkısı. İyi gübre olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "feces_ItemDescription",
+      "source_hash": "0x380ECB38",
+      "source": "A small bag of feces. Might make good fertilizer.",
+      "target": "Küçük bir torba dışkı. İyi gübre olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "motor_ItemDescription",
+      "source_hash": "0x79508C83",
+      "source": "A small electrical motor. Useable in crafting.",
+      "target": "Küçük bir elektrik motoru. Üretimde kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "controller_ItemDescription",
+      "source_hash": "0xFE2E8E86",
+      "source": "A small electronic device for controlling electronics.",
+      "target": "Elektronikleri kontrol etmek için küçük bir elektronik cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "book_journal_ItemDescription",
+      "source_hash": "0xAC8B38F7",
+      "source": "A small field journal inscribed with a meticulous script.",
+      "target": "Titiz bir el yazısıyla yazılmış küçük bir saha günlüğü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gunrepairkit_t1_ItemDescription",
+      "source_hash": "0x44B2C54F",
+      "source": "A small gun repair kit, capable of fixing light firearms.",
+      "target": "Hafif ateşli silahları tamir edebilen küçük bir silah onarım kiti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "silverchain_ItemDescription",
+      "source_hash": "0x3DEA78C4",
+      "source": "A small sterling chain in need of a good polishing.",
+      "target": "İyi bir parlatmaya ihtiyaç duyan küçük bir som gümüş zincir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_01_ItemDescription",
+      "source_hash": "0x8300DC42",
+      "source": "A small tome, perhaps part of a larger whole, and not great condition.",
+      "target": "Belki de daha büyük bir bütünün parçası olan ve pek iyi durumda olmayan küçük bir cilt.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "magalloy_ItemDescription",
+      "source_hash": "0x43556FD3",
+      "source": "A small, dense magnetic component.",
+      "target": "Küçük, yoğun bir manyetik bileşen.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "censer_ItemFlavorText",
+      "source_hash": "0x590648E5",
+      "source": "A smell of unknown incense wafts gently from the vessel.",
+      "target": "Kaptan bilinmeyen bir tütsü kokusu usulca yükseliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "lens_ItemDescription",
+      "source_hash": "0x45B709E4",
+      "source": "A smooth glass lens, useable in crafting.",
+      "target": "Üretimde kullanılabilen pürüzsüz bir cam mercek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "steelcable_ItemDescription",
+      "source_hash": "0x3F7AEA31",
+      "source": "A spool of a strong steel cable.",
+      "target": "Güçlü bir çelik halat makarası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "aloe_ItemDescription",
+      "source_hash": "0xEB1DB06D",
+      "source": "A sticky balm with some useful qualities.",
+      "target": "Bazı faydalı özelliklere sahip yapışkan bir merhem.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gem_ItemDescription",
+      "source_hash": "0xC81B8289",
+      "source": "A strange gem from somewhere else.",
+      "target": "Başka bir yerden gelen tuhaf bir mücevher.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "essence_reaper_ItemDescription",
+      "source_hash": "0x0B93DF36",
+      "source": "A strange orb from the evernight realm.",
+      "target": "Sonsuz gece diyarından gelen tuhaf bir küre.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "alienwheat_ItemDescription",
+      "source_hash": "0x77FDB250",
+      "source": "A strange wheat from another, even stranger place. Possible healing properties.",
+      "target": "Başka, hatta daha da tuhaf bir yerden gelen tuhaf bir buğday. İyileştirici özellikleri olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "acid_ItemDescription",
+      "source_hash": "0x7A7C14F0",
+      "source": "A strong acidic chemical, used in crafting.",
+      "target": "Üretimde kullanılan güçlü, asidik bir kimyasal.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "enethiol_ItemDescription",
+      "source_hash": "0xA4E32326",
+      "source": "A strong chemical, used in crafting.",
+      "target": "Üretimde kullanılan güçlü bir kimyasal.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "hose_reinforced_ItemDescription",
+      "source_hash": "0xFF885B1A",
+      "source": "A strong hose, sufficient to withstand large amounts of pressure.",
+      "target": "Yüksek miktarda basınca dayanmaya yetecek kadar güçlü bir hortum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "woodplank_reinforced_ItemDescription",
+      "source_hash": "0x1A35C308",
+      "source": "A strong piece of wood, should be sufficient to create barricades and more.",
+      "target": "Barikatlar ve daha fazlasını oluşturmaya yetecek kadar güçlü bir tahta parçası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "bucket_wooden_ItemDescription",
+      "source_hash": "0x31B5CD3D",
+      "source": "A sturdy bucket made from aged wood.",
+      "target": "Eskitilmiş ahşaptan yapılmış sağlam bir kova.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "pipe_metal_ItemDescription",
+      "source_hash": "0x019B7843",
+      "source": "A sturdy metal pipe. Useable in crafting.",
+      "target": "Sağlam bir metal boru. Üretimde kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "royal_crown_ItemDescription",
+      "source_hash": "0x96FDB983",
+      "source": "A stylized emanation of IS-0083.",
+      "target": "IS-0083'ün stilize bir tezahürü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_ropeplant_ItemDescription",
+      "source_hash": "0x5A0CF9F3",
+      "source": "A tenacious seed from a hanging plant with a traveling vine.",
+      "target": "Gezgin sarmaşıklı, sarkık bir bitkiden gelen inatçı bir tohum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "fishglue_ItemDescription",
+      "source_hash": "0x666BC4B3",
+      "source": "A thick and salt-scented adhesive.",
+      "target": "Koyu kıvamlı ve tuz kokulu bir yapıştırıcı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "carapace_plutonic_ItemDescription",
+      "source_hash": "0x5739A331",
+      "source": "A thick and sturdy hide, near impenetrable, punctuated by gooey globs: an alien growth of acidic pustules.",
+      "target": "Neredeyse delinmez, kalın ve sağlam bir kabuk; yer yer yapışkan damlacıklarla bezeli: asidik kabarcıklardan oluşan bir uzaylı oluşumu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ichor_ItemDescription",
+      "source_hash": "0xD28CC385",
+      "source": "A thick blue liquid with transdimensional tendencies.",
+      "target": "Boyutlararası eğilimlere sahip koyu kıvamlı mavi bir sıvı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_composer_ItemDescription",
+      "source_hash": "0x00EB4E0E",
+      "source": "A thick remnant of shell, with a resonance similar to heated clay.",
+      "target": "Pişmiş kilinkine benzer bir rezonansa sahip, kalın bir kabuk kalıntısı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_kevlar_ItemDescription",
+      "source_hash": "0x42F8D4BA",
+      "source": "A tight stack of extremely strong, heat-resistant textiles.",
+      "target": "Son derece güçlü, ısıya dayanıklı tekstillerden oluşan sıkı bir istif.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cog_ItemDescription",
+      "source_hash": "0xD86BDC00",
+      "source": "A toothed cog for engaging spinning objects. Useable in crafting.",
+      "target": "Dönen nesneleri kavramak için dişli bir çark. Üretimde kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "blood_plutonic_ItemDescription",
+      "source_hash": "0x7B80FCD6",
+      "source": "A uniquely thick substance, possibly a type of blood, with strange chemical properties... And possibly usable as an accelerant in the right conditions.",
+      "target": "Tuhaf kimyasal özelliklere sahip, muhtemelen bir tür kan olan benzersiz derecede koyu bir madde... Ve doğru koşullarda hızlandırıcı olarak kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "crackedlight_ItemDescription",
+      "source_hash": "0x79A0352C",
+      "source": "A useful collection of components from a military-grade shoulder-lamp, but none of them intact.",
+      "target": "Askerî sınıf bir omuz lambasından alınan kullanışlı bileşenler koleksiyonu, ancak hiçbiri sağlam değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "hose_ItemDescription",
+      "source_hash": "0xD04AFAD2",
+      "source": "A very basic hose, useable in crafting.",
+      "target": "Üretimde kullanılabilen çok basit bir hortum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "thermocell_ItemDescription",
+      "source_hash": "0xBC51EE04",
+      "source": "A very hot, very powerful power cell. Stings to hold, in a warm sort of way.",
+      "target": "Çok sıcak, çok güçlü bir güç hücresi. Tutması sıcak bir şekilde acıtıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "votv_harddrive_ItemDescription",
+      "source_hash": "0xDCCF91CC",
+      "source": "A very sturdy, high-density optic cassette.",
+      "target": "Çok sağlam, yüksek yoğunluklu bir optik kaset.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "liquidcrystal_ItemDescription",
+      "source_hash": "0xF454746E",
+      "source": "A vial containing some sort of liquid crystal.",
+      "target": "Bir tür sıvı kristal içeren bir şişe.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "oil_fish_ItemDescription",
+      "source_hash": "0x2330E583",
+      "source": "A viscous oil derived from fish flesh. ",
+      "target": "Balık etinden elde edilen koyu kıvamlı bir yağ. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "tablet_wax_02_ItemDescription",
+      "source_hash": "0xB46B0844",
+      "source": "A wax tablet inscribed with roughly scratched notes.",
+      "target": "Kabaca kazınmış notlar içeren bir balmumu tablet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "tablet_wax_03_ItemDescription",
+      "source_hash": "0x86CEB862",
+      "source": "A wax tablet with a faint inscription.",
+      "target": "Silik bir yazıt içeren bir balmumu tablet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sydyk_book_03_ItemDescription",
+      "source_hash": "0xC0B26DAE",
+      "source": "A weathered testament.",
+      "target": "Yıpranmış bir ahit.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "composer_tablet_ItemDescription",
+      "source_hash": "0x9A425DAB",
+      "source": "A worn ceramic-like artefact, engraved with what appears to be words and symbols.",
+      "target": "Üzerine kelimeler ve semboller gibi görünen şeyler kazınmış, yıpranmış seramik benzeri bir eser.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "votv_journal_01_ItemDescription",
+      "source_hash": "0x01C9F2C0",
+      "source": "A worn notebook crammed with cramped handwriting and technical diagrams.",
+      "target": "Sıkışık el yazısı ve teknik şemalarla tıka basa dolu yıpranmış bir defter.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sg_book_02_ItemDescription",
+      "source_hash": "0x9D1743BE",
+      "source": "A worn notebook etched with a fine handscript.",
+      "target": "İnce bir el yazısıyla işlenmiş yıpranmış bir defter.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "royal_coin_ItemFlavorText",
+      "source_hash": "0xF6A4E30E",
+      "source": "Acquired from IS-0083, this coin comes with as many questions about its material makeup as there are around space penguins with an economy.",
+      "target": "IS-0083'ten elde edilen bu madeni para, malzeme yapısı hakkında olduğu kadar ekonomisi olan uzay penguenleri hakkında da bir o kadar soru işaretini beraberinde getiriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_05_ItemName",
+      "source_hash": "0xEE8E68E0",
+      "source": "Agents of the Deceiver",
+      "target": "Aldatıcının Ajanları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "aircompressor_ItemName",
+      "source_hash": "0x7CA70A4F",
+      "source": "Air Compressor",
+      "target": "Hava Kompresörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "aloe_ItemName",
+      "source_hash": "0x44C6B891",
+      "source": "Aloe",
+      "target": "Aloe",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "book_journal_ItemFlavorText",
+      "source_hash": "0x3E5F3CFC",
+      "source": "Although not general orthodoxy, it is a foundational tenet of the Sagittarii code that they perform a divine act by releasing the spirit from the flesh.",
+      "target": "Genel ortodoksluk olmasa da, ruhu bedenden azat ederek ilahi bir eylem gerçekleştirdikleri Sagittarii yasasının temel bir ilkesidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_bolt_ItemDescription",
+      "source_hash": "0xCA2B8C21",
+      "source": "Ammo for a basic crossbow.",
+      "target": "Basit bir arbalet için cephane.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_rebarbolt_ItemDescription",
+      "source_hash": "0x8503E87B",
+      "source": "Ammo for a high-tech crossbow.",
+      "target": "Yüksek teknolojili bir arbalet için cephane.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_308_ItemDescription",
+      "source_hash": "0x0A1C4B47",
+      "source": "Ammo for any .308 weapon.",
+      "target": "Herhangi bir .308 silah için cephane.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_Magnum_ItemDescription",
+      "source_hash": "0xA29E1DCC",
+      "source": "Ammo for any .357 Magnum weapon.",
+      "target": "Herhangi bir .357 Magnum silah için cephane.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_40mm_ItemDescription",
+      "source_hash": "0x817D71AE",
+      "source": "Ammo for any 40mm launcher.",
+      "target": "Herhangi bir 40mm fırlatıcı için cephane.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_556_ItemDescription",
+      "source_hash": "0x16C1D8D2",
+      "source": "Ammo for any 5.56 weapon.",
+      "target": "Herhangi bir 5.56 silah için cephane.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_9mm_ItemDescription",
+      "source_hash": "0x0A349385",
+      "source": "Ammo for any 9mm weapon.",
+      "target": "Herhangi bir 9mm silah için cephane.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_12g_ItemDescription",
+      "source_hash": "0x293C6019",
+      "source": "Ammo for any shotgun.",
+      "target": "Herhangi bir pompalı tüfek için cephane.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cpu_red_ItemDescription",
+      "source_hash": "0xA0F03BDB",
+      "source": "An advanced CPU, corrupted by some kind of abyssal growth.",
+      "target": "Bir tür dipsiz büyüme tarafından bozulmuş gelişmiş bir işlemci.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "bandage_t2_ItemDescription",
+      "source_hash": "0x0ED5FA7F",
+      "source": "An advanced bandage that will completely stop heavy bleeding.",
+      "target": "Ağır kanamayı tamamen durduracak gelişmiş bir bandaj.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "quantumglass_ItemDescription",
+      "source_hash": "0x5672A397",
+      "source": "An alien crystal refined into an extraordinary glass material.",
+      "target": "Olağanüstü bir cam malzemeye işlenmiş bir uzaylı kristali.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "queenbee_ItemDescription",
+      "source_hash": "0x3C9A46AC",
+      "source": "An almost-familiar insect, but far more dazzling. She's dormant, but could become active with the right housing.",
+      "target": "Neredeyse tanıdık bir böcek ama çok daha göz kamaştırıcı. Şu an uykuda ama doğru yuvayla aktif hale gelebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "glowshard_ItemDescription",
+      "source_hash": "0xBA099311",
+      "source": "An anomalous glowing shard. Its surface seems to emit a white light with no discernible origin.",
+      "target": "Anomalili, parlayan bir parça. Yüzeyi belirgin bir kaynağı olmayan beyaz bir ışık yayıyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "crossbow_broken_ItemDescription",
+      "source_hash": "0xDD0A09E7",
+      "source": "An archaic crossbow, sundered and broken, but perhaps not beyond repair.",
+      "target": "Parçalanmış ve kırılmış arkaik bir arbalet, ama belki de onarılmayacak durumda değildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_paper_ItemDescription",
+      "source_hash": "0x7DFC1DE7",
+      "source": "An assortment of paper scraps.",
+      "target": "Çeşitli kâğıt parçaları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "eel_organ_ItemDescription",
+      "source_hash": "0xD39FF803",
+      "source": "An electrolyte-based organ, toxic no doubt, and still snapping angrily with electricity. Sourced from the eery waters of a distant village.",
+      "target": "Elektrolit bazlı bir organ; şüphesiz zehirli ve hâlâ öfkeyle elektrik saçıyor. Uzak bir köyün ürkütücü sularından elde edilmiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "key_ornate_ItemDescription",
+      "source_hash": "0x2225CF13",
+      "source": "An elegant key, typically held by The Order's higher-ranked operatives.",
+      "target": "Genellikle Düzen'in üst rütbeli ajanları tarafından taşınan zarif bir anahtar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "projectionmatrix_ItemDescription",
+      "source_hash": "0x01CAB908",
+      "source": "An exceedingly powerful beam projector. Useable in crafting.",
+      "target": "Son derece güçlü bir ışın projektörü. Üretimde kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "carbonplating_ItemDescription",
+      "source_hash": "0x6A2EA48F",
+      "source": "An extra-strong composite built from a mix of earthly and alien materials.",
+      "target": "Dünya dışı ve dünyalı malzemelerin karışımından yapılmış ekstra güçlü bir kompozit.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "storagechip_ItemDescription",
+      "source_hash": "0xF7B97C12",
+      "source": "An extremely dense storage device with a built-in neural bridge. Almost anything could fit inside here.",
+      "target": "Dahili sinirsel köprüye sahip son derece yoğun bir depolama cihazı. İçine neredeyse her şey sığabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "mage_eye_ItemDescription",
+      "source_hash": "0x632C4ADE",
+      "source": "An eye that once belonged to a Gatekeeper Mystagogue -- or perhaps still does.",
+      "target": "Bir zamanlar bir Geçit Bekçisi Mistagogu'na ait olan bir göz — ya da belki hâlâ öyledir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "slushie_ItemDescription",
+      "source_hash": "0x95C1753D",
+      "source": "An ice cold beverage with a kick of flavor. May cause a slight chill.",
+      "target": "Aroma patlamalı buz gibi bir içecek. Hafif bir üşümeye yol açabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "refinedcarbon_ItemDescription",
+      "source_hash": "0x842BA71B",
+      "source": "An immaculate and peculiar carbon spheroid.",
+      "target": "Kusursuz ve tuhaf bir karbon küremsi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "motionmod_ItemDescription",
+      "source_hash": "0xFD7F4D17",
+      "source": "An incredibly high-tech and possibly stolen technology that can provide exaggerated motion at almost zero cost.",
+      "target": "Neredeyse sıfır maliyetle abartılı hareket sağlayabilen, inanılmaz derecede yüksek teknolojili ve muhtemelen çalıntı bir teknoloji.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gunrepairkit_t2_ItemDescription",
+      "source_hash": "0x72DBB0B0",
+      "source": "An intermediate gun repair kit, capable of fixing medium-sized firearms.",
+      "target": "Orta boy ateşli silahları tamir edebilen orta seviye bir silah onarım kiti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "oil_robot_ItemDescription",
+      "source_hash": "0xD6119161",
+      "source": "An oily extract from a robot, could be some kind of grease for the joints, could be something else.",
+      "target": "Bir robottan elde edilen yağlı bir özüt; eklemler için bir tür gres de olabilir, başka bir şey de.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "pocketwatch_ItemDescription",
+      "source_hash": "0xF233329C",
+      "source": "An old time-telling device, full of useful little components.",
+      "target": "Kullanışlı küçük bileşenlerle dolu eski bir zaman ölçer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "lodestone_ItemDescription",
+      "source_hash": "0x48AD3A7A",
+      "source": "An ornately wrought, innately alien cube composed of a porous but immensely strong material.",
+      "target": "Gözenekli ama son derece güçlü bir malzemeden yapılmış, süslü bir şekilde işlenmiş, doğası gereği uzaylı bir küp.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "lodestone_fragment_ItemDescription",
+      "source_hash": "0x35155063",
+      "source": "An unsettling piece of an inexplicable object.",
+      "target": "Açıklanamaz bir nesnenin huzursuz edici bir parçası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "anomaly_ItemName",
+      "source_hash": "0x179492F2",
+      "source": "Anomaly",
+      "target": "Anomali",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_ItemName",
+      "source_hash": "0x37CBF522",
+      "source": "Antelight Seed",
+      "target": "Antefener Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gel_ItemName",
+      "source_hash": "0x4F41CD19",
+      "source": "Anteverse Gel",
+      "target": "Anteverse Jeli",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gem_ItemName",
+      "source_hash": "0xF7FDAA7C",
+      "source": "Anteverse Gem",
+      "target": "Anteverse Mücevheri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "alienwheat_ItemName",
+      "source_hash": "0x39825970",
+      "source": "Anteverse Wheat",
+      "target": "Anteverse Buğdayı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_wheat_ItemName",
+      "source_hash": "0xD436D11C",
+      "source": "Anteverse Wheat Seed",
+      "target": "Anteverse Buğdayı Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "goo_exor_ItemName",
+      "source_hash": "0xDC0D013F",
+      "source": "Anti-Fungal Gelatin",
+      "target": "Mantar Karşıtı Jelatin",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "anvil_ItemName",
+      "source_hash": "0x33AAACCE",
+      "source": "Anvil",
+      "target": "Örs",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "FULLWATERPOT_ItemDescription",
+      "source_hash": "0xFD88381A",
+      "source": "Any sort of pot of water, filled to the brim with clean water.",
+      "target": "Ağzına kadar temiz suyla dolu herhangi bir su tenceresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_arcane_ItemName",
+      "source_hash": "0xA7FB97CF",
+      "source": "Arcane Scrap",
+      "target": "Gizemli Hurda",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "grease_ItemName",
+      "source_hash": "0xAD259490",
+      "source": "Axle Grease",
+      "target": "Aks Gresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "feces_ItemName",
+      "source_hash": "0x4CCC6482",
+      "source": "Bag of Feces",
+      "target": "Dışkı Torbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "feces_skink_ItemName",
+      "source_hash": "0x5847B8D5",
+      "source": "Bag of Vibrant Feces",
+      "target": "Canlı Dışkı Torbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "bandage_ItemName",
+      "source_hash": "0x09E65FF5",
+      "source": "Bandage",
+      "target": "Bandaj",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "wax_ItemName",
+      "source_hash": "0xCE7552E0",
+      "source": "Beeswax",
+      "target": "Balmumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_bio_ItemName",
+      "source_hash": "0x8C79AEBB",
+      "source": "Bio Scrap",
+      "target": "Biyo Hurda",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_glass_ItemDescription",
+      "source_hash": "0x40A8CA4B",
+      "source": "Bits and pieces of collected glass.",
+      "target": "Toplanmış cam parçacıkları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_gunk_ItemName",
+      "source_hash": "0x8250C91F",
+      "source": "Black Gunk",
+      "target": "Kara Çamur",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "oil_black_ItemName",
+      "source_hash": "0x5903AFEC",
+      "source": "Black Oil",
+      "target": "Kara Yağ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_blue_ItemName",
+      "source_hash": "0xE4E7C180",
+      "source": "Blue Antelight Seed",
+      "target": "Mavi Antefener Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "fishbones_ItemDescription",
+      "source_hash": "0x37975C0B",
+      "source": "Bones from a fish of some kind.",
+      "target": "Bir tür balığa ait kemikler.",
+      "status": "translated"
+    }
+  ]
+}

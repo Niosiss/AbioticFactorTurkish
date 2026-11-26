@@ -1,0 +1,1000 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_Emails__part02",
+  "namespace": "DT_Emails",
+  "part": 2,
+  "entries": [
+    {
+      "namespace": "DT_Emails",
+      "key": "Demo_email_Background_02_EmailSections_Index0_EmailText",
+      "source_hash": "0x07B9E050",
+      "source": "H, \r\nSo we finally caught one of those dog things. KP called it a 'peccary' until she realized how large it was. I've noticed their behaviour is different here than in Anteverse 2. She has a theory that the lower entropy on this side makes their biochemistry more potent. They're stronger. It certainly seems more angry.",
+      "target": "H, \r\nSonunda şu köpek benzeri şeylerden birini yakaladık. KP ne kadar iri olduğunu fark edene kadar ona 'pekari' diyordu. Burada davranışlarının Anteverse 2'dekinden farklı olduğunu fark ettim. KP, bu taraftaki düşük entropinin biyokimyalarını daha güçlü hâle getirdiğine dair bir teori ortaya attı. Daha güçlüler. Kesinlikle daha öfkeli görünüyorlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_SGscribblings_EmailSections_Index1_EmailText",
+      "source_hash": "0x40AFE4E7",
+      "source": "Hah. You know her favorite color? Careful, Casanova.",
+      "target": "Hah. En sevdiği rengi de biliyor musun? Dikkat et, Kazanova.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Boston_EmailSections_Index0_EmailText",
+      "source_hash": "0xFFE8D338",
+      "source": "Hanok, what's going on? I ran into a TR team member this morning - here in Boston - but didn't recognize her. I didn't even realise they were still operating. She seemed quite disoriented, and asked about the state of things 'in this anteverse'. I told her, because her clearance checked out. Am I crazy?",
+      "target": "Hanok, neler oluyor? Bu sabah — burada, Boston'da — bir TR ekibi üyesiyle karşılaştım ama onu tanıyamadım. Hâlâ faaliyet gösterdiklerini bile bilmiyordum. Oldukça şaşkın görünüyordu ve 'bu anteverse'te' işlerin nasıl gittiğini sordu. Yetkisi doğrulandığı için söyledim. Deliriyor muyum?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Splints_SubjectLineText",
+      "source_hash": "0x627F34C9",
+      "source": "Hardcore",
+      "target": "Sert iş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_LawnmowerMan_EmailSections_Index3_EmailText",
+      "source_hash": "0x6BB483AC",
+      "source": "Have you been talking to Wakeman again?",
+      "target": "Yine Wakeman'la mı konuşuyorsun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_fragment_EmailSections_Index3_EmailText",
+      "source_hash": "0x6D1237E2",
+      "source": "Have you had a chance to study 0052?",
+      "target": "0052'yi inceleme fırsatın oldu mu?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Smeuse_EmailSections_Index1_EmailText",
+      "source_hash": "0x04F3DA42",
+      "source": "He's Scottish. They talk like that. And you've seen a smeuse, you just didn't know it.",
+      "target": "Kendisi İskoç. Öyle konuşurlar. Hem sen de bir 'smeuse' görmüşsündür, sadece adını bilmiyordun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_TempleOfStone_SubjectLineText",
+      "source_hash": "0x28A650F6",
+      "source": "Hellenic",
+      "target": "Helenik",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Alps_Manse_EmailSections_Index1_EmailText",
+      "source_hash": "0x291604B6",
+      "source": "Hello Derek - we're processing your request. IS-0134 is a high-risk subject, so getting everything lined up may take a while. In the meantime, I'll send you Dr. Moreau's materials research. We hope you find them interesting.",
+      "target": "Merhaba Derek — talebini işleme alıyoruz. IS-0134 yüksek riskli bir özne, bu yüzden her şeyi ayarlamak biraz zaman alabilir. Bu arada sana Dr. Moreau'nun malzeme araştırmalarını göndereceğim. İlginç bulacağını umuyoruz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_SignalGuardHouse_02_EmailSections_Index0_EmailText",
+      "source_hash": "0x17F599CE",
+      "source": "Hello again,\r\n\r\nI had no response to my previous requests for assistance, but I now have several other issues of concern.\r\n\r\nAs well as console malfunctions, which continue, the power system here suffers frequent outages, the server system shuts down at random moments, the signal processor has a recurrent 'sensor error', and the radar system cannot maintain its calibration for more than a few days, so the tracking system is almost useless.\r\n\r\nIf someone would please reply to this, even just to tell me who I should be directing my communications to, it would be greatly appreciated.",
+      "target": "Tekrar merhaba,\r\n\r\nÖnceki yardım taleplerime hiçbir yanıt alamadım, ancak şu anda endişe verici birkaç başka sorunum daha var.\r\n\r\nDevam eden konsol arızalarının yanı sıra buradaki güç sistemi sık sık kesintiye uğruyor, sunucu sistemi rastgele anlarda kapanıyor, sinyal işlemcisi sürekli 'sensör hatası' veriyor ve radar sistemi kalibrasyonunu birkaç günden fazla koruyamıyor; bu yüzden takip sistemi neredeyse tamamen işe yaramaz hâlde.\r\n\r\nBirisi lütfen buna yanıt verebilirse, en azından iletişimlerimi kime yönlendirmem gerektiğini söylese bile çok makbule geçer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_SignalGuardHouse_01_EmailSections_Index0_EmailText",
+      "source_hash": "0x6D28B5AC",
+      "source": "Hello,\r\n\r\nApologies for the undirected email, but I'm unsure who to contact. A piece of ASO equipment appears to be malfunctioning, and I need assistance.\r\n\r\nThe issue is with one of the consoles on Dish C, which is intermittently going offline.\r\n\r\nWho do I contact for help with this?\r\n\r\nThank you for your time.",
+      "target": "Merhaba,\r\n\r\nDoğrudan bir alıcıya yönlendirilmemiş bu e-posta için özür dilerim, ancak kiminle iletişime geçeceğimden emin değilim. Bir ASO ekipmanı arızalanıyor gibi görünüyor ve yardıma ihtiyacım var.\r\n\r\nSorun C Çanağı'ndaki konsollardan birinde; aralıklarla çevrimdışı oluyor.\r\n\r\nBu konuda yardım için kiminle iletişime geçmeliyim?\r\n\r\nVakit ayırdığınız için teşekkür ederim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_NASA_probe_EmailSections_Index0_EmailText",
+      "source_hash": "0xAA211A57",
+      "source": "Here are those images from Roamer probe - note these are classified Tier 3, and should be treated accordingly. They have no idea we have these.",
+      "target": "İşte Roamer sondasından gelen o görüntüler — bunların Seviye 3 gizli sınıfında olduğunu ve buna göre muamele görmesi gerektiğini unutma. Bunların elimizde olduğundan haberleri bile yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_shard_EmailSections_Index0_EmailText",
+      "source_hash": "0x5568D4D3",
+      "source": "Hey Fyodor,\r\nI was supposed to be running PSM tests on IS-0010, but ... it's not there. Did someone check the Shard out and forget to fill out the form!?",
+      "target": "Selam Fyodor,\r\nIS-0010 üzerinde PSM testleri yapmam gerekiyordu ama... yerinde yok. Biri Parça'yı dışarı çıkarıp formu doldurmayı mı unuttu!?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_EnemyCarbuncle_EmailSections_Index1_EmailText",
+      "source_hash": "0xB218E687",
+      "source": "Hey Isaiah, \r\nHow did you manage it? I've been forced to work with dead specimens.\r\n\r\nIncidentally, autopsies suggest they're the second stage in the lifecycle of a metamorphic creature, starting with 171. I'm beginning to wonder if it's possible that all the A2 specimens are connected?",
+      "target": "Selam Isaiah, \r\nNasıl başardın? Ben ölü numunelerle çalışmak zorunda kaldım.\r\n\r\nBu arada, otopsiler bunların 171 ile başlayan metamorfik bir yaratığın yaşam döngüsündeki ikinci aşama olduğunu düşündürüyor. Tüm A2 numunelerinin birbiriyle bağlantılı olması mümkün mü diye merak etmeye başladım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_GKrecruitment_EmailSections_Index0_EmailText",
+      "source_hash": "0xBD5ACE65",
+      "source": "Hey Jan, do you remember asking me where I thought the GKs came from, where they found them?",
+      "target": "Selam Jan, bana Geçit Bekçileri'nin nereden geldiğini, onları nerede bulduklarını düşündüğümü sorduğunu hatırlıyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_TimeOff_EmailSections_Index0_EmailText",
+      "source_hash": "0x66733AC8",
+      "source": "Hey Jane. Several of the Labs team missed their alloted leave last month (due to an influx of specimens from A2). They'll be getting extended leave this month. So just a heads up Labs Sector is gonna be a little shortstaffed for a few weeks.",
+      "target": "Selam Jane. Laboratuvar ekibinden birkaç kişi geçen ayki izinlerini kullanamadı (A2'den gelen yoğun numune akışı nedeniyle). Bu ay uzatılmış izin yapacaklar. Yani Laboratuvar Sektörü birkaç hafta boyunca biraz eksik personelle çalışacak, bilgin olsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Murkweed_02_EmailSections_Index0_EmailText",
+      "source_hash": "0x0B549EF9",
+      "source": "Hey Katherine, Idris - where did you say you collected that Murkweed?",
+      "target": "Selam Katherine, Idris — o Kasvetotu'nu nereden topladığınızı söylemiştiniz?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Office_Gibbing_EmailSections_Index0_EmailText",
+      "source_hash": "0x6C2A6A60",
+      "source": "Hey Kintaro, I'm looking for a gift for friend of mine who loves cooking. Any thoughts?",
+      "target": "Selam Kintaro, yemek yapmayı çok seven bir arkadaşım için hediye arıyorum. Bir fikrin var mı?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_MF_MineTunnels_EmailSections_Index1_EmailText",
+      "source_hash": "0xEC40130B",
+      "source": "Hey Sarah, I've got the map information you requested. I'll run you through them tomorrow, because there's areas you'll need to avoid. The TR team lost an IC in there a while back. It's been causing us trouble for months.",
+      "target": "Selam Sarah, istediğin harita bilgilerini aldım. Yarın üzerinden geçeriz çünkü uzak durman gereken bölgeler var. TR ekibi bir süre önce orada bir IC kaybetti. Aylardır başımıza dert açıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Dam_Glowworms_EmailSections_Index0_EmailText",
+      "source_hash": "0xE4305D06",
+      "source": "Hey Steven,\r\n\r\nQuick question. I was in the Dam doing some work with 0142 this week, and I noticed something.\r\n\r\nHave the glowworms been moving? I swear they've all moved since I was here last. Have you noticed anything?",
+      "target": "Selam Steven,\r\n\r\nKısa bir soru. Bu hafta 0142 ile ilgili bazı işler için Baraj'daydım ve bir şey fark ettim.\r\n\r\nAteş böceği kurtçukları hareket mi ediyor? En son buraya geldiğimden beri hepsinin yer değiştirdiğine yemin edebilirim. Sen bir şey fark ettin mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Onboarding_EmailSections_Index0_EmailText",
+      "source_hash": "0xAC818397",
+      "source": "Hey guys, \r\n\r\nWho handles onboarding transfers from Springer?\r\n\r\nWe've got a few people coming in over the next couple of weeks and I need to know who to pass them onto after the safety briefing.",
+      "target": "Selam millet, \r\n\r\nSpringer'dan gelen transferlerin işe alım sürecini kim yürütüyor?\r\n\r\nÖnümüzdeki birkaç hafta içinde birkaç kişi geliyor ve güvenlik brifinginden sonra onları kime yönlendirmem gerektiğini bilmem gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Kylie02_EmailSections_Index0_EmailText",
+      "source_hash": "0xA2BAC21C",
+      "source": "Hey, if I can ask a favor, I'm currently working the kinks out of the hardlight muxer. I'm running up against some serious signal bandwidth limitations. Can I run the issue past you?",
+      "target": "Selam, senden bir iyilik isteyebilir miyim? Şu anda sert-ışık çoklayıcısındaki pürüzleri gidermeye çalışıyorum. Ciddi bir sinyal bant genişliği kısıtlamasına takıldım. Sorunu sana danışabilir miyim?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Voussoir_Signals_EmailSections_Index0_EmailText",
+      "source_hash": "0xE49C14D0",
+      "source": "Hey, it's me again.\r\n\r\nThis is getting a little weird... My friend from ASO just sent me this data on the down-low. You might recall they've got that VLA just over the range from Voussoir. \r\n\r\nThey've picked up some pretty remarkable signals recently, and some uncomfortable ones at that. We both thought it was a planet, initially.\r\n\r\nPlease check over this data and see if I've missed anything. I'm hoping I'm just being a bit paranoid. These mountains will do that to you.",
+      "target": "Selam, yine ben.\r\n\r\nBu iş biraz tuhaflaşmaya başladı... ASO'daki arkadaşım bu verileri bana el altından gönderdi. Voussoir'ın hemen sırtının ötesinde şu VLA tesisleri olduğunu hatırlarsın. \r\n\r\nSon zamanlarda oldukça sıra dışı, hatta rahatsız edici bazı sinyaller yakalamışlar. Başta ikimiz de bunun bir gezegen olduğunu sandık.\r\n\r\nLütfen bu verilere bir göz at ve gözden kaçırdığım bir şey olup olmadığına bak. Umarım sadece biraz paranoyaklaşıyorumdur. Bu dağlar insana bunu yapıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Tutorial_2_EmailSections_Index0_EmailText",
+      "source_hash": "0x11CFF204",
+      "source": "Hey, you asked me to get in touch if we found any applications for new materials. You remember that fungus Lenora's team brought back? We did some tests. This stuff makes penicillin look like tapwater.",
+      "target": "Selam, yeni malzemeler için herhangi bir kullanım alanı bulursak haber vermemi istemiştin. Lenora'nın ekibinin getirdiği o mantarı hatırlıyor musun? Birkaç test yaptık. Bu şey penisilini musluk suyu gibi gösteriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Sub_EmailSections_Index1_EmailText",
+      "source_hash": "0x1A0F56AC",
+      "source": "Hi Archie - we're moving as fast as we can. We'll be starting to assemble the prototype in the bay this week. But please be aware, it's going to be several weeks of work and testing before it's waterworthy. Until then, it's just a fancy bathtoy.",
+      "target": "Selam Archie — olabildiğince hızlı ilerliyoruz. Bu hafta bölmede prototipin montajına başlayacağız. Ama lütfen şunu bil: Suya dayanıklı hâle gelmesi için birkaç haftalık çalışma ve test gerekecek. O zamana kadar sadece süslü bir banyo oyuncağından ibaret.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_NightRealm_EmailSections_Index0_EmailText",
+      "source_hash": "0x4220956D",
+      "source": "Hi Bridget\r\n\r\nSorry I don't have a lot to give you. Read the full report for yourself, but the key data is:\r\n\r\n- We have not been able to open a stable perforation to Anteverse 39; we've had to rely on those 'created' by IS-0059.\r\n\r\n- There were no reported manifestations of either IS-0059 or portals to A39 before our first onsite perforation experiments; Dr Shepherd's analysis indicates incidences are increasing.\r\n\r\n- Following one such appearance, we dispatched a squad of Gatekeepers through a residual perforation under urgency. We have had no subsequent communications from that squad.\r\n\r\n- In at least one instance, two staff exposed to the same A39 portal reported seeing entirely different details on the far side, suggesting perceptive subjectivity may be an element here.\r\n\r\n- There are indications IS-0059 is susceptible to high energy x-rays; Dr. Tengku is investigating.",
+      "target": "Selam Bridget\r\n\r\nÜzgünüm, verebileceğim çok fazla şey yok. Tam raporu kendin oku ama temel veriler şunlar:\r\n\r\n- Anteverse 39'a kararlı bir perforasyon açmayı başaramadık; IS-0059 tarafından 'oluşturulanlara' bel bağlamak zorunda kaldık.\r\n\r\n- Tesis içi ilk perforasyon deneylerimizden önce ne IS-0059 tezahürü ne de A39'a açılan portallar bildirilmişti; Dr. Shepherd'ın analizi vakaların arttığını gösteriyor.\r\n\r\n- Böyle bir belirmenin ardından, aciliyetle artık bir perforasyondan içeri bir Geçit Bekçileri mangası gönderdik. O mangadan o zamandan beri hiçbir iletişim alamadık.\r\n\r\n- En az bir vakada, aynı A39 portalına maruz kalan iki personel karşı tarafta tamamen farklı ayrıntılar gördüğünü bildirdi; bu da algısal öznelliğin burada bir etken olabileceğini düşündürüyor.\r\n\r\n- IS-0059'un yüksek enerjili X-ışınlarına karşı duyarlı olduğuna dair belirtiler var; Dr. Tengku araştırıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_MF_MineTunnels_EmailSections_Index0_EmailText",
+      "source_hash": "0xE18D1603",
+      "source": "Hi Dayton, I know this is an unusual request, but we need space to test the range of the perforation system. Have you got any maps of the old lithium tunnels east of here? We need somewhere out of the way, so it won't matter if the system does something unexpected.",
+      "target": "Selam Dayton, bunun alışılmadık bir talep olduğunu biliyorum ama perforasyon sisteminin menzilini test etmek için alana ihtiyacımız var. Buranın doğusundaki eski lityum tünellerinin haritaları elinde var mı? Sistem beklenmedik bir şey yaparsa sorun olmayacak, gözden uzak bir yere ihtiyacımız var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_VoussoirSkeleton_EmailSections_Index0_EmailText",
+      "source_hash": "0x6DA0D195",
+      "source": "Hi Denis,\r\n\r\nHave you been able to take any samples of IS-0202 yet?",
+      "target": "Selam Denis,\r\n\r\nIS-0202'den henüz numune alabildin mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_PowerCellLocationFlathill_EmailSections_Index0_EmailText",
+      "source_hash": "0x7734AC4B",
+      "source": "Hi Jim, what's the operating lifespan of the Flathill containment system? How long do the power cells last?",
+      "target": "Selam Jim, Flathill muhafaza sisteminin çalışma ömrü ne kadar? Güç hücreleri ne kadar dayanıyor?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_labs_daybook_EmailSections_Index1_EmailText",
+      "source_hash": "0x07C0919F",
+      "source": "Hi Kay. Just log in the daybook that you're its current target. That's all you need to do.",
+      "target": "Selam Kay. Sadece günlük defterine şu anki hedefinin sen olduğunu kaydet. Yapman gereken tek şey bu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Onboarding_EmailSections_Index1_EmailText",
+      "source_hash": "0x0585311B",
+      "source": "Hi Marjorie. Alesandra from HR here. Which departments are they heading to?",
+      "target": "Selam Marjorie. İK'dan Alesandra ben. Hangi departmanlara gidiyorlar?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Onboarding_EmailSections_Index4_EmailText",
+      "source_hash": "0xE2C8AB89",
+      "source": "Hi Marjorie. For biosciences, it'll be Petra. Send her the details please, and make sure the transferees don't get lost! Otherwise, it should be fine.",
+      "target": "Selam Marjorie. Biyobilimler için Petra ilgilenecek. Lütfen ayrıntıları ona gönder ve transfer olanların kaybolmadığından emin ol! Onun dışında sorun olmamalı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_A2Cblackhole_EmailSections_Index0_EmailText",
+      "source_hash": "0x71782FDE",
+      "source": "Hi Mark,\r\n\r\nI'll have the spectrum analysis you requested shortly.\r\n\r\nIt wasn't easy - Anteverse 2's entropy delta throws everything off - but it's absoutely fascinating. From this close, we're getting much more accurate readings on the black hole.\r\n\r\nJudging by the preliminary spectra data, it's not - strictly speaking - a black hole at all, or at least, not any kind we know of. Again, everything works differently in A2 - it's a singularity, yes, but it seems to be emitting much more information than you'd expect.",
+      "target": "Selam Mark,\r\n\r\nİstediğin spektrum analizini birazdan hazır edeceğim.\r\n\r\nKolay olmadı — Anteverse 2'nin entropi deltası her şeyi altüst ediyor — ama kesinlikle büyüleyici. Bu kadar yakından, kara delik hakkında çok daha hassas ölçümler alabiliyoruz.\r\n\r\nÖn spektrum verilerine bakılırsa, teknik olarak bu hiç de bir kara delik değil; en azından bildiğimiz türden değil. Yine söylüyorum, A2'de her şey farklı işliyor — evet bir tekillik, ama bekleyeceğinden çok daha fazla bilgi yayıyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_labs_daybook_EmailSections_Index0_EmailText",
+      "source_hash": "0x4E89C318",
+      "source": "Hi Petra. We haven't met yet, but I'm new on the IS-0091 project and wanted to check something. I'm seeing 0091 right now, should I be reporting it?",
+      "target": "Selam Petra. Henüz tanışmadık ama IS-0091 projesinde yeniyim ve bir şeyi teyit etmek istedim. Şu anda 0091'i görüyorum, bunu raporlamam gerekiyor mu?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_EndBioData_EmailSections_Index1_EmailText",
+      "source_hash": "0x41F30EA2",
+      "source": "Hi Sonia, happy to take a look. What are you working on, another confused albatross?",
+      "target": "Selam Sonia, memnuniyetle bakarım. Ne üzerinde çalışıyorsun, yine şaşkın bir albatros mu?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Onboarding_EmailSections_Index9_EmailText",
+      "source_hash": "0x13E7DA3F",
+      "source": "Hi guys,\r\n\r\nProbably a bit late on this, but I just noticed there's an email address in this thread that should be inactive.\r\n\r\nCan whoever's using the acahn address get in touch with me please?",
+      "target": "Selam millet,\r\n\r\nBunun için biraz geç kalmış olabilirim ama bu yazışma zincirinde etkin olmaması gereken bir e-posta adresi olduğunu yeni fark ettim.\r\n\r\nacahn adresini kim kullanıyorsa lütfen benimle iletişime geçebilir mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_700_EmailSections_Index0_EmailText",
+      "source_hash": "0x57CB0263",
+      "source": "Hi, Stanley from janitorial. Something is very wrong with the supply closet under the Curie stairwell. I can't explain it. Can someone from CONT go check it out, please?",
+      "target": "Merhaba, temizlikten Stanley. Curie merdiven boşluğunun altındaki malzeme dolabında çok ters giden bir şeyler var. Açıklayamıyorum. CONT'dan biri gelip kontrol edebilir mi lütfen?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_EnemyPeccary_EmailSections_Index0_EmailText",
+      "source_hash": "0xFCDA6384",
+      "source": "Hi, you need to take this one seriously. We retrieved IS-0178 from A2 and it nearly killed us. It needs FULL Crucis containment and anyone interacting with it will need GISP-rated impact shielding at the VERY LEAST.",
+      "target": "Selam, bunu ciddiye almanız gerekiyor. A2'den IS-0178'i getirdik ve az kalsın bizi öldürüyordu. TAM Crucis muhafazası gerektiriyor ve onunla etkileşime girecek herkesin EN AZINDAN GISP onaylı darbe kalkanına ihtiyacı olacak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_LeyakB_EmailSections_Index6_EmailText",
+      "source_hash": "0x89598BB7",
+      "source": "Hilarious. Why on earth would I ever want to go to the Bahamas?",
+      "target": "Çok komik. Bahamalar'a gitmeyi ne diye isteyeyim ki?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_lostdog_EmailSections_Index0_EmailText",
+      "source_hash": "0xD21C79E2",
+      "source": "Hilda,\r\nThis report on 042 is gobbledygook. I only need to know one thing: was the Reubens exchange undetected? Can you confirm this?",
+      "target": "Hilda,\r\n042 hakkındaki bu rapor saçmalıktan ibaret. Tek bir şey bilmem gerekiyor: Reubens takası fark edilmeden gerçekleşti mi? Bunu doğrulayabilir misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Antethermite_SubjectLineText",
+      "source_hash": "0x40D9B7E0",
+      "source": "Hot Stuff",
+      "target": "Sıcak Şeyler",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Flathillfungusdoor_SubjectLineText",
+      "source_hash": "0x7B297841",
+      "source": "How did this HAPPEN?",
+      "target": "Bu nasıl OLDU?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_SabotageDL_SubjectLineText",
+      "source_hash": "0x134C48B3",
+      "source": "How do we turn it off?",
+      "target": "Bunu nasıl kapatacağız?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Random_IsWrestlingReal_EmailSections_Index3_EmailText",
+      "source_hash": "0xA55DCCE7",
+      "source": "How gullible you are.",
+      "target": "Ne kadar da safsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_LeyakB_SubjectLineText",
+      "source_hash": "0x4FD40089",
+      "source": "How many are there?",
+      "target": "Kaç tane var?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Sub_EmailSections_Index0_EmailText",
+      "source_hash": "0x93CC4A4B",
+      "source": "How soon until the sub is ready? We've reached the limits of research into IS-0142 using scuba equipment, but there's so much more we need to know. The reservoir is DEEP.",
+      "target": "Denizaltı ne zaman hazır olur? Dalış ekipmanıyla IS-0142 araştırmasının sınırlarına dayandık ama bilmemiz gereken çok daha fazla şey var. Rezervuar ÇOK DERİN.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_LeyakB_02_EmailSections_Index1_EmailText",
+      "source_hash": "0x3802AB11",
+      "source": "I admit, it's hardly my choice of holiday destination. But is it really so different from our society, when you get down to it?",
+      "target": "Kabul ediyorum, benim de pek tercih edeceğim bir tatil yeri değil. Ama işin özüne inince kendi toplumumuzdan gerçekten o kadar farklı mı?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Labs_AnomalousProject_EmailSections_Index3_EmailText",
+      "source_hash": "0x117ADE00",
+      "source": "I am certain none of my team are working on this. I can't even find record of who filed it as IS-0060. I'm sure we'd both remember signing off on that designation. I suggest we don't tell anyone about this until we understand more. Bring it to the next Exec Committee meet.",
+      "target": "Ekibimden kimsenin bunun üzerinde çalışmadığından eminim. Bunu IS-0060 olarak kimin kaydettiğine dair bir kayıt bile bulamıyorum. İkimizin de bu kodlamayı onayladığımızı hatırlayacağımıza eminim. Daha fazlasını anlayana kadar bundan kimseye bahsetmememizi öneririm. Bir sonraki Yürütme Kurulu toplantısına getir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_ContainmentFailure_EmailSections_Index2_EmailText",
+      "source_hash": "0xA27977D6",
+      "source": "I am not worried about the impossible. Everything is possible when enough things go wrong. We have more than a few holes in our swiss cheese. Do I need to come into your office and start quoting Reason and Wagenaar like some Shakespearian? You know I'll do it.",
+      "target": "İmkânsız olandan endişelenmiyorum. Yeterince şey ters gittiğinde her şey mümkündür. İsviçre peynirimizde fazlasıyla delik var. Ofisine gelip Shakespeare oyuncusu gibi Reason ve Wagenaar'dan alıntılar yapmaya başlamam mı gerekiyor? Bunu yapacağımı biliyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Harkness_EmailSections_Index6_EmailText",
+      "source_hash": "0x1052F09A",
+      "source": "I am simply the Season's scribe, Derek! A mere Messenger, relaying as requested.",
+      "target": "Ben sadece Mevsim'in kâtibiyim, Derek! İsteneni ileten sıradan bir Ulak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Signal_Sun_17_EmailSections_Index0_EmailText",
+      "source_hash": "0x4F153A20",
+      "source": "I am unsure who receives these reports, but for my own sanity, as much as a condition of my employ, I continue to record them.\r\n\r\nYesterday an object fell from the sky and narrowly missed hitting the base. Lacking equipment, I have no way to assess what this object is, or was, but I do not recognize its origin and have heard no reports of any aerial incidents.\r\n\r\nI am deeply shaken, and while this is no-one's fault that I am aware of, the sheer inexplicabilty of this event unsettles me profoundly.",
+      "target": "Bu raporların kime ulaştığından emin değilim ama görevimin bir gereği olduğu kadar kendi akıl sağlığım için de kaydetmeye devam ediyorum.\r\n\r\nDün gökten bir cisim düştü ve üsse çarpmaktan kıl payı kurtuldu. Ekipmanım olmadığı için bu cismin ne olduğunu ya da neye benzediğini değerlendirme imkânım yok; ancak kökenini tanımıyorum ve herhangi bir hava olayı raporu da duymadım.\r\n\r\nDerinden sarsıldım ve bildiğim kadarıyla bu kimsenin hatası olmasa da, bu olayın akıl almazlığı beni derinden huzursuz ediyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_labs_badtable_EmailSections_Index1_EmailText",
+      "source_hash": "0xAEBF263C",
+      "source": "I apologize for the discomfort caused by the presence of IS-0513, but as GATE's Research Director, I remind you that we secure these things for the EXACT reason you're emailing me right now. We can't figure out what exact property is at play here, but you seem rather susceptible to its effects. In short: we all hate it, but we can't let that stop us doing our job.",
+      "target": "IS-0513'ün varlığının yol açtığı rahatsızlık için özür dilerim; ancak GATE'in Araştırma Direktörü olarak, bu şeyleri TAM DA şu an bana e-posta atmana sebep olan nedenle muhafaza ettiğimizi hatırlatırım. Burada tam olarak hangi özelliğin devrede olduğunu çözemedik ama sen etkilerine karşı epey duyarlı görünüyorsun. Kısacası: Hepimiz ondan nefret ediyoruz ama bunun işimizi yapmamıza engel olmasına izin veremeyiz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_KeypadHackerUnlockRecipe_EmailSections_Index1_EmailText",
+      "source_hash": "0xFAFFA5C8",
+      "source": "I appreciate the concern for safety, Richard, but we're confident in our security procedures. Someone would have to get into the Facility to access the bots in the first place, and at the point? Bigger problems. - T",
+      "target": "Güvenlik konusundaki hassasiyetini takdir ediyorum Richard, ama güvenlik prosedürlerimize güvenimiz tam. Robotlara erişmek için birinin önce Tesise girmesi gerekir ki o noktada zaten daha büyük dertlerimiz olur. - T",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_BehindtheShadow_EmailSections_Index1_EmailText",
+      "source_hash": "0x4331844A",
+      "source": "I believe I have noted previously that I require you to be more direct. What precisely is your concern?",
+      "target": "Daha önce de daha doğrudan olmanı istediğimi belirttiğimi sanıyorum. Tam olarak endişen nedir?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_MF_Nirvana_EmailSections_Index0_EmailText",
+      "source_hash": "0x6937A57F",
+      "source": "I can hear your music from here. It's REALLY loud. What on earth is that?",
+      "target": "Müziğini buradan duyabiliyorum. GERÇEKTEN çok yüksek. Allah aşkına o da ne?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_MF_SecurityLeakage_EmailSections_Index2_EmailText",
+      "source_hash": "0x835E5ADB",
+      "source": "I can't access my files now.",
+      "target": "Artık dosyalarıma erişemiyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_MFMaggot_EmailSections_Index1_EmailText",
+      "source_hash": "0x24A01914",
+      "source": "I can't get close, but Varsha said there were perforation spikes before she had to leave. That's all we can report right now.\r\n\r\nYou do NOT want to go anywhere near Mines right now. \r\n\r\nThere's things I've never seen, I don't know what, but the telemetry is displacing material at random. Sasha, this is terrifying.",
+      "target": "Yaklaşamıyorum ama Varsha ayrılmak zorunda kalmadan önce perforasyon sıçramaları olduğunu söyledi. Şu an bildirebileceğimiz tek şey bu.\r\n\r\nŞu anda Madenler'in yakınından bile geçmek İSTEMEZSİN. \r\n\r\nDaha önce hiç görmediğim şeyler var, ne olduklarını bilmiyorum ama telemetri malzemeyi rastgele yerlere kaydırıyor. Sasha, bu korkunç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_timebomb_EmailSections_Index2_EmailText",
+      "source_hash": "0x2B1A10FE",
+      "source": "I can't help but feel, Janet, that in the long term, there isn't anywhere sufficiently far away. This thing will, eventually, destroy our entire universe.",
+      "target": "Janet, uzun vadede yeterince uzak bir yerin olmadığını düşünmeden edemiyorum. Bu şey eninde sonunda tüm evrenimizi yok edecek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Dams_DarkLens_EmailSections_Index2_EmailText",
+      "source_hash": "0x5B0BC4FD",
+      "source": "I did some rough calculations. It would take only minor perturbations to throw the system into disarray. We could end up with portals popping up... well, everywhere.",
+      "target": "Kabaca birkaç hesaplama yaptım. Sistemi altüst etmek için ufak sapmalar bile yeterli olur. Sonunda her yerde... yani kelimenin tam anlamıyla her yerde portallar belirebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_timebomb_EmailSections_Index1_EmailText",
+      "source_hash": "0x41A455C5",
+      "source": "I did the math too, Abe, and it seems we have 50,000 years until it's larger than our galaxy. Which, given that it cannot be destroyed or dismantled, suggests to me that we need to move this thing as far away from us as possible, as fast as we can.",
+      "target": "Hesabı ben de yaptım Abe; görünüşe göre galaksimizden daha büyük hâle gelmesine 50.000 yıl var. Bu da, yok edilemeyeceği veya sökülemeyeceği göz önüne alındığında, bu şeyi olabildiğince hızlı bir şekilde kendimizden olabildiğince uzağa taşımamız gerektiğini gösteriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_MF_CommsMonitoring_EmailSections_Index0_EmailText",
+      "source_hash": "0x61C12FD1",
+      "source": "I didn't want to raise it on the call yesterday, but you saw the security data, didn't you? We're being monitored, that much is clear. It looks like someone's been tracking a LOT of our communications.",
+      "target": "Dün toplantıda konuyu açmak istemedim ama güvenlik verilerini gördün, değil mi? İzleniyoruz, orası kesin. Görünüşe göre birileri iletişimimizin BÜYÜK bir kısmını takip ediyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_ContainmentFailure_EmailSections_Index0_EmailText",
+      "source_hash": "0xA78CE90A",
+      "source": "I didn't want to sound alarmist in the Executive Committee meeting, but in your judgement - and confidentially - what would happen if we suffered a complete containment failure?",
+      "target": "Yürütme Kurulu toplantısında panik yaratıyor gibi görünmek istemedim ama senin değerlendirmene göre — ve aramızda kalmak şartıyla — tam bir muhafaza arızası yaşarsak ne olur?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Onboarding_EmailSections_Index5_EmailText",
+      "source_hash": "0xE70C8CD3",
+      "source": "I don't have anyone currently listed as a contact for Kinetics Division. Who used to handle orientation?",
+      "target": "Şu anda Kinetik Bölümü için kayıtlı bir iletişim kişim yok. Oryantasyonla eskiden kim ilgilenirdi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_ArmoredExor_EmailSections_Index2_EmailText",
+      "source_hash": "0x72F7FB46",
+      "source": "I don't know if there's a limit - everything we've been learning suggests they can evolve as needed.",
+      "target": "Bir sınırı olup olmadığını bilmiyorum — öğrendiğimiz her şey ihtiyaç duydukça evrimleşebildiklerini gösteriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_timebrake2_EmailSections_Index2_EmailText",
+      "source_hash": "0x7625B080",
+      "source": "I don't want to put this in an email. Come see me in C Block when you get a moment. You're going to love this.",
+      "target": "Bunu e-postaya dökmek istemiyorum. Fırsat bulduğunda C Blok'a yanıma gel. Buna bayılacaksın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_EnemyExor_EmailSections_Index0_EmailText",
+      "source_hash": "0xD30067D3",
+      "source": "I doubt it's a surprise to anyone but these A2 entities are pretty dangerous. We analysed the specimen you brought back. They're smart, but we can't tell if they're actually intelligent yet. Kath's running MCC tests, though it's hard. Their bio-electrical systems are off the charts. They keep frying our equipment. Also, we need an actual name for them. X-ers?",
+      "target": "Kimse için sürpriz olacağını sanmıyorum ama bu A2 varlıkları epey tehlikeli. Getirdiğin numuneyi analiz ettik. Zekiler, ama gerçekten bilinçli olup olmadıklarını henüz söyleyemiyoruz. Kath MCC testleri yapıyor ama zor oluyor. Biyo-elektrik sistemleri ölçümlerin ötesinde. Ekipmanlarımızı yakıp duruyorlar. Ayrıca onlara gerçek bir isim bulmamız lazım. X'ler mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_riftuse_EmailSections_Index1_EmailText",
+      "source_hash": "0x494C0902",
+      "source": "I fathom your fears, Legate.\r\n\r\nThe Inquisitors must, by their very nature, pursue their tasks at the limit of acceptable investigation. But you are also trusted to determine where this line sits at any given time. They are precious resources, but not, in the final estimation, indispensible. If you must make an example, do so.",
+      "target": "Korkularını anlıyorum, Legate.\r\n\r\nEngizisyoncular doğaları gereği görevlerini kabul edilebilir araştırmanın sınırlarında yürütmelidir. Ancak bu çizginin herhangi bir anda nerede duracağını belirleme konusunda sana da güveniyoruz. Onlar kıymetli kaynaklardır, fakat son tahlilde vazgeçilmez değillerdir. İbretlik bir örnek oluşturman gerekiyorsa, öyle yap.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Hawking_EmailSections_Index0_EmailText",
+      "source_hash": "0xBA0405A9",
+      "source": "I finally got around to reading Stephen's book. It's not bad, as a general introduction but he TOTALLY misquotes my time travel theory.",
+      "target": "Sonunda Stephen'ın kitabını okumaya fırsat buldum. Genel bir giriş olarak fena değil ama benim zaman yolculuğu teorimi TAMAMEN yanlış alıntılamış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_EnemyExorLifecycle_EmailSections_Index1_EmailText",
+      "source_hash": "0x4471846A",
+      "source": "I get that. But even so, doesn't it seem a little too perfect? I've been thinking about it. There's some really weird cellular architecture, like the favorable binucleation. Extremely hard to imagine how this would have occurred naturally in such a stable form.",
+      "target": "Anlıyorum. Ama yine de biraz fazla kusursuz görünmüyor mu? Bunu düşünüyordum. Avantajlı çift çekirdeklilik gibi gerçekten tuhaf bir hücresel mimari var. Bunun böylesine kararlı bir biçimde doğal olarak nasıl ortaya çıkmış olabileceğini hayal etmek son derece güç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_A2Cdatastream_EmailSections_Index3_EmailText",
+      "source_hash": "0xE2E05321",
+      "source": "I had a glance at the feed, and no, it's being routed through to someone at Keystone, so nothing needed at our end. But thanks for checking.",
+      "target": "Akışa bir göz attım; hayır, Keystone'daki birine yönlendiriliyor, yani bizim tarafımızda yapılacak bir şey yok. Yine de kontrol ettiğin için teşekkürler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_CorruptBots_EmailSections_Index3_EmailText",
+      "source_hash": "0x11324DDB",
+      "source": "I have Ms. Muir's complete consent in all of this. You know that.",
+      "target": "Tüm bunlarda Bayan Muir'in tam rızası var. Bunu sen de biliyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Rec_Bioweapon_EmailSections_Index2_EmailText",
+      "source_hash": "0xE8244CF5",
+      "source": "I have a theory. A2 life was designed to be inserted into alien worlds, to reproduce, spread and overrun the territory.",
+      "target": "Bir teorim var. A2 yaşamı, yabancı dünyalara yerleştirilmek, üremek, yayılmak ve bölgeyi istila etmek üzere tasarlanmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_SGPhotocopiers_EmailSections_Index4_EmailText",
+      "source_hash": "0x7F19B813",
+      "source": "I have broken the photocopiers.",
+      "target": "Fotokopi makinelerini bozdum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_ShadowImmurement_EmailSections_Index1_EmailText",
+      "source_hash": "0x2D60B989",
+      "source": "I have no direct access to Intrados or its subjects. You are aware of this.\r\n\r\nDerek, are you trying to be deliberately obscure?",
+      "target": "Intrados'a ya da oradaki öznelere doğrudan erişimim yok. Bunu sen de biliyorsun.\r\n\r\nDerek, bilerek mi üstü kapalı konuşmaya çalışıyorsun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_SignalGuardHouse_03_EmailSections_Index0_EmailText",
+      "source_hash": "0x553BEFE2",
+      "source": "I have no expectation of a reply, but to record my concerns officially, I report that the Substation is now also failing daily.\r\n\r\nThis entire operation is barely functional at present.",
+      "target": "Bir yanıt beklemiyorum, ancak endişelerimi resmî olarak kayda geçirmek adına Trafo Merkezi'nin de artık her gün arızalandığını bildiriyorum.\r\n\r\nŞu anda tüm bu operasyon zar zor ayakta duruyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_SabotageDL_EmailSections_Index0_EmailText",
+      "source_hash": "0x86290B6B",
+      "source": "I have no idea if you'll ever receive this, Elanor, and I hate to say I told you so, but it appears that someone has sabotaged the Lens. The system is relocating portals at random. If you DO read this - how do we turn it off??",
+      "target": "Bunu hiç okuyacak mısın bilmiyorum Elanor ve 'ben demiştim' demekten nefret ederim ama görünüşe göre birileri Mercek'i sabote etmiş. Sistem portalları rastgele yerlere taşıyor. Eğer bunu OKURSAN — bunu nasıl kapatacağız??",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_BehindtheShadow_EmailSections_Index0_EmailText",
+      "source_hash": "0xADAEC940",
+      "source": "I have received concerning information from our friends at Intrados. \r\n\r\nWhen I enquired into improving the containment measures of IS-0117, they responded that there was 'no need', as they employed 'the same fetters as its creator'.",
+      "target": "Intrados'taki dostlarımızdan endişe verici bilgiler aldım. \r\n\r\nIS-0117'nin muhafaza önlemlerini iyileştirmeyi sorduğumda, 'yaratıcısının kullandığı prangaların aynısını' kullandıkları için 'gerek olmadığı' yanıtını verdiler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Reactors_Waterbot_EmailSections_Index0_EmailText",
+      "source_hash": "0x6F0CAEA7",
+      "source": "I have some concerns about Dr. Wakeman's work on the waterbot AI.",
+      "target": "Dr. Wakeman'ın su robotu yapay zekâsı üzerindeki çalışmaları hakkında bazı endişelerim var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Signal_Sun_14_EmailSections_Index0_EmailText",
+      "source_hash": "0x680D5914",
+      "source": "I have spent a week analyzing dispersal patterns in recent data, and am more sure than ever that the perturbances that render our data useless, carry a secondary signal. \r\n\r\nTo put it clearly, there is interference in the interference, and I am attempting to isolate it. I hope this is more fruitful than my previous approaches.",
+      "target": "Son verilerdeki dağılım örüntülerini analiz etmekle bir hafta geçirdim ve verilerimizi işe yaramaz hâle getiren bozulmaların ikincil bir sinyal taşıdığından her zamankinden daha eminim. \r\n\r\nAçıkça söylemek gerekirse, parazitin içinde başka bir parazit var ve onu ayrıştırmaya çalışıyorum. Umarım bu, önceki yaklaşımlarımdan daha verimli olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_A2Cdatastream_EmailSections_Index1_EmailText",
+      "source_hash": "0x49F295DD",
+      "source": "I haven't heard anything, Moira, why do you ask?",
+      "target": "Hiçbir şey duymadım Moira, neden sordun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Signal_Hydroplant_EmailSections_Index3_EmailText",
+      "source_hash": "0xA892494C",
+      "source": "I hear it's nice this time of year.",
+      "target": "Yılın bu zamanında oranın güzel olduğunu duydum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_labs_creepingcrystal_EmailSections_Index1_EmailText",
+      "source_hash": "0x97B8AC0A",
+      "source": "I hear you. I'll put Dayton on it. He had some ideas for improving the failsafes.",
+      "target": "Seni anlıyorum. Dayton'ı bu işe vereceğim. Güvenlik önlemlerini iyileştirmek için birkaç fikri vardı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_GKrecruitment_SubjectLineText",
+      "source_hash": "0x54F2E8C9",
+      "source": "I heard something",
+      "target": "Bir şey duydum",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_artefact_EmailSections_Index2_EmailText",
+      "source_hash": "0xEF0DF179",
+      "source": "I just can't believe what I'm seeing here. I've doubled checked the testing apparatus, but they're working fine. The results must be accurate. This thing looks like a piece of bad sculpture. But it's 1.2 million years old! It's made from a ceramic-metal alloy, but we only invented those in the 1940s! Who MADE this? ",
+      "target": "Burada gördüklerime inanamıyorum. Test cihazlarını iki kez kontrol ettim ama sorunsuz çalışıyorlar. Sonuçlar doğru olmalı. Bu şey kötü bir heykel parçasına benziyor. Ama 1,2 milyon yıllık! Seramik-metal alaşımından yapılmış, oysa biz bunları daha 1940'larda icat ettik! Bunu kim YAPTI? ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Pope_EmailSections_Index0_EmailText",
+      "source_hash": "0x84836328",
+      "source": "I just heard the Pope finally apologized to Galileo. 'Sorry for not believing you.' Only took 600 years. But I guess that's progress.",
+      "target": "Az önce Papa'nın sonunda Galileo'dan özür dilediğini duydum. 'Sana inanmadığım için özür dilerim.' Sadece 600 yıl sürmüş. Ama sanırım bu da bir ilerleme.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_A2Cdatastream_EmailSections_Index2_EmailText",
+      "source_hash": "0x4F21A697",
+      "source": "I just noticed the monitoring station outside the village was still active. There's a steady data stream coming through from the black hole, and I wondered whether I was supposed to be looking at it?",
+      "target": "Köyün dışındaki izleme istasyonunun hâlâ aktif olduğunu yeni fark ettim. Kara delikten düzenli bir veri akışı geliyor; buna bakmam gerekip gerekmediğini merak ettim?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_CorruptBots_EmailSections_Index0_EmailText",
+      "source_hash": "0x37C7A9DC",
+      "source": "I know it's not going to change anything, but I'm tired of our sector being used as a holding pen for whatever Gatekeepers dragged from God-knows-where. As if keeping it down here makes it 'safe'?\r\n\r\nAnd now these bots! What happened to them? You let Gatekeepers take those units on a few missions, and they come back looking like they've been reprogrammed by gremlins!",
+      "target": "Bunun hiçbir şeyi değiştirmeyeceğini biliyorum ama sektörümüzün, Geçit Bekçileri'nin Tanrı bilir nereden sürükleyip getirdiği her şey için bir ahır gibi kullanılmasından bıktım. Sanki burada aşağıda tutmak onu 'güvenli' yapıyormuş gibi?\r\n\r\nVe şimdi de şu robotlar! Onlara ne oldu? Geçit Bekçileri'nin o birimleri birkaç göreve götürmesine izin veriyorsunuz, geri döndüklerinde sanki gremlinler tarafından yeniden programlanmış gibi görünüyorlar!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_labs_mysteries_EmailSections_Index4_EmailText",
+      "source_hash": "0xDD709A33",
+      "source": "I know, I know, but just occasionally - sometimes - it can feel like we know nothing, at all, about any of this stuff around us. Then I start questioning everything. I probably just need more sleep.",
+      "target": "Biliyorum, biliyorum ama arada bir — bazen — etrafımızdaki bu şeylerin hiçbiri hakkında hiçbir şey bilmiyormuşuz gibi hissedebiliyor insan. Sonra her şeyi sorgulamaya başlıyorum. Muhtemelen sadece daha fazla uykuya ihtiyacım var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_timebrake_EmailSections_Index2_EmailText",
+      "source_hash": "0xD5DC84BD",
+      "source": "I know, but Dr. Verenkov touched it and was practically stuck to it for the next 20 minutes. Now Dina Khattar's team want to assess the effects on him, which is fair enough, but we're still no closer to discovering where on earth this came from or who made it.",
+      "target": "Biliyorum ama Dr. Verenkov ona dokundu ve sonraki 20 dakika boyunca neredeyse ona yapışıp kaldı. Şimdi Dina Khattar'ın ekibi üzerindeki etkileri incelemek istiyor, ki bu anlaşılır; ama hâlâ bunun yeryüzünde nereden geldiğini ya da kimin yaptığını bulmaya yaklaşmış değiliz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Labs_AnomalousProject_EmailSections_Index1_EmailText",
+      "source_hash": "0xA404589B",
+      "source": "I looked into it, and honestly, I'm baffled. It's impossible to know what is being talked about in the paperwork. Who wrote this? I wouldn't be surprised to discover this is something to do with Shadowgate. Gatekeeper accountability is a joke.",
+      "target": "Araştırdım ve dürüst olmak gerekirse şaşkına döndüm. Evraklarda neden bahsedildiğini anlamak imkânsız. Bunu kim yazdı? Bunun Shadowgate ile bir ilgisi olduğunu öğrensem şaşırmam. Geçit Bekçileri'nin hesap verebilirliği tam bir şaka.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_weaponrequest_EmailSections_Index3_EmailText",
+      "source_hash": "0x0AE908FD",
+      "source": "I must decline, Legate. This is the same request by a different name.\r\n\r\nThe Interfectors are a last resort, and we do not stand at that precipice. Their sisterhood would raze this facility to the earth with us inside as punishment for our failings. The mere mention indicates to me you are slipping in the execution of your duties.\r\n\r\nI trust this is not the case.",
+      "target": "Reddetmek zorundayım, Legate. Bu, aynı talebin başka bir adla sunulmuş hâli.\r\n\r\nInterfector'lar son çaredir ve biz henüz o uçurumun kıyısında değiliz. Onların kardeşliği, başarısızlıklarımızın cezası olarak bu tesisi içindekilerle birlikte yerle bir eder. Bunun adının anılması bile bana görevlerini yerine getirmede gevşediğini gösteriyor.\r\n\r\nUmarım durum böyle değildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Dams_Tier5Hacker_EmailSections_Index0_EmailText",
+      "source_hash": "0x6BB57C07",
+      "source": "I need three photon receptors for testing, and they're telling me I don't have clearance! How can we be expected to do our jobs if you lock up basic equipment?",
+      "target": "Test için üç foton alıcısına ihtiyacım var ama bana yetkim olmadığını söylüyorlar! Temel ekipmanları bile kilit altına alırsanız işimizi nasıl yapmamızı bekliyorsunuz?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Signal_Hydroplant_EmailSections_Index0_EmailText",
+      "source_hash": "0x4329BCF3",
+      "source": "I pursued an interesting line of enquiry recently, Thomas. There appeared to be something affecting the T3 unit's targeting, warping the signal.\r\n\r\nThere was one location in particular, near the monitoring room under the west end of the Hydroplant, where a perforation just seemed determined to appear. Check the signal data for yourself.",
+      "target": "Geçenlerde ilginç bir araştırma hattının peşine düştüm, Thomas. Görünüşe göre T3 biriminin hedeflemesini etkileyen, sinyali büken bir şey varmış.\r\n\r\nÖzellikle Hidro Santral'in batı ucunun altındaki izleme odasının yakınında bir yer vardı ki, orada bir perforasyon ortaya çıkmaya kararlı gibiydi. Sinyal verilerini kendin kontrol et.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Alps_Fur_EmailSections_Index0_EmailText",
+      "source_hash": "0xF948DA65",
+      "source": "I ran a series of stress tests on the fur samples from IS-0134. Do you want the good news first or the bad?",
+      "target": "IS-0134'ten alınan kürk numuneleri üzerinde bir dizi dayanım testi yaptım. Önce iyi haberi mi istersin, kötü haberi mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_LeyakB_02_EmailSections_Index0_EmailText",
+      "source_hash": "0xDA341046",
+      "source": "I read Rigg's latest report from A33. It's hard to believe the place is real. It sounds horrific, and the inhabitants are even worse. It's like the universe's worst pyramid scheme. ",
+      "target": "Riggs'in A33'ten gönderdiği son raporu okudum. O yerin gerçek olduğuna inanmak zor. Kulağa korkunç geliyor ve sakinleri daha da beter. Evrenin en kötü saadet zinciri gibi. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Reactors_Waterbot_EmailSections_Index2_EmailText",
+      "source_hash": "0x7796B0F0",
+      "source": "I read his proposal twelve months ago, and he's strayed a long way from its original parameters - he's integrated elements of IS-0142 with almost no documentation or precautions. It's extraordinary work, but needs oversight.",
+      "target": "On iki ay önce önerisini okumuştum ve özgün parametrelerinden çok uzaklaşmış — neredeyse hiç belgeleme ya da önlem olmadan IS-0142 unsurlarını entegre etmiş. Olağanüstü bir çalışma ama denetim gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_OrderLodestone_02_EmailSections_Index5_EmailText",
+      "source_hash": "0x4CEAF068",
+      "source": "I recant. You make a sound argument, Artem. There is nothing I would not put past those mountebanks.",
+      "target": "Sözümü geri alıyorum. Sağlam bir argüman sundun, Artem. O şarlatanlardan beklemeyeceğim hiçbir şey yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_OrderLostInquisitor_EmailSections_Index0_EmailText",
+      "source_hash": "0x73AAD20A",
+      "source": "I regret to report that Inquisitor Sydyk has failed to return from his foray through the Rift to the suspected Lodestone XVII site.\r\n\r\nWe believe he has joined the perierunt. Nos recordabor.",
+      "target": "Engizisyoncu Sydyk'ın, Mıknatıs Taşı XVII'nin bulunduğu tahmin edilen bölgeye Yarık üzerinden yaptığı seferden dönemediğini üzülerek bildiririm.\r\n\r\nPerierunt'lara katıldığına inanıyoruz. Nos recordabor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Tutorial_2_EmailSections_Index1_EmailText",
+      "source_hash": "0x6BFE33E0",
+      "source": "I reviewed the report. You're cleared for Phase 2.",
+      "target": "Raporu inceledim. 2. Aşama için onay verildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_fragment_EmailSections_Index0_EmailText",
+      "source_hash": "0x14461F58",
+      "source": "I reviewed the results for 0169, and I think they're correct, but I just don't see how it's possible. ",
+      "target": "0169 sonuçlarını inceledim ve doğru olduklarını düşünüyorum, ama bunun nasıl mümkün olduğunu bir türlü anlayamıyorum. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_CorruptBots_EmailSections_Index2_EmailText",
+      "source_hash": "0x7E1D9CA4",
+      "source": "I should have guess you were involved, Stewart. I know you'll say it's 'all science', but you're exposing these robots to operative forces we don't fully grasp - hell, you don't even KNOW what the hell happened.\r\n\r\nAnd don't even get me started on you-know-who. I still don't know what to think about those upgrade designs for her that you showed me in your Residence quarters last week.",
+      "target": "Senin de işin içinde olduğunu tahmin etmeliydim, Stewart. 'Her şey bilim için' diyeceğini biliyorum ama bu robotları tam olarak kavrayamadığımız aktif güçlere maruz bırakıyorsun — kahretsin, ne haltlar döndüğünü BİLMİYORSUN bile.\r\n\r\nMalum kişiden bahsetmeyeyim bile. Geçen hafta Konut lojmanlarında bana gösterdiğin, onun için hazırladığın o yükseltme tasarımları hakkında ne düşüneceğimi hâlâ bilmiyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_amnesiathreshold_EmailSections_Index2_EmailText",
+      "source_hash": "0xD6D2F256",
+      "source": "I spoke to Yung about it, and she said something interesting. It makes people forget, right? She suggested it could be imprinted with something, a force we're not detecting, but embedded by an event so traumatic that it became part of the wood.",
+      "target": "Yung ile bu konuyu konuştum ve ilginç bir şey söyledi. İnsanlara unutturuyor, değil mi? Üzerine bir şeyin, tespit edemediğimiz bir gücün işlenmiş olabileceğini; ama o kadar travmatik bir olayla gömüldüğünü ki ahşabın bir parçası hâline geldiğini öne sürdü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_sundisk_EmailSections_Index11_EmailText",
+      "source_hash": "0xFA70467E",
+      "source": "I still think 107 wins.",
+      "target": "Ben hâlâ 107'nin kazanacağını düşünüyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_NightRealm_EmailSections_Index2_EmailText",
+      "source_hash": "0x6E755FD9",
+      "source": "I strongly contest Dr. Hammond's thesis and methods. He is unrigorous and I only included a summary of his notes out of respect for his work on IS-0010, etc. Drawing conclusions based on little more than mythology is unreliable in the extreme.\r\n\r\nI would further emphasize that calling A39 a 'purgatory' or the 'latest instance of a recurrent yet chimeric underworld' is entirely without concrete evidence.\r\n\r\nAs to A39 being a 'psycho-nest' built by IS-0059 using living material 'harvested' from external regions, the man is letting his imagination run away with him.",
+      "target": "Dr. Hammond'ın tezine ve yöntemlerine şiddetle karşı çıkıyorum. Titizlikten yoksun ve notlarının özetini yalnızca IS-0010 vb. üzerindeki çalışmalarına duyduğum saygıdan ötürü ekledim. Mitolojiden biraz fazlasına dayanarak sonuç çıkarmak son derece güvenilmezdir.\r\n\r\nAyrıca A39'u bir 'araf' veya 'tekrarlayan ama kurgusal bir yeraltı dünyasının son örneği' olarak adlandırmanın hiçbir somut kanıta dayanmadığını vurgulamak isterim.\r\n\r\nA39'un, IS-0059 tarafından dış bölgelerden 'hasat edilen' canlı materyalle inşa edilmiş bir 'psiko-yuva' olduğu iddiasına gelince; adam hayal gücünün dizginlerini tamamen bırakmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_February_EmailSections_Index3_EmailText",
+      "source_hash": "0x299F8189",
+      "source": "I suppose that makes TWO creepy monsters lurking in our midst...",
+      "target": "Sanırım bu, aramızda gizlenen İKİ ürkütücü canavar olduğu anlamına geliyor...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Antethermite_02_EmailSections_Index2_EmailText",
+      "source_hash": "0x0AC291B5",
+      "source": "I think Hutton's getting sick of me going over his head to Manse, but if he can't see the problem, then he IS the problem. Leave it to me.",
+      "target": "Sanırım Hutton onun üzerinden atlayıp Manse'e gitmemden bıkmaya başladı ama sorunu göremiyorsa, sorun O'dur. Bunu bana bırak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_timebrake_EmailSections_Index3_EmailText",
+      "source_hash": "0xE436946A",
+      "source": "I think we can be fairly sure it wasn't Turkmen nomads, so that's a start.",
+      "target": "Türkmen göçebeler olmadığından oldukça emin olabiliriz sanırım, bu da bir başlangıç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_WWW_EmailSections_Index3_EmailText",
+      "source_hash": "0x66E72784",
+      "source": "I thought about it:\r\n\r\nNo.\r\n\r\nTim wants us to test software designed to share information with the entire WORLD, ALL THE TIME. He's literally calling it the World Web or something. This is a secret facility, Abe!",
+      "target": "Düşündüm:\r\n\r\nHayır.\r\n\r\nTim, TÜM DÜNYAYLA, HER AN bilgi paylaşmak üzere tasarlanmış bir yazılımı test etmemizi istiyor. Buna resmen World Web falan diyor. Burası gizli bir tesis, Abe!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Labs_AnomalousProject_EmailSections_Index2_EmailText",
+      "source_hash": "0xAB65F7E3",
+      "source": "I thought about that, but it doesn't add up. Gatekeeper reports don't sound like this. And those aren't any GK staff we have on record. Are you SURE none of your staff are working on this?",
+      "target": "Bunu düşündüm ama mantıklı gelmiyor. Geçit Bekçisi raporları böyle yazılmaz. Ayrıca kayıtlardaki hiçbir GB personeline de benzemiyorlar. Ekibinden kimsenin bunun üzerinde çalışmadığından EMİN misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_WWW_EmailSections_Index1_EmailText",
+      "source_hash": "0xC80CDD28",
+      "source": "I thought you said no.",
+      "target": "Hayır dediğini sanıyordum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_LawnmowerMan_EmailSections_Index5_EmailText",
+      "source_hash": "0x175BABD3",
+      "source": "I told you Abe, this is a secret facility. The last thing we want is some ghost in the machine trapped in our network.",
+      "target": "Sana söyledim Abe, burası gizli bir tesis. İsteyeceğimiz en son şey ağımıza sıkışmış, makinenin içindeki bir hayalet olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Voussoir_Signals_EmailSections_Index2_EmailText",
+      "source_hash": "0x535F31C6",
+      "source": "I tried... Haven't heard back for a couple weeks, but I don't want to just sit on this kind of data. It feels irresponsible to keep it to myself at this point. I'll let you know if I hear anything else.",
+      "target": "Denedim... Birkaç haftadır yanıt alamadım ama bu tür verilerin üstüne oturmak istemiyorum. Bu noktada kendime saklamak sorumsuzluk gibi geliyor. Başka bir şey duyarsam sana haber veririm.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_labs_badtable_EmailSections_Index2_EmailText",
+      "source_hash": "0xC33FA41B",
+      "source": "I understand what you're saying Derek, but there's something very wrong with that thing. You can feel it. Frankly, I can STILL feel it.",
+      "target": "Ne dediğini anlıyorum Derek ama o şeyde çok ters bir şeyler var. Bunu hissedebiliyorsun. Açıkçası ben HÂLÂ hissedebiliyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Dams_DarkLens_EmailSections_Index3_EmailText",
+      "source_hash": "0x6312A1E6",
+      "source": "I understand, but if we didn't think the system was secure, we wouldn't be using it.",
+      "target": "Anlıyorum, ama sistemin güvenli olduğunu düşünmeseydik onu kullanmazdık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_labs_Ichor_EmailSections_Index2_EmailText",
+      "source_hash": "0x6294433D",
+      "source": "I understand. Lord, I'd hate to see their lice! ",
+      "target": "Anlıyorum. Tanrım, bitlerini görmek bile istemezdim! ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_MF_Synchroton_EmailSections_Index0_EmailText",
+      "source_hash": "0x856ECE54",
+      "source": "I was coming back from the Foundry yesterday and passed an eye over the collider. They were working with the synchrotron at nearly 95% load. They're not supposed to go over 90. Don't they remember what happened in '85? The Manufacturing team seems to take no heed of safety protocols whatsoever.",
+      "target": "Dün Dökümhane'den dönerken çarpıştırıcıya bir göz attım. Senkrotronu neredeyse %95 yükte çalıştırıyorlardı. %90'ın üzerine çıkmamaları gerekiyor. 85'te ne olduğunu hatırlamıyorlar mı? İmalat ekibi güvenlik protokollerini hiç umursamıyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Smeuse_EmailSections_Index0_EmailText",
+      "source_hash": "0xECBDC8D8",
+      "source": "I was talking to Dr. Stewart the other day, and I swear, sometimes I have no idea what he's saying. I mean, who uses the word 'smeuse'?",
+      "target": "Geçen gün Dr. Stewart ile konuşuyordum ve yemin ederim bazen ne dediğini hiç anlamıyorum. Yani, kim 'smeuse' kelimesini kullanır ki?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_EnemyPest_EmailSections_Index1_EmailText",
+      "source_hash": "0x103FC8E2",
+      "source": "I was talking to Dr. Tengku. She suggested the low entropy of A2 could, theoretically, encourage metamorphic lifecycles. They're more energy efficient.",
+      "target": "Dr. Tengku ile konuşuyordum. A2'nin düşük entropisinin teorik olarak metamorfik yaşam döngülerini teşvik edebileceğini öne sürdü. Enerji açısından daha verimliler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Shadowgate_EmailSections_Index1_EmailText",
+      "source_hash": "0x9877D4B5",
+      "source": "I will enquire directly with Intrados administration, Dr. Manse, and confer with Ms. Garrick when she returns from her own research trip. You are not the first to express difficulties. Expect to hear from me shortly, but don't expect a welcome mat.",
+      "target": "Doğrudan Intrados yönetimiyle görüşeceğim, Dr. Manse, ve kendi araştırma gezisinden döndüğünde Bayan Garrick ile de istişare edeceğim. Zorluk yaşadığını bildiren ilk kişi siz değilsiniz. Yakında benden haber almayı bekleyin, ama sıcak bir karşılama beklemeyin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_MF_MineTunnels_EmailSections_Index3_EmailText",
+      "source_hash": "0xC10AD0B1",
+      "source": "I wouldn't use the word monster. We thought we brought back three, but there might have been four. It's a long story and it's not the easiest entity to track. We sent out a security bulletin with more information - check your inbox.",
+      "target": "Canavar kelimesini kullanmazdım. Üç tane getirdiğimizi sanıyorduk ama dört tane olmuş olabilir. Uzun hikâye ve takip etmesi en kolay varlık da değil. Daha fazla bilgi içeren bir güvenlik bülteni gönderdik — gelen kutunu kontrol et.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Murkweed_EmailSections_Index2_EmailText",
+      "source_hash": "0x21EF55EA",
+      "source": "I'd say it's more 'dim', so Dimweed. And testing suggests it's actually edible.",
+      "target": "Bence daha ziyade 'sersem', o yüzden Sersemotu. Hem testler aslında yenilebilir olduğunu gösteriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Onboarding_EmailSections_Index3_EmailText",
+      "source_hash": "0x2D018A8E",
+      "source": "I'll add a couple of people into this conversation who should know.",
+      "target": "Bu sohbete bilmesi gereken birkaç kişiyi daha ekleyeceğim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_MF_Train_EmailSections_Index1_EmailText",
+      "source_hash": "0xBA1C4590",
+      "source": "I'll deliver a full report tomorrow, but to answer your question, no, we don't know where the train actually 'is'. The star positions are the same as ours, for the location, but it's non-Newtownian. Dr. Stern believes there are two superimposed states at work, which the train's motion maintains somehow. That's a lot of suppressed energy. \r\n\r\nIn short, if it stops, we're going to end up with a crater the size of the moon. We think, anyway.",
+      "target": "Yarın tam bir rapor teslim edeceğim ama sorunu yanıtlamak gerekirse, hayır, trenin aslında nerede 'olduğunu' bilmiyoruz. Yıldız konumları o bölge için bizimkilerle aynı ama Newton dışı bir durum var. Dr. Stern, trenin hareketinin bir şekilde koruduğu üst üste binmiş iki durumun iş başında olduğuna inanıyor. Bu çok büyük bir bastırılmış enerji demek. \r\n\r\nKısacası, eğer durursa, ay büyüklüğünde bir kraterle baş başa kalacağız. En azından öyle sanıyoruz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_February_EmailSections_Index2_EmailText",
+      "source_hash": "0x4DE91CB2",
+      "source": "I'll get Frake and her people to review the system immediately. We may need to install another tier of failsafes. Apologies for the late check-in on this, I was held up by a Keystone visitor.",
+      "target": "Frake ve ekibinin sistemi derhal incelemesini sağlayacağım. Başka bir güvenlik önlemi katmanı daha kurmamız gerekebilir. Bu konuya geç döndüğüm için özür dilerim, Keystone'dan gelen bir ziyaretçi yüzünden geciktim.",
+      "status": "translated"
+    }
+  ]
+}

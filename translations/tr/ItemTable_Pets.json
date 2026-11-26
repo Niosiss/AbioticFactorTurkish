@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Pets",
+  "namespace": "ItemTable_Pets",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Leyak_ItemFlavorText",
+      "source_hash": "0x26C466E0",
+      "source": "...",
+      "target": "...",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Volatile_ItemFlavorText",
+      "source_hash": "0x0C7BCF17",
+      "source": "... and more spiky.",
+      "target": "... ve daha dikenli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_ItemFlavorText",
+      "source_hash": "0x1F3FDEBC",
+      "source": "... given the right diet.",
+      "target": "... doğru beslenme düzeniyle.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Fog_ItemFlavorText",
+      "source_hash": "0x707E80C7",
+      "source": "A cadaverous combination of two cruel anteverses.",
+      "target": "İki acımasız Anteverse'ün kadavra gibi bir birleşimi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Skink_Magma_Crafted_ItemDescription",
+      "source_hash": "0xF717B19C",
+      "source": "A change in diet has made this creature's acidic mucus highly combustible.",
+      "target": "Beslenme düzenindeki bir değişiklik bu yaratığın asidik mukusunu son derece yanıcı hale getirdi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "pet_skink_ItemDescription",
+      "source_hash": "0xD42A050B",
+      "source": "A charming, albeit elongated friend. Perhaps they could be useful, with the right motivational attachments.",
+      "target": "Uzunca da olsa sevimli bir dost. Belki doğru motivasyon eklentileriyle işe yarayabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Electro_ItemDescription",
+      "source_hash": "0xFAE90FD4",
+      "source": "A cyborg peccary with an electrifying integrated weapons system.",
+      "target": "Elektrikli entegre silah sistemine sahip bir siborg Pekari.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Electro_ItemDescription",
+      "source_hash": "0xC53EFA28",
+      "source": "A cyborg pest equipped with a powerful tesla coil array to aid it in battle.",
+      "target": "Savaşta yardımcı olması için güçlü bir tesla bobini dizisiyle donatılmış bir siborg Haşere.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "biocannon_ItemDescription",
+      "source_hash": "0xC4DC7656",
+      "source": "A deadly biological cannon, with a very affable demeanor.",
+      "target": "Çok cana yakın bir tavra sahip ölümcül bir biyolojik top.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Lamogi_Speedy_ItemDescription",
+      "source_hash": "0xC02B03D6",
+      "source": "A diet of caffeine and similar stimulants has made this specimen faster and more aggressive.",
+      "target": "Kafein ve benzeri uyarıcılardan oluşan bir beslenme düzeni bu örneği daha hızlı ve daha saldırgan hale getirdi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Fog_ItemDescription",
+      "source_hash": "0x4025A2AC",
+      "source": "A gaunt companion whose miasmic emissions shift it - and those nearby - briefly out of this dimension.",
+      "target": "Zehirli duman salınımları kendisini ve yakındakileri kısa süreliğine bu boyutun dışına kaydıran sıska bir yoldaş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "pest_ItemDescription",
+      "source_hash": "0x10BCC540",
+      "source": "A hungry, spiky ball from Anteverse 2.",
+      "target": "Anteverse 2'den gelen aç, dikenli bir top.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Sow_ItemDescription",
+      "source_hash": "0xD262F3BB",
+      "source": "A milk-bearing variant of the familiar peccary.",
+      "target": "Tanıdık Pekari'nin süt veren bir varyantı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_ItemDescription",
+      "source_hash": "0x2736A851",
+      "source": "A muscular beast hailing from Anteverse 2, loyal and steadfast.",
+      "target": "Anteverse 2'den gelen, sadık ve kararlı kaslı bir canavar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Mushroom_ItemDescription",
+      "source_hash": "0x34901DEA",
+      "source": "A peccary that has been colonized by a strain of virulent Anteverse 2 fungi.",
+      "target": "Bulaşıcı bir Anteverse 2 mantarı türü tarafından kolonize edilmiş bir Pekari.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Snow_ItemDescription",
+      "source_hash": "0xE97DB12F",
+      "source": "A peccary that has evolved a thick coat of fur to endure sub-zero temperatures.",
+      "target": "Sıfırın altındaki sıcaklıklara dayanmak için kalın bir kürk tabakası geliştirmiş bir Pekari.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Alpha_ItemDescription",
+      "source_hash": "0x5E4BAF70",
+      "source": "A peccary with a significant growth mutation and striking coloration.",
+      "target": "Belirgin bir büyüme mutasyonuna ve çarpıcı renklere sahip bir Pekari.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Armored_ItemDescription",
+      "source_hash": "0xBC34D51F",
+      "source": "A peccary, enhanced by exposure to Anteverse 42 materials. A little slow, but exceptionally sturdy.",
+      "target": "Anteverse 42 maddelerine maruz kalarak güçlenmiş bir Pekari. Biraz yavaş ama olağanüstü derecede sağlam.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Leyak_ItemDescription",
+      "source_hash": "0xFEE9BE3E",
+      "source": "A pest affected by an unprecedented mutation due to prolonged exposure to Anteverse 33 materials.",
+      "target": "Anteverse 33 maddelerine uzun süre maruz kalması nedeniyle benzeri görülmemiş bir mutasyona uğramış Haşere.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Volatile_ItemDescription",
+      "source_hash": "0x98F90289",
+      "source": "A pest mutated by radioactive exposure, exhibiting extremely elevated aggression.",
+      "target": "Radyoaktif maruziyetle mutasyona uğramış, son derece yüksek saldırganlık sergileyen bir Haşere.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Magma_ItemDescription",
+      "source_hash": "0xD09976BF",
+      "source": "A pest that has developed a molten core thanks to a diet of 'spicy' food.",
+      "target": "'Baharatlı' yiyeceklerle beslenmesi sayesinde erimiş bir çekirdek geliştirmiş Haşere.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Snow_ItemDescription",
+      "source_hash": "0x725B5D95",
+      "source": "A pest with a thick coat of woolly fur. It seems to bring the cold wherever it goes.",
+      "target": "Kalın, yünlü bir kürke sahip Haşere. Gittiği her yere soğuğu da beraberinde getiriyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Rat_ItemDescription",
+      "source_hash": "0x9096197C",
+      "source": "A pest, grafted to a crude Order costume, which may occasionally steal items from enemies.",
+      "target": "Kaba bir Düzen kostümüne aşılanmış, ara sıra düşmanlardan eşya çalabilen bir Haşere.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Enlightened_ItemDescription",
+      "source_hash": "0x58E36101",
+      "source": "A pompous pest with enhanced intelligence and psionic abilities.",
+      "target": "Gelişmiş zekâya ve psiyonik yeteneklere sahip kibirli bir Haşere.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Carbonated_ItemDescription",
+      "source_hash": "0xB44A0B51",
+      "source": "A rotund pest, full of bubbles.",
+      "target": "Baloncuklarla dolu, tombul bir Haşere.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Skink_Mushroom_ItemDescription",
+      "source_hash": "0x05F775F8",
+      "source": "A skink colonized by A2 mushrooms, which impart potent healing properties to its normally-acidic mucus.",
+      "target": "Normalde asidik olan mukusuna güçlü iyileştirici özellikler kazandıran A2 mantarlarıyla kolonize olmuş bir Skink.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "WinterSprite_ItemDescription",
+      "source_hash": "0xDFBBBC97",
+      "source": "A small but exceptionally sturdy creature from a virtual realm.",
+      "target": "Sanal bir diyardan gelen küçük ama olağanüstü derecede dayanıklı bir yaratık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Lamogi_Plated_ItemDescription",
+      "source_hash": "0xA70AD3C2",
+      "source": "A stalwart protector. Made sturdier and slower by a handcrafted set of digital armor.",
+      "target": "Sadık bir koruyucu. El yapımı bir dijital zırh setiyle daha sağlam ve daha yavaş hale getirilmiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Skink_Magma_ItemDescription",
+      "source_hash": "0x6C17B355",
+      "source": "A warm friend, altered by exposure to superheated substances.",
+      "target": "Aşırı ısınmış maddelere maruz kalarak değişime uğramış sıcak bir dost.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Mushroom_ItemFlavorText",
+      "source_hash": "0x04414473",
+      "source": "After being pacified, its mushroom colony has become more symbiotic. Once-harmful spores now heal instead.",
+      "target": "Sakinleştirildikten sonra mantar kolonisi daha simbiyotik hale geldi. Bir zamanlar zararlı olan sporlar artık iyileştiriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Enlightened_ItemFlavorText",
+      "source_hash": "0x8BF8EFFD",
+      "source": "Aww, it thinks it's in charge!",
+      "target": "Ah, patronun kendisi olduğunu sanıyor!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Sow_ItemFlavorText",
+      "source_hash": "0xBD613ADB",
+      "source": "Better lait than never.",
+      "target": "Geç süt, güç süt.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Carbonated_ItemName",
+      "source_hash": "0x0BE311E2",
+      "source": "Carbonated Pest",
+      "target": "Gazlı Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Lamogi_Plated_ItemFlavorText",
+      "source_hash": "0xE27483FD",
+      "source": "Clank!",
+      "target": "Şangır!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Magma_ItemFlavorText",
+      "source_hash": "0xD4C7ECD7",
+      "source": "Despite appearances, it's more like hugging a space heater.",
+      "target": "Görünüşüne rağmen, bir elektrikli ısıtıcıya sarılmak gibi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Electro_ItemName",
+      "source_hash": "0x9F5797AB",
+      "source": "Electro Peccary",
+      "target": "Elektro Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Electro_ItemName",
+      "source_hash": "0x9784F251",
+      "source": "Electro-Pest",
+      "target": "Elektro-Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Electro_Shield_ItemName",
+      "source_hash": "0x9784F251",
+      "source": "Electro-Pest",
+      "target": "Elektro-Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Enlightened_ItemName",
+      "source_hash": "0x36EA6F3B",
+      "source": "Enlightened Pest",
+      "target": "Aydınlanmış Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Volatile_ItemDescription",
+      "source_hash": "0xE1DCB125",
+      "source": "Exposure to radioactive materials has made this specimen more aggressive than the standard peccary.",
+      "target": "Radyoaktif maddelere maruz kalmak bu örneği standart Pekari'den daha saldırgan hale getirmiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Skink_Mushroom_Crafted_ItemDescription",
+      "source_hash": "0x878A42A7",
+      "source": "Flings skink mucus to apply medical aid to allies from afar. Charged shots create larger healing clouds.",
+      "target": "Müttefiklere uzaktan tıbbi yardım uygulamak için Skink mukusu fırlatır. Yüklü atışlar daha büyük iyileştirme bulutları oluşturur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Fog_ItemName",
+      "source_hash": "0xF375B598",
+      "source": "Fog Peccary",
+      "target": "Sis Pekarisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "WinterSprite_ItemFlavorText",
+      "source_hash": "0xA837D056",
+      "source": "Hmph!",
+      "target": "Hıh!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Snow_ItemFlavorText",
+      "source_hash": "0xB3345A10",
+      "source": "Imagine the smell of a wet dog. Now double it.",
+      "target": "Islak bir köpeğin kokusunu hayal et. Şimdi onu ikiyle çarp.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Lamogi_Speedy_ItemFlavorText",
+      "source_hash": "0x95B51F89",
+      "source": "It can really move, and it seems to have developed an attitude.",
+      "target": "Gerçekten çok hızlı hareket edebiliyor ve biraz da dik başlı olmuş gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Rat_ItemFlavorText",
+      "source_hash": "0x7C91A0EC",
+      "source": "It has inherited its namesake's curiosity and greed.",
+      "target": "Adaşının merakını ve açgözlülüğünü miras almış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Alpha_ItemFlavorText",
+      "source_hash": "0x491F5994",
+      "source": "King of the ... whatever these things call themselves.",
+      "target": "Şu şeylerin... kendi aralarında ne diyorlarsa onun kralı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "WinterSprite_ItemName",
+      "source_hash": "0x82B874A3",
+      "source": "Lamogi",
+      "target": "Lamogi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Leyak_ItemName",
+      "source_hash": "0x4DAEA4E8",
+      "source": "Leyak Pest",
+      "target": "Leyak Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Snow_ItemFlavorText",
+      "source_hash": "0x60DF6D5E",
+      "source": "Like hugging a cloud.",
+      "target": "Bir buluta sarılmak gibi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Magma_ItemName",
+      "source_hash": "0x6DF6CF97",
+      "source": "Magma Pest",
+      "target": "Magma Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Skink_Magma_ItemName",
+      "source_hash": "0x829D6FBF",
+      "source": "Magma Skink",
+      "target": "Magma Skink",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Skink_Magma_Crafted_ItemName",
+      "source_hash": "0xB1E1DB4D",
+      "source": "Magma Skink (Weapon)",
+      "target": "Magma Skink (Silah)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Mushroom_ItemName",
+      "source_hash": "0x93C1D705",
+      "source": "Mushroom Peccary",
+      "target": "Mantarlı Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Armored_ItemFlavorText",
+      "source_hash": "0x8A9B14B0",
+      "source": "No, you can't milk it.",
+      "target": "Hayır, onu sağamazsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_ItemName",
+      "source_hash": "0x1DE8C3F0",
+      "source": "Peccary",
+      "target": "Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Alpha_ItemName",
+      "source_hash": "0xF21C8D58",
+      "source": "Peccary Alpha",
+      "target": "Alfa Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Sow_ItemName",
+      "source_hash": "0x960495ED",
+      "source": "Peccary Sow",
+      "target": "Dişi Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "pest_ItemName",
+      "source_hash": "0x52913991",
+      "source": "Pest",
+      "target": "Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "pet_skink_ItemFlavorText",
+      "source_hash": "0x26407113",
+      "source": "Precisely how this denizen of Anteverse 21 arrived in our world is unclear, but the preponderance of wayward perforations is a prime suspect.",
+      "target": "Anteverse 21'in bu sakininin dünyamıza tam olarak nasıl geldiği belirsizdir, ancak başıboş perforasyonların bolluğu bir numaralı şüphelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Rat_ItemName",
+      "source_hash": "0x3CA092A3",
+      "source": "Rattus Pestis",
+      "target": "Rattus Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Carbonated_ItemFlavorText",
+      "source_hash": "0x0270B7D6",
+      "source": "Shaking it up is a bad idea.",
+      "target": "Çalkalamak kötü bir fikir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Lamogi_Plated_ItemName",
+      "source_hash": "0xB368D46B",
+      "source": "Sir Ogi",
+      "target": "Sör Ogi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "pet_skink_ItemName",
+      "source_hash": "0x8A65EF5C",
+      "source": "Skink",
+      "target": "Skink",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "biocannon_ItemName",
+      "source_hash": "0x17DE4DDF",
+      "source": "Skink (Weapon)",
+      "target": "Skink (Silah)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Snow_ItemName",
+      "source_hash": "0xEB542FF4",
+      "source": "Snow Peccary",
+      "target": "Kar Pekarisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Snow_ItemName",
+      "source_hash": "0x59B5FA89",
+      "source": "Snow Pest",
+      "target": "Kar Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Lamogi_Speedy_ItemName",
+      "source_hash": "0xE7A74188",
+      "source": "Speedogi",
+      "target": "Hızogi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Skink_Mushroom_ItemFlavorText",
+      "source_hash": "0xCFFCC0E0",
+      "source": "Strangely, its goo now has a somewhat minty scent.",
+      "target": "Tuhaf bir şekilde, sümüğü artık biraz nane gibi kokuyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "pest_ItemFlavorText",
+      "source_hash": "0x5E75F731",
+      "source": "Surprisingly agile... and surprisingly cuddly.",
+      "target": "Şaşırtıcı derecede çevik... ve şaşırtıcı derecede sevimli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Volatile_ItemFlavorText",
+      "source_hash": "0x823EDA69",
+      "source": "Taming the creature has tempered its explosive rage into something more focused and ... practical.",
+      "target": "Yaratığı evcilleştirmek, patlayıcı öfkesini daha odaklı ve... pratik bir şeye dönüştürdü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Armored_ItemName",
+      "source_hash": "0x960183B3",
+      "source": "Tareccary",
+      "target": "Taraspekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Electro_ItemFlavorText",
+      "source_hash": "0xE13BE65E",
+      "source": "The eye is actually purely decorative.",
+      "target": "Göz aslında tamamen dekoratif.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Skink_Mushroom_Crafted_ItemFlavorText",
+      "source_hash": "0xE2F90607",
+      "source": "Turn deadly green slime into healthful green slime!",
+      "target": "Ölümcül yeşil balçığı sağlıklı yeşil balçığa dönüştür!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Electro_ItemFlavorText",
+      "source_hash": "0xBD540821",
+      "source": "Two coils was too few. Eight was too many. Four is just right.",
+      "target": "İki bobin çok azdı. Sekiz çok fazlaydı. Dört tam kararında.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Skink_Mushroom_ItemName",
+      "source_hash": "0x285A7EA5",
+      "source": "Verdant Skink",
+      "target": "Yeşil Skink",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Skink_Mushroom_Crafted_ItemName",
+      "source_hash": "0xDF684D4F",
+      "source": "Verdant Skink (Weapon)",
+      "target": "Yeşil Skink (Silah)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Peccary_Volatile_ItemName",
+      "source_hash": "0x54B1BEF8",
+      "source": "Volatile Peccary",
+      "target": "Uçucu Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pets",
+      "key": "Pest_Volatile_ItemName",
+      "source_hash": "0xAE4F5CFA",
+      "source": "Volatile Pest",
+      "target": "Uçucu Haşere",
+      "status": "translated"
+    }
+  ]
+}

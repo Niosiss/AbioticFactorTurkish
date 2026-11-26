@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Deployables__part01",
+  "namespace": "ItemTable_Deployables",
+  "part": 1,
+  "entries": [
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Couch_VOTV_Plaid_ItemFlavorText",
+      "source_hash": "0xEF4C9F64",
+      "source": "...and it has a hole in it.",
+      "target": "...ve üstünde bir delik var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Container_LootSpillBag_ItemDescription",
+      "source_hash": "0xD3643869",
+      "source": "A bag created when a container was destroyed. You shouldn't be seeing this.",
+      "target": "Bir kap yok edildiğinde oluşan çanta. Bunu görmemen gerekirdi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Banner_Order_ItemDescription",
+      "source_hash": "0x27F15225",
+      "source": "A banner that is far older than its wear and tear would convey.",
+      "target": "Üzerindeki yıpranmışlığın gösterdiğinden çok daha eski bir sancak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Barrel_ItemDescription",
+      "source_hash": "0xA6E66D94",
+      "source": "A barrel that can hold a lot of liquid.",
+      "target": "Bol miktarda sıvı alabilen bir varil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bench_Locker_ItemDescription",
+      "source_hash": "0x21E47271",
+      "source": "A basic bench for sitting on.",
+      "target": "Oturmak için basit bir bank.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_BedsideTable_Brown_ItemDescription",
+      "source_hash": "0x5591C0B8",
+      "source": "A basic but serviceable bedside table.",
+      "target": "Basit ama iş görür bir komodin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_PottedPlant_01_ItemDescription",
+      "source_hash": "0xD2B9F16E",
+      "source": "A basic office plant.",
+      "target": "Basit bir ofis bitkisi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_PottedPlant_02_ItemDescription",
+      "source_hash": "0xD2B9F16E",
+      "source": "A basic office plant.",
+      "target": "Basit bir ofis bitkisi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_PottedPlant_03_ItemDescription",
+      "source_hash": "0xD2B9F16E",
+      "source": "A basic office plant.",
+      "target": "Basit bir ofis bitkisi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_PottedPlant_04_ItemDescription",
+      "source_hash": "0xD2B9F16E",
+      "source": "A basic office plant.",
+      "target": "Basit bir ofis bitkisi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_PottedPlant_06_ItemDescription",
+      "source_hash": "0xD2B9F16E",
+      "source": "A basic office plant.",
+      "target": "Basit bir ofis bitkisi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Cone_ItemDescription",
+      "source_hash": "0x25BFA735",
+      "source": "A basic road cone for warning traffic of impending danger.",
+      "target": "Trafiği yaklaşan tehlikeye karşı uyarmak için basit bir yol konisi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_ItemDescription",
+      "source_hash": "0x4C22B801",
+      "source": "A beautiful glowing plant from somewhere in the Anteverse.",
+      "target": "Anteverse'ün bir yerlerinden gelmiş, parlayan güzel bir bitki.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_blue_ItemDescription",
+      "source_hash": "0x195C703E",
+      "source": "A blue variant of the beautiful Antelight plant.",
+      "target": "Güzel Anteışık bitkisinin mavi bir çeşidi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bed_Res_01_ItemDescription",
+      "source_hash": "0x5E47171D",
+      "source": "A capacious and highly comfortable sleep space.",
+      "target": "Geniş ve son derece rahat bir uyku alanı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Armchair_Modern_01_ItemDescription",
+      "source_hash": "0x4AB2602E",
+      "source": "A chair as harsh as its angles, but very sleek.",
+      "target": "Açıları kadar sert ama oldukça şık bir koltuk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Chair_Garden_ItemDescription",
+      "source_hash": "0x9054353E",
+      "source": "A collapsible wooden chair.",
+      "target": "Katlanabilir ahşap bir sandalye.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Beanbag_01_ItemDescription",
+      "source_hash": "0x313A0E88",
+      "source": "A comfy blob to sit upon.",
+      "target": "Üzerine oturulacak rahat bir puf.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Chair_Lounge_ItemDescription",
+      "source_hash": "0xD9F1F09D",
+      "source": "A comfy lounge chair, perfect for really sinking into.",
+      "target": "İçine gömülmek için birebir, rahat bir dinlenme koltuğu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Armchair_Vintage_ItemDescription",
+      "source_hash": "0xD86AB173",
+      "source": "A comfy old armchair with a pattern almost as distinct as its odor.",
+      "target": "Neredeyse kokusu kadar belirgin bir desene sahip rahat, eski bir koltuk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "table_kotatsu_ItemDescription",
+      "source_hash": "0x4AB93C38",
+      "source": "A comfy table with a cozy futon covering its base, keeping some of the cold at bay.",
+      "target": "Altını örten sıcacık yorganıyla soğuğu bir nebze olsun uzak tutan rahat bir masa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Power_ItemDescription",
+      "source_hash": "0x9A061391",
+      "source": "A compact personal transportation device propelled by an industrial fan.",
+      "target": "Endüstriyel bir fanla itilen kompakt, kişisel bir ulaşım aracı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Crate_HGatekeeper_ItemDescription",
+      "source_hash": "0x71B1B9A5",
+      "source": "A crate surrounded and sealed by mysticism and heavy metal.",
+      "target": "Mistisizm ve ağır metalle çevrelenip mühürlenmiş bir sandık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_DiningTable_Vintage_02_ItemDescription",
+      "source_hash": "0xBBF631DE",
+      "source": "A creaky old dining table showing a bit of wear and tear.",
+      "target": "Biraz yıpranmış, gıcırdayan eski bir yemek masası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "ChurchPew_Salem_ItemDescription",
+      "source_hash": "0x4FABE216",
+      "source": "A crudely carved church pew with a distinctly chaotic symbol etched into the sides.",
+      "target": "Yanlarına belirgin biçimde kaotik bir sembol kazınmış, kabaca oyulmuş bir kilise sırası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CementBagWall_Block_ItemDescription",
+      "source_hash": "0x444A4902",
+      "source": "A deployable barricade made of sturdy bags of cement mix.",
+      "target": "Sağlam çimento harcı torbalarından yapılmış, konuşlandırılabilir bir barikat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CementBagWall_Corner_ItemDescription",
+      "source_hash": "0x444A4902",
+      "source": "A deployable barricade made of sturdy bags of cement mix.",
+      "target": "Sağlam çimento harcı torbalarından yapılmış, konuşlandırılabilir bir barikat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CementBagWall_Curve_ItemDescription",
+      "source_hash": "0x444A4902",
+      "source": "A deployable barricade made of sturdy bags of cement mix.",
+      "target": "Sağlam çimento harcı torbalarından yapılmış, konuşlandırılabilir bir barikat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CementBagWall_HalfCurve_ItemDescription",
+      "source_hash": "0x444A4902",
+      "source": "A deployable barricade made of sturdy bags of cement mix.",
+      "target": "Sağlam çimento harcı torbalarından yapılmış, konuşlandırılabilir bir barikat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CementBagWall_Straight_ItemDescription",
+      "source_hash": "0x444A4902",
+      "source": "A deployable barricade made of sturdy bags of cement mix.",
+      "target": "Sağlam çimento harcı torbalarından yapılmış, konuşlandırılabilir bir barikat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Barricade_Half_ItemDescription",
+      "source_hash": "0x2C8DCEAD",
+      "source": "A deployable barricade made of wooden planks.",
+      "target": "Ahşap kalaslardan yapılmış, konuşlandırılabilir bir barikat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Barricade_Window_ItemDescription",
+      "source_hash": "0x2C8DCEAD",
+      "source": "A deployable barricade made of wooden planks.",
+      "target": "Ahşap kalaslardan yapılmış, konuşlandırılabilir bir barikat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Leyak_Containment_ItemDescription",
+      "source_hash": "0xC6AB1BD9",
+      "source": "A deployable device capable of capturing and containing IS-0091, when X-rays are used in proximity to the containment chamber. Requires power and stability upkeep to maintain safe containment status.",
+      "target": "Muhafaza odasının yakınında X-ışını kullanıldığında IS-0091'i yakalayıp muhafaza edebilen, konuşlandırılabilir bir cihaz. Güvenli muhafaza durumunu korumak için güç ve kararlılık bakımı gerektirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Chair_Executive_01_ItemDescription",
+      "source_hash": "0xB36EDDA5",
+      "source": "A fancy chair.",
+      "target": "Şık bir sandalye.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Couch_fancy_01_ItemDescription",
+      "source_hash": "0x44BB0BF4",
+      "source": "A fancy couch, long enough for sleeping.",
+      "target": "Üzerinde uyunabilecek kadar uzun, şık bir kanepe.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Cot_Military_ItemDescription",
+      "source_hash": "0xE8E5675C",
+      "source": "A folding military cot. Somewhat comfortable.",
+      "target": "Katlanabilir askerî portatif yatak. Kısmen rahat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_half_window_ItemDescription",
+      "source_hash": "0x67DE5DE9",
+      "source": "A full-height, half-width paintable office cubicle with a window.",
+      "target": "Tam boy, yarım genişlikte, pencereli ve boyanabilir bir ofis bölmesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_half_ItemDescription",
+      "source_hash": "0xBE25DB78",
+      "source": "A full-height, half-width paintable office cubicle.",
+      "target": "Tam boy, yarım genişlikte, boyanabilir bir ofis bölmesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_full_window_ItemDescription",
+      "source_hash": "0xF0F85467",
+      "source": "A full-sized paintable office cubicle with a window.",
+      "target": "Tam boyutlu, pencereli ve boyanabilir bir ofis bölmesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_full_ItemDescription",
+      "source_hash": "0xBCE9A2D9",
+      "source": "A full-sized paintable office cubicle.",
+      "target": "Tam boyutlu, boyanabilir bir ofis bölmesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_gate_ItemDescription",
+      "source_hash": "0x32321E47",
+      "source": "A full-width, full-height cubicle door.",
+      "target": "Tam genişlikte, tam boy bir bölme kapısı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_gate_half_ItemDescription",
+      "source_hash": "0xE5D6B43B",
+      "source": "A full-width, half-height cubicle door.",
+      "target": "Tam genişlikte, yarım boy bir bölme kapısı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_TableCard_ItemDescription",
+      "source_hash": "0x8607CCB9",
+      "source": "A fuzzy table fit for any dingy lounge.",
+      "target": "Her türlü köhne dinlenme odasına yakışacak tüylü bir masa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_GRN_ItemDescription",
+      "source_hash": "0x555D597D",
+      "source": "A green variant of the beautiful Antelight plant.",
+      "target": "Güzel Anteışık bitkisinin yeşil bir çeşidi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_full_half_ItemDescription",
+      "source_hash": "0xF922D461",
+      "source": "A half-height paintable office cubicle.",
+      "target": "Yarım boy, boyanabilir bir ofis bölmesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_half_half_ItemDescription",
+      "source_hash": "0x3D534F8A",
+      "source": "A half-width, half-height paintable office cubicle.",
+      "target": "Yarım genişlikte, yarım boy, boyanabilir bir ofis bölmesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_half_nowindow_ItemDescription",
+      "source_hash": "0xE758E336",
+      "source": "A half-width, three-quarter height paintable office cubicle.",
+      "target": "Yarım genişlikte, üç çeyrek boyda, boyanabilir bir ofis bölmesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "bed_garden_ItemDescription",
+      "source_hash": "0xF5496F5D",
+      "source": "A hand-crafted lounge bed adorned with snakes. It follows an ancient stylization but it feels as though it was made just recently.",
+      "target": "Yılanlarla süslenmiş el yapımı bir dinlenme yatağı. Antik bir tarzı izlese de sanki daha yeni yapılmış gibi hissettiriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Crate_HInquisitor_ItemDescription",
+      "source_hash": "0x5507C3A3",
+      "source": "A heavy, ornamented crate used to transport gear and equipment.",
+      "target": "Teçhizat ve ekipman taşımak için kullanılan ağır, süslü bir sandık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_DiningTable_Fancy_02_ItemDescription",
+      "source_hash": "0x9D7C86F5",
+      "source": "A huge dining table made of strong, expensive wood.",
+      "target": "Sağlam ve pahalı ahşaptan yapılmış devasa bir yemek masası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "scarecrow_farming_ItemDescription",
+      "source_hash": "0x05DF160A",
+      "source": "A jaunty scarecrow that aids agricultural understanding of those nearby.",
+      "target": "Yakınındakilerin tarım anlayışını geliştiren neşeli bir korkuluk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_WaterCooler_ItemDescription",
+      "source_hash": "0xA0CA1F7B",
+      "source": "A jug-based water cooler, great for holding and dispensing liquids.",
+      "target": "Sıvı depolamak ve dağıtmak için harika, damacanalı bir su sebili.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_CardboardBox_Large_ItemDescription",
+      "source_hash": "0x92CCF4A5",
+      "source": "A large box made of mostly cardboard.",
+      "target": "Çoğunlukla kartondan yapılmış büyük bir kutu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_FilingCabinet_Large_ItemDescription",
+      "source_hash": "0xE6DC9576",
+      "source": "A large filing cabinet. It should allow for storage of many items.",
+      "target": "Büyük bir dosya dolabı. Birçok eşyayı depolamaya imkân tanımalı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Freezer_ItemDescription",
+      "source_hash": "0x50BF43AE",
+      "source": "A large icebox capable of putting stored food items in complete stasis. Due to the increased thermal insulation, storage space is reduced from that of a normal refrigerator.",
+      "target": "İçine konulan yiyecekleri tamamen durağan hâle getirebilen büyük bir buzluk. Artırılmış ısı yalıtımı nedeniyle depolama alanı normal bir buzdolabına göre daha küçüktür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Desk_Lab_01_ItemDescription",
+      "source_hash": "0x93E3CA6B",
+      "source": "A large multi-drawer desk from a laboratory.",
+      "target": "Bir laboratuvardan alınmış çok çekmeceli büyük bir masa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_DiningTable_Vintage_01_ItemDescription",
+      "source_hash": "0xC17118C4",
+      "source": "A large, firm but aged dining table.",
+      "target": "Büyük, sağlam ama eskimiş bir yemek masası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_ArmoryLocker_ItemDescription",
+      "source_hash": "0x22D575B8",
+      "source": "A large, sturdy locker.",
+      "target": "Büyük, sağlam bir dolap.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Couch_Modern_01_ItemDescription",
+      "source_hash": "0x4E08931F",
+      "source": "A long, modern couch.",
+      "target": "Uzun, modern bir kanepe.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CoffeeTable_Fancy_01_ItemDescription",
+      "source_hash": "0xA06F26D9",
+      "source": "A low table of medium size and high fancy.",
+      "target": "Orta boyda ve oldukça şık, alçak bir sehpa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CoffeeTable_01_ItemDescription",
+      "source_hash": "0xF99B71DA",
+      "source": "A low table of medium size.",
+      "target": "Orta boyda alçak bir sehpa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Couch_Fancy_L_ItemDescription",
+      "source_hash": "0xDFCB9EB4",
+      "source": "A massive couch for seating many lounging scientists.",
+      "target": "Dinlenen birçok bilim insanını oturtacak devasa bir kanepe.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_FilingCabinet_Huge_ItemDescription",
+      "source_hash": "0xEC60095A",
+      "source": "A massive filing cabinet. You can fit a lot of things inside this.",
+      "target": "Devasa bir dosya dolabı. İçine bir sürü şey sığdırabilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_DiningTable_Fancy_01_ItemDescription",
+      "source_hash": "0x91AAED38",
+      "source": "A massive oval dining table of a fancy make.",
+      "target": "Şık bir tasarıma sahip devasa, oval bir yemek masası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "table_order_ItemDescription",
+      "source_hash": "0xE9774D01",
+      "source": "A massive table, weighed down by years of tradition.",
+      "target": "Yılların geleneğiyle ağırlaşmış devasa bir masa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Mattress_ItemDescription",
+      "source_hash": "0x2F542D94",
+      "source": "A mattress of questionable origin.",
+      "target": "Kökeni şüpheli bir şilte.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_DiscTurret_ItemDescription",
+      "source_hash": "0x66BE935F",
+      "source": "A mechanical turret that automatically launches deadly discs at trespassers.",
+      "target": "İzinsiz girenlere otomatik olarak ölümcül diskler fırlatan mekanik bir taret.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_FilingCabinet_Medium_ItemDescription",
+      "source_hash": "0xAFCDA871",
+      "source": "A medium filing cabinet. This will definitely allow you to store some stuff.",
+      "target": "Orta boy bir dosya dolabı. Kesinlikle birkaç eşya depolamanı sağlayacaktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bookshelf_Office_Medium_ItemDescription",
+      "source_hash": "0x03D09758",
+      "source": "A medium-sized bookshelf.",
+      "target": "Orta boy bir kitaplık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Desk_Executive_01_ItemDescription",
+      "source_hash": "0x92999995",
+      "source": "A not-so-average desk.",
+      "target": "Pek de sıradan olmayan bir masa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bench_Park_ItemDescription",
+      "source_hash": "0x56988F9F",
+      "source": "A park bench taken from a park, presumably.",
+      "target": "Muhtemelen bir parktan alınmış bir park bankı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Fancy_04_ItemDescription",
+      "source_hash": "0xF4462AAB",
+      "source": "A piece of furniture that is more cushion than chair.",
+      "target": "Sandalyeden çok minderi andıran bir mobilya.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_pink_ItemDescription",
+      "source_hash": "0x3095AE19",
+      "source": "A pink variant of the beautiful Antelight plant.",
+      "target": "Güzel Anteışık bitkisinin pembe bir çeşidi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_MakeshiftStove_ItemDescription",
+      "source_hash": "0x6F0A2D20",
+      "source": "A portable, deployable stovetop with two cooktops.",
+      "target": "İki gözlü, taşınabilir ve konuşlandırılabilir bir ocak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_VinePlant_ItemDescription",
+      "source_hash": "0xAD38E15A",
+      "source": "A protective plant that slows enemies who walk over its vines.",
+      "target": "Sarmaşıklarının üzerinden yürüyen düşmanları yavaşlatan koruyucu bir bitki.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_red_ItemDescription",
+      "source_hash": "0x56DB4EE0",
+      "source": "A red variant of the beautiful Antelight plant.",
+      "target": "Güzel Anteışık bitkisinin kırmızı bir çeşidi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Fridge_Hazard_ItemDescription",
+      "source_hash": "0x53B16391",
+      "source": "A refrigerator capable of blocking all radiation emitted from inside. Great for storing all kinds of irradiated food-like objects. Due to the increased radiation shielding, this fridge has slightly less storage space. When plugged in, the refrigerator will keep items cool.",
+      "target": "İçeriden yayılan tüm radyasyonu engelleyebilen bir buzdolabı. Her türlü ışınlanmış yiyecek benzeri nesneyi saklamak için harikadır. Artırılmış radyasyon kalkanı nedeniyle buzdolabının depolama alanı biraz daha azdır. Fişe takıldığında içindeki eşyaları soğuk tutar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_worldglobe_ItemDescription",
+      "source_hash": "0xC9B67E90",
+      "source": "A representation of the planet Earth, set in fine wood.",
+      "target": "İnce ahşaba oturtulmuş bir Dünya gezegeni temsili.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_RockingChair_Vintage_ItemDescription",
+      "source_hash": "0x97507384",
+      "source": "A rickety old rocking chair.",
+      "target": "Eski, gıcırdayan bir sallanan sandalye.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Table_Rustic_ItemDescription",
+      "source_hash": "0x075F0276",
+      "source": "A rough but well-constructed wooden dining table.",
+      "target": "Kaba ama sağlam yapılmış ahşap bir yemek masası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_RoundTable_Office_01_ItemDescription",
+      "source_hash": "0x1493BB9C",
+      "source": "A round table from an office area.",
+      "target": "Bir ofis alanından alınmış yuvarlak masa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Rustic_ItemDescription",
+      "source_hash": "0xBA1B7C53",
+      "source": "A rustic compromise between aesthetics and gravity.",
+      "target": "Estetik ile yerçekimi arasında rustik bir uzlaşma.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Crate_HMusicBox_ItemDescription",
+      "source_hash": "0x3CFD6D30",
+      "source": "A seemingly organic crate, slightly warm to the touch and emitting a soft fog accompanied by a thrumming at the edge of perception.",
+      "target": "Dokunulduğunda hafifçe sıcak olan ve algının sınırında bir uğultuyla birlikte yumuşak bir sis yayan, organik görünümlü bir sandık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "RockingChair_Rustic_ItemDescription",
+      "source_hash": "0x526ABF60",
+      "source": "A simple but sturdy, hand-hewn rocking chair.",
+      "target": "Basit ama sağlam, el yontması bir sallanan sandalye.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Hoop_ItemDescription",
+      "source_hash": "0x66257B69",
+      "source": "A simple wall-mounted sports hoop.",
+      "target": "Duvara monte edilen basit bir spor potası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chest_Vintage_ItemDescription",
+      "source_hash": "0x2B3C78D7",
+      "source": "A sizeable storage chest from another era.",
+      "target": "Başka bir dönemden kalma büyükçe bir depolama sandığı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Fancy_03_ItemDescription",
+      "source_hash": "0x290564FE",
+      "source": "A sleek, modern chair.",
+      "target": "Şık, modern bir sandalye.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "bench_torii_ItemDescription",
+      "source_hash": "0xE3088592",
+      "source": "A slice of minimalism, a dash of utility, and a seat upon which to sit.",
+      "target": "Bir tutam minimalizm, bir tutam işlevsellik ve üzerine oturulacak bir oturak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Landscape_Fancy_ItemFlavorText",
+      "source_hash": "0x4EB1EA72",
+      "source": "A small \"H.F.\" is scrawled hastily in the corner.",
+      "target": "Köşesine aceleyle küçük bir \"H.F.\" karalanmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Landscape_ItemFlavorText",
+      "source_hash": "0x4EB1EA72",
+      "source": "A small \"H.F.\" is scrawled hastily in the corner.",
+      "target": "Köşesine aceleyle küçük bir \"H.F.\" karalanmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Landscape_Large_Fancy_ItemFlavorText",
+      "source_hash": "0x4EB1EA72",
+      "source": "A small \"H.F.\" is scrawled hastily in the corner.",
+      "target": "Köşesine aceleyle küçük bir \"H.F.\" karalanmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Landscape_Large_ItemFlavorText",
+      "source_hash": "0x4EB1EA72",
+      "source": "A small \"H.F.\" is scrawled hastily in the corner.",
+      "target": "Köşesine aceleyle küçük bir \"H.F.\" karalanmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_CardboardBox_Small_ItemDescription",
+      "source_hash": "0x351934FD",
+      "source": "A small box made of what appears to be cardboard.",
+      "target": "Görünüşe göre kartondan yapılmış küçük bir kutu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_FilingCabinet_Small_ItemDescription",
+      "source_hash": "0x2E2FA488",
+      "source": "A small filing cabinet. It might work as some kind of storage.",
+      "target": "Küçük bir dosya dolabı. Bir tür depolama alanı olarak iş görebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Medkit_ItemDescription",
+      "source_hash": "0x78759594",
+      "source": "A small medical kit, mountable on most surfaces.",
+      "target": "Çoğu yüzeye monte edilebilen küçük bir ilk yardım çantası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_TrashCan_Small_ItemDescription",
+      "source_hash": "0x3D6F5AD7",
+      "source": "A small trash bin.",
+      "target": "Küçük bir çöp kutusu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Snowtent_ItemDescription",
+      "source_hash": "0x5F372DF8",
+      "source": "A small two-person, insulated tent.",
+      "target": "İki kişilik, küçük, yalıtımlı bir çadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Table_Side_01_ItemDescription",
+      "source_hash": "0x5A077854",
+      "source": "A small wooden side table.",
+      "target": "Küçük, ahşap bir yan sehpa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_MiniFridge_ItemDescription",
+      "source_hash": "0xA3DA43DE",
+      "source": "A small, basic fridge for chilling small, basic items.",
+      "target": "Küçük ve basit eşyaları soğutmak için küçük, basit bir buzdolabı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "xmas_snowglobe_ItemDescription",
+      "source_hash": "0xF6063E37",
+      "source": "A snow globe containing a frozen, yet oddly alluring Christmas scene.",
+      "target": "Donmuş ama tuhaf biçimde çekici bir Noel sahnesi içeren kar küresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Fridge_ItemDescription",
+      "source_hash": "0x49E6E6F4",
+      "source": "A spacious, somewhat radiation-resistant container with one exceptionally heavy downside. When plugged in, the refrigerator will keep items cool.",
+      "target": "Oldukça ağır tek bir dezavantajı olan, geniş ve radyasyona kısmen dayanıklı bir kap. Fişe takıldığında içindeki eşyaları soğuk tutar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_RGB_ItemDescription",
+      "source_hash": "0x97DDD21D",
+      "source": "A special variant of the beautiful Antelight plant with ever-changing coloration.",
+      "target": "Güzel Anteışık bitkisinin sürekli renk değiştiren özel bir çeşidi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Magazine_Stand_ItemDescription",
+      "source_hash": "0xB78B2D41",
+      "source": "A stand for holding magazines, probably taken from a city street.",
+      "target": "Muhtemelen bir şehir caddesinden alınmış, dergi koymaya yarayan bir stant.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "TV_ItemDescription",
+      "source_hash": "0x83DF84A9",
+      "source": "A standard television set.",
+      "target": "Standart bir televizyon.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Lamp_Standing_Office_01_ItemDescription",
+      "source_hash": "0x83A89834",
+      "source": "A standing lamp for illuminating the darkest corners of the cubicles.",
+      "target": "Ofis bölmelerinin en karanlık köşelerini aydınlatmak için ayaklı bir lamba.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Stool_Office_01_ItemDescription",
+      "source_hash": "0xE100139A",
+      "source": "A stool from an office area.",
+      "target": "Bir ofis alanından alınmış tabure.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Crate_HSecurity_ItemDescription",
+      "source_hash": "0xB1510439",
+      "source": "A strong, reinforced crate with an exquisite paint job.",
+      "target": "Harika bir boya işçiliğine sahip, güçlü ve takviyeli bir sandık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Barricade_Full_ItemDescription",
+      "source_hash": "0xC7FFC594",
+      "source": "A stronger deployable barricade made of wooden planks and what-not.",
+      "target": "Ahşap kalaslar ve ıvır zıvırdan yapılmış daha güçlü, konuşlandırılabilir bir barikat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Cabinet_Lab_01_ItemDescription",
+      "source_hash": "0x169EB3F2",
+      "source": "A sturdy cabinet from a laboratory.",
+      "target": "Bir laboratuvardan alınmış sağlam bir dolap.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Office_03_ItemDescription",
+      "source_hash": "0x061846B2",
+      "source": "A sturdy chair, remotely comfortable.",
+      "target": "Az da olsa rahat, sağlam bir sandalye.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_AshTray_ItemDescription",
+      "source_hash": "0x464FA947",
+      "source": "A stylized tray for ash.",
+      "target": "Stilize bir küllük.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Table_Side_01_ItemFlavorText",
+      "source_hash": "0xFB5A76CC",
+      "source": "A table that looks so great, some might say it never should have moved from the spot you found it in.",
+      "target": "Öyle harika görünen bir sehpa ki, bazıları onu bulduğun yerden hiç kıpırdatmaman gerektiğini söyleyebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bookshelf_Office_Tall_ItemDescription",
+      "source_hash": "0xEFA01277",
+      "source": "A tall bookshelf fit for any tall office.",
+      "target": "Her yüksek tavanlı ofise yakışacak uzun bir kitaplık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bookshelf_Vintage_ItemDescription",
+      "source_hash": "0x433F768D",
+      "source": "A tall, dusty bookshelf.",
+      "target": "Uzun, tozlu bir kitaplık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_full_nowindow_ItemDescription",
+      "source_hash": "0x0C87C8C9",
+      "source": "A three-quarter height paintable office cubicle.",
+      "target": "Üç çeyrek boyda, boyanabilir bir ofis bölmesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Couch_VOTV_Plaid_ItemDescription",
+      "source_hash": "0xBA90973A",
+      "source": "A three-seater couch with a classic design.",
+      "target": "Klasik tasarımlı, üç kişilik bir kanepe.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Couch_Office_Long_01_ItemDescription",
+      "source_hash": "0xE1C61C03",
+      "source": "A three-seater leather couch, long enough for sleeping.",
+      "target": "Üzerinde uyunabilecek kadar uzun, üç kişilik bir deri kanepe.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Trampoline_ItemDescription",
+      "source_hash": "0x35886C83",
+      "source": "A tightly sprung recreational device.",
+      "target": "Sıkı yaylı bir eğlence aracı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "chair_zabuton_ItemDescription",
+      "source_hash": "0xB74E290E",
+      "source": "A traditional cushion, perfect for a nice kneel.",
+      "target": "Güzelce diz çökmek için birebir, geleneksel bir minder.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "TrashCan_VOTV_ItemDescription",
+      "source_hash": "0x4536B7C5",
+      "source": "A trash bin as green as the pines.",
+      "target": "Çamlar kadar yeşil bir çöp kutusu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "TrashCan_Park_ItemDescription",
+      "source_hash": "0xD1EDCCB2",
+      "source": "A trash bin from a city park somewhere.",
+      "target": "Bir yerlerdeki bir şehir parkından alınmış çöp kutusu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_TrashCan_01_ItemDescription",
+      "source_hash": "0xCDA82615",
+      "source": "A trash bin.",
+      "target": "Bir çöp kutusu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_space_ItemDescription",
+      "source_hash": "0x2087430E",
+      "source": "A unique variant of the beautiful Antelight plant overtaken by a mesmeric infection.",
+      "target": "Güzel Anteışık bitkisinin hipnotik bir enfeksiyonla ele geçirilmiş benzersiz bir çeşidi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Desk_Fancy_01_ItemDescription",
+      "source_hash": "0x0AD43C1B",
+      "source": "A very fancy desk.",
+      "target": "Çok şık bir masa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_ConferenceTable_Office_ItemDescription",
+      "source_hash": "0x337E9A3B",
+      "source": "A very large conference table, best known for holding employees hostage.",
+      "target": "Çalışanları rehin almasıyla meşhur, çok büyük bir toplantı masası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Armchair_Tall_Fancy_ItemDescription",
+      "source_hash": "0xEFF4C603",
+      "source": "A very tall, not-so-comfy leather armchair.",
+      "target": "Çok uzun, pek de rahat olmayan bir deri koltuk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Stool_Arcade_ItemDescription",
+      "source_hash": "0x8CE64C8E",
+      "source": "A vibrant stool from an arcade.",
+      "target": "Bir atari salonundan alınmış canlı renkli bir tabure.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Banner_Gatekeeper_ItemDescription",
+      "source_hash": "0x8D64B797",
+      "source": "A war standard emblazoned with a semi-familiar sigil.",
+      "target": "Üzerinde yarı tanıdık bir mühür işlenmiş bir savaş sancağı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_WasteBin_ItemDescription",
+      "source_hash": "0x99B5FEC7",
+      "source": "A waste bin with no discernable inconsistencies.",
+      "target": "Gözle görülür hiçbir tutarsızlığı olmayan bir atık kutusu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_WaterFilter_ItemDescription",
+      "source_hash": "0xD21BC970",
+      "source": "A water filter that fits atop a barrel to purify your liquid.",
+      "target": "Sıvını arıtmak için varilin üzerine oturan bir su filtresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "WarmingDrawer_ItemDescription",
+      "source_hash": "0x27AC91B0",
+      "source": "A way to warm things up and speed up the decay process on food. Requires power.",
+      "target": "Bir şeyleri ısıtmanın ve yiyeceklerin bozulma sürecini hızlandırmanın bir yolu. Güç gerektirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Couch_Office_Armchair_01_ItemDescription",
+      "source_hash": "0x568245F5",
+      "source": "A well-used comfy leather armchair.",
+      "target": "Çok kullanılmış, rahat bir deri koltuk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Couch_Office_Medium_01_ItemDescription",
+      "source_hash": "0x144C85B7",
+      "source": "A well-used comfy leather couch for two.",
+      "target": "Çok kullanılmış, iki kişilik rahat bir deri kanepe.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Chair_Office_ItemDescription",
+      "source_hash": "0x2CBC896E",
+      "source": "A well-worn chair, sat in by many scientists.",
+      "target": "Birçok bilim insanının oturduğu, iyice aşınmış bir sandalye.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "constructionsign_ItemDescription",
+      "source_hash": "0xE0F5CF53",
+      "source": "A well-worn safety sign that increases construction understanding of those in its vicinity.",
+      "target": "Yakınındakilerin inşaat anlayışını artıran, iyice yıpranmış bir güvenlik tabelası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Corner_01_ItemDescription",
+      "source_hash": "0xFD6DCBAE",
+      "source": "A wide armchair that fits nicely just about nowhere.",
+      "target": "Neredeyse hiçbir yere düzgün sığmayan geniş bir koltuk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Dresser_ItemDescription",
+      "source_hash": "0x13A7BE7F",
+      "source": "A wooden dresser with very few distinguishing features.",
+      "target": "Çok az ayırt edici özelliği olan ahşap bir şifonyer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Couch_Dirty_ItemDescription",
+      "source_hash": "0x552B88E8",
+      "source": "A worn couch.",
+      "target": "Yıpranmış bir kanepe.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Chair_Office_01_ItemDescription",
+      "source_hash": "0xC789F598",
+      "source": "A worn office chair.",
+      "target": "Yıpranmış bir ofis sandalyesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_AshTray_ItemName",
+      "source_hash": "0x6CDA24B8",
+      "source": "ASO Ash Tray",
+      "target": "ASO Küllüğü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_table_coffee_ItemName",
+      "source_hash": "0x8BF358B0",
+      "source": "ASO Coffee Table",
+      "target": "ASO Sehpası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Chair_Lounge_ItemName",
+      "source_hash": "0xB56F0192",
+      "source": "ASO Lounge Chair",
+      "target": "ASO Dinlenme Koltuğu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_NeonSign_ASO_ItemName",
+      "source_hash": "0x4D4A5470",
+      "source": "ASO Neon Sign",
+      "target": "ASO Neon Tabelası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Chair_Office_ItemName",
+      "source_hash": "0xA0C443F0",
+      "source": "ASO Office Chair",
+      "target": "ASO Ofis Sandalyesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "TrashCan_VOTV_ItemName",
+      "source_hash": "0xE70516C3",
+      "source": "ASO Trash Bin",
+      "target": "ASO Çöp Kutusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Landscape_Fancy_ItemName",
+      "source_hash": "0x4125E24F",
+      "source": "Abstract Square Painting",
+      "target": "Soyut Kare Tablo",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Landscape_ItemName",
+      "source_hash": "0x4125E24F",
+      "source": "Abstract Square Painting",
+      "target": "Soyut Kare Tablo",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Landscape_Large_Fancy_ItemName",
+      "source_hash": "0x4125E24F",
+      "source": "Abstract Square Painting",
+      "target": "Soyut Kare Tablo",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Landscape_Large_ItemName",
+      "source_hash": "0x4125E24F",
+      "source": "Abstract Square Painting",
+      "target": "Soyut Kare Tablo",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "moosehead_ItemName",
+      "source_hash": "0x2B4F6DA9",
+      "source": "Alien Trophy",
+      "target": "Uzaylı Av Ganimeti",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bed_Res_01_ItemFlavorText",
+      "source_hash": "0x91FCB8DA",
+      "source": "Almost like home.",
+      "target": "Neredeyse ev gibi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Aquarium_Large_ItemDescription",
+      "source_hash": "0x90D1DCF7",
+      "source": "An aquatic storage environment for a range of marine specimens. While powered, this container completely preserves the fish within it.",
+      "target": "Çeşitli deniz canlıları için sucul bir depolama ortamı. Güç verildiği sürece bu kap içindeki balıkları tamamen taze tutar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Chair_Dirty_ItemDescription",
+      "source_hash": "0x495D16E1",
+      "source": "An armchair, faded with time.",
+      "target": "Zamanla rengi solmuş bir koltuk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "bench_garden_ItemDescription",
+      "source_hash": "0x5408E863",
+      "source": "An elegant carved bench, with a bit of moss that might double as basic cushioning.",
+      "target": "Basit bir minder işlevi görebilecek biraz yosunla kaplı, zarifçe oyulmuş bir bank.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "bench_order_ItemDescription",
+      "source_hash": "0xA52B75C6",
+      "source": "An enormous bench, chiseled by heritage.",
+      "target": "Köklü bir mirasla yontulmuş devasa bir bank.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "rug_peccary_ItemDescription",
+      "source_hash": "0x698E1AB3",
+      "source": "An exotic beast transformed into a soft furnishing.",
+      "target": "Yumuşak bir ev eşyasına dönüştürülmüş egzotik bir canavar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Armchair_Fancy_ItemDescription",
+      "source_hash": "0xBDF0D548",
+      "source": "An extravagant comfy leather armchair.",
+      "target": "Gösterişli, rahat bir deri koltuk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "ArcadeMachine_ItemDescription",
+      "source_hash": "0x07901DBB",
+      "source": "An noisey arcade machine.",
+      "target": "Gürültülü bir atari makinesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Chair_Vintage_ItemDescription",
+      "source_hash": "0xA37D8386",
+      "source": "An old rickety chair.",
+      "target": "Eski, gıcırdayan bir sandalye.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Cabinet_Vintage_ItemDescription",
+      "source_hash": "0x924CE0DB",
+      "source": "An older cabinet, but still in decent condition.",
+      "target": "Eskice ama hâlâ iyi durumda olan bir dolap.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_orange_ItemDescription",
+      "source_hash": "0x4DE47945",
+      "source": "An orange variant of the beautiful Antelight plant.",
+      "target": "Güzel Anteışık bitkisinin turuncu bir çeşidi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_GaseousNest_ItemDescription",
+      "source_hash": "0xBB50E697",
+      "source": "An organic nest full of bubbling gasses. It seems to react to being touched.",
+      "target": "Kabarcıklı gazlarla dolu organik bir yuva. Dokunulmaya tepki veriyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Crate_HOrnate_ItemDescription",
+      "source_hash": "0x8417ED13",
+      "source": "An ornamented crate used for transporting valuable artefacts.",
+      "target": "Değerli eserleri taşımak için kullanılan süslü bir sandık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "IS0018_ItemDescription",
+      "source_hash": "0x5CD6AF4C",
+      "source": "An ornate high-backed seat embossed with pentagraphic symbols that is, for some reason, perpetually damp.",
+      "target": "Üzerine pentagrafik semboller kabartılmış, her nedense sürekli nemli olan süslü ve yüksek arkalıklı bir koltuk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Table_Garden_ItemDescription",
+      "source_hash": "0xC4893E21",
+      "source": "An outdoor table made of fine wood.",
+      "target": "İnce ahşaptan yapılmış bir dış mekân masası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Table_Arcade_ItemDescription",
+      "source_hash": "0xE9B62D52",
+      "source": "An oval table from an arcade.",
+      "target": "Bir atari salonundan alınmış oval bir masa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_mannequin_ItemDescription",
+      "source_hash": "0x1770AA7D",
+      "source": "An uninteresting wooden mannequin.",
+      "target": "İlgi çekici olmayan ahşap bir manken.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_table_coffee_ItemDescription",
+      "source_hash": "0x759FF213",
+      "source": "An unusual coffee table.",
+      "target": "Sıra dışı bir sehpa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_ItemName",
+      "source_hash": "0xFC5DDFB1",
+      "source": "Antelight",
+      "target": "Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "ArcadeMachine_ItemName",
+      "source_hash": "0x6497CC3D",
+      "source": "Arcade Machine",
+      "target": "Atari Makinesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Stool_Arcade_ItemName",
+      "source_hash": "0xFA067E62",
+      "source": "Arcade Stool",
+      "target": "Atari Taburesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Table_Arcade_ItemName",
+      "source_hash": "0xEA1472FE",
+      "source": "Arcade Table",
+      "target": "Atari Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_ArmoryLocker_ItemName",
+      "source_hash": "0x2F2DA7AD",
+      "source": "Armory Locker",
+      "target": "Cephanelik Dolabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Vertical_Fancy_ItemDescription",
+      "source_hash": "0xD3327E9A",
+      "source": "Arty.",
+      "target": "Sanatsal.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "scarecrow_farming_ItemName",
+      "source_hash": "0x93CB551E",
+      "source": "Assistant Botanist",
+      "target": "Asistan Botanikçi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_LDesk_01_ItemDescription",
+      "source_hash": "0x7C33CFCF",
+      "source": "Average L shaped office desk. Might make a good barricade?",
+      "target": "Ortalama bir L şeklinde ofis masası. İyi bir barikat olabilir mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CementBagWall_Block_ItemName",
+      "source_hash": "0x4DB0833D",
+      "source": "Bag Wall (Block)",
+      "target": "Torba Duvar (Blok)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CementBagWall_Corner_ItemName",
+      "source_hash": "0x16EFAEF2",
+      "source": "Bag Wall (Corner)",
+      "target": "Torba Duvar (Köşe)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CementBagWall_Curve_ItemName",
+      "source_hash": "0xBAB354D2",
+      "source": "Bag Wall (Curve)",
+      "target": "Torba Duvar (Kavisli)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CementBagWall_HalfCurve_ItemName",
+      "source_hash": "0x541356E7",
+      "source": "Bag Wall (Half Curve)",
+      "target": "Torba Duvar (Yarım Kavisli)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CementBagWall_Straight_ItemName",
+      "source_hash": "0xE3E2CEAD",
+      "source": "Bag Wall (Straight)",
+      "target": "Torba Duvar (Düz)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_full_ItemFlavorText",
+      "source_hash": "0x5E8D7C61",
+      "source": "Banality now comes in all the colors of the rainbow.",
+      "target": "Sıradanlık artık gökkuşağının tüm renklerinde geliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Barrel_ItemName",
+      "source_hash": "0x6F0958B4",
+      "source": "Barrel",
+      "target": "Varil",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Barricade_Full_ItemName",
+      "source_hash": "0x3C2DA6DF",
+      "source": "Barricade (Wood Full)",
+      "target": "Barikat (Ahşap Tam)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Barricade_Half_ItemName",
+      "source_hash": "0x86038369",
+      "source": "Barricade (Wood Half)",
+      "target": "Barikat (Ahşap Yarım)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Barricade_Window_ItemName",
+      "source_hash": "0x82216C1D",
+      "source": "Barricade (Wood Window)",
+      "target": "Barikat (Ahşap Pencereli)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Hoop_ItemName",
+      "source_hash": "0x8A342319",
+      "source": "Basketball Hoop",
+      "target": "Basketbol Potası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bench_Locker_ItemName",
+      "source_hash": "0xD26EDA24",
+      "source": "Bench",
+      "target": "Bank",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_blue_ItemName",
+      "source_hash": "0x61663F5B",
+      "source": "Blue Antelight",
+      "target": "Mavi Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_NeonSign_ASO_ItemDescription",
+      "source_hash": "0x2DB129F2",
+      "source": "Brilliant signage displaying the logo of the Alpen Signal Observatorium.",
+      "target": "Alpen Signal Observatorium logosunu sergileyen parlak bir tabela.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Chair_Executive_01_ItemFlavorText",
+      "source_hash": "0xA3945D94",
+      "source": "But a chair nonetheless.",
+      "target": "Ama yine de bir sandalye işte.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Crate_HMusicBox_ItemName",
+      "source_hash": "0x0EC53008",
+      "source": "Cacophonous Crate",
+      "target": "Kakofonik Sandık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Table_Cafeteria_ItemName",
+      "source_hash": "0xD311DC95",
+      "source": "Cafeteria Table",
+      "target": "Kafeterya Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_TableCard_ItemName",
+      "source_hash": "0x93EF4A97",
+      "source": "Card Table",
+      "target": "Oyun Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_CardboardBox_Large_ItemName",
+      "source_hash": "0x62CA746D",
+      "source": "Cardboard Box (Large)",
+      "target": "Karton Kutu (Büyük)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_CardboardBox_Small_ItemName",
+      "source_hash": "0x8CB0083B",
+      "source": "Cardboard Box (Small)",
+      "target": "Karton Kutu (Küçük)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "ChurchPew_Salem_ItemName",
+      "source_hash": "0x1ADC3CB0",
+      "source": "Church Pew",
+      "target": "Kilise Sırası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CoffeeTable_01_ItemName",
+      "source_hash": "0x2372322A",
+      "source": "Coffee Table (Medium)",
+      "target": "Sehpa (Orta)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Square_Fancy_ItemName",
+      "source_hash": "0xAAC447DF",
+      "source": "Colorful Abstract Painting",
+      "target": "Renkli Soyut Tablo",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Square_ItemName",
+      "source_hash": "0xAAC447DF",
+      "source": "Colorful Abstract Painting",
+      "target": "Renkli Soyut Tablo",
+      "status": "translated"
+    }
+  ]
+}

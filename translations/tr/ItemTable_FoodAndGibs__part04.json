@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_FoodAndGibs__part04",
+  "namespace": "ItemTable_FoodAndGibs",
+  "part": 4,
+  "entries": [
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_peccary_skull_ItemFlavorText",
+      "source_hash": "0x9A5141D3",
+      "source": "Obtained from IS-0178",
+      "target": "IS-0178'den elde edilir",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_exorheart_ItemFlavorText",
+      "source_hash": "0x09A7ECC7",
+      "source": "Obtained from IS-0184",
+      "target": "IS-0184'ten elde edilir",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_poop_ItemFlavorText",
+      "source_hash": "0x7F4EA88B",
+      "source": "Oh wait, you did.",
+      "target": "Dur bir dakika, gerçekten yaptın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_votv_chips_04_ItemDescription",
+      "source_hash": "0x9F8CDB25",
+      "source": "On some extraterrestial forest dwells a delicious chip flavor.",
+      "target": "Dünya dışı bir ormanda lezzetli bir cips aroması yaşar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_veggiestew_raw_ItemDescription",
+      "source_hash": "0xF723EF3E",
+      "source": "Once cooked, this should be a healthful veggie stew.",
+      "target": "Piştiğinde sağlıklı bir sebze yahnisi olmalı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_pasta_homey_ItemDescription",
+      "source_hash": "0xE83981FF",
+      "source": "Otherworldly noodles, demi-delicious.",
+      "target": "Öteki dünyadan erişteler, yarı lezzetli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_bread_pumpkin_burnt_ItemDescription",
+      "source_hash": "0x0150E09E",
+      "source": "Overbaked pumpkin bread, now hard and dry.",
+      "target": "Fazla pişmiş balkabağı ekmeği, artık sert ve kuru.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_bread_burnt_ItemDescription",
+      "source_hash": "0x1694BBE8",
+      "source": "Overcooked but not necessarily utterly inedible.",
+      "target": "Fazla pişmiş ama tamamen yenmez hâlde değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pepper_stuffed_burnt_ItemDescription",
+      "source_hash": "0xB0D7443C",
+      "source": "Overcooked digital matter stuffed with a melange of protein-adjacent material.",
+      "target": "Protein benzeri bir karışımla doldurulmuş, fazla pişmiş dijital madde.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "tentacle98_burnt_ItemDescription",
+      "source_hash": "0xE9E1A5E5",
+      "source": "Overcooked pseudopodia.",
+      "target": "Fazla pişmiş yalancı ayak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_sandwich_plt_ItemName",
+      "source_hash": "0x143A3BC0",
+      "source": "PLT Sandwich",
+      "target": "PLT Sandviç",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_pasta_homey_raw_ItemDescription",
+      "source_hash": "0x44403A54",
+      "source": "Pasta from beyond tastes better cooked.",
+      "target": "Ötelerden gelen makarna pişince daha güzel olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_PestPotPie_ItemFlavorText",
+      "source_hash": "0x282BAFC1",
+      "source": "Peas, pests, potatoes - who could resist this most nourishing of pies?",
+      "target": "Bezelye, Haşere, patates — bu en besleyici böreğe kim karşı koyabilir?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_peccary_skull_red_ItemName",
+      "source_hash": "0xA750455F",
+      "source": "Peccary Alpha Skull",
+      "target": "Alfa Pekari Kafatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_peccarygoulash_ItemName",
+      "source_hash": "0x32940F94",
+      "source": "Peccary Goulash",
+      "target": "Pekari Gulaş",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_peccnoodles_ItemName",
+      "source_hash": "0x378DAC65",
+      "source": "Peccary Noodle Soup",
+      "target": "Pekarili Erişte Çorbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_peccary_skull_ItemName",
+      "source_hash": "0xCB6E09B3",
+      "source": "Peccary Skull",
+      "target": "Pekari Kafatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_peccmush_ItemName",
+      "source_hash": "0x36752816",
+      "source": "Peccary Stew",
+      "target": "Pekari Yahnisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_sandwich_plt_ItemDescription",
+      "source_hash": "0xC6A4F5DA",
+      "source": "Peccary, lettuce, tomato sandwich.",
+      "target": "Pekari, marul, domates sandviçi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_hash_ItemName",
+      "source_hash": "0x53C909DB",
+      "source": "Pekkie Brekkie Hash",
+      "target": "Pekari Kahvaltı Kavurması",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_hash_burnt_ItemDescription",
+      "source_hash": "0x73F15AD5",
+      "source": "Pekkie Brekkie Hash that is very, very burnt.",
+      "target": "Çok, çok yanmış Pekari Kahvaltı Kavurması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "fish_umbra_ItemName",
+      "source_hash": "0xEA6BB7AD",
+      "source": "Penumbra",
+      "target": "Penumbra",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_maki_umbra_ItemName",
+      "source_hash": "0x332BD9BA",
+      "source": "Penumbra Maki Plate",
+      "target": "Penumbra Maki Tabağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_nigiri_umbra_slice_ItemName",
+      "source_hash": "0x424431ED",
+      "source": "Penumbra Nigiri",
+      "target": "Penumbra Nigiri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_nigiri_umbra_ItemName",
+      "source_hash": "0x716D45FB",
+      "source": "Penumbra Nigiri Platter",
+      "target": "Penumbra Nigiri Tabağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_pestgoulash_ItemName",
+      "source_hash": "0xB95B9EDB",
+      "source": "Pest Goulash",
+      "target": "Haşere Gulaş",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_PestPotPie_ItemName",
+      "source_hash": "0xDAAB2D79",
+      "source": "Pest Pot Pie",
+      "target": "Haşere Turtası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_PestPotPie_ItemDescription",
+      "source_hash": "0x642C2243",
+      "source": "Pest pie packed with potato and peas - perfection.",
+      "target": "Patates ve bezelyeyle doldurulmuş Haşere turtası — mükemmellik.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_crumbedfish_slice_ItemName",
+      "source_hash": "0x1C4E16E9",
+      "source": "Piece of Crumbed Darkwater Fish",
+      "target": "Panelenmiş Karanlıksu Balığı Parçası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_uncooked_poop_ItemDescription",
+      "source_hash": "0x1CFE2ED4",
+      "source": "Please don't cook this.",
+      "target": "Lütfen bunu pişirme.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "human_skull_clean_ItemName",
+      "source_hash": "0x4C0B7454",
+      "source": "Polished Human Skull",
+      "target": "Cilalanmış İnsan Kafatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_poop_ItemName",
+      "source_hash": "0x776571E9",
+      "source": "Poop Soup",
+      "target": "Dışkı Çorbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soda_b_ItemName",
+      "source_hash": "0xEEE1816F",
+      "source": "Pop Snarkle",
+      "target": "Pop Snarkle Gazozu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soda_votv_04_ItemName",
+      "source_hash": "0x3D153058",
+      "source": "Popsci",
+      "target": "Popsci Gazozu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "fish_portal_ItemName",
+      "source_hash": "0x3F0B52D7",
+      "source": "Portal Fish",
+      "target": "Portal Balığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_fishstew_ItemName",
+      "source_hash": "0xCAC5EC02",
+      "source": "Portal Fish Stew",
+      "target": "Portal Balığı Yahnisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_potato_ItemName",
+      "source_hash": "0x5A126852",
+      "source": "Potato",
+      "target": "Patates",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_potatosausage_ItemName",
+      "source_hash": "0xF34FE6A7",
+      "source": "Potato and Sausage Stew",
+      "target": "Patatesli ve Sosisli Yahni",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "honey_ItemFlavorText",
+      "source_hash": "0xF165316C",
+      "source": "Preliminary testing indicates it might even be conductive.",
+      "target": "Ön testler iletken bile olabileceğini gösteriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_nachos_ItemFlavorText",
+      "source_hash": "0x1E14806D",
+      "source": "Pretty stale, but edible.",
+      "target": "Epey bayat ama yenilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pie_apple_burned_ItemFlavorText",
+      "source_hash": "0xEE550502",
+      "source": "Probably more use as a metaphor now.",
+      "target": "Artık muhtemelen bir metafor olarak daha çok işe yarar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_fries_ItemFlavorText",
+      "source_hash": "0x80ED9138",
+      "source": "Proof of your enduring humanity.",
+      "target": "Süren insanlığının kanıtı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "tentacle98_ItemDescription",
+      "source_hash": "0xF22B56B5",
+      "source": "Pseudopodia that tastes as good as it smells.",
+      "target": "Kokusu kadar tadı da güzel olan yalancı ayak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_lettuce_ItemDescription",
+      "source_hash": "0xAE657730",
+      "source": "Psychedelic greens.",
+      "target": "Psikedelik yeşillikler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "pumpkin_ItemName",
+      "source_hash": "0xB2BCD7FC",
+      "source": "Pumpkin",
+      "target": "Balkabağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_bread_pumpkin_ItemName",
+      "source_hash": "0x4B6931BF",
+      "source": "Pumpkin Bread",
+      "target": "Balkabağı Ekmeği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cookie_pumpkin_ItemName",
+      "source_hash": "0x4A06CE83",
+      "source": "Pumpkin Cookie",
+      "target": "Balkabağı Kurabiyesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cookies_pumpkin_ItemName",
+      "source_hash": "0x2D6C361D",
+      "source": "Pumpkin Cookie Tray",
+      "target": "Balkabağı Kurabiyesi Tepsisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "icecream_pumpkin_ItemName",
+      "source_hash": "0x5B9F6A20",
+      "source": "Pumpkin Ice Cream",
+      "target": "Balkabağı Dondurması",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_ravioli_pumpkin_ItemName",
+      "source_hash": "0xD4965558",
+      "source": "Pumpkin Ravioli",
+      "target": "Balkabaklı Ravioli",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pumpkin_slice_ItemName",
+      "source_hash": "0xF7FE4470",
+      "source": "Pumpkin Slice",
+      "target": "Balkabağı Dilimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_pumpkin_ItemName",
+      "source_hash": "0x4EA452CC",
+      "source": "Pumpkin Soup",
+      "target": "Balkabağı Çorbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_latte_pumpkin_ItemName",
+      "source_hash": "0x600BC929",
+      "source": "Pumpkin Splice Latte",
+      "target": "Balkabağı Baharatlı Latte",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pumpkin_slices_burnt_ItemDescription",
+      "source_hash": "0xEDCB3453",
+      "source": "Pumpkin slices, somewhat charred.",
+      "target": "Biraz kömürleşmiş balkabağı dilimleri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pumpkin_slices_ItemFlavorText",
+      "source_hash": "0x86064A09",
+      "source": "Pumpkins are among the oldest known domesticated plants.",
+      "target": "Balkabağı bilinen en eski evcilleştirilmiş bitkiler arasındadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_corn_ItemName",
+      "source_hash": "0xA96E1B42",
+      "source": "Purified Corn",
+      "target": "Arındırılmış Mısır",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_sweetporridge_ItemDescription",
+      "source_hash": "0xB7DC56B8",
+      "source": "Pushing the bounds of porridge.",
+      "target": "Lapanın sınırlarını zorluyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_ricebowl_ItemName",
+      "source_hash": "0x6A9F5822",
+      "source": "Rad Rice Bowl",
+      "target": "Rad Pilav Kâsesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "fish_rad_ItemName",
+      "source_hash": "0xCE9B9A8A",
+      "source": "Radfish",
+      "target": "Radbalık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_radchowder_ItemName",
+      "source_hash": "0x770132FA",
+      "source": "Radfish Chowder",
+      "target": "Radbalık Çorbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cake_carrot_raw_ItemName",
+      "source_hash": "0x32EDBC6C",
+      "source": "Raw \"Carrot\" Cake",
+      "target": "Çiğ \"Havuçlu\" Kek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_fries_carrot_raw_ItemName",
+      "source_hash": "0xCE23876C",
+      "source": "Raw \"Carrot\" Fries",
+      "target": "Çiğ \"Havuç\" Kızartması",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_englishbreakfast_raw_ItemName",
+      "source_hash": "0x83A34A6B",
+      "source": "Raw \"Egg\" & Peccary Tartine",
+      "target": "Çiğ \"Yumurtalı\" ve Pekarili Tartin",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_peccary_leg_ItemName",
+      "source_hash": "0xB73C5C41",
+      "source": "Raw Alien Drumstick",
+      "target": "Çiğ Uzaylı Budu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cake_anniversary_raw_ItemName",
+      "source_hash": "0x63BD14E8",
+      "source": "Raw Anniversary Cake",
+      "target": "Çiğ Yıldönümü Pastası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "filet_antefish_raw_ItemName",
+      "source_hash": "0x6DE06178",
+      "source": "Raw Antefish Filet",
+      "target": "Çiğ Antebalık Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pie_apple_raw_ItemName",
+      "source_hash": "0xC97F48B7",
+      "source": "Raw Apple Pie",
+      "target": "Çiğ Elmalı Turta",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_carbuncle_carcass_ItemName",
+      "source_hash": "0x705A59AF",
+      "source": "Raw Carbuncle",
+      "target": "Çiğ Karbünkül",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_carbcasserole_raw_ItemName",
+      "source_hash": "0x5C492E23",
+      "source": "Raw Carbuncle Casserole",
+      "target": "Çiğ Karbünkül Güveci",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pizza_carb_raw_ItemName",
+      "source_hash": "0x0F0B020F",
+      "source": "Raw Carbuncle Pizza",
+      "target": "Çiğ Karbünkül Pizzası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "filet_fogfish_raw_ItemName",
+      "source_hash": "0x43490F71",
+      "source": "Raw Chordfish Filet",
+      "target": "Çiğ Kordbalık Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_creamyfish_raw_ItemName",
+      "source_hash": "0x792E9DF2",
+      "source": "Raw Creamy Inkfish",
+      "target": "Çiğ Kremalı Mürekkep Balığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_meatpie_raw_ItemName",
+      "source_hash": "0xE86CE771",
+      "source": "Raw Creepy Meat Pie",
+      "target": "Çiğ Ürkütücü Et Böreği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_crumbedfish_raw_ItemName",
+      "source_hash": "0xF551976B",
+      "source": "Raw Crumbed Darkwater Fish",
+      "target": "Çiğ Panelenmiş Karanlıksu Balığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "filet_dw_raw_ItemName",
+      "source_hash": "0xB8EC53CF",
+      "source": "Raw Darkwater Fish Filet",
+      "target": "Çiğ Karanlıksu Balığı Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_raw_dough_ItemName",
+      "source_hash": "0x1926808D",
+      "source": "Raw Dough",
+      "target": "Çiğ Hamur",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_exorheart_ItemName",
+      "source_hash": "0x038C2155",
+      "source": "Raw Exor Heart",
+      "target": "Çiğ Exor Kalbi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_friedrice_raw_ItemName",
+      "source_hash": "0xBA173102",
+      "source": "Raw Fr-eyed Rice",
+      "target": "Çiğ Gözlü Pilav",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_fries_raw_ItemName",
+      "source_hash": "0xF0AAFD58",
+      "source": "Raw Fries",
+      "target": "Çiğ Patates Kızartması",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "filet_icefish_raw_ItemName",
+      "source_hash": "0x19D9611A",
+      "source": "Raw Frigid Queenfish Filet",
+      "target": "Çiğ Buzul Kraliçe Balığı Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_glimmersteak_raw_ItemName",
+      "source_hash": "0xC70ECB19",
+      "source": "Raw Glimmering Meat Steak",
+      "target": "Çiğ Parıldayan Et Bifteği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cake_raw_ItemName",
+      "source_hash": "0x3DAAF495",
+      "source": "Raw Glowing Gâteau",
+      "target": "Çiğ Parlayan Gâteau",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cookies_gum_raw_ItemName",
+      "source_hash": "0x4E0C0E41",
+      "source": "Raw Gumdrop Cookie Tray",
+      "target": "Çiğ Jöle Şekerli Kurabiye Tepsisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "filet_eel_raw_ItemName",
+      "source_hash": "0x5836FFA6",
+      "source": "Raw Gutfish Eel Filet",
+      "target": "Çiğ Bağırsak Yılanbalığı Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "tentacle98_raw_ItemName",
+      "source_hash": "0x88FE3AEE",
+      "source": "Raw IS-0098 Tentacles",
+      "target": "Çiğ IS-0098 Dokunaçları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "filet_reaper_raw_ItemName",
+      "source_hash": "0xC9A5BB35",
+      "source": "Raw Inkfish Filet",
+      "target": "Çiğ Mürekkep Balığı Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_meat_larva_ItemName",
+      "source_hash": "0x2AD8D4FB",
+      "source": "Raw Larva Meat",
+      "target": "Çiğ Larva Eti",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "filet_moonfish_raw_ItemName",
+      "source_hash": "0x9D8BFF20",
+      "source": "Raw Moon Fish Filet",
+      "target": "Çiğ Ay Balığı Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_norisheet_raw_ItemName",
+      "source_hash": "0xDEAED227",
+      "source": "Raw Nori Sheet Tray",
+      "target": "Çiğ Nori Yaprağı Tepsisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_peccary_chop_ItemName",
+      "source_hash": "0x87EF3A6B",
+      "source": "Raw Peccary Chop",
+      "target": "Çiğ Pekari Pirzolası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_peccary_sausages_ItemName",
+      "source_hash": "0x407F47BC",
+      "source": "Raw Peccary Sausages",
+      "target": "Çiğ Pekari Sosisleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_hash_raw_ItemName",
+      "source_hash": "0x6A3B3CF3",
+      "source": "Raw Pekkie Brekkie Hash",
+      "target": "Çiğ Pekari Kahvaltı Kavurması",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "filet_umbrafish_raw_ItemName",
+      "source_hash": "0x66BBBE23",
+      "source": "Raw Penumbra Filet",
+      "target": "Çiğ Penumbra Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_pest_body_ItemName",
+      "source_hash": "0x2129FA42",
+      "source": "Raw Pest",
+      "target": "Çiğ Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_PestPotPie_raw_ItemName",
+      "source_hash": "0x88138596",
+      "source": "Raw Pest Pot Pie",
+      "target": "Çiğ Haşere Turtası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_pest_tail_ItemName",
+      "source_hash": "0xAA54287F",
+      "source": "Raw Pest Rump",
+      "target": "Çiğ Haşere Kuyruğu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pestpotato_raw_ItemName",
+      "source_hash": "0x128B364A",
+      "source": "Raw Pestato",
+      "target": "Çiğ Haşeratates",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "filet_portal_raw_ItemName",
+      "source_hash": "0x5C68B93D",
+      "source": "Raw Portal Fish Filet",
+      "target": "Çiğ Portal Balığı Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cookies_pumpkin_raw_ItemName",
+      "source_hash": "0x149E0335",
+      "source": "Raw Pumpkin Cookie Tray",
+      "target": "Çiğ Balkabağı Kurabiyesi Tepsisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_raw_dough_pumpkin_ItemName",
+      "source_hash": "0x5088C2B0",
+      "source": "Raw Pumpkin Dough",
+      "target": "Çiğ Balkabağı Hamuru",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pumpkinpie_raw_ItemName",
+      "source_hash": "0xDB8984DB",
+      "source": "Raw Pumpkin Pie",
+      "target": "Çiğ Balkabağı Turtası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pumpkin_slices_raw_ItemName",
+      "source_hash": "0x777A5915",
+      "source": "Raw Pumpkin Slices",
+      "target": "Çiğ Balkabağı Dilimleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "filet_radfish_raw_ItemName",
+      "source_hash": "0x7B0C0697",
+      "source": "Raw Radfish Filet",
+      "target": "Çiğ Radbalık Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pie_honey_raw_ItemName",
+      "source_hash": "0x4A397E41",
+      "source": "Raw Salted Honey Pie",
+      "target": "Çiğ Tuzlu Ballı Turta",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pie_sberry_raw_ItemName",
+      "source_hash": "0x4E4F9E93",
+      "source": "Raw Shadowberry Pie",
+      "target": "Çiğ Gölge Meyveli Turta",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_votv_shrimpspack_raw_ItemName",
+      "source_hash": "0x0B24CD91",
+      "source": "Raw Shrimps Pack",
+      "target": "Çiğ Karides Paketi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "filet_silkfish_raw_ItemName",
+      "source_hash": "0x6536CC59",
+      "source": "Raw Silken Betta Filet",
+      "target": "Çiğ İpeksi Beta Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_silkyflorentine_raw_ItemName",
+      "source_hash": "0x05D9B70C",
+      "source": "Raw Silky Fish Florentine",
+      "target": "Çiğ İpeksi Balık Florentin",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pestpie_raw_ItemName",
+      "source_hash": "0x0EAF4B55",
+      "source": "Raw Simple Pest Pie",
+      "target": "Çiğ Sade Haşere Böreği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_meat_skink_ItemName",
+      "source_hash": "0xF5D52063",
+      "source": "Raw Skink Meat",
+      "target": "Çiğ Skink Eti",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_mushroom_stuffed_raw_ItemName",
+      "source_hash": "0x6466E166",
+      "source": "Raw Stuffed Mushroom Tray",
+      "target": "Çiğ Dolma Mantar Tepsisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pepper_stuffed_raw_ItemName",
+      "source_hash": "0x6250B58E",
+      "source": "Raw Stuffed Peppers Tray",
+      "target": "Çiğ Biber Dolması Tepsisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_roastpecc_raw_ItemName",
+      "source_hash": "0x61EAF0EC",
+      "source": "Raw Stuffed Roast Peccary",
+      "target": "Çiğ Doldurulmuş Pekari Kızartması",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_greyebchowder_raw_ItemDescription",
+      "source_hash": "0x87E98038",
+      "source": "Raw alien chowder.",
+      "target": "Çiğ uzaylı çorbası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_rice_raw_ItemDescription",
+      "source_hash": "0x9869CE4F",
+      "source": "Raw and rice-like.",
+      "target": "Çiğ ve pirinç benzeri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_hash_raw_ItemDescription",
+      "source_hash": "0x14C44827",
+      "source": "Raw eggs, cheese, sausage and potato, kinda.",
+      "target": "Çiğ yumurta, peynir, sosis ve patates... bir nevi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_meatystew_raw_ItemDescription",
+      "source_hash": "0xF5B01AEA",
+      "source": "Raw stew, somewhat better cooked.",
+      "target": "Çiğ yahni, pişince biraz daha iyi olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_reservoir_reserve_ItemName",
+      "source_hash": "0x196FEFEA",
+      "source": "Reservoir Reserve",
+      "target": "Rezervuar Rezervi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cheesewheel_raw_ItemName",
+      "source_hash": "0x27F457D9",
+      "source": "Ripening Alien Cheese Wheel",
+      "target": "Olgunlaşan Uzaylı Peynir Tekeri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_risotto_ItemName",
+      "source_hash": "0xA7E8E4EC",
+      "source": "Risotto #98",
+      "target": "Risotto #98",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_norisheet_slice_ItemName",
+      "source_hash": "0x4DC36B31",
+      "source": "Roasted Nori Sheet",
+      "target": "Kızarmış Nori Yaprağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_norisheet_ItemName",
+      "source_hash": "0x24F85320",
+      "source": "Roasted Nori Sheet Tray",
+      "target": "Kızarmış Nori Yaprağı Tepsisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_norisnack_ItemName",
+      "source_hash": "0xD34177E4",
+      "source": "Roasted Nori Snack",
+      "target": "Kızarmış Nori Atıştırmalığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_mushroom_stuffed_slice_ItemName",
+      "source_hash": "0x35B2A20E",
+      "source": "Roasted Stuffed Mushroom",
+      "target": "Fırınlanmış Dolma Mantar",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_mushroom_stuffed_ItemName",
+      "source_hash": "0x0F99D2CE",
+      "source": "Roasted Stuffed Mushroom Tray",
+      "target": "Fırınlanmış Dolma Mantar Tepsisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pepper_stuffed_slice_ItemName",
+      "source_hash": "0xDDCDDF3B",
+      "source": "Roasted Stuffed Pepper",
+      "target": "Fırınlanmış Biber Dolması",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pepper_stuffed_ItemName",
+      "source_hash": "0xB8A1012A",
+      "source": "Roasted Stuffed Peppers Tray",
+      "target": "Fırınlanmış Biber Dolması Tepsisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soda_c_ItemName",
+      "source_hash": "0x72C2B607",
+      "source": "Rootbear",
+      "target": "Kökayı Gazozu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_rootbearfloat_ItemName",
+      "source_hash": "0x635E1EC8",
+      "source": "Rootbear Float",
+      "target": "Dondurmalı Kökayı Gazozu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "fish_rotten_ItemName",
+      "source_hash": "0x7D77ED94",
+      "source": "Rotten Fish",
+      "target": "Çürük Balık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_rotten_ItemName",
+      "source_hash": "0xF388D3A8",
+      "source": "Rotten Food",
+      "target": "Çürük Yiyecek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pizza_carb_ItemDescription",
+      "source_hash": "0x85DD7D95",
+      "source": "Roughly a pizza.",
+      "target": "Kabaca bir pizza.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pepper_ItemName",
+      "source_hash": "0xC626DFC8",
+      "source": "Royal Pepper",
+      "target": "Kraliyet Biberi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "fish_votv_rudd_ItemName",
+      "source_hash": "0x79E0B718",
+      "source": "Rudd Fish",
+      "target": "Kızılkanat Balığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_peccary_sausages_burnt_ItemDescription",
+      "source_hash": "0x78541E89",
+      "source": "Ruined Peccary meat.",
+      "target": "Mahvolmuş Pekari eti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_chips_ItemName",
+      "source_hash": "0xE3AB3F79",
+      "source": "Saltz",
+      "target": "Saltz Cips",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_englishbreakfast_ItemDescription",
+      "source_hash": "0x38602B34",
+      "source": "Sausage and eggs are a classic, no matter their origin.",
+      "target": "Sosis ve yumurta kökeni ne olursa olsun bir klasiktir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pumpkin_slices_raw_ItemDescription",
+      "source_hash": "0x78224C29",
+      "source": "Several segments of uncooked pumpkin.",
+      "target": "Birkaç parça pişmemiş balkabağı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_shadowberry_ItemName",
+      "source_hash": "0x9BDF7028",
+      "source": "Shadowberries",
+      "target": "Gölge Meyveleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_milkshake_sberry_ItemName",
+      "source_hash": "0x41B4C347",
+      "source": "Shadowberry Milkshake",
+      "target": "Gölge Meyveli Milkshake",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_tea_shadowberry_ItemName",
+      "source_hash": "0x25BE425D",
+      "source": "Shadowberry Tea",
+      "target": "Gölge Meyvesi Çayı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_votv_shrimp_ItemName",
+      "source_hash": "0xDD5B153A",
+      "source": "Shrimp",
+      "target": "Karides",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soda_votv_05_ItemName",
+      "source_hash": "0x727E5C8B",
+      "source": "Shrimp Soda",
+      "target": "Karidesli Gazoz",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_votv_candy_05_ItemName",
+      "source_hash": "0x84125217",
+      "source": "Shrimps & Bananas",
+      "target": "Karides ve Muz",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_votv_shrimpspack_ItemName",
+      "source_hash": "0x599C657E",
+      "source": "Shrimps Pack",
+      "target": "Karides Paketi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "fish_silk_ItemName",
+      "source_hash": "0x4BCB623A",
+      "source": "Silken Betta",
+      "target": "İpeksi Beta",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_silkyconsomme_ItemName",
+      "source_hash": "0x651AB456",
+      "source": "Silky Consommé",
+      "target": "İpeksi Konsome",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_temaki_silk_ItemName",
+      "source_hash": "0x13389EB5",
+      "source": "Silky Temaki",
+      "target": "İpeksi Temaki",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_simpletomato_ItemName",
+      "source_hash": "0x7344CB48",
+      "source": "Simple Tomato Soup",
+      "target": "Sade Domates Çorbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pestpie_baked_ItemFlavorText",
+      "source_hash": "0x22ACAAFC",
+      "source": "Sing a song of six-pests.",
+      "target": "Altı Haşere'nin şarkısını söyle.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_maki_slice_ItemName",
+      "source_hash": "0xE1EF3771",
+      "source": "Single Colorful Maki",
+      "target": "Tekli Renkli Maki",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_maki_umbra_slice_ItemName",
+      "source_hash": "0xE19D5B44",
+      "source": "Single Penumbra Maki",
+      "target": "Tekli Penumbra Maki",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_skink_skull_ItemName",
+      "source_hash": "0x6C9DD777",
+      "source": "Skink Skull",
+      "target": "Skink Kafatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cookie_ItemName",
+      "source_hash": "0xF071E4C9",
+      "source": "Skip",
+      "target": "Skip Kurabiye",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soda_e_ItemName",
+      "source_hash": "0xF57F99B1",
+      "source": "Slam",
+      "target": "Slam Gazozu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cake_carrot_slice_ItemName",
+      "source_hash": "0xC18E2915",
+      "source": "Slice of \"Carrot\" Cake",
+      "target": "Bir Dilim \"Havuçlu\" Kek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cake_anniversary_slice_ItemName",
+      "source_hash": "0xE7B5B2B7",
+      "source": "Slice of Anniversary Cake",
+      "target": "Bir Dilim Yıldönümü Pastası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pie_apple_slice_ItemName",
+      "source_hash": "0x2A750213",
+      "source": "Slice of Apple Pie",
+      "target": "Bir Dilim Elmalı Turta",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_carbcasserole_slice_ItemName",
+      "source_hash": "0x23008AE2",
+      "source": "Slice of Carbuncle Casserole",
+      "target": "Bir Dilim Karbünkül Güveci",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pizza_carb_slice_ItemName",
+      "source_hash": "0x80108656",
+      "source": "Slice of Carbuncle Pizza",
+      "target": "Bir Dilim Karbünkül Pizzası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_meatpie_slice_ItemName",
+      "source_hash": "0x67776328",
+      "source": "Slice of Creepy Meat Pie",
+      "target": "Bir Dilim Ürkütücü Et Böreği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cake_slice_ItemName",
+      "source_hash": "0xBA21FA5A",
+      "source": "Slice of Glowing Gâteau",
+      "target": "Bir Dilim Parlayan Gâteau",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_hash_slice_ItemName",
+      "source_hash": "0x15729832",
+      "source": "Slice of Pekkie Brekkie Hash",
+      "target": "Bir Porsiyon Pekari Kahvaltı Kavurması",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pestpotpie_slice_ItemName",
+      "source_hash": "0xD39D667D",
+      "source": "Slice of Pest Pot Pie",
+      "target": "Bir Dilim Haşere Turtası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pumpkinpie_slice_ItemName",
+      "source_hash": "0xDB1AD9F3",
+      "source": "Slice of Pumpkin Pie",
+      "target": "Bir Dilim Balkabağı Turtası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pie_honey_slice_ItemName",
+      "source_hash": "0xCE31D81E",
+      "source": "Slice of Salted Honey Pie",
+      "target": "Bir Dilim Tuzlu Ballı Turta",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pie_sberry_slice_ItemName",
+      "source_hash": "0xC1541ACA",
+      "source": "Slice of Shadowberry Pie",
+      "target": "Bir Dilim Gölge Meyveli Turta",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_pestpie_slice_ItemName",
+      "source_hash": "0x81B4CF0C",
+      "source": "Slice of Simple Pest Pie",
+      "target": "Bir Dilim Sade Haşere Böreği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_chips_ItemDescription",
+      "source_hash": "0xA5D87E68",
+      "source": "Snack-sized bag of salty chips.",
+      "target": "Atıştırmalık boy tuzlu cips paketi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_sniper_skull_ItemName",
+      "source_hash": "0x6442A7A8",
+      "source": "Sniper Skull",
+      "target": "Keskin Nişancı Kafatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_peccary_furry_skull_ItemName",
+      "source_hash": "0xC9129C7C",
+      "source": "Snow Peccary Skull",
+      "target": "Kar Pekarisi Kafatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_votv_candy_06_ItemName",
+      "source_hash": "0x8C716D3A",
+      "source": "Snowman Cookie",
+      "target": "Kardan Adam Kurabiyesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_solder_ItemName",
+      "source_hash": "0x1DF9A94C",
+      "source": "Solder",
+      "target": "Lehim",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_seaweed_ItemFlavorText",
+      "source_hash": "0xE1F44107",
+      "source": "Some call it Dimweed.",
+      "target": "Bazıları buna Loşyosun der.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_fries_ItemDescription",
+      "source_hash": "0xE93FEB6D",
+      "source": "Some decent french fries.",
+      "target": "Gayet iyi patates kızartması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_nachos_ItemDescription",
+      "source_hash": "0x09F014EC",
+      "source": "Some dusty old nachos.",
+      "target": "Tozlu, eski naçolar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_carbuncle_carcass_ItemDescription",
+      "source_hash": "0xBF046C15",
+      "source": "Some kind of half-gestated being...",
+      "target": "Yarım kalmış bir tür varlık...",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "honey_ItemDescription",
+      "source_hash": "0x3255E643",
+      "source": "Some sort of sweet, honey-like substance, from some sort of mean, bee-like insect.",
+      "target": "Arıya benzeyen huysuz bir böcekten elde edilen tatlı, bal benzeri bir madde.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_rotten_ItemDescription",
+      "source_hash": "0xCC39C668",
+      "source": "Some very expired food, probably left uneaten for too long.",
+      "target": "Son kullanma tarihi epey geçmiş, muhtemelen çok uzun süre yenmeden bırakılmış yiyecek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_cheese_ItemFlavorText",
+      "source_hash": "0xC30CA019",
+      "source": "Someone had time to make cheese, but not ask certain ontological questions.",
+      "target": "Birinin peynir yapacak vakti varmış ama bazı ontolojik soruları sormaya vakti yokmuş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "coffee_cold_ItemFlavorText",
+      "source_hash": "0xA73F4E42",
+      "source": "Someone left it alone a bit too long.",
+      "target": "Biri onu biraz fazla yalnız bırakmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_candy_ItemDescription",
+      "source_hash": "0x65BA69BF",
+      "source": "Something relatively close to gumdrops.",
+      "target": "Jöle şekerlere nispeten yakın bir şey.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_uncooked_random_ItemDescription",
+      "source_hash": "0x09022D05",
+      "source": "Soup is a strong word for this mixture of water and... whatever else someone threw in here.",
+      "target": "Su ve... birinin içine attığı her neyse onun karışımı için çorba biraz iddialı bir kelime.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_sow_skull_ItemName",
+      "source_hash": "0x21B6BD43",
+      "source": "Sow Skull",
+      "target": "Dişi Pekari Kafatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_votv_chips_04_ItemName",
+      "source_hash": "0x8B3D3789",
+      "source": "Space Duende",
+      "target": "Uzay Duende Cipsi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_lettuce_ItemName",
+      "source_hash": "0x3868EB8F",
+      "source": "Space Lettuce",
+      "target": "Uzay Marulu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_pepper_ItemName",
+      "source_hash": "0xCEA23AD8",
+      "source": "Spicy Royal Bisque",
+      "target": "Baharatlı Kraliyet Biskü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_pea_split_ItemName",
+      "source_hash": "0x19D8EE37",
+      "source": "Split Pea Soup",
+      "target": "Kırık Bezelye Çorbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "coffee_votv_ItemDescription",
+      "source_hash": "0xAC154D6D",
+      "source": "Standard coffee, by all accounts.",
+      "target": "Her bakımdan standart kahve.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_peccary_leg_ItemFlavorText",
+      "source_hash": "0xF578A9FC",
+      "source": "Still has a bit of hoof in it.",
+      "target": "Üzerinde hâlâ biraz toynak var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "icecream_melted_ItemFlavorText",
+      "source_hash": "0x784BD93E",
+      "source": "Still kinda good though...",
+      "target": "Yine de fena sayılmaz...",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_candy_ItemFlavorText",
+      "source_hash": "0x6933D083",
+      "source": "Sugar is a major food group, right?",
+      "target": "Şeker ana besin gruplarından biri, değil mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_sugarslop_ItemName",
+      "source_hash": "0xAFDAB8B6",
+      "source": "Sugary Slop",
+      "target": "Şekerli Bulamaç",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_tomato_super_ItemName",
+      "source_hash": "0xE423510D",
+      "source": "Super Tomato",
+      "target": "Süper Domates",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_supertomato_ItemName",
+      "source_hash": "0x13A9F4AD",
+      "source": "Super Tomato Soup",
+      "target": "Süper Domates Çorbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "food_glimmersteak_ItemFlavorText",
+      "source_hash": "0x37FFDB48",
+      "source": "Surf 'n' turf - you deserve it.",
+      "target": "Hem denizden hem karadan — bunu hak ettin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_mre_ItemName",
+      "source_hash": "0xFBA3A924",
+      "source": "Sustenance Soup",
+      "target": "Besin Çorbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_sweetporridge_ItemName",
+      "source_hash": "0xED31C7B3",
+      "source": "Sweet Porridge",
+      "target": "Tatlı Lapa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "soup_sugarslop_ItemDescription",
+      "source_hash": "0xDAA0964F",
+      "source": "Sweet and sloppy.",
+      "target": "Tatlı ve vıcık vıcık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_FoodAndGibs",
+      "key": "gib_symph_skull_ItemName",
+      "source_hash": "0x4D95311F",
+      "source": "Symphonist Head",
+      "target": "Senfonist Kafası",
+      "status": "translated"
+    }
+  ]
+}

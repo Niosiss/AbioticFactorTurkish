@@ -1,0 +1,1966 @@
+{
+  "version": 1,
+  "language": "tr",
+  "terms": [
+    {
+      "en": "GATE",
+      "tr": "GATE",
+      "category": "organization",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Ana bilim kurumunun kısaltması, çevrilmez."
+    },
+    {
+      "en": "GATE Cascade Research Facility",
+      "tr": "GATE Cascade Araştırma Tesisi",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Oyunun geçtiği ana yeraltı araştırma tesisi."
+    },
+    {
+      "en": "Springer Facility",
+      "tr": "Springer Tesisi",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Oyuncunun transfer olduğu önceki GATE tesisi."
+    },
+    {
+      "en": "Keystone",
+      "tr": "Keystone",
+      "category": "organization",
+      "strict": true,
+      "keep_original": true,
+      "notes": "GATE'in gizli üst yönetim/direktif birimi; özel ad olarak korunur."
+    },
+    {
+      "en": "Synaptic Labs",
+      "tr": "Synaptic Labs",
+      "category": "organization",
+      "strict": true,
+      "keep_original": true,
+      "notes": "GATE bünyesindeki ileri Ar-Ge ve biyomühendislik birimi."
+    },
+    {
+      "en": "TransRecon",
+      "tr": "TransRecon",
+      "category": "organization",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Boyutlararası keşif birimi (kısaltması TR de korunur)."
+    },
+    {
+      "en": "GATEPal",
+      "tr": "GATEPal",
+      "category": "item",
+      "strict": true,
+      "keep_original": true,
+      "notes": "GATE personelinin kullandığı bilek/el bilgisayarı markası."
+    },
+    {
+      "en": "GISP",
+      "tr": "GISP",
+      "category": "organization",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Gate Immurement Security Protocols kısaltması."
+    },
+    {
+      "en": "The Order",
+      "tr": "Düzen",
+      "category": "organization",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Latince kökenli militan tarikat/örgüt; cümle içinde 'Düzen' olarak çevrilir."
+    },
+    {
+      "en": "Gatekeepers",
+      "tr": "Geçit Bekçileri",
+      "category": "organization",
+      "strict": true,
+      "keep_original": false,
+      "notes": "GATE'in gizemli/okült özel muhafaza birliği."
+    },
+    {
+      "en": "Gatekeeper",
+      "tr": "Geçit Bekçisi",
+      "category": "organization",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Tekil veya sıfat kullanımında Geçit Bekçisi."
+    },
+    {
+      "en": "The Unlost",
+      "tr": "Kaybolmayanlar",
+      "category": "organization",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Geçit Bekçileri'nin özel keşif/gözcü birimi."
+    },
+    {
+      "en": "Office Sector",
+      "tr": "Ofis Sektörü",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Oyunun başlangıç sektörü."
+    },
+    {
+      "en": "Manufacturing West",
+      "tr": "Batı İmalat",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Crafting (Üretim) ile karışmaması için Manufacturing = İmalat."
+    },
+    {
+      "en": "Manufacturing Sector",
+      "tr": "İmalat Sektörü",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Batı İmalat'ı kapsayan ana sektör adı."
+    },
+    {
+      "en": "Cascade Laboratories",
+      "tr": "Cascade Laboratuvarları",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Labs Sector'ın tam adı."
+    },
+    {
+      "en": "Labs Sector",
+      "tr": "Laboratuvar Sektörü",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Kısa sektör adı."
+    },
+    {
+      "en": "Security Sector",
+      "tr": "Güvenlik Sektörü",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Sektör adı."
+    },
+    {
+      "en": "Hydroplant",
+      "tr": "Hidro Santral",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Hydroplant / Hydroplant Sector."
+    },
+    {
+      "en": "The Reactors",
+      "tr": "Reaktörler",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Reactor Sector / The Reactors."
+    },
+    {
+      "en": "Cloud Reactor",
+      "tr": "Bulut Reaktörü",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Dört reaktörden biri."
+    },
+    {
+      "en": "Dusk Reactor",
+      "tr": "Alacakaranlık Reaktörü",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Dört reaktörden biri."
+    },
+    {
+      "en": "Gale Reactor",
+      "tr": "Fırtına Reaktörü",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Dört reaktörden biri."
+    },
+    {
+      "en": "Mist Reactor",
+      "tr": "Sis Reaktörü",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Dört reaktörden biri."
+    },
+    {
+      "en": "Residence Sector",
+      "tr": "Konut Sektörü",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Sektör adı."
+    },
+    {
+      "en": "Power Services",
+      "tr": "Güç Hizmetleri",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Alt bölge adı."
+    },
+    {
+      "en": "Staff Processing",
+      "tr": "Personel Kayıt",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Giriş/karşılama bölgesi."
+    },
+    {
+      "en": "Ordo Storage",
+      "tr": "Ordo Deposu",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Anomali ve eser depolama alanı."
+    },
+    {
+      "en": "Botanical Wing",
+      "tr": "Botanik Kanadı",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Laboratuvar alt kanadı."
+    },
+    {
+      "en": "Containment Block",
+      "tr": "Muhafaza Bloğu",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS öznelerinin tutulduğu blok."
+    },
+    {
+      "en": "Control Center",
+      "tr": "Kontrol Merkezi",
+      "category": "location",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Sektör kontrol merkezi."
+    },
+    {
+      "en": "Synchrotron",
+      "tr": "Senkrotron",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Cascade parçacık hızlandırıcısı."
+    },
+    {
+      "en": "Surface Tunnel",
+      "tr": "Yüzey Tüneli",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Batı İmalat çıkış tüneli."
+    },
+    {
+      "en": "Large Surface Elevator",
+      "tr": "Büyük Yüzey Asansörü",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Güvenlik Sektörü çıkış asansörü."
+    },
+    {
+      "en": "Portal World",
+      "tr": "Portal Dünyası",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Portal aracılığıyla gidilen paralel/uzaylı dünyalar."
+    },
+    {
+      "en": "Anteverse",
+      "tr": "Anteverse",
+      "category": "location",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Boyutlararası evren adlandırması (Anteverse 2, Anteverse 23 vb.) orijinal kalır."
+    },
+    {
+      "en": "Flathill",
+      "tr": "Flathill",
+      "category": "location",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Özel kasaba adı, çevrilmez."
+    },
+    {
+      "en": "Far Garden",
+      "tr": "Uzak Bahçe",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Anteverse 2A bölgesi."
+    },
+    {
+      "en": "The Mycofields",
+      "tr": "Miko Tarlaları",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Anteverse 2B mantar bölgesi."
+    },
+    {
+      "en": "The Night Realm",
+      "tr": "Gece Diyarı",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Anteverse 39."
+    },
+    {
+      "en": "The Train",
+      "tr": "Tren",
+      "category": "location",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Anteverse 11 / IS-0138 portal dünyası."
+    },
+    {
+      "en": "Furniture Store",
+      "tr": "Mobilya Mağazası",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Anteverse 23 portal dünyası."
+    },
+    {
+      "en": "Canaan",
+      "tr": "Canaan",
+      "category": "location",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Anteverse 168 özel yer adı."
+    },
+    {
+      "en": "Voussoir",
+      "tr": "Voussoir",
+      "category": "location",
+      "strict": true,
+      "keep_original": true,
+      "notes": "GATE Voussoir Tesisi özel adı."
+    },
+    {
+      "en": "Shadowgate",
+      "tr": "Shadowgate",
+      "category": "location",
+      "strict": true,
+      "keep_original": true,
+      "notes": "GATE Intrados Muhafaza Tesisi'nin özel kodu."
+    },
+    {
+      "en": "Praetorium",
+      "tr": "Praetorium",
+      "category": "location",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Düzen'in antik Latince karargâh adı, orijinal kalır."
+    },
+    {
+      "en": "Rise",
+      "tr": "Rise",
+      "category": "location",
+      "strict": false,
+      "keep_original": true,
+      "notes": "GATE Rise Biyo-Laboratuvarı özel adı (fiil ile karışmaması için strict=false)."
+    },
+    {
+      "en": "Torii",
+      "tr": "Torii",
+      "category": "location",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Özel Ana Dünya (Home World) adı."
+    },
+    {
+      "en": "Albatross",
+      "tr": "Albatross",
+      "category": "location",
+      "strict": true,
+      "keep_original": true,
+      "notes": "GATE Finial Gözlem Tesisi ada adı."
+    },
+    {
+      "en": "Darkwater",
+      "tr": "Karanlıksu",
+      "category": "location",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Hidro Santral rezervuar bölgesi ve ilişkili yaratık adı."
+    },
+    {
+      "en": "Immurement Subject",
+      "tr": "Tecrit Öznesi",
+      "category": "anomaly",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS kısaltmasının açılımı (Immurement = Tecrit, Containment = Muhafaza)."
+    },
+    {
+      "en": "Perforation",
+      "tr": "Perforasyon",
+      "category": "anomaly",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Boyutlararası yarık/delinme olayı; GATE teknik terimi."
+    },
+    {
+      "en": "Portal Storm",
+      "tr": "Portal Fırtınası",
+      "category": "anomaly",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Üsse saldıran portal olayı."
+    },
+    {
+      "en": "Dark Lens",
+      "tr": "Karanlık Mercek",
+      "category": "anomaly",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Geçit Bekçileri'nin kullandığı temel cihaz/eser."
+    },
+    {
+      "en": "Lodestone",
+      "tr": "Mıknatıs Taşı",
+      "category": "anomaly",
+      "strict": false,
+      "keep_original": false,
+      "notes": "IS-0092 ve ilişkili eşyalar."
+    },
+    {
+      "en": "Sun Disk",
+      "tr": "Güneş Diski",
+      "category": "anomaly",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS-0101 Praetorium eseri."
+    },
+    {
+      "en": "Amnesia Threshold",
+      "tr": "Amnezi Eşiği",
+      "category": "anomaly",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS-0017 karakter sıfırlama geçidi."
+    },
+    {
+      "en": "Waygate",
+      "tr": "Yol Geçidi",
+      "category": "anomaly",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Ana boyut geçidi."
+    },
+    {
+      "en": "Rift",
+      "tr": "Yarık",
+      "category": "anomaly",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Uzay-zaman yarığı."
+    },
+    {
+      "en": "Dr. Derek Manse",
+      "tr": "Dr. Derek Manse",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Cascade Araştırma Direktörü; kişi adı çevrilmez."
+    },
+    {
+      "en": "Warren Bunning",
+      "tr": "Warren Bunning",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Ofis Sektörü Güvenlik Görevlisi; kişi adı çevrilmez."
+    },
+    {
+      "en": "Dr. Abe Stern",
+      "tr": "Dr. Abe Stern",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Moleküler Fizikçi; kişi adı çevrilmez."
+    },
+    {
+      "en": "Dr. Janet Ross",
+      "tr": "Dr. Janet Ross",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Deneysel Fizikçi; kişi adı çevrilmez."
+    },
+    {
+      "en": "Dr. Cahn",
+      "tr": "Dr. Cahn",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Kıdemli Araştırmacı; kişi adı çevrilmez."
+    },
+    {
+      "en": "Dr. Lenora Riggs",
+      "tr": "Dr. Lenora Riggs",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "TransRecon Operatörü; kişi adı çevrilmez."
+    },
+    {
+      "en": "Dr. Annette Garrick",
+      "tr": "Dr. Annette Garrick",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "GATE CEO'su; kişi adı çevrilmez."
+    },
+    {
+      "en": "Dr. Stewart Wakeman",
+      "tr": "Dr. Stewart Wakeman",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Yazılım Mühendisi; kişi adı çevrilmez."
+    },
+    {
+      "en": "Sarah Frake",
+      "tr": "Sarah Frake",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Baş Mühendis; kişi adı çevrilmez."
+    },
+    {
+      "en": "Kylie Muir",
+      "tr": "Kylie Muir",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Deneysel Özne (kısaca Kylie); kişi adı çevrilmez."
+    },
+    {
+      "en": "The Blacksmith",
+      "tr": "Demirci",
+      "category": "character",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Batı İmalat'taki zırhlı NPC tüccar."
+    },
+    {
+      "en": "Hasta Tria",
+      "tr": "Hasta Tria",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Düzen Baş Engizisyoncusu; özel ad."
+    },
+    {
+      "en": "Marion",
+      "tr": "Marion",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Tüccar NPC adı, çevrilmez."
+    },
+    {
+      "en": "Niketas",
+      "tr": "Niketas",
+      "category": "character",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Canaan lideri, çevrilmez."
+    },
+    {
+      "en": "Leyak",
+      "tr": "Leyak",
+      "category": "creature",
+      "strict": true,
+      "keep_original": true,
+      "notes": "IS-0091 yaratık adı, orijinal kalır."
+    },
+    {
+      "en": "Krasue",
+      "tr": "Krasue",
+      "category": "creature",
+      "strict": true,
+      "keep_original": true,
+      "notes": "IS-0091-B yaratık adı, orijinal kalır."
+    },
+    {
+      "en": "Pest",
+      "tr": "Haşere",
+      "category": "creature",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS-0173-A temel uzaylı yaratık."
+    },
+    {
+      "en": "Peccary",
+      "tr": "Pekari",
+      "category": "creature",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS-0178-A dört ayaklı avcı yaratık."
+    },
+    {
+      "en": "Exor",
+      "tr": "Exor",
+      "category": "creature",
+      "strict": true,
+      "keep_original": true,
+      "notes": "IS-0184-A uzaylı savaşçı türü, özel ad."
+    },
+    {
+      "en": "Exor Monk",
+      "tr": "Exor Keşişi",
+      "category": "creature",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS-0184-B."
+    },
+    {
+      "en": "Carbuncle",
+      "tr": "Karbünkül",
+      "category": "creature",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS-0171-A patlayıcı yaratık."
+    },
+    {
+      "en": "Composer",
+      "tr": "Besteci",
+      "category": "creature",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS-0064 dev yaratık (Flathill)."
+    },
+    {
+      "en": "Symphonist",
+      "tr": "Senfonist",
+      "category": "creature",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS-0407 gizlenen yaratık."
+    },
+    {
+      "en": "Tarasque",
+      "tr": "Tarasque",
+      "category": "creature",
+      "strict": true,
+      "keep_original": true,
+      "notes": "IS-0121 dev yaratık, özel ad."
+    },
+    {
+      "en": "Crystallisk",
+      "tr": "Kristalisk",
+      "category": "creature",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS-0139 görünmez avcı yaratık."
+    },
+    {
+      "en": "Reaper",
+      "tr": "Biçici",
+      "category": "creature",
+      "strict": false,
+      "keep_original": false,
+      "notes": "IS-0059 Güvenlik Sektörü varlığı."
+    },
+    {
+      "en": "Coworker",
+      "tr": "Mesai Arkadaşı",
+      "category": "creature",
+      "strict": false,
+      "keep_original": false,
+      "notes": "IS-0223 gece sürünen anomali."
+    },
+    {
+      "en": "Skink",
+      "tr": "Skink",
+      "category": "creature",
+      "strict": true,
+      "keep_original": true,
+      "notes": "IS-0128-A kertenkele yaratık."
+    },
+    {
+      "en": "Yeti",
+      "tr": "Yeti",
+      "category": "creature",
+      "strict": true,
+      "keep_original": true,
+      "notes": "IS-0134-A yaratığı."
+    },
+    {
+      "en": "Security Robot",
+      "tr": "Güvenlik Robotu",
+      "category": "creature",
+      "strict": true,
+      "keep_original": false,
+      "notes": "G.A.S.S. otonom robotu."
+    },
+    {
+      "en": "Containment Robot",
+      "tr": "Muhafaza Robotu",
+      "category": "creature",
+      "strict": true,
+      "keep_original": false,
+      "notes": "G.A.I.A. muhafaza robotu."
+    },
+    {
+      "en": "Order Grunt",
+      "tr": "Düzen Piyadesi",
+      "category": "faction_unit",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Düzen temel askeri."
+    },
+    {
+      "en": "Order Sniper",
+      "tr": "Düzen Keskin Nişancısı",
+      "category": "faction_unit",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Keskin nişancı Düzen birimi."
+    },
+    {
+      "en": "Order Medic",
+      "tr": "Düzen Sıhhiyecisi",
+      "category": "faction_unit",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Sağlıkçı Düzen birimi."
+    },
+    {
+      "en": "Order Captain",
+      "tr": "Düzen Yüzbaşısı",
+      "category": "faction_unit",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Komutan Düzen birimi."
+    },
+    {
+      "en": "Order Guard",
+      "tr": "Düzen Muhafızı",
+      "category": "faction_unit",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Nöbetçi Düzen birimi."
+    },
+    {
+      "en": "Lab Rat",
+      "tr": "Lab Faresi",
+      "category": "faction_unit",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Düzen yağmacı/keşif birimi."
+    },
+    {
+      "en": "Gatekeeper Jotun",
+      "tr": "Geçit Bekçisi Jotun",
+      "category": "faction_unit",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Ağır zırhlı Geçit Bekçisi."
+    },
+    {
+      "en": "Gatekeeper Mystagogue",
+      "tr": "Geçit Bekçisi Mistagogu",
+      "category": "faction_unit",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Büyücü/psiyonik Geçit Bekçisi."
+    },
+    {
+      "en": "Gatekeeper Witch",
+      "tr": "Geçit Bekçisi Cadısı",
+      "category": "faction_unit",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Cadı sınıfı Geçit Bekçisi."
+    },
+    {
+      "en": "Gatekeeper Chieftain",
+      "tr": "Geçit Bekçisi Şefi",
+      "category": "faction_unit",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Kıdemli Geçit Bekçisi komutanı."
+    },
+    {
+      "en": "Health",
+      "tr": "Sağlık",
+      "category": "stat",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Genel kelime olduğu için strict=false."
+    },
+    {
+      "en": "Hunger",
+      "tr": "Açlık",
+      "category": "stat",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Hayatta kalma istatistiği."
+    },
+    {
+      "en": "Thirst",
+      "tr": "Susuzluk",
+      "category": "stat",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Hayatta kalma istatistiği."
+    },
+    {
+      "en": "Fatigue",
+      "tr": "Yorgunluk",
+      "category": "stat",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Uyku/dinlenme ihtiyacı istatistiği."
+    },
+    {
+      "en": "Continence",
+      "tr": "Boşaltım",
+      "category": "stat",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Tuvalet ihtiyacı istatistiği; bilimsel/mizahi tonu korur."
+    },
+    {
+      "en": "Stamina",
+      "tr": "Kondisyon",
+      "category": "stat",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Fortitude (Dayanıklılık) ile çakışmaması için Stamina = Kondisyon."
+    },
+    {
+      "en": "Radiation",
+      "tr": "Radyasyon",
+      "category": "stat",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Radyasyon düzeyi."
+    },
+    {
+      "en": "Sanity",
+      "tr": "Akıl Sağlığı",
+      "category": "stat",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Karakter akıl sağlığı istatistiği."
+    },
+    {
+      "en": "Armor",
+      "tr": "Zırh",
+      "category": "stat",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Zırh değeri."
+    },
+    {
+      "en": "Durability",
+      "tr": "Sağlamlık",
+      "category": "stat",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Eşya aşınma/dayanım puanı (Stamina/Fortitude ile karışmaması için Sağlamlık)."
+    },
+    {
+      "en": "Accuracy",
+      "tr": "İsabet",
+      "category": "skill",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Menzilli silah yeteneği."
+    },
+    {
+      "en": "Agriculture",
+      "tr": "Tarım",
+      "category": "skill",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Bitki yetiştirme yeteneği."
+    },
+    {
+      "en": "Blunt Melee",
+      "tr": "Ezici Yakın Dövüş",
+      "category": "skill",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Sopa/çekiç yakın dövüş yeteneği."
+    },
+    {
+      "en": "Sharp Melee",
+      "tr": "Kesici Yakın Dövüş",
+      "category": "skill",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Bıçak/mızrak yakın dövüş yeteneği."
+    },
+    {
+      "en": "Construction",
+      "tr": "İnşaat",
+      "category": "skill",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Mobilya ve yapı kurma yeteneği."
+    },
+    {
+      "en": "Cooking",
+      "tr": "Aşçılık",
+      "category": "skill",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Yemek ve çorba yapma yeteneği."
+    },
+    {
+      "en": "Crafting",
+      "tr": "Üretim",
+      "category": "skill",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Eşya üretme yeteneği (Manufacturing = İmalat ile ayrılır)."
+    },
+    {
+      "en": "First Aid",
+      "tr": "İlk Yardım",
+      "category": "skill",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Tıbbi müdahale yeteneği."
+    },
+    {
+      "en": "Fishing",
+      "tr": "Balıkçılık",
+      "category": "skill",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Balık tutma yeteneği."
+    },
+    {
+      "en": "Fortitude",
+      "tr": "Dayanıklılık",
+      "category": "skill",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Can ve hasar direnci yeteneği (Stamina = Kondisyon ile ayrılır)."
+    },
+    {
+      "en": "Reloading",
+      "tr": "Şarjör Değiştirme",
+      "category": "skill",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Silah doldurma hızı yeteneği."
+    },
+    {
+      "en": "Sneaking",
+      "tr": "Gizlilik",
+      "category": "skill",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Sessiz hareket yeteneği."
+    },
+    {
+      "en": "Sprinting",
+      "tr": "Koşma",
+      "category": "skill",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Koşu yeteneği."
+    },
+    {
+      "en": "Strength",
+      "tr": "Güç",
+      "category": "skill",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Taşıma kapasitesi ve ağır silah yeteneği."
+    },
+    {
+      "en": "Throwing",
+      "tr": "Fırlatma",
+      "category": "skill",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Eşya/silah fırlatma yeteneği."
+    },
+    {
+      "en": "Bleeding",
+      "tr": "Kanama",
+      "category": "status_effect",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Yaralanma durum etkisi."
+    },
+    {
+      "en": "Severe Bleeding",
+      "tr": "Şiddetli Kanama",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Ağır kanama durum etkisi."
+    },
+    {
+      "en": "Bleeding Out",
+      "tr": "Kan Kaybı",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "DBNO kan kaybı uyarısı."
+    },
+    {
+      "en": "Broken Leg",
+      "tr": "Kırık Bacak",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Durum etkisi."
+    },
+    {
+      "en": "Sprained Ankle",
+      "tr": "Ayak Bileği Burkulması",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Durum etkisi."
+    },
+    {
+      "en": "Concussion",
+      "tr": "Beyin Sarsıntısı",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Kafa travması durum etkisi."
+    },
+    {
+      "en": "Encumbered",
+      "tr": "Ağır Yüklü",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Yük sınırı aşımı durum etkisi."
+    },
+    {
+      "en": "Overencumbered",
+      "tr": "Aşırı Yüklü",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Maksimum yük aşımı durum etkisi."
+    },
+    {
+      "en": "Radiation Sickness",
+      "tr": "Radyasyon Hastalığı",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Yüksek radyasyon durum etkisi."
+    },
+    {
+      "en": "Hypothermia",
+      "tr": "Hipotermi",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Aşırı soğuk durum etkisi."
+    },
+    {
+      "en": "Heatstroke",
+      "tr": "Sıcak Çarpması",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Aşırı sıcak durum etkisi."
+    },
+    {
+      "en": "Spore Infection",
+      "tr": "Spor Enfeksiyonu",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Akciğer mantar sporu enfeksiyonu."
+    },
+    {
+      "en": "Copacetic",
+      "tr": "Keyfi Yerinde",
+      "category": "status_effect",
+      "strict": true,
+      "keep_original": false,
+      "notes": "İyi beslenmiş ve susuzluğu giderilmiş pozitif etki."
+    },
+    {
+      "en": "Summer Intern",
+      "tr": "Yaz Stajyeri",
+      "category": "job",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Başlangıç mesleği (boş sayfa)."
+    },
+    {
+      "en": "Lab Assistant",
+      "tr": "Laboratuvar Asistanı",
+      "category": "job",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Başlangıç mesleği."
+    },
+    {
+      "en": "Archotechnic Consultant",
+      "tr": "Arkoteknik Danışman",
+      "category": "job",
+      "strict": true,
+      "keep_original": false,
+      "notes": "PhD meslek unvanı."
+    },
+    {
+      "en": "Defense Analyst",
+      "tr": "Savunma Analisti",
+      "category": "job",
+      "strict": true,
+      "keep_original": false,
+      "notes": "PhD meslek unvanı."
+    },
+    {
+      "en": "Epimedical Bionomicist",
+      "tr": "Epimedikal Biyonomist",
+      "category": "job",
+      "strict": true,
+      "keep_original": false,
+      "notes": "PhD meslek unvanı."
+    },
+    {
+      "en": "Paratheoretical Physicist",
+      "tr": "Parateorik Fizikçi",
+      "category": "job",
+      "strict": true,
+      "keep_original": false,
+      "notes": "PhD meslek unvanı."
+    },
+    {
+      "en": "Phytogenetic Botanist",
+      "tr": "Fitogenetik Botanikçi",
+      "category": "job",
+      "strict": true,
+      "keep_original": false,
+      "notes": "PhD meslek unvanı."
+    },
+    {
+      "en": "Somatic Gastrologist",
+      "tr": "Somatik Gastrolog",
+      "category": "job",
+      "strict": true,
+      "keep_original": false,
+      "notes": "PhD meslek unvanı."
+    },
+    {
+      "en": "Trans-Kinematic Researcher",
+      "tr": "Trans-Kinematik Araştırmacı",
+      "category": "job",
+      "strict": true,
+      "keep_original": false,
+      "notes": "PhD meslek unvanı."
+    },
+    {
+      "en": "Iron Mode",
+      "tr": "Demir Mod",
+      "category": "job",
+      "strict": true,
+      "keep_original": false,
+      "notes": "En zorlu başlangıç modu."
+    },
+    {
+      "en": "Hardcore Mode",
+      "tr": "Hardcore Mod",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Tek can zorluk modu."
+    },
+    {
+      "en": "Crafting Bench",
+      "tr": "Üretim Tezgâhı",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Temel üretim istasyonu ve güvenli alan merkezi."
+    },
+    {
+      "en": "Repair & Salvage Station",
+      "tr": "Onarım ve Hurda İstasyonu",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Eşya onarma ve parçalama istasyonu."
+    },
+    {
+      "en": "Enhancement Bench",
+      "tr": "Geliştirme Tezgâhı",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Eşya yükseltme tezgâhı."
+    },
+    {
+      "en": "Chemistry Bench",
+      "tr": "Kimya Tezgâhı",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Kimyasal karışım tezgâhı."
+    },
+    {
+      "en": "Distillation Bench",
+      "tr": "Damıtma Tezgâhı",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Damıtma tezgâhı."
+    },
+    {
+      "en": "Chef's Counter",
+      "tr": "Şef Tezgâhı",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Yemek ve balık hazırlama tezgâhı."
+    },
+    {
+      "en": "Ammo Station",
+      "tr": "Mühimmat İstasyonu",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Cephane üretim istasyonu."
+    },
+    {
+      "en": "Charging Station",
+      "tr": "Şarj İstasyonu",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Pilli eşya şarj istasyonu."
+    },
+    {
+      "en": "R.A.I.N. Shower",
+      "tr": "R.A.I.N. Duşu",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Radyasyon arındırma duşu."
+    },
+    {
+      "en": "Database Terminal",
+      "tr": "Veritabanı Terminali",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "GATE bilgi terminali."
+    },
+    {
+      "en": "Email Terminal",
+      "tr": "E-posta Terminali",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "GATE intranet e-posta terminali."
+    },
+    {
+      "en": "Check-In Terminal",
+      "tr": "Kayıt Terminali",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Yeniden doğma noktası belirleyen kart basma terminali."
+    },
+    {
+      "en": "Retinal Scanner",
+      "tr": "Retina Tarayıcı",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Kapı açan biyometrik tarayıcı."
+    },
+    {
+      "en": "Item Transporter",
+      "tr": "Eşya Aktarıcı",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Tezgâh yükseltmesi; yakın sandıklardan malzeme çeker."
+    },
+    {
+      "en": "Dioxohealer",
+      "tr": "Diokso-Şifacı",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Tezgâh iyileştirme yükseltmesi."
+    },
+    {
+      "en": "Metabolic Temporal Field",
+      "tr": "Metabolik Zamansal Alan",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Tezgâh açlık/susuzluk yavaşlatma yükseltmesi."
+    },
+    {
+      "en": "Portal Suppression Field",
+      "tr": "Portal Bastırma Alanı",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Portal Fırtınalarını engelleyen tezgâh yükseltmesi."
+    },
+    {
+      "en": "Spontaneous Matter Synthesizer",
+      "tr": "Kendiliğinden Madde Sentezleyici",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Hurda üreten tezgâh yükseltmesi."
+    },
+    {
+      "en": "Bench Turret",
+      "tr": "Tezgâh Tareti",
+      "category": "station",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Tezgâh savunma tareti."
+    },
+    {
+      "en": "Tech Scrap",
+      "tr": "Teknoloji Hurdası",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Temel elektronik hurda malzemesi."
+    },
+    {
+      "en": "Metal Scrap",
+      "tr": "Metal Hurdası",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Temel metal hurda malzemesi."
+    },
+    {
+      "en": "Plastic Scrap",
+      "tr": "Plastik Hurdası",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Temel plastik hurda malzemesi."
+    },
+    {
+      "en": "Paper Scrap",
+      "tr": "Kâğıt Hurdası",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Temel kâğıt hurda malzemesi."
+    },
+    {
+      "en": "Cloth Scrap",
+      "tr": "Kumaş Hurdası",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Temel kumaş hurda malzemesi."
+    },
+    {
+      "en": "Bio Scrap",
+      "tr": "Biyo Hurda",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Organik hurda malzemesi."
+    },
+    {
+      "en": "Arcane Scrap",
+      "tr": "Gizemli Hurda",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Geçit Bekçisi kökenli hurda."
+    },
+    {
+      "en": "Tactical Scrap",
+      "tr": "Taktik Hurda",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Düzen askerlerinden düşen hurda."
+    },
+    {
+      "en": "Antejuice",
+      "tr": "Antejuice",
+      "category": "material",
+      "strict": true,
+      "keep_original": true,
+      "notes": "Anteverse kökenli parlak sıvı, özel isim olarak korunur."
+    },
+    {
+      "en": "Anteverse Gem",
+      "tr": "Anteverse Mücevheri",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Anteverse kristali."
+    },
+    {
+      "en": "Anteverse Gel",
+      "tr": "Anteverse Jeli",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Anteverse jeli."
+    },
+    {
+      "en": "Power Cell",
+      "tr": "Güç Hücresi",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Yüksek kapasiteli güç hücresi (Flathill/Forklift)."
+    },
+    {
+      "en": "Energy Brick",
+      "tr": "Enerji Tuğlası",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Elektronik üretim bileşeni."
+    },
+    {
+      "en": "Anvil",
+      "tr": "Örs",
+      "category": "material",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Ağır malzeme / tezgâh bileşeni."
+    },
+    {
+      "en": "Duct Tape",
+      "tr": "Tamir Bandı",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Eşya tamiri ve üretimde kullanılan gri bant."
+    },
+    {
+      "en": "Stapler",
+      "tr": "Zımba",
+      "category": "material",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Ofis malzemesi."
+    },
+    {
+      "en": "Circuit Board",
+      "tr": "Devre Kartı",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Elektronik bileşen."
+    },
+    {
+      "en": "Capacitor",
+      "tr": "Kondansatör",
+      "category": "material",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Elektronik bileşen."
+    },
+    {
+      "en": "Coil",
+      "tr": "Bobin",
+      "category": "material",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Elektrik bileşeni."
+    },
+    {
+      "en": "Rebar",
+      "tr": "İnşaat Demiri",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Metal çubuk malzeme."
+    },
+    {
+      "en": "Steel Cable",
+      "tr": "Çelik Halat",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Yapı ve üretim malzemesi."
+    },
+    {
+      "en": "Wood Plank",
+      "tr": "Ahşap Kalas",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Ahşap yapı malzemesi."
+    },
+    {
+      "en": "Leyak Essence",
+      "tr": "Leyak Özü",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS-0091'den elde edilen öz."
+    },
+    {
+      "en": "Night Essence",
+      "tr": "Gece Özü",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Gece Diyarı / Biçici özü."
+    },
+    {
+      "en": "Frozen Essence",
+      "tr": "Donmuş Öz",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Soğuk anomali özü."
+    },
+    {
+      "en": "Transuranic Superalloy",
+      "tr": "Transuranik Süper Alaşım",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "İleri seviye alaşım."
+    },
+    {
+      "en": "Carbon Plating",
+      "tr": "Karbon Kaplama",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Zırh ve yapı malzemesi."
+    },
+    {
+      "en": "Gravity Dampener",
+      "tr": "Yerçekimi Sönümleyici",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "IS-0052 küpü."
+    },
+    {
+      "en": "Antethermite",
+      "tr": "Antetermit",
+      "category": "material",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Anteverse jeliyle üretilen termit."
+    },
+    {
+      "en": "Keypad Hacker",
+      "tr": "Tuş Takımı Kırıcı",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Kilitli kapıları açan cihaz."
+    },
+    {
+      "en": "Personal Teleporter",
+      "tr": "Kişisel Işınlayıcı",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Üretim Tezgâhı ile senkronize edilen ışınlanma cihazı."
+    },
+    {
+      "en": "Field Battery",
+      "tr": "Saha Bataryası",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Taşınabilir şarj cihazı."
+    },
+    {
+      "en": "Healing Syringe",
+      "tr": "İyileştirme Şırıngası",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Anında can yenileyen şırınga."
+    },
+    {
+      "en": "Healing Briefcase",
+      "tr": "İyileştirme Çantası",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Yere konulan alan iyileştirme çantası."
+    },
+    {
+      "en": "Bandage",
+      "tr": "Bandaj",
+      "category": "item",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Kanama durdurucu sargı."
+    },
+    {
+      "en": "Splint",
+      "tr": "Atel",
+      "category": "item",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Kırık/çatlak iyileştirici."
+    },
+    {
+      "en": "Pager",
+      "tr": "Çağrı Cihazı",
+      "category": "item",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Konum bildiren 90'lar çağrı cihazı."
+    },
+    {
+      "en": "Wristwatch",
+      "tr": "Kol Saati",
+      "category": "item",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Saati ve alarmı gösteren ekipman."
+    },
+    {
+      "en": "Geiger Counter",
+      "tr": "Geiger Sayacı",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Radyasyon ölçüm cihazı."
+    },
+    {
+      "en": "Hazmat Suit",
+      "tr": "Koruyucu Tulum",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Radyasyon koruma tulumu."
+    },
+    {
+      "en": "Headlamp",
+      "tr": "Kafa Lambası",
+      "category": "item",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Baş aydınlatma ekipmanı."
+    },
+    {
+      "en": "Screwdriver",
+      "tr": "Tornavida",
+      "category": "item",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Mobilya kurma ve paketleme aleti."
+    },
+    {
+      "en": "Vacuum",
+      "tr": "Vakum Süpürge",
+      "category": "item",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Eşya çekme/süpürme cihazı."
+    },
+    {
+      "en": "Pipe Club",
+      "tr": "Boru Sopa",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Başlangıç yakın dövüş silahı."
+    },
+    {
+      "en": "Shiv",
+      "tr": "El Yapımı Bıçak",
+      "category": "item",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Başlangıç kesici silahı."
+    },
+    {
+      "en": "Security Pistol",
+      "tr": "Güvenlik Tabancası",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "GATE güvenlik tabancası."
+    },
+    {
+      "en": "Scrapshot",
+      "tr": "Hurda Tüfeği",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Hurda atan ev yapımı pompalı."
+    },
+    {
+      "en": "Grinder",
+      "tr": "Disk Atar",
+      "category": "item",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Testere diski fırlatan silah."
+    },
+    {
+      "en": "Deatomizer",
+      "tr": "Atomlaştırıcı",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Ağır lazer silahı."
+    },
+    {
+      "en": "Throw Net",
+      "tr": "Fırlatma Ağı",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Hedef yakalama ağı."
+    },
+    {
+      "en": "Platform Cart",
+      "tr": "Platform Arabası",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Yük taşıma arabası."
+    },
+    {
+      "en": "Forklift",
+      "tr": "Forklift",
+      "category": "item",
+      "strict": false,
+      "keep_original": true,
+      "notes": "Türkçede yerleşik teknik terim."
+    },
+    {
+      "en": "Tram",
+      "tr": "Tramvay",
+      "category": "item",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Sektörler arası raylı ulaşım aracı."
+    },
+    {
+      "en": "Death Bag",
+      "tr": "Ölüm Çantası",
+      "category": "item",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Ölünce düşen eşya çantası."
+    },
+    {
+      "en": "Sandbox Settings",
+      "tr": "Sandbox Ayarları",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Dünya kurallarını düzenleme menüsü."
+    },
+    {
+      "en": "Host Game",
+      "tr": "Oyun Kur",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Çok oyunculu sunucu başlatma düğmesi."
+    },
+    {
+      "en": "Join a Server",
+      "tr": "Sunucuya Katıl",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Sunucu tarayıcısı düğmesi."
+    },
+    {
+      "en": "Dedicated Server",
+      "tr": "Adanmış Sunucu",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Sunucu türü."
+    },
+    {
+      "en": "LAN Server",
+      "tr": "LAN Sunucusu",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Yerel ağ sunucusu."
+    },
+    {
+      "en": "Crossplay",
+      "tr": "Çapraz Platform",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Platformlar arası oynanış."
+    },
+    {
+      "en": "Pin Recipe to HUD",
+      "tr": "Tarifi Ekrana Sabitle",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Üretim tarifi sabitleme düğmesi."
+    },
+    {
+      "en": "Bench Upgrades",
+      "tr": "Tezgâh Yükseltmeleri",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Üretim Tezgâhı yükseltme sekmesi."
+    },
+    {
+      "en": "GATE Compendium",
+      "tr": "GATE Ansiklopedisi",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Oyun içi yaratık/bölge/kişi bilgi kitabı."
+    },
+    {
+      "en": "Compendium",
+      "tr": "Ansiklopedi",
+      "category": "ui",
+      "strict": false,
+      "keep_original": false,
+      "notes": "GATE Ansiklopedisi kısa adı."
+    },
+    {
+      "en": "Journal",
+      "tr": "Günlük",
+      "category": "ui",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Görev, harita ve not defteri."
+    },
+    {
+      "en": "Hotbar",
+      "tr": "Kısayol Çubuğu",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Ekran altındaki hızlı erişim yuvaları."
+    },
+    {
+      "en": "Transmogrifier",
+      "tr": "Görünüm Dönüştürücü",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Zırh görünümü değiştirme sistemi/cihazı."
+    },
+    {
+      "en": "Deploy",
+      "tr": "Yerleştir",
+      "category": "ui",
+      "strict": false,
+      "keep_original": false,
+      "notes": "UI fiili; genel bağlamla çakışmaması için strict=false."
+    },
+    {
+      "en": "Dismantle",
+      "tr": "Sök",
+      "category": "ui",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Mobilya/yapı sökme etkileşimi."
+    },
+    {
+      "en": "Salvage",
+      "tr": "Parçala",
+      "category": "ui",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Eşyayı hurdaya ayırma eylemi."
+    },
+    {
+      "en": "Package",
+      "tr": "Paketle",
+      "category": "ui",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Mobilyayı envantere alınabilir pakete dönüştürme."
+    },
+    {
+      "en": "Equip",
+      "tr": "Kuşan",
+      "category": "ui",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Eşya/zırh kuşanma eylemi."
+    },
+    {
+      "en": "Consume",
+      "tr": "Tüket",
+      "category": "ui",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Yiyecek/içecek/ilaç tüketme eylemi."
+    },
+    {
+      "en": "Respawn",
+      "tr": "Yeniden Doğ",
+      "category": "ui",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Ölüm sonrası canlanma."
+    },
+    {
+      "en": "Force Respawn",
+      "tr": "Zorla Yeniden Doğ",
+      "category": "ui",
+      "strict": true,
+      "keep_original": false,
+      "notes": "Sıkışma durumunda yeniden doğma seçeneği."
+    },
+    {
+      "en": "Unstick",
+      "tr": "Kurtul",
+      "category": "ui",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Unstick (Respawn) -> Kurtul (Yeniden Doğ)."
+    },
+    {
+      "en": "Clearance",
+      "tr": "Yetki",
+      "category": "ui",
+      "strict": false,
+      "keep_original": false,
+      "notes": "Güvenlik erişim seviyesi (Class 1 Clearance -> Sınıf 1 Yetki)."
+    }
+  ]
+}

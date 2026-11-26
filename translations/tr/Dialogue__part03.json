@@ -1,0 +1,872 @@
+{
+  "schema_version": 1,
+  "file_id": "Dialogue__part03",
+  "namespace": "Dialogue",
+  "part": 3,
+  "entries": [
+    {
+      "namespace": "Dialogue",
+      "key": "59D7A9E24D442E0745D8FC924F59C3D8_B10FECBF00000000",
+      "source_hash": "0x036D931B",
+      "source": "Clearly, there's been some issues at Cascade, but why Dr. Tengku and her team couldn't re-establish the connection, I have no idea. [7.68]Suffice to say, I will be having a frank exchange with the perforation team when we return.",
+      "target": "Belli ki Cascade'de bazı sorunlar yaşanmış ama Dr. Tengku ve ekibinin bağlantıyı neden yeniden kuramadığını hiç anlamıyorum. [7.68]Döndüğümüzde perforasyon ekibiyle açık açık konuşacağımı söylemem yeterli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8A1368A94B61EC7BCBCD778E09F02C0F_081E8C0400000000",
+      "source_hash": "0x2BC8FEDE",
+      "source": "Clericus Artem, Grex Cael. [3.27]In accordance with directives we pursue study of the Sun Disk from a distance. [9.44]Yet I confess that we approach the limits of our research, unless we are able to interrogate the device directly. [17.5]After the fate of Clericus Manq, we are aware it transforms those who touch it. [23.55]This metamorphisis is without precedent in our archives, but if I am permitted to speculate, the Disk is a key of sorts. [34.13]We infer its creators exist at extreme temperatures, therefore it was intended, perhaps, as a means to safely approach them. [42.82]An invitation, if you will. I submit these thoughts only as a record of uncertainty.",
+      "target": "Clericus Artem, Grex Cael. [3.27]Direktifler uyarınca Güneş Diski üzerindeki çalışmalarımızı uzaktan sürdürüyoruz. [9.44]Ne var ki cihazı doğrudan inceleyemediğimiz takdirde araştırmamızın sınırlarına yaklaştığımızı itiraf etmeliyim. [17.5]Clericus Manq'ın akıbetinden sonra, ona dokunanları dönüştürdüğünün farkındayız. [23.55]Bu başkalaşım arşivlerimizde emsalsizdir; ancak tahminde bulunmama izin verilirse, Disk bir tür anahtardır. [34.13]Yaratıcılarının aşırı sıcaklıklarda var olduğunu çıkarıyoruz; dolayısıyla belki de onlara güvenle yaklaşmanın bir aracı olarak tasarlanmıştı. [42.82]Bir davet, tabiri caizse. Bu düşünceleri yalnızca bir belirsizlik kaydı olarak sunuyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F76149B44365CE973C39738B867142C2_081E8C0400000000",
+      "source_hash": "0x5A1CB1DC",
+      "source": "Clericus Artem, Grex Cael. [3.51]The latest retrieval of Anchorae has introduced an intriguing new element. [9.18]It would seem from datum revealed by the Hearth Spire that these devices constitute a network. [17.30]Their engagement in the agenda of the Sangamor is known, but it fascinates one to see the workings of their corruptive tools revealed. [27.37]I request further access to the spire, that I may delve into the transmissions, as I divine there are layers of signal embedded within. [37.0]Unearthing these may reveal the true purpose of the Anchorae.",
+      "target": "Clericus Artem, Grex Cael. [3.51]Anchorae'nin son ele geçirilişi ilgi çekici yeni bir unsur ortaya çıkardı. [9.18]Ocak Kulesi tarafından açığa çıkarılan verilere göre bu cihazların bir ağ oluşturduğu anlaşılıyor. [17.30]Sangamor'un ajandasındaki rolleri malumdur; ancak yozlaştırıcı araçlarının işleyişinin açığa çıkmasını görmek hayranlık verici. [27.37]Aktarımların derinliklerine inebilmek için kuleye daha fazla erişim talep ediyorum, zira içlerine gömülü sinyal katmanları olduğunu seziyorum. [37.0]Bunları gün yüzüne çıkarmak Anchorae'nin gerçek amacını ortaya koyabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "CDA5B51A4D422F61FF1391B596D23174_081E8C0400000000",
+      "source_hash": "0x377CF4F0",
+      "source": "Clericus Artem, Grex Cael.[3.89]The gathering of understanding relating to Rift Locus 207 continues. [10.47]The supremecy of its thermic loss is unexcelled, and for this alone inspires further examination. [19.29]Although Consilium Iter indicates that danger is remote, the extraordinary differential of the Locus elevates the risk of accidental inferation.[31.90]When this is adjoined to the known discovery of the Locus by GATE, we advise high concern.",
+      "target": "Clericus Artem, Grex Cael.[3.89]Yarık Odağı 207 hakkında bilgi toplama süreci devam ediyor. [10.47]Isı kaybındaki üstünlüğü eşsizdir ve yalnızca bu bile daha derin incelemeyi teşvik etmektedir. [19.29]Her ne kadar Consilium Iter tehlikenin uzak olduğunu belirtse de Odağın olağanüstü farkı kazara tutuşma riskini artırmaktadır.[31.90]Buna Odağın GATE tarafından keşfedildiği gerçeği de eklendiğinde, yüksek düzeyde ihtiyat tavsiye ediyoruz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9E04B20F44986A3F0F516C9A4FFBE164_23ED69AA00000000",
+      "source_hash": "0x16906216",
+      "source": "Coal. That's what I must do. Furnace. Fuel this machine! so it continues ... forever.",
+      "target": "Kömür. Yapmam gereken bu. Ocak. Bu makineyi besle! ki sürsün ... sonsuza dek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B91F06074C0DB8D51CC45DA3A78BDA6E_18C7EC2900000000",
+      "source_hash": "0x9A465255",
+      "source": "Come here, mate.",
+      "target": "Gel buraya, dostum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "C044B05A43D1EF1383B40596BFA1E60C_28A5EA9400000000",
+      "source_hash": "0xD9256822",
+      "source": "Come here, my friend.",
+      "target": "Gel buraya, arkadaşım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0F22F9C947DA5506B60EC2AAED2C7633_AF4702B100000000",
+      "source_hash": "0xF39B422C",
+      "source": "Come in? Hello? Talk to me.",
+      "target": "Orada mısın? Alo? Konuş benimle.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A390EA924CD4FFEF972ED8BF937521BB_52045D4F00000000",
+      "source_hash": "0xD9C91866",
+      "source": "Come on.",
+      "target": "Hadi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B113E71042B0929394B3268CBD00F731_F29F31ED00000000",
+      "source_hash": "0x6FA316F2",
+      "source": "Cool, thank you.",
+      "target": "Harika, teşekkürler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "19549BAB410A47CA866964953AEFA58C_9D66FB2200000000",
+      "source_hash": "0xB556E2EA",
+      "source": "Coooool.",
+      "target": "Haaarika.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "80DC0F7C4DAD3E07C8C5F68645B46BF2_B10FECBF00000000",
+      "source_hash": "0x25E3FEAD",
+      "source": "Could be worse ...",
+      "target": "Daha kötü olabilirdi ...",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E5D972A34179886687AC8AB42963F4AC_EF8738C000000000",
+      "source_hash": "0x5BDD6D7E",
+      "source": "Could have been worse, I suppose",
+      "target": "Daha kötü de olabilirdi herhâlde",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B1083CF244DB04BFE30E78B310E78F2E_98535A7300000000",
+      "source_hash": "0xD1CE401F",
+      "source": "Could it be that simple?",
+      "target": "Bu kadar basit olabilir mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B4105B55414C3332EB32A5A70ABF6738_28A5EA9400000000",
+      "source_hash": "0x80E523D7",
+      "source": "Could you help me, do you think?",
+      "target": "Sence bana yardım edebilir misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "AE4D14CC4008FAD342E4FF8F77316537_98DBDC4800000000",
+      "source_hash": "0xFBA2AE70",
+      "source": "Curious ...",
+      "target": "İlginç ...",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "521CD5D6441BA0DBE107ABBC4574D2BE_F1F162ED00000000",
+      "source_hash": "0x370CFA95",
+      "source": "Curse this flesh and its needs.",
+      "target": "Lanet olsun bu ete ve ihtiyaçlarına.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DE00200C4A53D28AD3F040A97902CEE9_D5875C8A00000000",
+      "source_hash": "0xA7F78137",
+      "source": "Damn snow.",
+      "target": "Lanet kar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2AF14C004DE224D69A68CC916EE62942_4AE005CB00000000",
+      "source_hash": "0x50505736",
+      "source": "Damn those guys.",
+      "target": "Lanet olsun o heriflere.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "90E404BF4E7E61EC6885A99D11D45BE3_9D66FB2200000000",
+      "source_hash": "0xC0C1F10F",
+      "source": "Damn, ow. Jeez, that stings.",
+      "target": "Lanet, ah. Vay canına, acıtıyormuş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D13D7650486059BDD701FC884D859106_F2E10BE100000000",
+      "source_hash": "0xBB9860DC",
+      "source": "Dear god, someone help me!",
+      "target": "Tanrım, biri bana yardım etsin!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "70DD83FE4200FC27C09301982F181210_30E7C36C00000000",
+      "source_hash": "0x8CD71D7C",
+      "source": "Death will be no release!",
+      "target": "Ölüm kurtuluş olmayacak!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2C001BF54CF10623FCA74D83ACD11EBD_30E7C36C00000000",
+      "source_hash": "0xDAF4888C",
+      "source": "Deceiver!",
+      "target": "Sahtekâr!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B27417EE40B8400430D36E921A85C116_F1F162ED00000000",
+      "source_hash": "0xDAF4888C",
+      "source": "Deceiver!",
+      "target": "Sahtekâr!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "49CA6104494FC2FD4291ABB1C043C58F_98DBDC4800000000",
+      "source_hash": "0x6C0E0010",
+      "source": "Defend yourself, friend.",
+      "target": "Kendini savun, dostum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "37022522437A6EFCA39F16B2CF48218B_84B1428200000000",
+      "source_hash": "0x32EA6DB3",
+      "source": "Delay your death, take cover.",
+      "target": "Ölümünü geciktir, siper al.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D4C7E3664139EABBC061A1BC38C8E2A1_550B9CF900000000",
+      "source_hash": "0x5FB7C8BD",
+      "source": "Demon!",
+      "target": "İblis!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "C5934CF0451E5EB5165C079BFF12400F_F5807AEF00000000",
+      "source_hash": "0xFE8589A1",
+      "source": "Derek Manse reporting, Research Director. [3.3]We've had an interesting development. [5.6]Some kind of spore has overgrown the entire entrance of the Vacuum Chamber. [10.5]Given the range of material tested in there, it's impossible to know how it happened and it spreads fast, to a point. [19]But we've found a way to remove the growth. [22.1]One of Lenora's crew brought material back from a fungal region in Anteverse 2, [27.7]a gel of sorts that can be combined with basic reagents to create an exceedingly high temperature reaction. [34.5]It dissolves this particular growth almost instantly. [38.5]Harnessing the entropy delta is all well and good, but retrieving it from the anteverse isn't exactly easy. [45.5]The place makes hell look like Club Med.",
+      "target": "Araştırma Direktörü Derek Manse bildiriyor. [3.3]İlginç bir gelişme yaşandı. [5.6]Bir tür spor, Vakum Odası'nın tüm girişini kaplamış durumda. [10.5]Orada test edilen malzemelerin çeşitliliği düşünüldüğünde nasıl olduğunu bilmek imkânsız ve bir noktaya kadar hızla yayılıyor. [19]Ancak bu oluşumu temizlemenin bir yolunu bulduk. [22.1]Lenora'nın ekibinden biri Anteverse 2'deki mantar bölgesinden bir madde getirdi; [27.7]temel reaktiflerle birleştirildiğinde son derece yüksek sıcaklıklı bir tepkime oluşturan bir tür jel. [34.5]Bu özel oluşumu neredeyse anında eritiyor. [38.5]Entropi deltasından yararlanmak güzel hoş da onu anteverse'ten çıkarmak pek kolay değil. [45.5]Orası cehennemi tatil köyü gibi gösteriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A33E40C348B11FD05A62F4A35A953884_27E759D300000000",
+      "source_hash": "0x78BF99B4",
+      "source": "Did Dr. Wakeman send you?",
+      "target": "Seni Dr. Wakeman mı gönderdi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DA03C40A423A9C5F3D348A9E1331D21F_B7CAC62A00000000",
+      "source_hash": "0xDE99F055",
+      "source": "Did I drink too much last night? I ... what did I do last night?",
+      "target": "Dün gece fazla mı içtim? Ben ... dün gece ne yaptım ben?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E9053B2645E6EB1528C3CDADA9E5CD46_28A5EA9400000000",
+      "source_hash": "0x3117A0D5",
+      "source": "Did I mention how extremely capable you are? [3.40]Activating a few more reactors, well, I wouldn't say it will be a breeze, but your track record at this stage is rather impressive. [11.4]If I didn't know you better, I would say you should be studied when all is said and done. [17.25]We're all very glad to have your help.",
+      "target": "Ne kadar son derece becerikli olduğundan bahsetmiş miydim? [3.40]Birkaç reaktörü daha etkinleştirmek, şey, çocuk oyuncağı olacak diyemem ama şu aşamadaki sicilin oldukça etkileyici. [11.4]Seni daha iyi tanımasam, her şey olup bittikten sonra incelenmen gerektiğini söylerdim. [17.25]Yardımın için hepimiz çok memnunuz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "011D1AB84FF781C2459029B0EF6197A5_EF8738C000000000",
+      "source_hash": "0x8CA26097",
+      "source": "Did anyone ever mention this kind of thing in a safety briefing?",
+      "target": "Güvenlik brifinginde hiç böyle bir şeyden bahseden olmuş muydu?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E2EE333542A7932AC37C5783DFE728EB_5D63EF4100000000",
+      "source_hash": "0x06B22AC1",
+      "source": "Did they know what they were doing?",
+      "target": "Ne yaptıklarını biliyorlar mıydı?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0406AFFB4244A76F261351A6CBD99711_D73DE1F100000000",
+      "source_hash": "0xA40A3D5C",
+      "source": "Did we meet on the tachyon project?",
+      "target": "Takyon projesinde tanışmış mıydık?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "CFCBD5E8401549BDFD54F3ABBF3FA08D_9B469B0F00000000",
+      "source_hash": "0x02CA1726",
+      "source": "Did ya see the Ireland game last week? ... [2.24]'Spose you eggheads aren't into footie so much, eh?",
+      "target": "Geçen hafta İrlanda maçını izledin mi? ... [2.24]Gerçi siz ineklerin futbolla pek arası yoktur, değil mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "40DE34844D4D49392E065895AA4C3696_5D63EF4100000000",
+      "source_hash": "0xD8509F82",
+      "source": "Did you come through a portal too?!",
+      "target": "Sen de mi portaldan geçtin?!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7C5AFE0C4F715C5679D64183D31C38E2_F2E10BE100000000",
+      "source_hash": "0xB9E2D8D9",
+      "source": "Did you ever imagine something like this might happen?",
+      "target": "Böyle bir şeyin olabileceğini hiç hayal etmiş miydin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "22ED0F85451F2B16D91DD882C2B81C99_98DBDC4800000000",
+      "source_hash": "0x13E4096D",
+      "source": "Did you feel her?",
+      "target": "Onu hissettin mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F250B70C41FAD1867DA2929B2FD52890_7D797E7800000000",
+      "source_hash": "0x20BDE123",
+      "source": "Did you get those CPUs from the security robots? I can't get my data till you make that hacker.",
+      "target": "Güvenlik robotlarından o işlemcileri aldın mı? Sen o kırıcıyı yapana kadar verilerimi alamam.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7F6ADD4C461226D2135473ADE6183581_84DFBE1600000000",
+      "source_hash": "0x50C7F804",
+      "source": "Did you happen to find any coffee?",
+      "target": "Hiç kahve bulabildin mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "40A70F96403720405C0D56AB31245301_98DBDC4800000000",
+      "source_hash": "0x893AAC1F",
+      "source": "Did you hear that?",
+      "target": "Bunu duydun mu?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A2484EF749287400595501A4ADEA7416_4D54ED2D00000000",
+      "source_hash": "0x7AB9AC99",
+      "source": "Didn't expect a trip down here take this long... even with those goons roaming about.",
+      "target": "Aşağıya inmenin bu kadar uzun süreceğini beklemiyordum... etrafta o haydutlar dolaşırken bile.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8C68E8C04307F20FC544C389EDE7C745_EF8738C000000000",
+      "source_hash": "0xFD1290AD",
+      "source": "Disgusting.",
+      "target": "İğrenç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "AAAF2B094AF4AB825EB81BB5533D0E71_32D32A1D00000000",
+      "source_hash": "0xF4159473",
+      "source": "Dish D probably needs a reset.[2.3]Not surprising after all this time.[5.0]It's across the river, down below the turbines.[8.0]And if that doesn't work, throw a bucket of water on it, or play it mood music, or something.[15.5]I'm sure you'll figure it out.",
+      "target": "D Çanağı'nın muhtemelen sıfırlanması gerekiyordur.[2.3]Bunca zamandan sonra şaşırtıcı değil.[5.0]Nehrin karşı kıyısında, türbinlerin aşağısında.[8.0]Eğer o da işe yaramazsa üstüne bir kova su dök ya da romantik müzik falan çal.[15.5]Eminim bir yolunu bulursun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2A2486814C51B5CB637510A01704E0F6_B7CAC62A00000000",
+      "source_hash": "0xBC768A8D",
+      "source": "Do I know you?",
+      "target": "Seni tanıyor muyum?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "57178C3F402B7474B56EF9BEDE72079B_500EBB0800000000",
+      "source_hash": "0xF0CE3DB6",
+      "source": "Do not shoot! Do NOT SHOOT! We are together in this perdition!",
+      "target": "Ateş etmeyin! ATEŞ ETMEYİN! Bu cehennemde aynı taraftayız!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "565357A542C099D20FDC5F806E04EAD9_18C7EC2900000000",
+      "source_hash": "0x74F5BB88",
+      "source": "Do or don't, it's all the same to me.",
+      "target": "Yap ya da yapma, benim için hepsi bir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4255708B4455E07EBA89C39612445F82_6D94EB0D00000000",
+      "source_hash": "0x248B9570",
+      "source": "Do we grasp all she says? ... We do not. ",
+      "target": "Söylediklerinin hepsini kavrıyor muyuz? ... Hayır. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "22E7C5384534166627FC9CA5F0C844E0_B7CAC62A00000000",
+      "source_hash": "0x107543D8",
+      "source": "Do we have ... a problem?",
+      "target": "Bir ... sorunumuz mu var?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9ADF99ED49D8ED3AEC649F964D103E66_98535A7300000000",
+      "source_hash": "0xD614E73C",
+      "source": "Do you ever get lonely down here, Janet?",
+      "target": "Buralarda hiç yalnızlık çektiğin oluyor mu, Janet?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "366C24E146D57C49EE06AEBD3EB21671_AD7A481D00000000",
+      "source_hash": "0x223059EF",
+      "source": "Do you feel it?",
+      "target": "Hissediyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D1A96E36439232989B37178389637285_500EBB0800000000",
+      "source_hash": "0x5F422764",
+      "source": "Do you feel it? You have gained something within. [3.25]We do not understand it ourselves, but it will remain with you for the rest of your existence. [8.2]With it you can survive the impossible cold of your Residence Sector. [12.6]I beseech you, return to your facility with haste and begin your assault on the Gatekeepers. [18.4]I have activated a rift that will transport you there. [21.8]Gather what forces and materials you require and proceed to that frozen abyss. [25.94]I will join you there and we will locate this Dark Lens, tearing it from the apostates' hands. [31.9]I will accompany you when I can - but there are tasks I must attend.",
+      "target": "Hissediyor musun? İçinde bir şey kazandın. [3.25]Biz de tam olarak anlamıyoruz ama varlığının geri kalanı boyunca seninle kalacak. [8.2]Onunla Konut Sektörü'nün imkânsız soğuğunda hayatta kalabilirsin. [12.6]Sana yalvarıyorum, aceleyle tesisine dön ve Geçit Bekçileri'ne saldırını başlat. [18.4]Seni oraya taşıyacak bir yarık etkinleştirdim. [21.8]Gereken güç ve malzemeleri topla ve o donmuş uçuruma ilerle. [25.94]Orada sana katılacağım ve bu Karanlık Mercek'i bulup onu döneklerin elinden söküp alacağız. [31.9]Elimden geldiğince sana eşlik edeceğim - ama ilgilenmem gereken işler var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A8DAF47749481972B64FDEBA8050CC30_6D94EB0D00000000",
+      "source_hash": "0x6F38495E",
+      "source": "Do you feel lost? ... No? ... Then you most certainly are.",
+      "target": "Kaybolmuş hissediyor musun? ... Hayır mı? ... O hâlde kesinlikle kaybolmuşsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5102396240D0BA3C75B6CBAFAB1906CB_09195BA800000000",
+      "source_hash": "0x46E45EDE",
+      "source": "Do you have ANY idea what's going on?! [2.9]Oh, have you only got blue clearance, too? [6.2]I've been hiding here since those goons attacked that poor technician down there. [10.2]Is he even still breathing? I can't bear to look. [14]Something has happened to the perforation system - the portals have gone haywire, [18.6]but that shouldn't be able to happen ...  [20.4]I wish I knew what was happening in Labs right now!",
+      "target": "Neler olup bittiğine dair EN UFAK bir fikrin var mı?! [2.9]Ah, senin de mi sadece mavi yetkin var? [6.2]O haydutlar aşağıdaki zavallı teknisyene saldırdığından beri burada saklanıyorum. [10.2]Hâlâ nefes alıyor mu bari? Bakmaya dayanamıyorum. [14]Perforasyon sistemine bir şey oldu - portallar kontrolden çıktı, [18.6]ama bunun olmaması gerekirdi ...  [20.4]Keşke şu an Laboratuvarlar'da neler olduğunu bilseydim!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "71528AC24CAD24D95AF7CFA54D4C2997_EF8738C000000000",
+      "source_hash": "0x1058497F",
+      "source": "Do you have any idea what all of this actually means?",
+      "target": "Bütün bunların gerçekte ne anlama geldiğine dair bir fikrin var mı?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7995E7BB4C23E73B566003B6EAB54609_32D32A1D00000000",
+      "source_hash": "0xC8516F13",
+      "source": "Do you know what's happening?[2.3]You'd tell me if you did, wouldn't you?",
+      "target": "Neler olduğunu biliyor musun?[2.3]Bilsen bana söylerdin, değil mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "35308FF046CC261AC93735BC475CAB3F_EF8738C000000000",
+      "source_hash": "0xFD2FDF3A",
+      "source": "Do you really think this is the best strategy?",
+      "target": "Gerçekten en iyi stratejinin bu olduğunu mu düşünüyorsun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "AE4AB7F14F9FCD21ED781EAE38CA4B3E_09B430A600000000",
+      "source_hash": "0xAA3960C7",
+      "source": "Do you remember the pocket dimension? ... I remember the pocket dimension.",
+      "target": "Cep boyutunu hatırlıyor musun? ... Ben cep boyutunu hatırlıyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3EC17B974B8D2AE1F6D02589D5300366_27E759D300000000",
+      "source_hash": "0x6787CA4D",
+      "source": "Do you require assistance? The portal was closed for a long time, but now it is open again, and the plants flourish. [8.2]I am very happy to see these plants thriving so thoroughly.",
+      "target": "Yardıma ihtiyacın var mı? Portal uzun süre kapalıydı ama şimdi yeniden açıldı ve bitkiler serpilip büyüyor. [8.2]Bu bitkilerin böylesine gürbüz geliştiğini görmekten çok mutluyum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D484614F4CC773DBBF07F58921DA5017_28A5EA9400000000",
+      "source_hash": "0x66D3F8EC",
+      "source": "Do you see this?",
+      "target": "Bunu görüyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5306518F47A1924931DAB580B9AA2FB9_EF8738C000000000",
+      "source_hash": "0x09B80DE9",
+      "source": "Do you think anyone else has escaped?",
+      "target": "Başka kaçabilen olmuş mudur sence?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6789D6B84207EEB9171FBC8D6B4BF7FE_98535A7300000000",
+      "source_hash": "0xD79C6396",
+      "source": "Do you think we'll ever get out of this, Janet?",
+      "target": "Sence buradan hiç çıkabilecek miyiz, Janet?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "ADD1FB614F9C8AEC4996A28B3388AF2F_7D797E7800000000",
+      "source_hash": "0xDC5AAAE2",
+      "source": "Do you think we'll get a Nobel Prize for this?",
+      "target": "Sence bunun için Nobel Ödülü alır mıyız?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "C993979447D51DA4FCE02A9C58C264A6_09B430A600000000",
+      "source_hash": "0x9F59ADA1",
+      "source": "Do you, Abe?",
+      "target": "Öyle mi, Abe?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "1D0AAB774B7CE70235F691931168BEE8_AF4702B100000000",
+      "source_hash": "0x5D09BB6A",
+      "source": "Does she really know what she's doing?",
+      "target": "Gerçekten ne yaptığını biliyor mu?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "BE8D0DE541A44FF19A3ADF80843CF9B8_EF8738C000000000",
+      "source_hash": "0xEFAA60DA",
+      "source": "Does the job.",
+      "target": "İş görür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DA8A46A3493EEA50A7ED448BF07DB2E2_6B614EAA00000000",
+      "source_hash": "0x00663B0C",
+      "source": "Don't be seen!",
+      "target": "Görünme!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "589B53B44E7DFD7316EB4DBF5D2DAFF6_EE2A79A700000000",
+      "source_hash": "0x781A7770",
+      "source": "Don't eat the corn, okay? It's ... not good.  [5.15]They gobble the stuff, and it's doing something weird to them.  [8.7]Something wrong.",
+      "target": "Mısırı yeme, tamam mı? Hiç ... iyi değil.  [5.15]O şeyi silip süpürüyorlar ve onlara tuhaf bir şeyler yapıyor.  [8.7]Yanlış bir şeyler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6E11D7D04961521ACE6E7094A6525993_84DFBE1600000000",
+      "source_hash": "0x27300379",
+      "source": "Don't give me that act.",
+      "target": "Bana o numaraları yapma.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "C9F7083B4A30B88B6F8B449ACFAC3B20_A783C72500000000",
+      "source_hash": "0xBC80ACEC",
+      "source": "Don't let them see you!",
+      "target": "Seni görmelerine izin verme!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "C095319644311F639D8013B48B48286D_58FA765C00000000",
+      "source_hash": "0xC0AA01DC",
+      "source": "Don't worry about me, I seen worse, I think.",
+      "target": "Beni merak etme, daha kötüsünü de gördüm sanırım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "AF70EFF44920130FCFAD07BE86733E52_EF8738C000000000",
+      "source_hash": "0x9BA551AD",
+      "source": "Don't you wish we could stop and study specimens?",
+      "target": "Durup örnekleri inceleyebilmeyi istemez miydin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "645EF84A4A07EBF86264A1BACF945B59_9D66FB2200000000",
+      "source_hash": "0x3B3837D7",
+      "source": "Door's open. Just waiting for ya. [2.43]But you're gonna miss all of this. [4.84]I know you are.",
+      "target": "Kapı açık. Seni bekliyor. [2.43]Ama bütün bunları özleyeceksin. [4.84]Biliyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6D505ABB4329B96A9E5A779DB3C43224_F5807AEF00000000",
+      "source_hash": "0xAA28AFD4",
+      "source": "Dr Derek Manse reporting, Research Director, GATE Cascade Research Facility. [5.79]Though I struggle to accept the implications, the data gives me no choice. [10.74]The train's momentum is tied inextricably to the atomic attractions of the region it appears to be passing through... indefinitely. [18.81]If it were to stop, the limit of the ensuing chaos is at best uncertain, at worst ... immense. [26.69]I'll be drafting up containment procedures in the morning.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor, GATE Cascade Araştırma Tesisi. [5.79]Sonuçlarını kabullenmekte zorlansam da veriler bana başka seçenek bırakmıyor. [10.74]Trenin momentumu, içinden geçiyor gibi göründüğü bölgenin atomik çekimlerine ayrılmaz biçimde bağlı... hem de süresiz olarak. [18.81]Duracak olursa, ortaya çıkacak kaosun sınırı en iyi ihtimalle belirsiz, en kötü ihtimalle ... muazzam. [26.69]Sabah ilk iş muhafaza prosedürlerini hazırlayacağım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DBAF81CD45A9D48A63EBBFB3C2B525CF_F5807AEF00000000",
+      "source_hash": "0x914DD305",
+      "source": "Dr Derek Manse reporting, Research Director. [3.2]We now believe I.S. One-Seven-One, [6.4]or the Carbuncle as Peters was calling it, [9.7]is the larval form of IS One-Seven-Three [13]and, almost certainly, One-Seven-Eight. [15.8]Dr. Pendleton speculates there may also be a fourth state [18.8]we have not yet encountered. [20.6]And I believe she may be correct. [22.8]If this is correct, it is an extraordinary shift in our understanding.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor. [3.2]Artık I.S. Bir-Yedi-Bir'in, [6.4]ya da Peters'ın deyişiyle Karbünkül'ün, [9.7]IS Bir-Yedi-Üç'ün [13]ve neredeyse kesin olarak Bir-Yedi-Sekiz'in larva formu olduğuna inanıyoruz. [15.8]Dr. Pendleton henüz karşılaşmadığımız dördüncü bir evrenin de [18.8]olabileceğini öne sürüyor. [20.6]Ve haklı olabileceğine inanıyorum. [22.8]Bu doğruysa, anlayışımızda olağanüstü bir dönüm noktası demektir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4DA18537487BA004D67FA291946BFC94_F5807AEF00000000",
+      "source_hash": "0x466ACD3B",
+      "source": "Dr Derek Manse reporting, Research Director. [3.6]I.S. Oh-Six-Four seems to sing to itself, if you could call it that, [9.8]emitting a series of resonant tones suggestive of communication. [14.6]The cavities that create these sounds appear to be the same cavities [18.8]the creature uses to ingest anyone who comes within reach ... ",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor. [3.6]I.S. Sıfır-Altı-Dört kendi kendine şarkı söylüyor gibi görünüyor, tabii buna şarkı denebilirse; [9.8]iletişimi andıran bir dizi rezonanslı ton yayıyor. [14.6]Bu sesleri çıkaran oyuklar, yaratığın erişim mesafesine giren herkesi yutmak için kullandığı [18.8]aynı oyuklar gibi görünüyor ... ",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B5A154B24A221C67A0C2B5960AFF61E4_F5807AEF00000000",
+      "source_hash": "0x5EC5235C",
+      "source": "Dr Derek Manse reporting, [1.9]Research Director, GATE Cascade Research Facility. [5.7]Originating in Anteverse 2, [8]I.S. One-Seven-One is a stationary, sessile entity, [11.7]that traps its food with a retractable tentacle. [14.8]The experience of being caught is rather like being attacked by an angry pizza. [19.7]It presents no real threat, but leaves an enduring, [22.64]not entirely unpleasant smell on anything it touches. [26.7]Suggestions for possible applications include perfume, [29.7]industrial scents, and olfactory-based crowd control weapons.",
+      "target": "Dr. Derek Manse bildiriyor, [1.9]Araştırma Direktörü, GATE Cascade Araştırma Tesisi. [5.7]Anteverse 2 kökenli [8]I.S. Bir-Yedi-Bir, avını geri çekilebilir bir dokunaçla yakalayan [11.7]sabit, hareketsiz bir varlıktır. [14.8]Yakalanma deneyimi, öfkeli bir pizzanın saldırısına uğramaya epey benziyor. [19.7]Gerçek bir tehdit oluşturmuyor ancak dokunduğu her şeyde kalıcı, [22.64]pek de hoş olmayan sayılmayacak bir koku bırakıyor. [26.7]Olası kullanım alanları arasında parfüm, [29.7]endüstriyel kokular ve koku bazlı kalabalık kontrol silahları yer alıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "1F3527494181477B09260FAF3793F722_F5807AEF00000000",
+      "source_hash": "0xFC24C760",
+      "source": "Dr Derek Manse, Cascade. [2.45]The first instances of I.S. Oh-Six-Four [5.2]appeared barely seconds after our first successful perforation event. [9.7]It appears to exude a fog or mist that has overtaken Flathill entirely. [15.45]The surviving residents have been evacuated, [17.75]and a cordon established around the town, citing a chemical spill. [22.1]The residents, not to mention our counterparts at the EPA, [25.5]are less than impressed, but the knowledge we already gained, [29.6]even in this short time, is beyond value.",
+      "target": "Dr. Derek Manse, Cascade. [2.45]I.S. Sıfır-Altı-Dört'ün ilk örnekleri, [5.2]ilk başarılı perforasyon olayımızdan yalnızca saniyeler sonra ortaya çıktı. [9.7]Flathill'i tamamen kaplayan bir sis ya da pus yayıyor gibi görünüyor. [15.45]Hayatta kalan sakinler tahliye edildi [17.75]ve kimyasal sızıntı gerekçe gösterilerek kasaba çevresinde güvenlik kordonu oluşturuldu. [22.1]EPA'daki muhataplarımızdan söz etmeye bile gerek yok, kasaba sakinleri [25.5]pek ikna olmuş değil; ancak bu kısa sürede bile edindiğimiz bilgi [29.6]paha biçilemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A4960AA44D3308F22694788D2B8765C2_F5807AEF00000000",
+      "source_hash": "0xF27784B8",
+      "source": "Dr Pendleton's hypothesis is an extraordinary one, [3.8]but I am forced to accept that she was not wrong, and perhaps did not go far enough. [9.18]The denizens of Anteverse 2 are not native at all, but were created, crafted, [16.12]designed to colonize and overrun areas they are introduced to. [21.0]If this is the case, they are barely a footnote to a larger question. [25.83]One we are scarcely on the cusp of formulating.",
+      "target": "Dr. Pendleton'ın hipotezi olağanüstü bir hipotez, [3.8]ama yanılmadığını, hatta belki yeterince ileri bile gitmediğini kabul etmek zorundayım. [9.18]Anteverse 2'nin sakinleri hiç de yerli değil; yaratılmış, işlenmiş, [16.12]girdikleri bölgeleri kolonileştirmek ve istila etmek üzere tasarlanmışlar. [21.0]Durum buysa, onlar çok daha büyük bir sorunun yalnızca dipnotu sayılır. [25.83]Henüz formüle etmenin eşiğinde bile olmadığımız bir sorunun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3E8D61724807DA36287A78B274601950_84DFBE1600000000",
+      "source_hash": "0x0114B278",
+      "source": "Dr. Cahn wasn't even on your project! You never met the man!",
+      "target": "Dr. Cahn senin projende bile değildi! Adamla hiç tanışmadın!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "CBB0BEA544C48AF5AC2B60BBDC7BA837_F5807AEF00000000",
+      "source_hash": "0x833C0BB4",
+      "source": "Dr. Derek Manse reporting, Research Director, GATE Cascade Research Facility. [5.10]At last I have had to face the truth of my convictions. [9.13]IS Oh-One-Two, the shapeshifting creature calling itself Dr. Cahn is much more then it pretends. [16.35]I believe we have, trapped here at Cascade, one of our species' great enemies. [22.55]If I am correct, it has been identified many times in human history, under many names. [28.49]From prehistory to Babylon and beyond, [31.94]this creature has been trying to bring about something unspeakable. [36.28]As a scientist, every fiber of my being resists this conclusion. [41.34]But I am convinced. [43.51]He is our enduring opponent. [46.72]What this means for us, and what we are supposed to do with \"Dr. Cahn,\" I do not yet know. [53]The consequences of a misstep are beyond calculation.[57.7]I can't even bring myself to order his sofa removed from the cell.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor, GATE Cascade Araştırma Tesisi. [5.10]Nihayet kanaatlerimin gerçeğiyle yüzleşmek zorunda kaldım. [9.13]Kendisine Dr. Cahn diyen şekil değiştirici yaratık IS Sıfır-Bir-İki, göründüğünden çok daha fazlası. [16.35]Burada, Cascade'de türümüzün büyük düşmanlarından birini hapsettiğimize inanıyorum. [22.55]Eğer haklıysam, insanlık tarihinde birçok kez, birçok farklı isimle tanımlanmış. [28.49]Tarih öncesinden Babil'e ve ötesine kadar [31.94]bu yaratık, dile getirilemeyecek bir şeyi gerçekleştirmeye çalışıyor. [36.28]Bir bilim insanı olarak varlığımın her zerresi bu sonuca direniyor. [41.34]Ama ikna oldum. [43.51]O bizim ebedî hasmımız. [46.72]Bunun bizim için ne anlama geldiğini ve \"Dr. Cahn\" ile ne yapmamız gerektiğini henüz bilmiyorum. [53]Yanlış bir adımın sonuçları hesaplanamaz.[57.7]Hücresinden koltuğunun çıkarılması emrini bile veremiyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "ADF827614907703AACE9B792EC9A8421_F5807AEF00000000",
+      "source_hash": "0x74055410",
+      "source": "Dr. Derek Manse reporting, Research Director, GATE Cascade Research Facility. [5.6]Anteverse II is an enigma. A world made of worlds. [11.2]Each of them different, yet seeded with similar life. [15]We know a few certain facts. That energy moves more slowly there, [19.7]making growth, evolution and change a more gradual process. [24]We know, too, that materials transplanted from Anteverse B to our own [28.4]are energy-dense. Biochemistry occurs much more rapidly. [33.4]But how did these creatures evolve? [36.3]The presence of life, complex life, [39.5]confounds everything we know about evolution. [42.6]Was an external force involved? Only further study can tell us.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor, GATE Cascade Araştırma Tesisi. [5.6]Anteverse II bir muamma. Dünyalardan yapılmış bir dünya. [11.2]Her biri farklı, yine de benzer yaşamla tohumlanmış. [15]Birkaç kesin gerçeği biliyoruz. Orada enerjinin daha yavaş hareket ettiğini; [19.7]bunun da büyüme, evrim ve değişimi daha kademeli bir sürece dönüştürdüğünü. [24]Anteverse B'den bizimkine nakledilen materyallerin de [28.4]enerji açısından yoğun olduğunu biliyoruz. Biyokimya çok daha hızlı gerçekleşiyor. [33.4]Ama bu yaratıklar nasıl evrimleşti? [36.3]Yaşamın, karmaşık yaşamın varlığı [39.5]evrim hakkında bildiğimiz her şeyi altüst ediyor. [42.6]İşin içinde haricî bir güç mü vardı? Bunu yalnızca daha fazla araştırma söyleyebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2CBE519E45E4DD6A32C01F94EA78D5D7_F5807AEF00000000",
+      "source_hash": "0x0559E087",
+      "source": "Dr. Derek Manse reporting, Research Director, GATE Cascade Research Facility. [5.8]After yesterday's fiasco, I've made a formal request [9.15]to extend general Ordo anomaly storage immediately. [12]We requisitioned Ordo 0113, only to discover that some effect from 0221 had turned it permanently blue. [19.8]I've made it clear to Enderson - this is not acceptable. [24]Ordo subects may be deemed low risk, [26.7]but the range of phenomena is too diverse to jam them together like sardines.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor, GATE Cascade Araştırma Tesisi. [5.8]Dünkü fiyaskonun ardından, genel Ordo anomali depolama alanının [9.15]derhâl genişletilmesi için resmî talepte bulundum. [12]Ordo 0113'ü talep ettik, ancak 0221'den kaynaklanan bir etkinin onu kalıcı olarak maviye dönüştürdüğünü gördük. [19.8]Enderson'a açıkça belirttim - bu kabul edilemez. [24]Ordo özneleri düşük riskli sayılabilir, [26.7]fakat fenomen yelpazesi onları sardalya gibi üst üste istifleyemeyeceğimiz kadar çeşitlidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "62EFC4654C451E5CBF8D46A0B9AB9C70_F5807AEF00000000",
+      "source_hash": "0xCE3D6CD7",
+      "source": "Dr. Derek Manse reporting, Research Director, GATE Cascade Research Facility. [5.9]I've been asked to provide a report on the recent incident involving IS Oh-One-Seven. [11.3]Our protocols around this subject have been extremely cautious since the ... difficult experience of the trans-recon team that recovered it in 1986. [22.5]We have been candid about its psychiatric affects, and the difficulty of predicting their duration. [28.3]The incident in question concerned a staff member who had recently suffered a difficult break up. [34.0]He wished to remove all memory of his paramour. [37.4]While successful - and informative - Oh-One-Seven wiped considerably more memory than he expected. [44.61]We're banning this kind of haphazard practice going forward.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor, GATE Cascade Araştırma Tesisi. [5.9]IS Sıfır-Bir-Yedi'nin karıştığı son olay hakkında bir rapor sunmam istendi. [11.3]1986'da onu ele geçiren TransRecon ekibinin yaşadığı ... zorlu deneyimden bu yana bu özneye dair protokollerimiz son derece temkinli olmuştur. [22.5]Psikiyatrik etkileri ve bunların süresini öngörmenin zorluğu konusunda açık davrandık. [28.3]Söz konusu olay, yakın zamanda zor bir ayrılık yaşamış bir personelle ilgiliydi. [34.0]Sevgilisine dair tüm anıları sildirmek istemiş. [37.4]Başarılı - ve öğretici - olsa da Sıfır-Bir-Yedi, beklediğinden çok daha fazla anıyı sildi. [44.61]Bundan böyle bu tür gelişigüzel uygulamaları yasaklıyoruz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "013F2B2041B9B041F34658AA0D71D28D_F5807AEF00000000",
+      "source_hash": "0xD98823E3",
+      "source": "Dr. Derek Manse reporting, Research Director, Gate Cascade Research Facility. [5.5]Our neutrino detector is finally online. [9.26]It's about time. [11.39]The calibration is complete and we're seeing the first, faint suggestions of activity. [16.44]Placing the detector in the depths of the Hydroplant reservoir was a challenge, [20.42]but the ideal location for such a device. [23.54]It should keep the photon detectors safe, too. [27]We've noticed something else - the neutrino detector attracts perforation targets itself, [33.6]possibly due to its shielding. [36]At any rate, it's frustrating. [38]Every time a portal appears in the reservoir tower, we have to recalibrate the entire apparatus.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor, GATE Cascade Araştırma Tesisi. [5.5]Nötrino dedektörümüz nihayet çevrimiçi. [9.26]Zamanı gelmişti. [11.39]Kalibrasyon tamamlandı ve ilk cılız aktivite belirtilerini görüyoruz. [16.44]Dedektörü Hidro Santral rezervuarının derinliklerine yerleştirmek zorluydu [20.42]ancak böyle bir cihaz için ideal konum. [23.54]Foton dedektörlerini de güvende tutacaktır. [27]Başka bir şey daha fark ettik - nötrino dedektörü bizzat perforasyon hedeflerini kendine çekiyor, [33.6]muhtemelen zırhlamasından dolayı. [36]Her hâlükârda sinir bozucu. [38]Rezervuar kulesinde ne zaman bir portal belirse tüm düzeneği yeniden kalibre etmek zorunda kalıyoruz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A42A65454E85B91AF47CAA86432476E8_F5807AEF00000000",
+      "source_hash": "0x43805489",
+      "source": "Dr. Derek Manse reporting, Research Director. [3.2]Dr. Sukov came to me today and announced she was terminating her investigations into Oh-One-Four. [9.45]The principal obstacle appears to be the object itself. [13.52]Our tools cease to function, or they operate at an impossibly glacial pace, when brought near it. [20.55]Precisely what it is composed of, whether hollow or solid, [23.2]even these simple questions are almost impossible to answer. [29.19]Oh-One-Four is, to all intents and purposes, impervious.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor. [3.2]Dr. Sukov bugün yanıma gelip Sıfır-Bir-Dört üzerindeki araştırmalarını sonlandırdığını bildirdi. [9.45]Başlıca engel nesnenin kendisi gibi görünüyor. [13.52]Aletlerimiz ona yaklaştırıldığında çalışmayı durduruyor ya da akıl almaz derecede yavaş işliyor. [20.55]Tam olarak neden oluştuğu, içinin boş mu yoksa dolu mu olduğu gibi [23.2]bu basit soruları bile yanıtlamak neredeyse imkânsız. [29.19]Sıfır-Bir-Dört, her açıdan nüfuz edilemez durumda.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "FAF566004331928E0B4D1482FCA82A78_F5807AEF00000000",
+      "source_hash": "0x095AF4C4",
+      "source": "Dr. Derek Manse reporting, Research Director. [3.3]Lenora - Er -- Dr. Riggs - claims to have found something astonishing in the 'Exor Village' [11.3]A device capable of eliminating biological infestations from that region. [16.7]She's calling it a 'kill switch', but the full capabilities of this device, let alone how it came to exist, remain unknown. [27.1]Someone will need to go in there and figure it out. We'll try to do it without Gatekeepers. [33.8]They're a variable I'd rather not introduce into this incredible environment.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor. [3.3]Lenora - şey -- Dr. Riggs - 'Exor Köyü'nde hayret verici bir şey bulduğunu iddia ediyor [11.3]O bölgedeki biyolojik istilaları ortadan kaldırabilen bir cihaz. [16.7]Ona 'imha anahtarı' diyor ama bu cihazın nasıl ortaya çıktığı bir yana, tam kapasitesi bile hâlâ bilinmiyor. [27.1]Birinin oraya girip bunu çözmesi gerekecek. Bunu Geçit Bekçileri olmadan yapmaya çalışacağız. [33.8]Onlar bu inanılmaz ortama dâhil etmeyi pek istemeyeceğim bir değişken.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8947B0104C5898E332DF3A9409DC537C_F5807AEF00000000",
+      "source_hash": "0x1D86A592",
+      "source": "Dr. Derek Manse reporting, Research Director. [3.45]We discover new data about Anteverse 2 daily. [7.43]The most recent revelation: its ancience. [11.75]This world has existed for far longer than our own, due to its unique conditions of creation. [18.10]But there are forces at play here we barely understand. [21.97]This remains abject speculation, but there are hints of a constructive power at work ... [27.87]I will say no more until we have the data to support this.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor. [3.45]Anteverse 2 hakkında her gün yeni veriler keşfediyoruz. [7.43]En son keşif: kadimliği. [11.75]Bu dünya, kendine özgü yaratılış koşulları nedeniyle bizimkinden çok daha uzun süredir var. [18.10]Ancak burada zar zor anladığımız güçler iş başında. [21.97]Bu şimdilik tamamen spekülasyon, fakat iş başında yapıcı bir güç olduğuna dair ipuçları var ... [27.87]Bunu destekleyecek verilere ulaşana kadar daha fazla bir şey söylemeyeceğim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "44481CE84D4E8F79214647899A909F8B_F5807AEF00000000",
+      "source_hash": "0x682CA921",
+      "source": "Dr. Derek Manse reporting, Research Director. [3.54]This morning Enderson made a remark about IS One-Oh-Three, which has lodged in my mind. [10.5]The IS in question is a cardboard box, notable for moving to a new location when not observed, [17.1]without seeming to pass through intervening space. [20.6]Enderson noted that this embodies quantum behaviour so perfectly, it could serve as an educational aid. [28.2]He was joking, of course, but this is as close to an explanation as we have. [33.6]Could it be this box was created as a literal object lesson?",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor. [3.54]Bu sabah Enderson, IS Bir-Sıfır-Üç hakkında aklıma takılan bir söz etti. [10.5]Söz konusu IS, gözlemlenmediğinde [17.1]aradaki boşluktan geçmiyor gibi görünerek yeni bir konuma taşınmasıyla dikkat çeken bir karton kutu. [20.6]Enderson bunun kuantum davranışını o kadar kusursuz somutlaştırdığını, bir eğitim aracı olarak bile kullanılabileceğini söyledi. [28.2]Elbette şaka yapıyordu, ama elimizdeki en yakın açıklama bu. [33.6]Bu kutunun kelimenin tam anlamıyla somut bir ibret dersi olarak yaratılmış olması mümkün mü?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E96265334EE00F5A59C11E8E7D0F1D87_F5807AEF00000000",
+      "source_hash": "0x75D8DBC7",
+      "source": "Dr. Derek Manse reporting, Research Director. [3.5]The Gatekeepers are indispensible, I do not deny it. [7.1]They serve a necessary purpose, containing and occasionally culling some of the more unusual specimens our work requires. [15.0]If, ultimately, their own agenda is not entirely clear, that is not what concerns me. [21.0]It is their hocus pocus, their willingness to harness forces we have not analysed or assessed, [27.3]this is what I fear.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor. [3.5]Geçit Bekçileri vazgeçilmezdir, bunu inkâr etmiyorum. [7.1]Çalışmalarımızın gerektirdiği daha sıra dışı örneklerin bir kısmını muhafaza edip zaman zaman itlaf ederek gerekli bir amaca hizmet ediyorlar. [15.0]Nihayetinde kendi ajandalarının tam olarak net olmaması beni endişelendiren şey değil. [21.0]Beni korkutan şey onların hokus pokusları; henüz analiz etmediğimiz veya değerlendirmediğimiz güçleri dizginlemeye olan hevesleri, [27.3]beni korkutan şey tam olarak bu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "AD03158348CBB40552CEE9BD4E13CC95_F5807AEF00000000",
+      "source_hash": "0xBDA9BC80",
+      "source": "Dr. Derek Manse reporting, Research Director. [3.6]Recent attempts to coax IS Oh-Four-Two into a new home have been unsuccessful. [9.94]We believe the creature - if indeed that word is appropriate - prefers mannerist art, [16.38]and so provided several potential new pieces for it to inhabit, but to no avail. [22.35]Dr. Tang wishes to determine whether the entity is trapped in its current environment, inactive, [28.05]or simply wishes to remain where it is, but his suggestions risk destroying the work in question. [35.23]I have told him to adjust his methods. [38.37]Antique artworks aside, I've always been a bit of a dog person. [42.93]I have no desire to risk harming Oh-Four-Two.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor. [3.6]IS Sıfır-Dört-İki'yi yeni bir yuvaya ikna etmeye yönelik son girişimler başarısız oldu. [9.94]Yaratığın - eğer bu kelime gerçekten uygunsa - maniyerist sanatı tercih ettiğine inanıyoruz [16.38]ve bu yüzden yerleşebileceği birkaç yeni eser sunduk ama nafile. [22.35]Dr. Tang varlığın mevcut ortamında sıkışıp kalıp kalmadığını, etkisiz mi olduğunu [28.05]yoksa sadece olduğu yerde kalmak mı istediğini belirlemek istiyor; ancak önerileri söz konusu eseri yok etme riski taşıyor. [35.23]Yöntemlerini değiştirmesini söyledim. [38.37]Antika sanat eserleri bir yana, ben hep biraz köpek sever olmuşumdur. [42.93]Sıfır-Dört-İki'ye zarar verme riskini göze almak istemiyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5BAD678F49B2E580D6477FA806CBB81E_F5807AEF00000000",
+      "source_hash": "0x835066B8",
+      "source": "Dr. Derek Manse reporting, Research Director. [3.73]We've discovered that direct observation from the targeted subject arrests 091's movement. [9.43]It then dematerializes. [11.5]Where it goes, we're uncertain, but it returns 3 or 4 hours later, seeking out the original subject. [18.58]We've dosed Dr. Stern with a CNS to keep him awake, [22.0]but he has to sleep at some point ... and then ... well ... we're not entirely sure.",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor. [3.73]Hedeflenen öznenin doğrudan gözleminin 091'in hareketini durdurduğunu keşfettik. [9.43]Ardından maddesizleşiyor. [11.5]Nereye gittiğinden emin değiliz ama 3 ya da 4 saat sonra geri dönüp ilk özneyi aramaya başlıyor. [18.58]Dr. Stern'ü uyanık tutmak için merkezi sinir sistemi uyarıcısı verdik, [22.0]ama bir noktada uyumak zorunda ... ve o zaman ... şey ... pek emin değiliz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2183A0654DDFC4BC098D8AB55E57FCF6_F5807AEF00000000",
+      "source_hash": "0x524F745B",
+      "source": "Dr. Derek Manse reporting. [2.08]I can summarize IS One-Six-Nine in a single word: [6.5]... nothing. [8.03]Recovered from a nameless hill in Exmoor, England, we have no further information. [13.67]We cannot seem to sample, mark or damage it in any way. [17.82]Incredibly, it appears to be without mass, moving as easily as a mote of dust, with no apparent space time presence of any kind. [27.53]Of the larger object we presume it was once attached to, there is no trace. [32.56]Of its existence, we have only the evidence of our eyes, nothing more, and no theory to attach to it.",
+      "target": "Dr. Derek Manse bildiriyor. [2.08]IS Bir-Altı-Dokuz'u tek bir kelimeyle özetleyebilirim: [6.5]... hiçbir şey. [8.03]İngiltere, Exmoor'daki isimsiz bir tepeden çıkarıldı, elimizde başka bilgi yok. [13.67]Hiçbir şekilde numune alamıyor, işaretleyemiyor veya hasar veremiyoruz. [17.82]İnanılmaz bir şekilde kütlesiz görünüyor; bir toz zerresi kadar kolay hareket ediyor ve herhangi bir uzay-zaman varlığı sergilemiyor. [27.53]Bir zamanlar bağlı olduğunu varsaydığımız daha büyük nesneden hiçbir iz yok. [32.56]Varlığına dair elimizde yalnızca gözlerimizin tanıklığı var, başka hiçbir şey yok ve buna bağlayabileceğimiz hiçbir teori yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3B6D3FFA48EEC0A822CB43AED33792CD_F5807AEF00000000",
+      "source_hash": "0xC37DDD52",
+      "source": "Dr. Derek Manse reporting. [2.0]Although it remains essentially hostile, [4.6]these \"Peccary\" can be taught to respond to basic commands, [8.0]as Dr Manbanko has demonstrated so performatively. [11.6]As its bio systems work much more swiftly here, it learns extremely rapidly. [17.8]Many on the Executive Committee will want a weapon, I'm sure - [21.5]their imagination reaches no further - [24.8]but if we can just breed the aggression out, [27.5]the Peccary would make an extraordinary workbeast. [31.0]Our world has enough toys of war.",
+      "target": "Dr. Derek Manse bildiriyor. [2.0]Özünde saldırgan kalmasına rağmen, [4.6]bu \"Pekari\"lere temel komutlara yanıt vermeyi öğretmek mümkün, [8.0]Dr. Manbanko'nun da gayet gösterişli biçimde kanıtladığı gibi. [11.6]Biyolojik sistemleri burada çok daha hızlı çalıştığından son derece çabuk öğreniyor. [17.8]Yürütme Komitesi'ndeki pek çok kişinin bir silah isteyeceğinden eminim - [21.5]hayal güçleri bundan öteye gitmez - [24.8]ama saldırganlığı ıslah yoluyla ortadan kaldırabilirsek [27.5]Pekari olağanüstü bir iş hayvanı olur. [31.0]Dünyamızda yeterince savaş oyuncağı var zaten.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "772EFECD4FA3D91EC92EB88471598DEE_F5807AEF00000000",
+      "source_hash": "0x948250E0",
+      "source": "Dr. Derek Manse reporting. [2.0]Dr. Mayfield delivered a bombshell this morning, [5.25]demonstrating that the device at the center of the Exor community in Anteverse 2 is transmitting and receiving a continual stream of data. [14.30]What that data entails, and who is receiving it, she is yet to determine, [19.20]but there is no question - it is monitoring the Exor community. [23.5]We must now face several facts: there is a force behind the development and dispersal of life in Anteverse 2 [31.36]This force is aggressive; and whatever it may be, it is almost certainly aware of us. [38.15]The implications are ... more than unsettling. [42.65]We may be out-manouvered in a game we didn't even realise we were playing.",
+      "target": "Dr. Derek Manse bildiriyor. [2.0]Dr. Mayfield bu sabah bomba gibi bir haber verdi; [5.25]Anteverse 2'deki Exor topluluğunun merkezindeki cihazın kesintisiz bir veri akışı gönderip aldığını kanıtladı. [14.30]Bu verilerin ne içerdiğini ve kimin aldığını henüz belirleyemedi, [19.20]ama şüphe yok ki Exor topluluğunu izliyor. [23.5]Artık birkaç gerçekle yüzleşmeliyiz: Anteverse 2'deki yaşamın gelişimi ve yayılmasının ardında bir güç var [31.36]Bu güç saldırgan; ve her neyse, neredeyse kesin olarak bizim farkımızda. [38.15]Bunun sonuçları ... rahatsız edicinin de ötesinde. [42.65]Oynadığımızı bile fark etmediğimiz bir oyunda mat ediliyor olabiliriz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D9606BBC4DF87737EBAE1DAFD29FFA54_F5807AEF00000000",
+      "source_hash": "0x76CEC406",
+      "source": "Dr. Derek Manse reporting. [2.12]IS-0059 is still far from being understood. [6.18]It appears impervious to all equipment and weapons employed against it thus far, [11.46]and Gatekeeper attempts to capture it have come to nothing. [15.52]Possibly, it betrays a slight sensitivity to light, but how it moves, [20.45]or even whether its garb is flesh or some sort of ... clothing, we have no idea. [26.92]I am reluctant to speculate until we learn more, [29.68]and I'm putting in a transfer request to Keystone for Gatekeeper staff to replace those lost.",
+      "target": "Dr. Derek Manse bildiriyor. [2.12]IS-0059 hâlâ anlaşılmaktan çok uzak. [6.18]Şimdiye kadar ona karşı kullanılan tüm ekipman ve silahlara karşı bağışık görünüyor [11.46]ve Geçit Bekçisi yakalama girişimleri hiçbir sonuç vermedi. [15.52]Belki ışığa karşı hafif bir hassasiyet gösteriyor ama nasıl hareket ettiği, [20.45]hatta giysisinin etten mi yoksa bir tür ... kumaştan mı olduğu hakkında hiçbir fikrimiz yok. [26.92]Daha fazla şey öğrenene kadar spekülasyon yapmaktan kaçınıyorum [29.68]ve kaybedilenlerin yerini doldurmak üzere Keystone'a Geçit Bekçisi personeli için transfer talebinde bulunuyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A3D3B2064ED60E437CF958A864C48480_F5807AEF00000000",
+      "source_hash": "0xAB15487A",
+      "source": "Dr. Derek Manse reporting. [2.14]I cannot say whether the reservoir is one of our great successes, or an abject failure. [8.23]When we brought back 0142 from Anteverse 13, we knew it was some kind of living machine. [14.16]A biological engine. [16.16]It was Wakeman who dropped a fragment into the reservoir, accidentally, he claimed. [21.66]The development of the organism since then has been nothing less than extraordinary.[26.09]The logic by which this organism builds itself is almost impossible to discern.[31.85]An interweaving of facets forming what Simmons called 'a citadel'.[37.03]We have reason to believe it performs some kind of processing function,[41.3]but I would be the first to admit, it's operation is currently beyond our understanding.",
+      "target": "Dr. Derek Manse bildiriyor. [2.14]Rezervuarın büyük başarılarımızdan biri mi yoksa tam bir fiyasko mu olduğunu söyleyemiyorum. [8.23]0142'yi Anteverse 13'ten getirdiğimizde, bir tür yaşayan makine olduğunu biliyorduk. [14.16]Biyolojik bir motor. [16.16]Rezervuara bir parça düşüren Wakeman oldu; kazayla olduğunu iddia etti. [21.66]Organizmanın o zamandan beri gelişimi olağanüstüden başka bir şey değil.[26.09]Bu organizmanın kendini inşa etme mantığını çözmek neredeyse imkânsız.[31.85]Simmons'ın 'bir kale' dediği şeyi oluşturan yüzeylerin iç içe geçmesi.[37.03]Bir tür işleme görevi yürüttüğüne inanmak için nedenlerimiz var,[41.3]ama işleyişinin şu anda anlayışımızın ötesinde olduğunu ilk kabul eden ben olurum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7589095E4385CA742C38F3A636AC4457_F5807AEF00000000",
+      "source_hash": "0x8801749A",
+      "source": "Dr. Derek Manse reporting. [2.28]I.S. Oh-Six-Four - or the Composer, a piece of reluctant poetry from yours truly - [9.60]displays a high degree of synchronised behaviour. [12.29]Dr Pendleton speculates they are interconnected in some fashion. [16.82]A hivemind, perhaps? [19.31]Interestingly, these synchronized behaviours vanish when the large protrusions are ... [24.22]separated from what you would call its shoulders. [27.42]We also cannot rule out the mist as some kind of transference medium.",
+      "target": "Dr. Derek Manse bildiriyor. [2.28]I.S. Sıfır-Altı-Dört - ya da bendenizden çıkan isteksiz bir şiirsellikle Besteci - [9.60]yüksek düzeyde eşzamanlı davranış sergiliyor. [12.29]Dr. Pendleton bunların bir şekilde birbirine bağlı olduğunu öne sürüyor. [16.82]Belki bir kovan zihin? [19.31]İlginç biçimde, omuzları diyebileceğimiz yerlerdeki büyük çıkıntılar ayrıldığında ... [24.22]bu eşzamanlı davranışlar ortadan kalkıyor. [27.42]Sisin bir tür aktarım ortamı olma ihtimalini de göz ardı edemeyiz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "C5D927224FB624347370BD879968724B_F5807AEF00000000",
+      "source_hash": "0x93952445",
+      "source": "Dr. Derek Manse reporting. [2.46]The staff persist in referring to the IS One-Two-One duo as 'Tarasque' and 'Behemoth'. [9.45]Pet names seem harmless. [11.5]And morale is important, but we must not forget how destructive these specimens can be. [17.45]Observations confirm that they are constantly trying to unite with one another in captivity. [23]It is my hypothesis that this would be ... calamitous. [27.5]Keep them separated, period.",
+      "target": "Dr. Derek Manse bildiriyor. [2.46]Personel, IS Bir-İki-Bir ikilisinden ısrarla 'Tarasque' ve 'Behemoth' diye söz ediyor. [9.45]Takma adlar zararsız görünüyor. [11.5]Moral de önemli, ancak bu örneklerin ne kadar yıkıcı olabileceğini unutmamalıyız. [17.45]Gözlemler, esaret altında sürekli birbirleriyle birleşmeye çalıştıklarını doğruluyor. [23]Bunun ... felaketle sonuçlanacağı hipotezindeyim. [27.5]Onları ayrı tutun, nokta.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3AD3EE36423573BCEBE9158740FA66D7_F5807AEF00000000",
+      "source_hash": "0xFBCA7B2B",
+      "source": "Dr. Derek Manse reporting. [2.5]There is a category of immurement subjects that pile mystery upon mystery, as if their purpose was only to confound us. [11.27]When I look at IS One-Six-Six, I am tempted to suspect the work of a cosmic jester, [16.77]whose sole aim is to sabotage any chance we have of forming a consistent picture of the universe. [22.85]Why does this object weigh three times as much when turned upside down? [28.05]How did it come to be built into the Berlin wall? [31.68]Why does Dr. Tengku insist on sketching it over, and over, and over again? [38.3]Of finding answers to these questions, I have vanishingly little hope.",
+      "target": "Dr. Derek Manse bildiriyor. [2.5]Sanki tek amaçları bizi şaşkına çevirmekmiş gibi gizem üstüne gizem yığan bir tecrit öznesi kategorisi var. [11.27]IS Bir-Altı-Altı'ya baktığımda, tek amacı evrene dair tutarlı bir resim oluşturma şansımızı sabote etmek olan [16.77]kozmik bir soytarının işinden şüphelenmeye meyilli oluyorum. [22.85]Bu nesne ters çevrildiğinde neden üç kat daha ağır geliyor? [28.05]Berlin Duvarı'nın içine nasıl örülmüş? [31.68]Dr. Tengku neden onu tekrar, tekrar ve tekrar çizmekte ısrar ediyor? [38.3]Bu sorulara yanıt bulma konusunda umudum yok denecek kadar az.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E8C3D0844E8ABFDEF4D8D79A259265FC_F5807AEF00000000",
+      "source_hash": "0xB4BC8E42",
+      "source": "Dr. Derek Manse, Cascade. [2.18]I'm concerned that the Gatekeepers' Shadowgate facility is operating with limited oversight or accountability. [9.13]Their reports are paltry, if they bother to write them, employing idioms and archaic language [15.15]that is frankly impenetrable, not to mention laced with profanity. [19.55]A recent report claims the number of immured subjects in that delapidated excuse for a facility is ... ONE. [26.73]I find that hard to believe, but gaining access for inspection, well, it's all but impossible. [33.8]And I'm yet to even recieve an IS number for the entity. [37.6]I'll be emailing Keystone on this matter in the morning.",
+      "target": "Dr. Derek Manse, Cascade. [2.18]Geçit Bekçileri'nin Shadowgate tesisinin kısıtlı denetimle veya hesap verebilirlik olmadan faaliyet göstermesinden endişeliyim. [9.13]Yazmaya zahmet ettiklerinde bile raporları yetersiz; küfürlerle bezeli olmasının yanı sıra [15.15]açıkçası anlaşılması imkânsız deyimler ve arkaik bir dil kullanıyorlar. [19.55]Yakın tarihli bir rapor, o döküntü tesis bozuntusundaki tecrit öznesi sayısının ... BİR olduğunu iddia ediyor. [26.73]Buna inanmakta zorlanıyorum, ancak denetim için erişim sağlamak neredeyse imkânsız. [33.8]Ve varlık için henüz bir IS numarası bile alabilmiş değilim. [37.6]Sabah bu konuda Keystone'a e-posta göndereceğim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "1FD68798489032FC9764C6A22A0D401B_F5807AEF00000000",
+      "source_hash": "0x67BBE9E7",
+      "source": "Dr. Derek Manse, Cascade. [2.44]As we explore the functionality of temporal portals, we've begun to feel out some of their behaviours. [8.73]It can be frustrating, like using bulldozers to make origami, but I believe Dr. Janek is making progress. [16.53]Some of the temporal perforational behaviour, however, remains an obdurate mystery. [21.4]For instance, why do they persist in localizing in the Residence Sector Gardens?",
+      "target": "Dr. Derek Manse, Cascade. [2.44]Zamansal portalların işlevselliğini araştırırken bazı davranışlarını kavramaya başladık. [8.73]Origami yapmak için buldozer kullanmak gibi sinir bozucu olabiliyor ama Dr. Janek'in ilerleme kaydettiğine inanıyorum. [16.53]Ancak bazı zamansal perforasyon davranışları inatçı bir gizem olmayı sürdürüyor. [21.4]Örneğin, neden ısrarla Konut Sektörü Bahçeleri'nde yoğunlaşıyorlar?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5C6048E24D43B0BF84F110953070F371_F5807AEF00000000",
+      "source_hash": "0x7DCA7428",
+      "source": "Dr. Derek Manse, Cascade. [2.79]How or why Anteverse 19 came to exist, we may never know. [8.28]Clearly it is connected to the Red Chair, which we believe was created by Alestair Crowley - yes, THE ... [16.44]but we are sure he did not incept Anteverse 19. [20.64]Like so many things, he was merely a conduit ... and suffice to say, it was to no decent end.",
+      "target": "Dr. Derek Manse, Cascade. [2.79]Anteverse 19'un nasıl veya neden var olduğunu asla bilemeyebiliriz. [8.28]Açıkça Kırmızı Sandalye ile bağlantılı; onun da Alestair Crowley tarafından yaratıldığına inanıyoruz - evet, O Crowley ... [16.44]ama Anteverse 19'u onun başlatmadığından eminiz. [20.64]Pek çok şey gibi o da yalnızca bir aracıydı ... ve iyi bir amaca hizmet etmediğini söylemek yeterli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "30DF21474661CAA99C459A88621FC363_F5807AEF00000000",
+      "source_hash": "0x975C01B9",
+      "source": "Dr. Derek Manse, Cascade. [2.87]If she is correct, Dr Newman's proposed \"Dark Lens\" should greatly enhance the range and efficiency of our perforation events. [11.14]She has discovered a way to harness the bosonic properties of certain Anteverse materials [16.81]to create a targeting system for our perforation events. [20.68]I must admit, she's excelled herself.",
+      "target": "Dr. Derek Manse, Cascade. [2.87]Eğer haklıysa, Dr. Newman'ın önerdiği \"Karanlık Mercek\" perforasyon olaylarımızın menzilini ve verimliliğini büyük ölçüde artıracaktır. [11.14]Perforasyon olaylarımız için bir hedefleme sistemi oluşturmak üzere belirli Anteverse materyallerinin bozonik özelliklerinden yararlanmanın [16.81]bir yolunu keşfetti. [20.68]İtiraf etmeliyim ki kendini aşmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "CFC838514577D2EB475EFAA962D0CACB_F5807AEF00000000",
+      "source_hash": "0x4DF5A34D",
+      "source": "Dr. Derek Manse, Cascade. [3]Report on the escape of IS-012. [6.43]It seems 012 talked one of the new security staff into letting it out of high containment. [12.1]Exactly how it did this is unclear, but we found it - the creature - eating in the breakroom an hour later. [21.17]What point it was trying to make is equally uncertain. [24.63]But this cannot be allowed to happen again.",
+      "target": "Dr. Derek Manse, Cascade. [3]IS-012'nin kaçışına dair rapor. [6.43]Görünüşe göre 012, yeni güvenlik personelinden birini onu yüksek muhafazadan çıkarmaya ikna etmiş. [12.1]Bunu tam olarak nasıl yaptığı belirsiz ama bir saat sonra onu - yaratığı - dinlenme odasında yemek yerken bulduk. [21.17]Neyi kanıtlamaya çalıştığı da aynı şekilde belirsiz. [24.63]Ancak bunun bir daha olmasına izin verilemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "02D5BA014216BBE90894A494701DC1BA_F5807AEF00000000",
+      "source_hash": "0x75D495F8",
+      "source": "Dr. Derek Manse, reporting. [1.81]I have spent more time with I.S. Oh-One-Two recently, but I've yet to fully fathom this creature. [8.55]It insists it is a known and former member of our staff, [12.85]even though I attended that man's funeral more than two years ago! [17.1]So far, this entity has done nothing to threaten or jeopardize the facility, [22.07]I even find it a bit charming, and... perhaps it is harmless. [27.02]But if I must choose, I'd rather be cruel, than wrong. [31.65]Its containment remains indefinite.",
+      "target": "Dr. Derek Manse bildiriyor. [1.81]Son zamanlarda I.S. Sıfır-Bir-İki ile daha fazla vakit geçirdim ancak bu yaratığı henüz tam olarak çözebilmiş değilim. [8.55]Tanınan ve eski bir personelimiz olduğu konusunda ısrar ediyor, [12.85]oysa ben o adamın cenazesine iki yıldan uzun süre önce katılmıştım! [17.1]Şimdiye kadar bu varlık tesisi tehdit edecek veya tehlikeye atacak hiçbir şey yapmadı; [22.07]hatta onu biraz sevimli bile buluyorum ve... belki de zararsızdır. [27.02]Ama seçim yapmam gerekirse, yanılmaktansa acımasız olmayı yeğlerim. [31.65]Muhafazası süresiz olarak devam edecektir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "270FDF534A797421648057A33A29C9CE_F5807AEF00000000",
+      "source_hash": "0x9AD5AA25",
+      "source": "Dr. Dereke Manse reporting, Research Director. [3]One of the Gatekeeper mystagogues made a request to my department today. [8.0]At first I could not understand a word she ... it ... was saying. [13.7]Until I realised they were incanting something. [17.6]Slowly, the words 'Deliver us weapons' appeared on the wall behind me, written I later realised, in blood. [26.5]Could SOMEONE not show these animals how to use the email system?",
+      "target": "Araştırma Direktörü Dr. Derek Manse bildiriyor. [3]Bugün Geçit Bekçisi mistagoglarından biri bölümümden bir talepte bulundu. [8.0]İlk başta onun ... şeyin ... söylediği tek kelimeyi bile anlayamadım. [13.7]Ta ki bir şeyler mırıldandıklarını fark edene kadar. [17.6]Yavaş yavaş arkamdaki duvarda 'Bize silah gönderin' sözcükleri belirdi; sonradan kanla yazıldığını fark ettim. [26.5]BİRİ şu hayvanlara e-posta sistemini nasıl kullanacaklarını gösteremez mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "1558305E44182CC79C06C8A30DEF2F36_F5807AEF00000000",
+      "source_hash": "0xB1F08067",
+      "source": "Dr. Janek has taken another incredible leap forward. [3.69]I confess, some of the mathematics elude me, [6.37]but the fact remains, he appears to have instantiated a temporarily stable perforation, not just in space, but in time. [15.41]There is no ethics committee that could advise us here. [18.7]We are off the map.",
+      "target": "Dr. Janek inanılmaz bir sıçrama daha gerçekleştirdi. [3.69]İtiraf edeyim, matematiğin bir kısmı beni aşıyor, [6.37]ama gerçek şu ki yalnızca uzayda değil, zamanda da geçici olarak kararlı bir perforasyon oluşturmayı başarmış görünüyor. [15.41]Burada bize yol gösterebilecek hiçbir etik kurulu yok. [18.7]Haritanın dışındayız.",
+      "status": "translated"
+    }
+  ]
+}

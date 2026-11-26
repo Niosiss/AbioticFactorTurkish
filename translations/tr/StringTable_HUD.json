@@ -1,0 +1,1504 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_HUD",
+  "namespace": "StringTable_HUD",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_bed_flavor",
+      "source_hash": "0x0C5D7926",
+      "source": "A FAMILIAR PLACE",
+      "target": "TANIDIK BİR YER",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_hardcore_revivechat",
+      "source_hash": "0x017840F9",
+      "source": "A Player was revived by an Admin.",
+      "target": "Bir oyuncu Yönetici tarafından canlandırıldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_soup_50",
+      "source_hash": "0x6368808E",
+      "source": "A bit longer...",
+      "target": "Biraz daha var...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "assault_started_storm",
+      "source_hash": "0x16CAC4E3",
+      "source": "A portal storm has started!",
+      "target": "Bir Portal Fırtınası başladı!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "assault_started_radio",
+      "source_hash": "0xB97F0E25",
+      "source": "A radio crackle is heard nearby…",
+      "target": "Yakınlardan bir telsiz cızırtısı geliyor…",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_item_wrongsalvagetool",
+      "source_hash": "0x70978F34",
+      "source": "Action requires a different bench.",
+      "target": "Bu işlem için farklı bir tezgâh gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_portalworlds_reset",
+      "source_hash": "0xB121962C",
+      "source": "All portal world resources have reset.",
+      "target": "Tüm Portal Dünyası kaynakları sıfırlandı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_soup_25",
+      "source_hash": "0x683F36D8",
+      "source": "Almost done...",
+      "target": "Neredeyse hazır...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_seatangle",
+      "source_hash": "0x64DECE7A",
+      "source": "Angle too steep to sit.",
+      "target": "Oturmak için açı çok dik.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_soup_100",
+      "source_hash": "0x89F505AD",
+      "source": "Awhile left to go...",
+      "target": "Daha epey var...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_DBNO_Bleedout_Indicator",
+      "source_hash": "0x309EFEEF",
+      "source": "BLEEDING OUT",
+      "target": "KAN KAYBI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_benchsync",
+      "source_hash": "0x6F9527C5",
+      "source": "Bench must be powered to sync device.",
+      "target": "Cihazı eşitlemek için tezgâhta güç olmalı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_brainsync_complete",
+      "source_hash": "0x9C9AD9E1",
+      "source": "Brain Sync - Complete",
+      "target": "Beyin Eşitlemesi - Tamamlandı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_item_noplace",
+      "source_hash": "0xBBDA7AEE",
+      "source": "CANNOT PLACE ITEM THERE",
+      "target": "EŞYA BURAYA YERLEŞTİRİLEMEZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_coatingnoweapon",
+      "source_hash": "0x6B1A710A",
+      "source": "Coatings can only be applied to weapons.",
+      "target": "Kaplamalar yalnızca silahlara uygulanabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_construction_blocked",
+      "source_hash": "0x6B1DDD32",
+      "source": "Construction blocked. Something is in the way.",
+      "target": "İnşaat engellendi. Önünde bir şey var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_cableredeploy",
+      "source_hash": "0xD925241F",
+      "source": "Device requires packaging.",
+      "target": "Cihazın paketlenmesi gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warning_equipmentfailure",
+      "source_hash": "0xD19596D9",
+      "source": "EQUIPMENT FAILURE",
+      "target": "EKİPMAN ARIZASI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_invalidexit",
+      "source_hash": "0x53172DF9",
+      "source": "Exit unavailable.",
+      "target": "Çıkış kullanılamıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warning_checkinsave",
+      "source_hash": "0x673FDDE1",
+      "source": "Extra Respawn - Set to {0}",
+      "target": "Ekstra Yeniden Doğma - Ayarlandı: {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_notice_bleedstop_failed",
+      "source_hash": "0x4F77EAF4",
+      "source": "Failed to stop severe bleeding.",
+      "target": "Şiddetli kanama durdurulamadı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_failedteleport",
+      "source_hash": "0x0B44BBF4",
+      "source": "Failed to teleport. Try again.",
+      "target": "Işınlanma başarısız oldu. Tekrar dene.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_featuredisabled",
+      "source_hash": "0x43484698",
+      "source": "Feature disabled by server settings.",
+      "target": "Özellik sunucu ayarları tarafından devre dışı bırakıldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_hardcore_gameover",
+      "source_hash": "0x414438CB",
+      "source": "GAME OVER",
+      "target": "OYUN BİTTİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_DBNO_giveup",
+      "source_hash": "0x5732F424",
+      "source": "GIVE UP",
+      "target": "PES ET",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_coworker_dislikefood",
+      "source_hash": "0x94E5C300",
+      "source": "He won't eat that.",
+      "target": "Bunu yemeyecektir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_coworker_busy",
+      "source_hash": "0xAFB69E3B",
+      "source": "He's busy.",
+      "target": "Meşgul.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_headlamp_nobattery",
+      "source_hash": "0xAACD42F4",
+      "source": "Headlamp battery is empty. Recharge at Charging Station.",
+      "target": "Kafa Lambası pili bitti. Şarj İstasyonu'nda şarj et.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_tip_holdclose",
+      "source_hash": "0xCCE4915B",
+      "source": "Hold to close tip",
+      "target": "İpucunu kapatmak için basılı tut",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_pethungry",
+      "source_hash": "0x0E13005C",
+      "source": "Hungry",
+      "target": "Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_pethungry_offer",
+      "source_hash": "0xA78900E3",
+      "source": "Hungry - Offer food item to feed",
+      "target": "Aç - Beslemek için yiyecek sun",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_item_broken",
+      "source_hash": "0x4D19F7E6",
+      "source": "ITEM BROKEN",
+      "target": "EŞYA KIRILDI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_soup_duplicateingredient",
+      "source_hash": "0xDF0D3323",
+      "source": "Ingredient already in soup.",
+      "target": "Malzeme zaten çorbada.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_nolaser",
+      "source_hash": "0x1E9243DE",
+      "source": "Insufficient Laser Battery. Recharge at Laser Collector.",
+      "target": "Lazer Bataryası yetersiz. Lazer Toplayıcı'da şarj et.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_itemnoammo",
+      "source_hash": "0x22B580EA",
+      "source": "Insufficient ammo. (Requires {ammo type})",
+      "target": "Yetersiz cephane. ({ammo type} gerekir)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_nobattery",
+      "source_hash": "0x8E15CEA7",
+      "source": "Insufficient battery. Recharge at Charging Station.",
+      "target": "Pil yetersiz. Şarj İstasyonu'nda şarj et.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_item_norepairmaterial",
+      "source_hash": "0x1C13E4E2",
+      "source": "Insufficient material to repair.",
+      "target": "Onarım için malzeme yetersiz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_structuralsupportfail",
+      "source_hash": "0x63AF8CF9",
+      "source": "Insufficient structural support.",
+      "target": "Yapısal destek yetersiz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_petfood_dislike",
+      "source_hash": "0x0D9A7CBA",
+      "source": "It doesn't like that type of food.",
+      "target": "Bu tür yiyecekleri sevmiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warning_nobudge",
+      "source_hash": "0x33BA34C5",
+      "source": "It won't budge.",
+      "target": "Yerinden oynamıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_petfood_notready",
+      "source_hash": "0x2604C7E4",
+      "source": "It's not ready to be fed yet.",
+      "target": "Henüz beslenmeye hazır değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_itemcantrepair",
+      "source_hash": "0x53901A66",
+      "source": "Item has permanently broken.",
+      "target": "Eşya kalıcı olarak kırıldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_itemneedsrepair",
+      "source_hash": "0x1EFAF7AF",
+      "source": "Item is broken and must be repaired at a Repair Station.",
+      "target": "Eşya kırık ve bir Onarım İstasyonu'nda onarılmalı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_jumpblocked_injury",
+      "source_hash": "0xC50F628E",
+      "source": "LEG INJURY",
+      "target": "BACAK YARALANMASI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_jumpblocked_legsbroken",
+      "source_hash": "0xD2A05D5C",
+      "source": "LEGS BROKEN",
+      "target": "BACAKLAR KIRIK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_skillrank_number",
+      "source_hash": "0xE1460BEF",
+      "source": "LEVEL {0}",
+      "target": "SEVİYE {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_checkin_none",
+      "source_hash": "0x1FF8C53D",
+      "source": "LOCATE CHECK-IN TERMINAL",
+      "target": "KAYIT TERMİNALİ BUL",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_maxdistance",
+      "source_hash": "0x3AECA11E",
+      "source": "Max distance reached.",
+      "target": "Maksimum mesafeye ulaşıldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_radial_medicaltarget",
+      "source_hash": "0x819174EC",
+      "source": "Medical Target\r\n{PlayerTarget}",
+      "target": "Tıbbi Hedef\r\n{PlayerTarget}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_vignette_flavor",
+      "source_hash": "0x7AE3AE6B",
+      "source": "NEAREST LOCATION",
+      "target": "EN YAKIN KONUM",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_skillup_levelup",
+      "source_hash": "0x48EB2C99",
+      "source": "NEW LEVEL",
+      "target": "YENİ SEVİYE",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_radial_noammo",
+      "source_hash": "0x651C395A",
+      "source": "NO AMMO",
+      "target": "MERMİ YOK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_radial_nocookables",
+      "source_hash": "0x04BF66B5",
+      "source": "NO COOKABLES",
+      "target": "PİŞİRİLECEK ŞEY YOK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_flashlight_noitems",
+      "source_hash": "0xA231CADE",
+      "source": "NO FLASHLIGHT ITEMS",
+      "target": "EL FENERİ EŞYASI YOK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_medical_noitems",
+      "source_hash": "0xEEC54EDC",
+      "source": "NO MEDICAL ITEMS",
+      "target": "TIBBİ EŞYA YOK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_vignette_notavailable",
+      "source_hash": "0xF1FA0375",
+      "source": "NOT AVAILABLE",
+      "target": "MEVCUT DEĞİL",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_textchat_notice",
+      "source_hash": "0xF1158E71",
+      "source": "NOTICE:",
+      "target": "BİLDİRİM:",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_recharge_nofieldbattery",
+      "source_hash": "0xF36C05B7",
+      "source": "No Field Battery available.",
+      "target": "Kullanılabilir Saha Bataryası yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_repair_noducttape",
+      "source_hash": "0xE6CE9317",
+      "source": "No duct tape available for repairs.",
+      "target": "Onarım için Tamir Bandı yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_bridgesupport",
+      "source_hash": "0x7947D0F8",
+      "source": "Not enough supports for bridge (Has {Current}, requires {req})",
+      "target": "Köprü için yeterli destek yok (Mevcut: {Current}, gereken: {req})",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_soup_fullpot",
+      "source_hash": "0x44F6F3D1",
+      "source": "Nothing else can be added to the pot.",
+      "target": "Tencereye başka bir şey eklenemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_gamestart",
+      "source_hash": "0x7563BB70",
+      "source": "OFFICE CAFETERIA",
+      "target": "OFİS KAFETERYASI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_gamestart_flavor",
+      "source_hash": "0xF559B564",
+      "source": "OFFICE SECTOR - LEVEL 1",
+      "target": "OFİS SEKTÖRÜ - SEVİYE 1",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_pinnedrecipes_title",
+      "source_hash": "0xB792E23F",
+      "source": "PINNED RECIPES",
+      "target": "SABİTLENMİŞ TARİFLER",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_vignette",
+      "source_hash": "0xFBBF31C7",
+      "source": "PORTAL ENTRANCE",
+      "target": "PORTAL GİRİŞİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_teleporter_notsynced",
+      "source_hash": "0xBBF12B94",
+      "source": "Personal Teleporter is not synced with a Crafting Bench.",
+      "target": "Kişisel Işınlayıcı bir Üretim Tezgâhı ile eşitlenmemiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_portalworlds_resetfail",
+      "source_hash": "0x4CF1F694",
+      "source": "Portal world resources have reset. Some did not reset due to active scientist presence or recent discovery of the world.",
+      "target": "Portal Dünyası kaynakları sıfırlandı. Aktif bilim insanı varlığı veya dünyanın yakın zamanda keşfedilmesi nedeniyle bazıları sıfırlanmadı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_DBNO_Respawn",
+      "source_hash": "0x06E4BA5D",
+      "source": "RESPAWN",
+      "target": "YENİDEN DOĞ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawning",
+      "source_hash": "0xBE285231",
+      "source": "RESPAWNING",
+      "target": "YENİDEN DOĞULUYOR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_hardcore_revive",
+      "source_hash": "0x34BE8D01",
+      "source": "REVIVE",
+      "target": "CANLANDIR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_wash_requirement",
+      "source_hash": "0x7537F8B7",
+      "source": "Requires at least 250 ML to wash self.",
+      "target": "Yıkanmak için en az 250 mL gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_missingtesttubetomilk",
+      "source_hash": "0x28742C69",
+      "source": "Requires empty test tube to milk.",
+      "target": "Sağmak için boş deney tüpü gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_nopower",
+      "source_hash": "0x44A84ADA",
+      "source": "Requires power to function.",
+      "target": "Çalışması için güç gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_sector",
+      "source_hash": "0x46A38995",
+      "source": "SECTOR ENTRANCE",
+      "target": "SEKTÖR GİRİŞİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_menutitle",
+      "source_hash": "0x7ED58D65",
+      "source": "SELECT RESPAWN POINT",
+      "target": "YENİDEN DOĞMA NOKTASI SEÇ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_npc_speaker",
+      "source_hash": "0x72D56CEA",
+      "source": "SPEAKER",
+      "target": "KONUŞMACI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_hardcore_spectate",
+      "source_hash": "0x50AFD891",
+      "source": "SPECTATE",
+      "target": "İZLE",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_seatblocked",
+      "source_hash": "0x7D63C2F0",
+      "source": "Seat is blocked.",
+      "target": "Koltuk engellenmiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "assault_started_foul",
+      "source_hash": "0xE177B15B",
+      "source": "Something fowl lurks nearby…",
+      "target": "Yakınlarda tuhaf bir şeyler pusuda bekliyor…",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_furnwarehouse",
+      "source_hash": "0x9211F20C",
+      "source": "Something has activated in the center of the building...",
+      "target": "Binanın merkezinde bir şey etkinleşti...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_jumpblocked_encumbered",
+      "source_hash": "0x46252EB6",
+      "source": "TOO HEAVY",
+      "target": "ÇOK AĞIR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_teleporter_blocked",
+      "source_hash": "0x82725FB7",
+      "source": "Teleport destination is blocked.",
+      "target": "Işınlanma hedefi engellenmiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_teleporter_synced",
+      "source_hash": "0x994E4569",
+      "source": "Teleporter synced!",
+      "target": "Işınlayıcı eşitlendi!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_fecespickup",
+      "source_hash": "0xD95D5F34",
+      "source": "That's not very sanitary. Use plastic scrap instead?",
+      "target": "Bu pek hijyenik değil. Bunun yerine Plastik Hurdası kullansan?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_trambusy",
+      "source_hash": "0x16392941",
+      "source": "The Tram is busy right now. Try again later.",
+      "target": "Tramvay şu anda meşgul. Daha sonra tekrar dene.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_tramlocked",
+      "source_hash": "0x99B83E42",
+      "source": "The Tram is currently locked at another station.",
+      "target": "Tramvay şu anda başka bir istasyonda kilitli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_traminbound",
+      "source_hash": "0x30971259",
+      "source": "The Tram is inbound.",
+      "target": "Tramvay geliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_trammissing",
+      "source_hash": "0x47209D41",
+      "source": "The Tram is missing.",
+      "target": "Tramvay kayıp.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_assault_mob",
+      "source_hash": "0xAEC5F549",
+      "source": "The air feels different. An angry mob approaches...",
+      "target": "Hava farklı hissediliyor. Öfkeli bir kalabalık yaklaşıyor...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "assault_warning",
+      "source_hash": "0x7526586C",
+      "source": "The air feels different…",
+      "target": "Hava farklı hissediliyor…",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_assault_normal",
+      "source_hash": "0x8B78226C",
+      "source": "The air feels normal again...",
+      "target": "Hava tekrar normal hissediliyor...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_assault_onguard",
+      "source_hash": "0x1A86E017",
+      "source": "The air feels strange. Be on guard tonight...",
+      "target": "Hava tuhaf hissediliyor. Bu gece tetikte ol...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_button_nowork",
+      "source_hash": "0x7EEA7D41",
+      "source": "The button doesn't seem to work right now.",
+      "target": "Düğme şu anda çalışmıyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_error_containerfull",
+      "source_hash": "0x471A3DDC",
+      "source": "The container is full.",
+      "target": "Kap dolu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_terminal_locked",
+      "source_hash": "0x781464DE",
+      "source": "The terminal is currently locked.",
+      "target": "Terminal şu anda kilitli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_coatingfail",
+      "source_hash": "0x261B1CCA",
+      "source": "This weapon is too unstable to maintain a coating.",
+      "target": "Bu silah bir kaplamayı tutamayacak kadar kararsız.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "assault_started_mob",
+      "source_hash": "0xCEB522C8",
+      "source": "Torches and pitchforks!",
+      "target": "Meşaleler ve yabalar!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_player_unknown",
+      "source_hash": "0x91CC890A",
+      "source": "Unknown Scientist",
+      "target": "Bilinmeyen Bilim İnsanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_vehicle_recalled",
+      "source_hash": "0x5A87454E",
+      "source": "Vehicle has been recalled.",
+      "target": "Araç geri çağrıldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_vehicleneedsfixed",
+      "source_hash": "0x70527315",
+      "source": "Vehicle is not functional without a modification.",
+      "target": "Araç bir modifikasyon olmadan çalışmıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_vehicle_upright",
+      "source_hash": "0x781CB6A8",
+      "source": "Vehicle must be upright.",
+      "target": "Araç dik konumda olmalı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_vehicle_recall_failed",
+      "source_hash": "0x4E14AB17",
+      "source": "Vehicle unavailable. Occupied by someone.",
+      "target": "Araç kullanılamıyor. Biri tarafından işgal edilmiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_skillup_viewskills",
+      "source_hash": "0xC87178F2",
+      "source": "View Skills",
+      "target": "Yetenekleri Gör",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warning_overheatedweapon",
+      "source_hash": "0xF6A90008",
+      "source": "Weapon Overheated",
+      "target": "Silah Aşırı Isındı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_dialog_self",
+      "source_hash": "0xD6698923",
+      "source": "YOU",
+      "target": "SEN",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_DBNO_bleedout_notice",
+      "source_hash": "0x8F5E4FD8",
+      "source": "YOU ARE CRITICALLY WOUNDED\r\n\r\nWAIT FOR PLAYER TO REVIVE YOU",
+      "target": "AĞIR YARALISIN\r\n\r\nBİR OYUNCUNUN SENİ CANLANDIRMASINI BEKLE",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_dead_notice",
+      "source_hash": "0x5F674991",
+      "source": "YOU ARE DEAD",
+      "target": "ÖLDÜN",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_bed_notavailable",
+      "source_hash": "0x3ADB0477",
+      "source": "YOU DON'T HAVE A BED YET",
+      "target": "HENÜZ BİR YATAĞIN YOK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_bed",
+      "source_hash": "0x1729BF5B",
+      "source": "YOUR BED",
+      "target": "YATAĞIN",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_terminal_flavor",
+      "source_hash": "0x1ADFC630",
+      "source": "YOUR LAST CHECK-IN",
+      "target": "SON KAYDIN",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_teleporter_badposition",
+      "source_hash": "0x194B0582",
+      "source": "You can not use the teleporter in this position.",
+      "target": "Bu konumda ışınlayıcıyı kullanamazsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_tip_turnoffnote",
+      "source_hash": "0xF89E6E2F",
+      "source": "You can turn off these tutorials in the settings.",
+      "target": "Bu öğreticileri ayarlardan kapatabilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_liquid_failthisway",
+      "source_hash": "0x68967D35",
+      "source": "You can't fill this item that way.",
+      "target": "Bu eşyayı bu şekilde dolduramazsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_item_nosalvage",
+      "source_hash": "0xEFC946D2",
+      "source": "You can't salvage that item.",
+      "target": "Bu eşyayı parçalayamazsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_needskill",
+      "source_hash": "0xF7D2BF75",
+      "source": "You don't have that skill yet.",
+      "target": "Henüz bu yeteneğe sahip değilsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_notneededyet",
+      "source_hash": "0x4CADD9D1",
+      "source": "You don't need to do that yet.",
+      "target": "Henüz bunu yapmana gerek yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_itemnobait",
+      "source_hash": "0xAB60D3EA",
+      "source": "You have no bait for this rod. (Requires {bait type})",
+      "target": "Bu olta için yemin yok. ({bait type} gerekir)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_recipeshare_you_with_player",
+      "source_hash": "0xBCB0D22A",
+      "source": "You shared your {rec} recipe with {player}.",
+      "target": "{rec} tarifini {player} ile paylaştın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_you_used_item",
+      "source_hash": "0x26642095",
+      "source": "You used a {itemname}.",
+      "target": "{itemname} kullandın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_you_actioned_by_instigator",
+      "source_hash": "0x45D21121",
+      "source": "You were {actioned} by {instigator}.",
+      "target": "{instigator} tarafından {actioned}.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_you_actioned_target",
+      "source_hash": "0x88129304",
+      "source": "You {actioned} {target}. ",
+      "target": "{target}: {actioned}. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warning_emetophobia",
+      "source_hash": "0x085F5165",
+      "source": "You've expelled some food and water.",
+      "target": "Biraz yiyecek ve su çıkardın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_poopmess",
+      "source_hash": "0xAB7AD894",
+      "source": "You've... made a mess of things.",
+      "target": "İşleri... biraz kirlettin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_petneedshealing",
+      "source_hash": "0xB27837C4",
+      "source": "Your pet needs to heal before it can be equipped as a companion.",
+      "target": "Evcil hayvanının yoldaş olarak kuşanılabilmesi için önce iyileşmesi gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_textchat_corpsebag",
+      "source_hash": "0x42094B24",
+      "source": "Your previous corpse loot bag has relocated to Warren's security kiosk in the Office Sector plaza.",
+      "target": "Önceki ceset ganimet çantan Ofis Sektörü meydanındaki Warren'ın güvenlik kulübesine taşındı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_zipline_blocked",
+      "source_hash": "0xF9D7D597",
+      "source": "Zipline is blocked by something.",
+      "target": "Çelik halat bir şey tarafından engelleniyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_chokinggas",
+      "source_hash": "0xD5FFA734",
+      "source": "choked on smoke.",
+      "target": "dumandan boğuldu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_reaper",
+      "source_hash": "0xAFE6D5C2",
+      "source": "did not survive the Night.",
+      "target": "Gece'den sağ çıkamadı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_darkwater",
+      "source_hash": "0xE948B41E",
+      "source": "didn't return from the reservoir.",
+      "target": "rezervuardan geri dönmedi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_zombievirus",
+      "source_hash": "0x39C1D1DA",
+      "source": "died from a strange virus.",
+      "target": "tuhaf bir virüsten öldü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_exhaustion",
+      "source_hash": "0x45DB875B",
+      "source": "died from utter exhaustion.",
+      "target": "aşırı bitkinlikten öldü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_psychic",
+      "source_hash": "0x9F4B1C43",
+      "source": "died of a killer headache.",
+      "target": "öldürücü bir baş ağrısından öldü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_continence_ease",
+      "source_hash": "0xB5151940",
+      "source": "ease passage",
+      "target": "rahatla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_radiation",
+      "source_hash": "0x0506C017",
+      "source": "ejected too many electrons at once.",
+      "target": "aynı anda çok fazla elektron fırlattı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_sapperkamikaze",
+      "source_hash": "0x778E0287",
+      "source": "embraced a fanatic.",
+      "target": "bir fanatiğe sarıldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_blunt",
+      "source_hash": "0xDB99A3D4",
+      "source": "experienced excessive blunt force trauma.",
+      "target": "aşırı künt darbe travması yaşadı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_plasma",
+      "source_hash": "0xBDFCFAC0",
+      "source": "experienced temperatures beyond.",
+      "target": "akıl almaz sıcaklıklar deneyimledi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_hunger",
+      "source_hash": "0x9E227076",
+      "source": "failed to solve the hunger problem.",
+      "target": "açlık sorununu çözemedi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_falldamage",
+      "source_hash": "0xCFF69E1F",
+      "source": "forgot about gravity.",
+      "target": "yerçekimini unuttu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_thirst",
+      "source_hash": "0x79C67A4A",
+      "source": "forgot to keep hydrated.",
+      "target": "su içmeyi unuttu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_bleeding",
+      "source_hash": "0xE454F459",
+      "source": "forgot to keep their blood inside their body.",
+      "target": "kanını vücudunun içinde tutmayı unuttu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_fire_flamethrower",
+      "source_hash": "0x7276B016",
+      "source": "fried to a crisp.",
+      "target": "çıtır çıtır kızardı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_fire",
+      "source_hash": "0x11DDEE1A",
+      "source": "got a little too toasty.",
+      "target": "biraz fazla kızardı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_hammer",
+      "source_hash": "0xF3289F36",
+      "source": "got hammered.",
+      "target": "çekiçle ezildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_unstick",
+      "source_hash": "0xE6042466",
+      "source": "got into a sticky situation.",
+      "target": "sıkışık bir duruma düştü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_punch",
+      "source_hash": "0xC75F1C69",
+      "source": "got pummeled to death.",
+      "target": "dövülerek öldürüldü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_drowning",
+      "source_hash": "0x8C8FE216",
+      "source": "is sleeping with the fishes.",
+      "target": "balıklarla uyuyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_electric",
+      "source_hash": "0x86FD340D",
+      "source": "made a fatal connection.",
+      "target": "ölümcül bir bağlantı kurdu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_composed",
+      "source_hash": "0xF1CFE008",
+      "source": "made beautiful music.",
+      "target": "harika bir müzik yaptı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_robotdeath",
+      "source_hash": "0xF454F141",
+      "source": "made contact with a machine intelligence.",
+      "target": "bir makine zekâsıyla temas kurdu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_monk",
+      "source_hash": "0x75EB5632",
+      "source": "met a fowl end.",
+      "target": "kanatlı bir sonla karşılaştı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_generic",
+      "source_hash": "0x0CFADA8D",
+      "source": "met a predictable end.",
+      "target": "öngörülebilir bir sonla karşılaştı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_yeti",
+      "source_hash": "0x0F21F264",
+      "source": "met an inevitable, abominable end.",
+      "target": "kaçınılmaz, korkunç bir sonla karşılaştı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_rook",
+      "source_hash": "0x1AAE5746",
+      "source": "played a game they couldn't win.",
+      "target": "kazanamayacağı bir oyun oynadı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_heat",
+      "source_hash": "0xC793E2CA",
+      "source": "reached their boiling point.",
+      "target": "kaynama noktasına ulaştı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_environment",
+      "source_hash": "0xDD94D838",
+      "source": "rediscovered kinetic energy.",
+      "target": "kinetik enerjiyi yeniden keşfetti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_bogman",
+      "source_hash": "0xFC18C65A",
+      "source": "succumbed to the swamp.",
+      "target": "bataklığa yenik düştü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_flail",
+      "source_hash": "0x248440CF",
+      "source": "suffered a very medieval fate.",
+      "target": "tam bir orta çağ kaderi yaşadı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_damfall",
+      "source_hash": "0x1EBED4B6",
+      "source": "tried to reach the bottom.",
+      "target": "dibe ulaşmaya çalıştı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_cold",
+      "source_hash": "0xF2F8C170",
+      "source": "turned into an ice cube.",
+      "target": "buz küpüne dönüştü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_beesting",
+      "source_hash": "0x3E967804",
+      "source": "was asked to buzz off.",
+      "target": "vızıldayıp gitmesi istendi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_explosive",
+      "source_hash": "0x7B1A54DE",
+      "source": "was blown to bits.",
+      "target": "paramparça oldu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_acid",
+      "source_hash": "0xA48A7F21",
+      "source": "was boiled alive by acid.",
+      "target": "asit içinde diri diri haşlandı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_fire_torchbearer",
+      "source_hash": "0x1130DD03",
+      "source": "was cleansed by fire.",
+      "target": "ateşle arındırıldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_eels",
+      "source_hash": "0x5EB1CBCB",
+      "source": "was devoured by the sea.",
+      "target": "deniz tarafından yutuldu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_bullet_large",
+      "source_hash": "0xEE5BDEE9",
+      "source": "was gunned down.",
+      "target": "kurşuna dizildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_pest",
+      "source_hash": "0x57EFEB3F",
+      "source": "was harassed to death by a pest.",
+      "target": "bir Haşere tarafından ölene dek rahatsız edildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_interfector",
+      "source_hash": "0x3576E41A",
+      "source": "was interfected.",
+      "target": "yok edildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_laser",
+      "source_hash": "0x6D1D46AE",
+      "source": "was lasered.",
+      "target": "lazerle delindi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_deathpit",
+      "source_hash": "0x1DC94F5A",
+      "source": "was lost to the abyss.",
+      "target": "hiçlikte kayboldu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_crossbow",
+      "source_hash": "0x3327232F",
+      "source": "was pierced by a bolt.",
+      "target": "bir okla delindi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_poison",
+      "source_hash": "0x986985C2",
+      "source": "was poisoned to death.",
+      "target": "zehirlenerek öldü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_bullet_generic",
+      "source_hash": "0x70094572",
+      "source": "was riddled with bullets.",
+      "target": "kurşun yağmuruna tutuldu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_peccary",
+      "source_hash": "0xD2F1AE0C",
+      "source": "was skewered by something wild.",
+      "target": "vahşi bir şey tarafından şişlendi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_sharp",
+      "source_hash": "0xFB22301E",
+      "source": "was sliced into bits.",
+      "target": "dilim dilim doğrandı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_holy",
+      "source_hash": "0x571ED677",
+      "source": "was smitten by... something.",
+      "target": "bir şey tarafından... çarpıldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_largeenemy",
+      "source_hash": "0x76C3B065",
+      "source": "was stepped upon.",
+      "target": "ezilip geçildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_quill",
+      "source_hash": "0x11859C77",
+      "source": "was turned into a pincushion.",
+      "target": "iğneliğe döndü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_shotgun",
+      "source_hash": "0x13429EE9",
+      "source": "was turned into swiss cheese.",
+      "target": "süzgece döndü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_leyak",
+      "source_hash": "0x34DFC926",
+      "source": "was widowed.",
+      "target": "dul bırakıldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "killedbymessage_train",
+      "source_hash": "0x5287EC87",
+      "source": "went off the rails.",
+      "target": "raydan çıktı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_furnwarehouse_remains",
+      "source_hash": "0x93BBDEBC",
+      "source": "{0} more to go...",
+      "target": "{0} tane kaldı...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_respawn_terminal",
+      "source_hash": "0x08CDBB75",
+      "source": "{LOCATION}",
+      "target": "{LOCATION}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_warn_liquid_wrongtypetofill",
+      "source_hash": "0x00C1DFA7",
+      "source": "{container} cannot be filled with {liquidtype}.",
+      "target": "Bu kap ({container}) şu sıvıyla doldurulamaz: {liquidtype}.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_textchat_emetophobia",
+      "source_hash": "0xCFEDAB12",
+      "source": "{player} has become sick.",
+      "target": "{player} hastalandı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_recipeshare_player_with_you",
+      "source_hash": "0x844064E6",
+      "source": "{player} shared their {rec} recipe with you.",
+      "target": "{player}, {rec} tarifini seninle paylaştı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_HUD",
+      "key": "hud_player_used_item",
+      "source_hash": "0x3EE43671",
+      "source": "{player} used a {itemname}.",
+      "target": "{player}, {itemname} kullandı.",
+      "status": "translated"
+    }
+  ]
+}

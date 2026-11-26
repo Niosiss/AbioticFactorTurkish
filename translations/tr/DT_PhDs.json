@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_PhDs",
+  "namespace": "DT_PhDs",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_PhDs",
+      "key": "PhD_MechEng_TraitName",
+      "source_hash": "0xA7C1B6BA",
+      "source": "Archotechnic Consultant",
+      "target": "Arkoteknik Danışman",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_PhDs",
+      "key": "PhD_DefenseSecurity_TraitName",
+      "source_hash": "0x4C45A44C",
+      "source": "Defense Analyst",
+      "target": "Savunma Analisti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_PhDs",
+      "key": "PhD_Medicine_TraitName",
+      "source_hash": "0xAF2C96B9",
+      "source": "Epimedical Bionomicist",
+      "target": "Epimedikal Biyonomist",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_PhDs",
+      "key": "PhD_TheoreticalPhys_TraitName",
+      "source_hash": "0xC57EBCE2",
+      "source": "Paratheoretical Physicist",
+      "target": "Parateorik Fizikçi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_PhDs",
+      "key": "PhD_Agriculture_TraitName",
+      "source_hash": "0x82A72B85",
+      "source": "Phytogenetic Botanist",
+      "target": "Fitogenetik Botanikçi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_PhDs",
+      "key": "PhD_NutritonalSci_TraitName",
+      "source_hash": "0x5CEB495A",
+      "source": "Somatic Gastrologist",
+      "target": "Somatik Gastrolog",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_PhDs",
+      "key": "PhD_HumanBio_TraitName",
+      "source_hash": "0xFDA0BBCF",
+      "source": "Trans-Kinematic Researcher",
+      "target": "Trans-Kinematik Araştırmacı",
+      "status": "translated"
+    }
+  ]
+}

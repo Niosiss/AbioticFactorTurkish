@@ -1,0 +1,217 @@
+{
+  "summary": {
+    "files_checked": 106,
+    "entries_checked": 11637,
+    "translated_checked": 11637,
+    "glossary_terms_loaded": 245,
+    "error_count": 0,
+    "warning_count": 14,
+    "passed": true,
+    "rules": {
+      "glossary_drift": 10,
+      "turkish_casing": 1,
+      "ui_length_overflow": 1,
+      "untranslated_target": 2
+    }
+  },
+  "issues": [
+    {
+      "severity": "warning",
+      "rule": "glossary_drift",
+      "namespace": "Dialogue",
+      "key": "8E0BD41342D77B291A312B8134C68FA1_1FF8065E00000000",
+      "message": "Glossary term 'GATE' -> 'GATE' not found in target",
+      "file_path": "Dialogue__part05.json",
+      "source": "Hey, new transfer. [2.1]Uh, I got pulled in from Surface Duty. [4.5]The usual lady, she got called out to help downstairs. [8.2]Happens. Chaos is kind of our thing around here. [11.8]You seem a bit antsy - just wait, I'll unlock the gate in a second. [16.3]I've never run someone through this, but it looks pretty straightforward. [20.3]Coming from Springer Facility, you'll know the basics. [23.3]But since we deal with specimens directly [26.2]everyone on staff has to know basic ECP. [28.5]That's Emergency Containment Procedures.",
+      "target": "Hey, yeni nakil. [2.1]Şey, beni Yüzey Nöbeti'nden buraya çektiler. [4.5]Normalde buradaki hanımefendiyi aşağıya yardıma çağırmışlar. [8.2]Olur böyle şeyler. Kaos buralarda pek alışıldık bir durumdur. [11.8]Biraz tedirgin görünüyorsun; bekle, bir saniyeye kapıyı açacağım. [16.3]Daha önce kimseye bunu yaptırmadım ama oldukça basit görünüyor. [20.3]Springer Tesisi'nden geldiğine göre temel şeyleri biliyorsundur. [23.3]Ama burada numunelerle doğrudan ilgilendiğimiz için [26.2]her personelin temel AMP kurallarını bilmesi gerekiyor. [28.5]Yani Acil Muhafaza Prosedürleri'ni.",
+      "details": {
+        "en": "GATE",
+        "tr": "GATE",
+        "category": "organization"
+      }
+    },
+    {
+      "severity": "warning",
+      "rule": "glossary_drift",
+      "namespace": "Dialogue",
+      "key": "CAAC30784BFDF212298CAE83078741B6_09B430A600000000",
+      "message": "Glossary term 'Flathill' -> 'Flathill' not found in target",
+      "file_path": "Dialogue__part07.json",
+      "source": "Oh, I'm sorry Abe,[1.45]I left my tap shoes in FLATHILL.[4.29]REMEMBER FLATHILL?",
+      "target": "Ah, kusura bakma Abe,[1.45]step ayakkabılarımı FLATHILL'de unutmuşum.[4.29]FLATHILL'İ HATIRLIYOR MUSUN?",
+      "details": {
+        "en": "Flathill",
+        "tr": "Flathill",
+        "category": "location"
+      }
+    },
+    {
+      "severity": "warning",
+      "rule": "glossary_drift",
+      "namespace": "Dialogue",
+      "key": "83C6395C41D1501FF2576B92027AB670_7E44BA3100000000",
+      "message": "Glossary term 'Power Services' -> 'Güç Hizmetleri' not found in target",
+      "file_path": "Dialogue__part08.json",
+      "source": "Power services for today will be stopping momentarily. [4.5] If you have any specimens outside of containment, return them immediately. [10.5] Have an efficient and effective evening.",
+      "target": "Bugünlük elektrik hizmetleri birazdan durdurulacaktır. [4.5] Muhafaza dışında herhangi bir numuneniz varsa derhâl geri koyunuz. [10.5] Verimli ve etkin bir akşam dileriz.",
+      "details": {
+        "en": "Power Services",
+        "tr": "Güç Hizmetleri",
+        "category": "location"
+      }
+    },
+    {
+      "severity": "warning",
+      "rule": "glossary_drift",
+      "namespace": "Dialogue",
+      "key": "9D0A31F149E4D84F8B539A87EF6ADCD0_96C2A83A00000000",
+      "message": "Glossary term 'GATE' -> 'GATE' not found in target",
+      "file_path": "Dialogue__part08.json",
+      "source": "So you've got what you need. [2.5]Head through the gate to my left, [5.3]down to the elevator. It'll take you down to induction.",
+      "target": "Demek ihtiyacın olanı aldın. [2.5]Solumdaki kapıdan geç, [5.3]asansöre doğru in. Seni oryantasyona indirecek.",
+      "details": {
+        "en": "GATE",
+        "tr": "GATE",
+        "category": "organization"
+      }
+    },
+    {
+      "severity": "warning",
+      "rule": "untranslated_target",
+      "namespace": "DT_Compendium",
+      "key": "Signal_Title",
+      "message": "Target is identical to English source (len=26) while status='translated'",
+      "file_path": "DT_Compendium__part01.json",
+      "source": "Alpen Signal Observatorium",
+      "target": "Alpen Signal Observatorium",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "rule": "glossary_drift",
+      "namespace": "DT_Compendium",
+      "key": "VolatilePeccary_Sections_Index0_SectionText",
+      "message": "Glossary term 'The Order' -> 'Düzen' not found in target",
+      "file_path": "DT_Compendium__part02.json",
+      "source": "DESIGNATION: Crucis (AG/EH)\r\n\r\nCONTAINMENT PROTOCOL: Enhanced by the entropic delta between Anteverse 2 and our own, IS-0178-G's exceptional aggression and speed render any attempt to research conscious specimens impossible.\r\n\r\nThis entity is to be kept permanently sedated under full IS-0178 containment by the order of the GATE Executive Committee. Research areas are to be covered with anti-corrosive coatings, and all personnel must observe full decontamination after exposure.",
+      "target": "SINIFLANDIRMA: Crucis (AG/EH)\r\n\r\nMUHAFAZA PROTOKOLÜ: Anteverse 2 ile kendi evrenimiz arasındaki entropik fark sayesinde güçlenen IS-0178-G'nin olağanüstü saldırganlığı ve hızı, bilinci açık örnekler üzerinde araştırma yapmaya yönelik her türlü girişimi imkânsız kılmaktadır.\r\n\r\nBu varlık, GATE Yürütme Komitesi'nin emriyle tam IS-0178 muhafazası altında kalıcı olarak sakinleştirilmiş hâlde tutulacaktır. Araştırma alanları aşınmaya karşı dirençli kaplamalarla kaplanmalı ve tüm personel maruziyet sonrasında tam arındırma uygulamalıdır.",
+      "details": {
+        "en": "The Order",
+        "tr": "Düzen",
+        "category": "organization"
+      }
+    },
+    {
+      "severity": "warning",
+      "rule": "untranslated_target",
+      "namespace": "DT_Emails",
+      "key": "email_OrderLodestone_01_EmailSections_Index2_EmailText",
+      "message": "Target is identical to English source (len=34) while status='translated'",
+      "file_path": "DT_Emails__part01.json",
+      "source": "Bonum est, Divinitor. Illud manet.",
+      "target": "Bonum est, Divinitor. Illud manet.",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "rule": "glossary_drift",
+      "namespace": "DT_Emails",
+      "key": "email_EndBioData_EmailSections_Index1_EmailText",
+      "message": "Glossary term 'Albatross' -> 'Albatross' not found in target",
+      "file_path": "DT_Emails__part02.json",
+      "source": "Hi Sonia, happy to take a look. What are you working on, another confused albatross?",
+      "target": "Selam Sonia, memnuniyetle bakarım. Ne üzerinde çalışıyorsun, yine şaşkın bir albatros mu?",
+      "details": {
+        "en": "Albatross",
+        "tr": "Albatross",
+        "category": "location"
+      }
+    },
+    {
+      "severity": "warning",
+      "rule": "glossary_drift",
+      "namespace": "DT_Emails",
+      "key": "Email_MF_Entertainment_EmailSections_Index2_EmailText",
+      "message": "Glossary term 'GATE' -> 'GATE' not found in target",
+      "file_path": "DT_Emails__part03.json",
+      "source": "Maybe it's a good thing I don't have clearance to open the gate to Reactors.",
+      "target": "Belki de Reaktörler'in kapısını açma yetkimin olmaması iyi bir şeydir.",
+      "details": {
+        "en": "GATE",
+        "tr": "GATE",
+        "category": "organization"
+      }
+    },
+    {
+      "severity": "warning",
+      "rule": "glossary_drift",
+      "namespace": "DT_Quests",
+      "key": "tutorial_elevator_QuestDescription",
+      "message": "Glossary term 'GATE' -> 'GATE' not found in target",
+      "file_path": "DT_Quests.json",
+      "source": "I need to go through the gate and get in the elevator. There's a button to activate it.",
+      "target": "Kapıdan geçip asansöre binmem gerekiyor. Çalıştırmak için bir düğme var.",
+      "details": {
+        "en": "GATE",
+        "tr": "GATE",
+        "category": "organization"
+      }
+    },
+    {
+      "severity": "warning",
+      "rule": "glossary_drift",
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_gate_ItemName",
+      "message": "Glossary term 'GATE' -> 'GATE' not found in target",
+      "file_path": "ItemTable_Deployables__part02.json",
+      "source": "Cubicle Gate (Full)",
+      "target": "Bölme Kapısı (Tam)",
+      "details": {
+        "en": "GATE",
+        "tr": "GATE",
+        "category": "organization"
+      }
+    },
+    {
+      "severity": "warning",
+      "rule": "glossary_drift",
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_gate_half_ItemName",
+      "message": "Glossary term 'GATE' -> 'GATE' not found in target",
+      "file_path": "ItemTable_Deployables__part02.json",
+      "source": "Cubicle Gate (Full-Half)",
+      "target": "Bölme Kapısı (Tam-Yarım)",
+      "details": {
+        "en": "GATE",
+        "tr": "GATE",
+        "category": "organization"
+      }
+    },
+    {
+      "severity": "warning",
+      "rule": "turkish_casing",
+      "namespace": "StringTable_HUD",
+      "key": "hud_medical_noitems",
+      "message": "ALL-CAPS Turkish word 'TIBBİ' mixes front vowels with ASCII 'I' (possible missing 'İ')",
+      "file_path": "StringTable_HUD.json",
+      "source": "NO MEDICAL ITEMS",
+      "target": "TIBBİ EŞYA YOK",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "rule": "ui_length_overflow",
+      "namespace": "StringTable_Settings",
+      "key": "category_hotbar",
+      "message": "UI string expanded 2.33x (6 -> 14 chars)",
+      "file_path": "StringTable_Settings.json",
+      "source": "Hotbar",
+      "target": "Kısayol Çubuğu",
+      "details": {
+        "source_len": 6,
+        "target_len": 14,
+        "ratio": 2.33
+      }
+    }
+  ]
+}

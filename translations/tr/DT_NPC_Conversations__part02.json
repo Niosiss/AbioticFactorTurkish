@@ -1,0 +1,792 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_NPC_Conversations__part02",
+  "namespace": "DT_NPC_Conversations",
+  "part": 2,
+  "entries": [
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "OFFICE_DrShepherd_NPCName",
+      "source_hash": "0x900E76B5",
+      "source": "Dr. Shepherd",
+      "target": "Dr. Shepherd",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Shepherd_Res_NPCName",
+      "source_hash": "0x900E76B5",
+      "source": "Dr. Shepherd",
+      "target": "Dr. Shepherd",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Containment_Abe_83_NPCName",
+      "source_hash": "0x3F8D65E4",
+      "source": "Dr. Stern",
+      "target": "Dr. Stern",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Dr_Sukov_Offices_NPCName",
+      "source_hash": "0x388C5CA0",
+      "source": "Dr. Stewart",
+      "target": "Dr. Stewart",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "DAMS_Tang_02_NPCName",
+      "source_hash": "0x14042201",
+      "source": "Dr. Tang",
+      "target": "Dr. Tang",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "DAMS_Tang_03_NPCName",
+      "source_hash": "0x14042201",
+      "source": "Dr. Tang",
+      "target": "Dr. Tang",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "DAMS_Tang_NPCName",
+      "source_hash": "0x14042201",
+      "source": "Dr. Tang",
+      "target": "Dr. Tang",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_Tengku_01_NPCName",
+      "source_hash": "0x60D6830C",
+      "source": "Dr. Tengku",
+      "target": "Dr. Tengku",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "LABS_Thule_AdustmentWing_NPCName",
+      "source_hash": "0x2DE467C5",
+      "source": "Dr. Thule",
+      "target": "Dr. Thule",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Thule_Res_NPCName",
+      "source_hash": "0x2DE467C5",
+      "source": "Dr. Thule",
+      "target": "Dr. Thule",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Thule_SouthIsland_NPCName",
+      "source_hash": "0x2DE467C5",
+      "source": "Dr. Thule",
+      "target": "Dr. Thule",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Thule_Trader_NPCName",
+      "source_hash": "0x2DE467C5",
+      "source": "Dr. Thule",
+      "target": "Dr. Thule",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Thule_JagerDead_NPCName",
+      "source_hash": "0x2DE467C5",
+      "source": "Dr. Thule",
+      "target": "Dr. Thule",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Thule_NPCName",
+      "source_hash": "0x2DE467C5",
+      "source": "Dr. Thule",
+      "target": "Dr. Thule",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Labs_Ela_Pest_NPCName",
+      "source_hash": "0xD7CB231D",
+      "source": "Ela",
+      "target": "Ela",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Canaan_Fisherman_NPCName",
+      "source_hash": "0xA8C366BE",
+      "source": "Fisherman",
+      "target": "Balıkçı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_Frake_Fortress_NPCName",
+      "source_hash": "0xD446AB8F",
+      "source": "Frake",
+      "target": "Frake",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_Frake_Foundry_Exit_NPCName",
+      "source_hash": "0xD446AB8F",
+      "source": "Frake",
+      "target": "Frake",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_Frake_Foundry_NPCName",
+      "source_hash": "0xD446AB8F",
+      "source": "Frake",
+      "target": "Frake",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_Frake_Foundry_OMG_NPCName",
+      "source_hash": "0xD446AB8F",
+      "source": "Frake",
+      "target": "Frake",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_Frake_NPCName",
+      "source_hash": "0xD446AB8F",
+      "source": "Frake",
+      "target": "Frake",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Receptionist_Offices_NPCName",
+      "source_hash": "0x27ED78CD",
+      "source": "Gaz",
+      "target": "Gaz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Canaan_Guard_NPCName",
+      "source_hash": "0x1512FC0D",
+      "source": "Guardsman",
+      "target": "Muhafız",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_FrakeMinionRadiation_NPCName",
+      "source_hash": "0x2B67C00C",
+      "source": "Hank",
+      "target": "Hank",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_Hank_NPCName",
+      "source_hash": "0x2B67C00C",
+      "source": "Hank",
+      "target": "Hank",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_Crazy_Soldier_NPCName",
+      "source_hash": "0x4FA86C53",
+      "source": "Hasta Tria",
+      "target": "Hasta Tria",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_HastaTria_NPCName",
+      "source_hash": "0x4FA86C53",
+      "source": "Hasta Tria",
+      "target": "Hasta Tria",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_HastaTria_Laser_NPCName",
+      "source_hash": "0x4FA86C53",
+      "source": "Hasta Tria",
+      "target": "Hasta Tria",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_HastaTria_Sundisk_NPCName",
+      "source_hash": "0x4FA86C53",
+      "source": "Hasta Tria",
+      "target": "Hasta Tria",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Mgt_Maggot_NPCName",
+      "source_hash": "0xD0A30726",
+      "source": "Hive Larva",
+      "target": "Kovan Larvası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "DAMS_Isaiah_Entry_NPCName",
+      "source_hash": "0x765F4AB8",
+      "source": "Isaiah",
+      "target": "Isaiah",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_1_B_NPCName",
+      "source_hash": "0xD835395D",
+      "source": "Jackson",
+      "target": "Jackson",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_1_NPCName",
+      "source_hash": "0xD835395D",
+      "source": "Jackson",
+      "target": "Jackson",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "DAMS_Janet_NPCName",
+      "source_hash": "0x4724A1B1",
+      "source": "Janet",
+      "target": "Janet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "DAMS_Janet_SpillwayOpen_NPCName",
+      "source_hash": "0x4724A1B1",
+      "source": "Janet",
+      "target": "Janet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Janet_Offices_NPCName",
+      "source_hash": "0x4724A1B1",
+      "source": "Janet",
+      "target": "Janet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "LABS_Janet_AfterTurrets_NPCName",
+      "source_hash": "0x4724A1B1",
+      "source": "Janet",
+      "target": "Janet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "LABS_Janet_NPCName",
+      "source_hash": "0x4724A1B1",
+      "source": "Janet",
+      "target": "Janet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Labs_Janet_Pest_NPCName",
+      "source_hash": "0x4724A1B1",
+      "source": "Janet",
+      "target": "Janet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_Janet_NPCName",
+      "source_hash": "0x4724A1B1",
+      "source": "Janet",
+      "target": "Janet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Janet_Endgame_NPCName",
+      "source_hash": "0x4724A1B1",
+      "source": "Janet",
+      "target": "Janet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Residences_Janet_Melted_NPCName",
+      "source_hash": "0x4724A1B1",
+      "source": "Janet",
+      "target": "Janet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Residences_Janet_NPCName",
+      "source_hash": "0x4724A1B1",
+      "source": "Janet",
+      "target": "Janet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Jimmy_Mall_NPCName",
+      "source_hash": "0x62262F66",
+      "source": "Jimmy",
+      "target": "Jimmy",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Jimmy_Trader_NPCName",
+      "source_hash": "0x62262F66",
+      "source": "Jimmy",
+      "target": "Jimmy",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Dams_Jonas_NPCName",
+      "source_hash": "0x7E3B6159",
+      "source": "Jonas",
+      "target": "Jonas",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Wall_Jotun_01_NPCName",
+      "source_hash": "0x278DD484",
+      "source": "Jotun of the Fold",
+      "target": "Cemaat Jotunu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Wall_Jotun_02_NPCName",
+      "source_hash": "0x278DD484",
+      "source": "Jotun of the Fold",
+      "target": "Cemaat Jotunu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "End_Jotun_NPCName",
+      "source_hash": "0xC9126FE8",
+      "source": "Jotun of the Unlost",
+      "target": "Kaybolmayanlar Jotunu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_Heavy_NPCName",
+      "source_hash": "0xC9126FE8",
+      "source": "Jotun of the Unlost",
+      "target": "Kaybolmayanlar Jotunu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Heavy_PreBoss_NPCName",
+      "source_hash": "0xC9126FE8",
+      "source": "Jotun of the Unlost",
+      "target": "Kaybolmayanlar Jotunu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_FrakeMinionVent_NPCName",
+      "source_hash": "0xA961FFD5",
+      "source": "Julia",
+      "target": "Julia",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "AnteverseC_ExorChief_02_NPCName",
+      "source_hash": "0x62889984",
+      "source": "Kin Haak Jaal da",
+      "target": "Kin Haak Jaal da",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "AnteverseC_ExorChief_NPCName",
+      "source_hash": "0x62889984",
+      "source": "Kin Haak Jaal da",
+      "target": "Kin Haak Jaal da",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_Frake_Minion_2_NPCName",
+      "source_hash": "0x84E5BE6D",
+      "source": "Kovak",
+      "target": "Kovak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Dams_Kylie_01_NPCName",
+      "source_hash": "0xE446800C",
+      "source": "Kylie",
+      "target": "Kylie",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Dams_Kylie_02_NPCName",
+      "source_hash": "0xE446800C",
+      "source": "Kylie",
+      "target": "Kylie",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "End_Kylie_PostBossFight_NPCName",
+      "source_hash": "0xE446800C",
+      "source": "Kylie",
+      "target": "Kylie",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "End_Kylie_PreBossFight_NPCName",
+      "source_hash": "0xE446800C",
+      "source": "Kylie",
+      "target": "Kylie",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Kylie_Defensebot_NPCName",
+      "source_hash": "0xE446800C",
+      "source": "Kylie",
+      "target": "Kylie",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Driver_2_NPCName",
+      "source_hash": "0xEDCD0519",
+      "source": "Lance",
+      "target": "Lance",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Driver_3_NPCName",
+      "source_hash": "0xEDCD0519",
+      "source": "Lance",
+      "target": "Lance",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Driver_4_NPCName",
+      "source_hash": "0xEDCD0519",
+      "source": "Lance",
+      "target": "Lance",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Driver_NPCName",
+      "source_hash": "0xEDCD0519",
+      "source": "Lance",
+      "target": "Lance",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Train_Soldier_NPCName",
+      "source_hash": "0x75D4D5B4",
+      "source": "Militant",
+      "target": "Militan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_Mage_NPCName",
+      "source_hash": "0xC5557A24",
+      "source": "Mystagogue of the Unlost",
+      "target": "Kaybolmayanlar Mistagogu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_MageUnlost_Endgame_NPCName",
+      "source_hash": "0xC5557A24",
+      "source": "Mystagogue of the Unlost",
+      "target": "Kaybolmayanlar Mistagogu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_MageUnlost_PostWall_NPCName",
+      "source_hash": "0xC5557A24",
+      "source": "Mystagogue of the Unlost",
+      "target": "Kaybolmayanlar Mistagogu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_MageUnlost_PreBoss_NPCName",
+      "source_hash": "0xC5557A24",
+      "source": "Mystagogue of the Unlost",
+      "target": "Kaybolmayanlar Mistagogu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_MageUnlost_PreWall_NPCName",
+      "source_hash": "0xC5557A24",
+      "source": "Mystagogue of the Unlost",
+      "target": "Kaybolmayanlar Mistagogu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Rat_01_NPCName",
+      "source_hash": "0xF9CC2508",
+      "source": "Nibbles",
+      "target": "Nibbles",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Rat_02_NPCName",
+      "source_hash": "0xF9CC2508",
+      "source": "Nibbles",
+      "target": "Nibbles",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_Crane_Guy_NPCName",
+      "source_hash": "0x00B9F196",
+      "source": "Radio",
+      "target": "Telsiz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_Crane_Guy_PostFrake_NPCName",
+      "source_hash": "0x00B9F196",
+      "source": "Radio",
+      "target": "Telsiz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "SalemSwampMegaphone_NPCName",
+      "source_hash": "0xEAB84652",
+      "source": "SWAMP WITCH",
+      "target": "BATAKLIK CADISI",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "NIGHTREALM_DrShade_NPCName",
+      "source_hash": "0xD4BE46AB",
+      "source": "Shade",
+      "target": "Gölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Night_PondSoul_01_NPCName",
+      "source_hash": "0xD4BE46AB",
+      "source": "Shade",
+      "target": "Gölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Night_Soul_01_NPCName",
+      "source_hash": "0xD4BE46AB",
+      "source": "Shade",
+      "target": "Gölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Night_Soul_F_NPCName",
+      "source_hash": "0xD4BE46AB",
+      "source": "Shade",
+      "target": "Gölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Night_Soul_Muffled_NPCName",
+      "source_hash": "0xD4BE46AB",
+      "source": "Shade",
+      "target": "Gölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Dams_Witch_NPCName",
+      "source_hash": "0xC3C1E77A",
+      "source": "Sister of the Unlost",
+      "target": "Kaybolmayanlar Rahibesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Labs_Witch_NPCName",
+      "source_hash": "0xC3C1E77A",
+      "source": "Sister of the Unlost",
+      "target": "Kaybolmayanlar Rahibesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_Witch_NPCName",
+      "source_hash": "0xC3C1E77A",
+      "source": "Sister of the Unlost",
+      "target": "Kaybolmayanlar Rahibesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_SisterUnlost_EndGame_NPCName",
+      "source_hash": "0xC3C1E77A",
+      "source": "Sister of the Unlost",
+      "target": "Kaybolmayanlar Rahibesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_SisterUnlost_PostWall_NPCName",
+      "source_hash": "0xC3C1E77A",
+      "source": "Sister of the Unlost",
+      "target": "Kaybolmayanlar Rahibesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_SisterUnlost_PreBossFight_NPCName",
+      "source_hash": "0xC3C1E77A",
+      "source": "Sister of the Unlost",
+      "target": "Kaybolmayanlar Rahibesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_SisterUnlost_PreWall_NPCName",
+      "source_hash": "0xC3C1E77A",
+      "source": "Sister of the Unlost",
+      "target": "Kaybolmayanlar Rahibesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Residences_GatekeeperWitch_NPCName",
+      "source_hash": "0xC3C1E77A",
+      "source": "Sister of the Unlost",
+      "target": "Kaybolmayanlar Rahibesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_2_HatEquipped_NPCName",
+      "source_hash": "0x376485B4",
+      "source": "Tracy",
+      "target": "Tracy",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_2_NPCName",
+      "source_hash": "0x376485B4",
+      "source": "Tracy",
+      "target": "Tracy",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Order_Survivor_NPCName",
+      "source_hash": "0xCEFEABB0",
+      "source": "Unknown Militant",
+      "target": "Bilinmeyen Militan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_VarshaFoundryDead_NPCName",
+      "source_hash": "0x8BAE38B5",
+      "source": "Varsha",
+      "target": "Varsha",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_Varsha_Foundry_NPCName",
+      "source_hash": "0x8BAE38B5",
+      "source": "Varsha",
+      "target": "Varsha",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Warren_MFOpen_NPCName",
+      "source_hash": "0x5248147A",
+      "source": "Warren",
+      "target": "Warren",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Warren_NPCName",
+      "source_hash": "0x5248147A",
+      "source": "Warren",
+      "target": "Warren",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "PLANT_Waterbot_02_NPCName",
+      "source_hash": "0x2806AF16",
+      "source": "Waterbot",
+      "target": "Su Robotu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "PLANT_Waterbot_03_NPCName",
+      "source_hash": "0x2806AF16",
+      "source": "Waterbot",
+      "target": "Su Robotu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "PLANT_Waterbot_NPCName",
+      "source_hash": "0x2806AF16",
+      "source": "Waterbot",
+      "target": "Su Robotu",
+      "status": "translated"
+    }
+  ]
+}

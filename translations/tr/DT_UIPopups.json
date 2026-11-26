@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_UIPopups",
+  "namespace": "DT_UIPopups",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_UIPopups",
+      "key": "equipbackpack_PopupText",
+      "source_hash": "0x24576249",
+      "source": "Equip the backpack by dragging it into your Backpack slot.",
+      "target": "Sırt çantanı Sırt Çantası yuvasına sürükleyerek kuşan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIPopups",
+      "key": "equiphardhat_PopupText",
+      "source_hash": "0x6D664405",
+      "source": "Equip the hard hat by dragging it into your Head slot.",
+      "target": "Bareti Kafa yuvasına sürükleyerek kuşan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIPopups",
+      "key": "weight_PopupText",
+      "source_hash": "0xDA0E19C7",
+      "source": "If you are carrying too much, it will affect your movement speed.",
+      "target": "Çok fazla yük taşırsan hareket hızın düşer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIPopups",
+      "key": "traitscreen_PopupText",
+      "source_hash": "0xAF232A4D",
+      "source": "Select Positive and Negative traits for your character. Negative traits will add some challenges, but will give more points to spend on Positive traits.",
+      "target": "Karakterin için Olumlu ve Olumsuz özellikler seç. Olumsuz özellikler bazı zorluklar ekler ama Olumlu özelliklere harcayabileceğin daha fazla puan kazandırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIPopups",
+      "key": "jobscreen_PopupText",
+      "source_hash": "0x7A6E6CCE",
+      "source": "Select a Job from the list.",
+      "target": "Listeden bir Meslek seç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIPopups",
+      "key": "research_brain_PopupText",
+      "source_hash": "0xE85B952B",
+      "source": "THINK: Click the brain to check if the item recipe is a logical solution. You only have to do this once to learn an item's recipe.",
+      "target": "DÜŞÜN: Eşya tarifinin mantıklı bir çözüm olup olmadığını kontrol etmek için beyne tıkla. Bir eşyanın tarifini öğrenmek için bunu yalnızca bir kez yapman gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIPopups",
+      "key": "medical_PopupText",
+      "source_hash": "0xD7EA61FA",
+      "source": "You can quickly use available health items by accessing your doctor bag. Your doctor bag can also be accessed by holding the Health Screen key.",
+      "target": "Doktor çantana erişerek mevcut sağlık eşyalarını hızlıca kullanabilirsin. Doktor çantana Sağlık Ekranı tuşunu basılı tutarak da erişebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIPopups",
+      "key": "benchupgrades_PopupText",
+      "source_hash": "0xFAAF3007",
+      "source": "You can upgrade your Crafting Bench if you have the right materials.",
+      "target": "Gerekli malzemelere sahipsen Üretim Tezgâhını yükseltebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIPopups",
+      "key": "newperk_PopupText",
+      "source_hash": "0x6821E7E6",
+      "source": "You leveled up a Skill! This has granted you a new Perk! You can view these in your Stats Screen.",
+      "target": "Bir Yetenek seviyesi atladın! Bu sana yeni bir Avantaj kazandırdı! Bunları İstatistik Ekranından görebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIPopups",
+      "key": "journalnotes_PopupText",
+      "source_hash": "0x52681CED",
+      "source": "Your journal notes are stored by location. Click on a location icon to view notes for that location.",
+      "target": "Günlük notların konuma göre saklanır. Bir konumun notlarını görmek için konum simgesine tıkla.",
+      "status": "translated"
+    }
+  ]
+}

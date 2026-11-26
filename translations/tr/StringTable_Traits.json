@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_Traits",
+  "namespace": "StringTable_Traits",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PhD_NutritonalSci",
+      "source_hash": "0x5F2C5704",
+      "source": "A deep understanding of nutrition, physiology and biochemistry means you know how to look after yourself. There's no question: you get out what you put in. You gain extra Cooking XP when crafting cooking items. (Suggested role: Chef)",
+      "target": "Beslenme, fizyoloji ve biyokimyaya dair derin anlayışın sayesinde kendine nasıl bakacağını biliyorsun. Şüphe yok: ne ekersen onu biçersin. Aşçılık eşyaları üretirken fazladan Aşçılık TP'si kazanırsın. (Önerilen rol: Şef)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PhD_HumanBio",
+      "source_hash": "0x7D702922",
+      "source": "For someone with two PhDs, you're surprisingly robust. You're quick and kinetically resilient, decently fit, and can take a few knocks. Your autonomic system is under control. (Suggested role: Defensive Combat)",
+      "target": "İki doktoralı birine göre şaşırtıcı derecede sağlamsın. Hızlı ve kinetik olarak dirençlisin, oldukça zindesin ve birkaç darbe kaldırabilirsin. Otonom sinir sistemin kontrol altında. (Önerilen rol: Savunma Odaklı Savaş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PhDName_Iron",
+      "source_hash": "0xB26FEA55",
+      "source": "IRON MODE",
+      "target": "DEMİR MOD",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PhD_MechEng",
+      "source_hash": "0x135D1C92",
+      "source": "It wasn't your looks or sparkling conversation that got you here, it was your impressive facility with fabrication and tooling. You gain extra Construction XP when crafting furniture and other construction objects. (Suggested role: Builder)",
+      "target": "Seni buraya getiren yakışıklılığın veya parlak sohbetin değildi; üretim ve alet kullanımındaki etkileyici becerindi. Mobilya ve diğer inşaat nesnelerini üretirken fazladan İnşaat TP'si kazanırsın. (Önerilen rol: İnşaatçı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PhDName_NoPhD",
+      "source_hash": "0xCF4025D5",
+      "source": "Lab Assistant",
+      "target": "Laboratuvar Asistanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PhD_Medicine",
+      "source_hash": "0x4EA2FE1A",
+      "source": "Research on live subjects has taught you everything about the human body, especially injuries, harm and ailments. Your medical abilities are considerably more advanced than your colleagues. You gain extra First Aid XP when crafting medical items. (Suggested Role: Medic)",
+      "target": "Canlı denekler üzerindeki araştırmalar sana insan vücudu — özellikle yaralanmalar, zararlar ve rahatsızlıklar — hakkında her şeyi öğretti. Tıbbi yeteneklerin meslektaşlarından çok daha ileri düzeyde. Tıbbi eşyalar üretirken fazladan İlk Yardım TP'si kazanırsın. (Önerilen Rol: Sıhhiyeci)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PHDName_Intern",
+      "source_hash": "0x67C35CF9",
+      "source": "Summer Intern",
+      "target": "Yaz Stajyeri",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "TraitDesc_None",
+      "source_hash": "0xC1CA58F1",
+      "source": "This trait has no description.",
+      "target": "Bu özelliğin açıklaması yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PhD_Iron",
+      "source_hash": "0xFAD3E044",
+      "source": "ULTRA HARDCORE MODE: You are as insane as you are scientific. You have no starting perk points, many perks are off-limits, you can't passively regenerate health and you can't receive shared recipes from other scientists. (Suggested role: Masochist)",
+      "target": "ULTRA HARDCORE MOD: Bilimsel olduğun kadar delisin de. Başlangıç avantaj puanın yok, pek çok avantaj sana kapalı, pasif olarak can yenileyemezsin ve diğer bilim insanlarından paylaşılan tarifleri alamazsın. (Önerilen rol: Mazoşist)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "TraitName_None",
+      "source_hash": "0x0F6789AD",
+      "source": "Unknown Trait",
+      "target": "Bilinmeyen Özellik",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PhD_Agriculture",
+      "source_hash": "0x9FAD78A3",
+      "source": "You chose the lab over the farm, but never lost your touch with plants. You know biosciences, genetics, and how things grow - even GATE's most exotic specimens. You gain extra Agriculture XP when crafting farming items. (Suggested role: Gardener)",
+      "target": "Çiftlik yerine laboratuvarı seçtin ama bitkilerle olan bağını hiç kaybetmedin. Biyobilimleri, genetiği ve GATE'in en egzotik örneklerinin bile nasıl yetiştiğini biliyorsun. Tarım eşyaları üretirken fazladan Tarım TP'si kazanırsın. (Önerilen rol: Bahçıvan)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PHDDesc_Intern",
+      "source_hash": "0xA400F3F9",
+      "source": "You haven't quite earned your PhD yet, and judging by the state of things, you're not going to any time soon. (Suggested Role: Blank Slate)",
+      "target": "Doktoranı henüz tamamlamadın ve işlerin gidişatına bakılırsa yakın zamanda tamamlayacak gibi de görünmüyorsun. (Önerilen Rol: Boş Sayfa)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PhDDesc_NoPhD",
+      "source_hash": "0xBD16FD43",
+      "source": "You're fresh, you're green, and probably in way over your head. But what you lack in skill, you make up for in sheer ambition, speed and staying out of everyone's crosshairs. (Suggested Role: Stealth)",
+      "target": "Tazesin, acemisin ve muhtemelen boyunu aşan işlerin içindesin. Ama yetenek eksiğini saf hırsınla, hızınla ve kimsenin nişangâhına girmeyerek telafi ediyorsun. (Önerilen Rol: Gizlilik)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PhD_DefenseSecurity",
+      "source_hash": "0xFAE19E1D",
+      "source": "You're one of the brightest officers on the Defense Team, and could've been a scientist yourself. There's a small rift between you and your egghead colleagues, but they respect your strategy. (Suggested Role: Offensive Combat)",
+      "target": "Savunma Ekibi'ndeki en zeki memurlardan birisin ve istesen kendin de bilim insanı olabilirdin. İnek meslektaşlarınla aranda küçük bir mesafe var ama stratejine saygı duyuyorlar. (Önerilen Rol: Saldırı Odaklı Savaş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Traits",
+      "key": "PhD_TheoreticalPhys",
+      "source_hash": "0xCA8B466D",
+      "source": "Your knowledge may be theoretical, but you know everything about how objects move through space, and spend a lot of time planning new gadgets and inventions. You gain extra Crafting XP when inventing item recipes. (Suggested Role: Throwing / Utility)",
+      "target": "Bilgin teorik olabilir ama nesnelerin uzayda nasıl hareket ettiğine dair her şeyi biliyorsun ve yeni cihazlar ile icatlar planlayarak çok zaman harcıyorsun. Eşya tarifleri icat ederken fazladan Üretim TP'si kazanırsın. (Önerilen Rol: Fırlatma / Destek)",
+      "status": "translated"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_HolsterStates",
+  "namespace": "DT_HolsterStates",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_HolsterStates",
+      "key": "Holster_None_HolsterDisplayName",
+      "source_hash": "0x946E2C54",
+      "source": "Holster All",
+      "target": "Tümünü Kılıfa Koy",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_HolsterStates",
+      "key": "Weapon_HolsterDisplayName",
+      "source_hash": "0x816CD638",
+      "source": "Holster Shield",
+      "target": "Kalkanı Kılıfa Koy",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_HolsterStates",
+      "key": "Shield_HolsterDisplayName",
+      "source_hash": "0x58A1ACEE",
+      "source": "Holster Weapon",
+      "target": "Silahı Kılıfa Koy",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_HolsterStates",
+      "key": "Weapon_Shield_HolsterDisplayName",
+      "source_hash": "0x040F7A62",
+      "source": "Unholster All",
+      "target": "Tümünü Çıkar",
+      "status": "translated"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_QuestLines",
+  "namespace": "DT_QuestLines",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_QuestLines",
+      "key": "QuestLine_Kylie_QuestLineName",
+      "source_hash": "0x347B0EBB",
+      "source": "A Promise to Kylie",
+      "target": "Kylie'ye Verilen Söz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_QuestLines",
+      "key": "QuestLine_Grayson_QuestLineName",
+      "source_hash": "0xC96A6DE9",
+      "source": "Helping Grayson",
+      "target": "Grayson'a Yardım",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_QuestLines",
+      "key": "QuestLine_KylieHint_QuestLineName",
+      "source_hash": "0x5E36C49A",
+      "source": "Stewart's Lab",
+      "target": "Stewart'ın Laboratuvarı",
+      "status": "translated"
+    }
+  ]
+}

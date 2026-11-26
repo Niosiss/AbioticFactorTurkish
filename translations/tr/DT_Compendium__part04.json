@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_Compendium__part04",
+  "namespace": "DT_Compendium",
+  "part": 4,
+  "entries": [
+    {
+      "namespace": "DT_Compendium",
+      "key": "Pest_Title",
+      "source_hash": "0x11BD9DDD",
+      "source": "IS-0173-A",
+      "target": "IS-0173-A",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "CarbonatedPest_Sections_Index0_OptionalLockedText",
+      "source_hash": "0x734F9581",
+      "source": "IS-0173-A displays a distinct predilection for carbonated beverages.",
+      "target": "IS-0173-A gazlı içeceklere karşı belirgin bir düşkünlük sergilemektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "EnlightenedPest_Sections_Index0_OptionalLockedText",
+      "source_hash": "0x25826F30",
+      "source": "IS-0173-A seems drawn to so-called 'health foods', particularly berries.",
+      "target": "IS-0173-A sözde 'sağlıklı gıdalara', özellikle de meyvelere ilgi duyuyor gibi görünmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MagmaPest_Sections_Index0_OptionalLockedText",
+      "source_hash": "0xAA063613",
+      "source": "IS-0173-A seems have a preference for derivatives of highly reactive Anteverse 2 materials.",
+      "target": "IS-0173-A yüksek derecede reaktif Anteverse 2 malzemelerinin türevlerini tercih ediyor gibi görünmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Pest_KillRequirementSection_SectionText",
+      "source_hash": "0x0EF3A72D",
+      "source": "IS-0173-A, dubbed the 'Pest' by GATE researchers, has revealed itself to be a creature of surprising intelligence and resourcefulness.\r\n\r\nDuring research into its problem-solving capabilities, the creature managed to use its dextrous tongue to open a small puzzle box containing food. It then moved on to master the controls of a claw-machine game that delivered a succession of edible rewards.\r\n\r\nAfter gorging itself on sugary snacks, it was observed to jump between 30-40% higher for a period of almost 2 days. Dr. Kale observed that this was most likely due to the entropy delta between Anteverse II and our own universe, and further, this may account for their rapid ability to learn and respond to stimulus.",
+      "target": "GATE araştırmacıları tarafından 'Haşere' olarak adlandırılan IS-0173-A, şaşırtıcı düzeyde zeki ve becerikli bir yaratık olduğunu ortaya koymuştur.\r\n\r\nProblem çözme yetenekleri üzerine yapılan araştırmalar sırasında yaratık, kıvrak dilini kullanarak içinde yiyecek bulunan küçük bir bulmaca kutusunu açmayı başarmıştır. Ardından, peş peşe yenilebilir ödüller veren bir pençe makinesinin kontrollerini ustalıkla kullanmaya geçmiştir.\r\n\r\nŞekerli atıştırmalıklarla tıka basa beslendikten sonra, yaklaşık 2 gün boyunca %30-40 daha yükseğe zıpladığı gözlemlenmiştir. Dr. Kale bunun büyük olasılıkla Anteverse II ile kendi evrenimiz arasındaki entropi farkından kaynaklandığını ve ayrıca hızlı öğrenme ile uyaranlara tepki verme becerilerini açıklayabileceğini belirtmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ElectroPest_Title",
+      "source_hash": "0x03083233",
+      "source": "IS-0173-B",
+      "target": "IS-0173-B",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Pest_Volatile_Title",
+      "source_hash": "0xBBB45556",
+      "source": "IS-0173-C",
+      "target": "IS-0173-C",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "CarbonatedPest_Title",
+      "source_hash": "0x26636DEF",
+      "source": "IS-0173-D",
+      "target": "IS-0173-D",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "RattusPestis_Title",
+      "source_hash": "0x9EDF0A8A",
+      "source": "IS-0173-E",
+      "target": "IS-0173-E",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "EnlightenedPest_Title",
+      "source_hash": "0x8C6AA564",
+      "source": "IS-0173-F",
+      "target": "IS-0173-F",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MagmaPest_Title",
+      "source_hash": "0x6CB5D257",
+      "source": "IS-0173-H",
+      "target": "IS-0173-H",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SnowPest_Title",
+      "source_hash": "0xD409B532",
+      "source": "IS-0173-I",
+      "target": "IS-0173-I",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SnowPest_KillRequirementSection_SectionText",
+      "source_hash": "0xB44EF4E9",
+      "source": "IS-0173-I's evolution extends considerably further than a fur coat. \r\n\r\nBrief field notes left by Dr. Derek Manse mention his impression that 'this creature and its progenitors' appear 'almost designed to alter themselves on demand.'",
+      "target": "IS-0173-I'nın evrimi bir kürk manto edinmenin çok ötesine uzanmaktadır. \r\n\r\nDr. Derek Manse tarafından bırakılan kısa saha notları, 'bu yaratığın ve atalarının' adeta 'istendiğinde kendilerini değiştirmek üzere tasarlanmış' gibi göründüğüne dair izleniminden bahsetmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LeyakPest_Title",
+      "source_hash": "0xE3D74500",
+      "source": "IS-0173-L",
+      "target": "IS-0173-L",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Perforations_Title",
+      "source_hash": "0xD071FAAE",
+      "source": "IS-0177",
+      "target": "IS-0177",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Peccary_Title",
+      "source_hash": "0x602F39D3",
+      "source": "IS-0178-A",
+      "target": "IS-0178-A",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "HeavyPeccary_Sections_Index0_OptionalLockedText",
+      "source_hash": "0xC9C004EB",
+      "source": "IS-0178-A appears attracted to substances refined from Anteverse 42 entities.",
+      "target": "IS-0178-A, Anteverse 42 varlıklarından rafine edilen maddelere çekiliyor gibi görünmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MushroomPeccary_Title",
+      "source_hash": "0x729A963D",
+      "source": "IS-0178-B",
+      "target": "IS-0178-B",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "HeavyPeccary_Title",
+      "source_hash": "0xCA26F158",
+      "source": "IS-0178-C",
+      "target": "IS-0178-C",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ElectroPeccary_Title",
+      "source_hash": "0x57F1C9E1",
+      "source": "IS-0178-D",
+      "target": "IS-0178-D",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AlphaPeccary_Title",
+      "source_hash": "0xEF4DAE84",
+      "source": "IS-0178-E",
+      "target": "IS-0178-E",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PeccarySow_Title",
+      "source_hash": "0xFDF8016A",
+      "source": "IS-0178-F",
+      "target": "IS-0178-F",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "VolatilePeccary_Title",
+      "source_hash": "0x4544660F",
+      "source": "IS-0178-G",
+      "target": "IS-0178-G",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SnowPeccary_Title",
+      "source_hash": "0x1D277659",
+      "source": "IS-0178-H",
+      "target": "IS-0178-H",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "FogPeccary_Title",
+      "source_hash": "0xA59B113C",
+      "source": "IS-0178-I",
+      "target": "IS-0178-I",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Exor_Title",
+      "source_hash": "0xEBCF1368",
+      "source": "IS-0184-A",
+      "target": "IS-0184-A",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ExorMonk_Title",
+      "source_hash": "0xF97ABC86",
+      "source": "IS-0184-B",
+      "target": "IS-0184-B",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ArmoredExor_Title",
+      "source_hash": "0x41C6DBE3",
+      "source": "IS-0184-C",
+      "target": "IS-0184-C",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ExorPikeman_Title",
+      "source_hash": "0xDC11E35A",
+      "source": "IS-0184-D",
+      "target": "IS-0184-D",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Exor_Volatile_Title",
+      "source_hash": "0x64AD843F",
+      "source": "IS-0184-E",
+      "target": "IS-0184-E",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ExorMonk_Sections_Index1_SectionText",
+      "source_hash": "0xA1082F60",
+      "source": "IS-0184B is a near relation of IS-0184A, with some notable differences.\r\n\r\nAble to generate a short-distance perforation using internal bioelectrical energy, specimens recovered from Anteverse 2 often display crafted decorations, indicating tool-making technology.\r\n\r\nFurther study is urgently required.",
+      "target": "IS-0184B, bazı dikkate değer farklılıklarla birlikte IS-0184A'nın yakın bir akrabasıdır.\r\n\r\nİç biyoelektrik enerjisini kullanarak kısa mesafeli bir perforasyon oluşturabilen bu türün Anteverse 2'den getirilen örnekleri sıklıkla el yapımı süslemeler sergilemekte ve alet yapım teknolojisine işaret etmektedir.\r\n\r\nAcilen daha fazla araştırma yapılması gerekmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PowerLeech_Title",
+      "source_hash": "0x44EB7E05",
+      "source": "IS-0211",
+      "target": "IS-0211",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Coworker_Title",
+      "source_hash": "0x606DB16D",
+      "source": "IS-0223",
+      "target": "IS-0223",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TapeWisp_Title",
+      "source_hash": "0x89ACEE2F",
+      "source": "IS-0235",
+      "target": "IS-0235",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MovingBox_Title",
+      "source_hash": "0x29602FBD",
+      "source": "IS-0247",
+      "target": "IS-0247",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "BigFoot_Title",
+      "source_hash": "0x4FC3E7A8",
+      "source": "IS-0255",
+      "target": "IS-0255",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "NighttimeAnom_Title",
+      "source_hash": "0x52BA4D5F",
+      "source": "IS-0299",
+      "target": "IS-0299",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "WinterSprite_Sections_Index1_SectionText",
+      "source_hash": "0x9E44529F",
+      "source": "IS-0307 is currently contained within IS-0083, which Dr. Stern has argued was infected via an osmotic electromagnetic process originating from IS-0235's near-proximity containment cell.\r\n\r\nAlthough research staff are not yet certain as to the precise mechanics of this colonization, IS-0307 appears to have begun its lifecycle in IS-0235, then mutated as it migrated to the nearby, unprotected digital environment of IS-0083.\r\n\r\nIn the process, IS-0307 has infected the game's control systems, propagating itself through several independent entities or, as Dr. Stern theorizes, a singular entity with multiple instances: the so-called Lamogi and Bombogi of 'Space Queen'. In so doing, it has increased the apparent aggression of these pre-existing game enemies, and eradicated much of the endemic 'life' of the simulation, the remainder of which appear to have also been compromised or otherwise influenced by the infection. The symptoms of this infection are of much interest and require further study.\r\n\r\nThe exact demarcation between IS-0235 and IS-0307 remains contentious.",
+      "target": "IS-0307 şu anda IS-0083 içinde muhafaza edilmektedir; Dr. Stern, bunun IS-0235'in yakınındaki muhafaza hücresinden kaynaklanan ozmotik bir elektromanyetik süreç yoluyla bulaştığını savunmuştur.\r\n\r\nAraştırma personeli bu kolonizasyonun kesin mekanizmasından henüz emin olmasa da IS-0307'nin yaşam döngüsüne IS-0235'te başladığı, ardından yakındaki korumasız dijital ortam olan IS-0083'e göç ederken mutasyona uğradığı görülmektedir.\r\n\r\nBu süreçte IS-0307, oyunun kontrol sistemlerini enfekte ederek kendini birkaç bağımsız varlık aracılığıyla ya da Dr. Stern'in teorisine göre birden fazla örneğe sahip tek bir varlık olarak yaymıştır: 'Space Queen' oyunundaki sözde Lamogi ve Bombogi'ler. Bunu yaparken mevcut oyun düşmanlarının görünür saldırganlığını artırmış ve simülasyonun yerli 'yaşamının' büyük kısmını yok etmiştir; geri kalanların da enfeksiyon tarafından ele geçirilmiş veya bir şekilde etkilenmiş olduğu görülmektedir. Bu enfeksiyonun belirtileri büyük ilgi çekmektedir ve daha fazla çalışma gerektirmektedir.\r\n\r\nIS-0235 ile IS-0307 arasındaki kesin sınır tartışmalı olmaya devam etmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "WinterSprite_Title",
+      "source_hash": "0x258C285B",
+      "source": "IS-0307-A",
+      "target": "IS-0307-A",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SpeedyLamogi_Sections_Index0_OptionalLockedText",
+      "source_hash": "0x5A4F126B",
+      "source": "IS-0307-A exhibits a prediliction for caffeine and unsanctioned accelerative concoctions.",
+      "target": "IS-0307-A, kafeine ve izinsiz hızlandırıcı karışımlara karşı düşkünlük sergilemektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SpeedyLamogi_Title",
+      "source_hash": "0x373987B5",
+      "source": "IS-0307-B",
+      "target": "IS-0307-B",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PlatedLamogi_Title",
+      "source_hash": "0x8F85E0D0",
+      "source": "IS-0307-C",
+      "target": "IS-0307-C",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SpaceLettuce_Title",
+      "source_hash": "0x3762FD9C",
+      "source": "IS-0333",
+      "target": "IS-0333",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Symphonist_Title",
+      "source_hash": "0x421784A7",
+      "source": "IS-0407",
+      "target": "IS-0407",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AnteverseBees_Title",
+      "source_hash": "0x01DF136E",
+      "source": "IS-0413",
+      "target": "IS-0413",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Bogman_Title",
+      "source_hash": "0x37EC73E8",
+      "source": "IS-0422",
+      "target": "IS-0422",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TheTable_Title",
+      "source_hash": "0x9A7A5F01",
+      "source": "IS-0513",
+      "target": "IS-0513",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ThePresence_Title",
+      "source_hash": "0xA85E6EEE",
+      "source": "IS-0700",
+      "target": "IS-0700",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MirrorWorld_Title",
+      "source_hash": "0xA5F40FC9",
+      "source": "IS-0855",
+      "target": "IS-0855",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "YellowPaint_Title",
+      "source_hash": "0xA799202D",
+      "source": "IS-1057",
+      "target": "IS-1057",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "YellowPaint_Sections_Index1_SectionText",
+      "source_hash": "0x8E72967A",
+      "source": "IS-1057 is thus far believed to appear randomly, although there is a statistically significant quantity of reports by people who were, at the time of sighting, lost or uncertain of their destination. ",
+      "target": "IS-1057'nin şu ana kadar rastgele ortaya çıktığına inanılmaktadır; ancak gözlem anında kaybolmuş veya gideceği yerden emin olmayan kişiler tarafından yapılan istatistiksel olarak anlamlı sayıda rapor bulunmaktadır. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MGT_Core_Title",
+      "source_hash": "0x5D004035",
+      "source": "IS-1076",
+      "target": "IS-1076",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Synchrotron_Sections_Index1_SectionText",
+      "source_hash": "0x5D1747A5",
+      "source": "In 1985, a condensation experiment accidentally created a small singularity that destroyed a section of Manufacturing and Labs. Luckily, only two people were killed.",
+      "target": "1985 yılında bir yoğunlaştırma deneyi kazara İmalat ve Laboratuvarların bir bölümünü yok eden küçük bir tekillik yaratmıştır. Neyse ki yalnızca iki kişi hayatını kaybetmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Anteverse2A_Sections_Index0_SectionText",
+      "source_hash": "0xDC4735CA",
+      "source": "In accordance with trans-luminal modelling, GATE’s second perforation experiment ‘grounded’ itself in one of the largest bodies of mass in Anteverse 2 – its unfathomably old heart.",
+      "target": "Işık ötesi modellemeye uygun olarak GATE'in ikinci perforasyon deneyi, kendisini Anteverse 2'deki en büyük kütlelerden birine — akıl almaz derecede yaşlı kalbine — 'sabitlemiştir'.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ElectroPest_KillRequirementSection_SectionText",
+      "source_hash": "0x081BF5CF",
+      "source": "In conducting his cybernetic experimentations on IS-0173-A, Dr. Stern discovered something 'most remarkable'. \r\n\r\nWhile attempting micro-integration of a control system with the Pest's nervous system, he noted regular patterning in the gene-analogues for its insulative tissue. On closer investigation, Dr. Sterm claimed to have found 'what appears to be a bundle of coherent information' unrelated to expression of the tissue itself.\r\n\r\nIn his own words, Dr. Stern noted that 'it was as if someone had left a design note to themselves embedded in the structure of IS-0173-A's gene-analogues.'",
+      "target": "Dr. Stern, IS-0173-A üzerinde sibernetik deneylerini yürütürken 'son derece dikkate değer' bir şey keşfetmiştir. \r\n\r\nBir kontrol sistemini Haşere'nin sinir sistemine mikro düzeyde entegre etmeye çalışırken, yalıtım dokusunun gen analoglarında düzenli bir örüntü fark etmiştir. Daha yakından incelediğinde Dr. Stern, dokunun kendi ifadesiyle ilgisiz 'tutarlı bir bilgi demeti gibi görünen bir şey' bulduğunu iddia etmiştir.\r\n\r\nDr. Stern kendi sözleriyle, 'sanki birisi IS-0173-A'nın gen analoglarının yapısına kendisi için bir tasarım notu gömmüş gibiydi' ifadelerini kullanmıştır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Peccary_KillRequirementSection_SectionText",
+      "source_hash": "0x3F272BB6",
+      "source": "In experimenting with the Peccary, Dr. Manbanko taught one of the creatures, which he dubbed 'Gregory', to perform a variety of simple tasks. These included fetching balls, responding to repeated verbal commands, and tapping its hooves in time to a range of music. \r\n\r\nThe means by which he controlled its behavior relied principally on food rewards, electric shock penalties, and exploiting its marked preference for Swedish drone metal music. When played, the creature became extremely docile, and its task retention rate multiplied significantly.\r\n\r\nDr. Manbanko is in agreement with Dr. Kale's theory that IS-0178-A's rapid learning is - at least in part - 'symptomatic' of the high entopy delta between our universe and Anteverse 2. In Dr. Manbanko's words, everything here happens for them 'faster and more furiously'.",
+      "target": "Pekari üzerinde deneyler yapan Dr. Manbanko, 'Gregory' adını verdiği yaratıklardan birine çeşitli basit görevleri yerine getirmeyi öğretmiştir. Bunlar arasında top getirme, tekrarlanan sözlü komutlara yanıt verme ve çeşitli müziklerin ritmine göre toynaklarını vurma yer almaktadır. \r\n\r\nDavranışını kontrol etme yöntemleri esas olarak yiyecek ödüllerine, elektrik şoku cezalarına ve İsveç drone metal müziğine olan belirgin tercihinden yararlanmaya dayanıyordu. Bu müzik çalındığında yaratık son derece uysallaşıyor ve görev hatırlama oranı önemli ölçüde katlanıyordu.\r\n\r\nDr. Manbanko, Dr. Kale'in IS-0178-A'nın hızlı öğrenmesinin — en azından kısmen — evrenimiz ile Anteverse 2 arasındaki yüksek entropi farkının bir 'belirtisi' olduğu yönündeki teorisine katılmaktadır. Dr. Manbanko'nun deyimiyle, burada onlar için her şey 'daha hızlı ve daha öfkeli' gerçekleşmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Fishing_Sections_Index0_SectionText",
+      "source_hash": "0x94D7AF89",
+      "source": "In their exploration of realms far removed from our own, GATE scientists have noted an extraordinary variety of aquatic (but not always water-based) organisms.\r\n\r\nWhile not every fish is immediately recognizable as such, the range of life that has emerged under exceptionally diverse conditions continues to astonish TR teams and field researchers alike.\r\n\r\nIn order to recover samples of these specimens, personnel have fallen back on age-old techniques.",
+      "target": "Bizimkinden çok uzak diyarları keşfederken GATE bilim insanları, olağanüstü çeşitlilikte sucul (ancak her zaman su bazlı olmayan) organizmalar gözlemlemiştir.\r\n\r\nHer balık ilk bakışta balık olarak tanınmasa da son derece farklı koşullar altında ortaya çıkan yaşam çeşitliliği hem TR ekiplerini hem de saha araştırmacılarını şaşırtmaya devam etmektedir.\r\n\r\nBu örneklerden numune alabilmek için personel asırlık tekniklere geri dönmüştür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "STOLAS_Subtitle",
+      "source_hash": "0x4C8D0EAA",
+      "source": "Institution",
+      "target": "Kurum",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ENewman_Sections_Index0_SectionText",
+      "source_hash": "0xCBB72F1E",
+      "source": "Inventor of the Dark Lens, but she'd rather you didn't call it that.",
+      "target": "Karanlık Mercek'in mucidi, ancak ona bu isimle hitap etmemenizi tercih eder.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "IDeal_Title",
+      "source_hash": "0xAFFAE9FA",
+      "source": "Isaiah Deal",
+      "target": "Isaiah Deal",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "NIbbles_Sections_Index0_SectionText",
+      "source_hash": "0x4C35CF5A",
+      "source": "It would seem Dr. Wakeman conducted a test run of his human transference technology by uploading a rat's brain to a small device. The creature, such as it is, appears to still be obsessed with cheese.",
+      "target": "Görünüşe göre Dr. Wakeman, bir farenin beynini küçük bir cihaza yükleyerek insan aktarım teknolojisinin bir test sürüşünü gerçekleştirmiştir. Yaratık, her ne haldeyse, hâlâ peynire takıntılı görünmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "JSanders_Title",
+      "source_hash": "0xA2B393AA",
+      "source": "Jimmy Sanders",
+      "target": "Jimmy Sanders",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "JConti_Title",
+      "source_hash": "0x1328AD14",
+      "source": "Jonas Conti",
+      "target": "Jonas Conti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ExorChief_Title",
+      "source_hash": "0x62889984",
+      "source": "Kin Haak Jaal da",
+      "target": "Kin Haak Jaal da",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "KizzCola_Subtitle",
+      "source_hash": "0xF6D98A37",
+      "source": "Kizz Cola Machine",
+      "target": "Kizz Cola Makinesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MGT_Anteverse_Sections_Index0_SectionText",
+      "source_hash": "0x491B769D",
+      "source": "Known but unmapped, Anteverse 299 has previously been visited by TransRecon Team 7, who judged the location hostile and requested more probe-based research before further expeditions could safely proceed.\r\n\r\nPopulated by a plethora of varied larval, troglyditic, cancrine, gelatinous, crystalline, fungal, vermicular and semi-sentient biomechanical entities, Anteverse 299 is a realm to be 'treated with great respect', in the words of Dr. Derek Manse.\r\n\r\nPrecisely how a significant piece of this realm ended up embedded in the depths of the GATE Cascade Research Facility remains unknown, and the threat of further regional replacements weighs heavily on the minds of many researchers.",
+      "target": "Bilinen ancak haritalanmamış olan Anteverse 299, daha önce TransRecon Ekip 7 tarafından ziyaret edilmiş; ekip konumu düşmanca değerlendirerek ileri keşiflerin güvenle yapılabilmesi için daha fazla sonda tabanlı araştırma talep etmiştir.\r\n\r\nÇok çeşitli larval, trogloditik, yengeçsi, jelatinimsi, kristal, mantarsı, solucanımsı ve yarı bilinçli biyomekanik varlıklarla dolu olan Anteverse 299, Dr. Derek Manse'in sözleriyle 'büyük saygıyla yaklaşılması gereken' bir diyardır.\r\n\r\nBu diyarın önemli bir parçasının GATE Cascade Araştırma Tesisi'nin derinliklerine tam olarak nasıl gömülü kaldığı hâlâ bilinmemektedir ve daha fazla bölgesel yer değiştirme tehdidi birçok araştırmacının zihnini ağır biçimde meşgul etmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LeyakB_Subtitle",
+      "source_hash": "0x26B75F60",
+      "source": "Krasue",
+      "target": "Krasue",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "KMuir_Title",
+      "source_hash": "0xC7D1C831",
+      "source": "Kylie Muir",
+      "target": "Kylie Muir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "KMuir_Sections_Index0_SectionText",
+      "source_hash": "0x8355853A",
+      "source": "Kylie Muir was recruited by Dr. Stewart Wakeman from [REDACTED] where she was being treated for lymphatic cancer. To escape death, she submitted to an experimental 'hosting' procedure, whereby her consciousness would be stored in digital format.\r\n\r\nThe procedure was interrupted by the Order invasion of the GATE Cascade Research Facility, and disappearance of Dr. Wakeman.",
+      "target": "Kylie Muir, Dr. Stewart Wakeman tarafından lenf kanseri tedavisi gördüğü [SANSÜRLENDİ] kurumundan transfer edilmiştir. Ölümden kaçmak için, bilincinin dijital formatta saklanacağı deneysel bir 'barındırma' prosedürüne rıza göstermiştir.\r\n\r\nProsedür, Düzen'in GATE Cascade Araştırma Tesisi'ni işgal etmesi ve Dr. Wakeman'ın ortadan kaybolmasıyla kesintiye uğramıştır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LabRat_Subtitle",
+      "source_hash": "0x65F1E34C",
+      "source": "Lab Rat",
+      "target": "Lab Faresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Labs_Sections_Index0_SectionText",
+      "source_hash": "0xBA9510B7",
+      "source": "Labs Sector is the epicenter of the GATE Cascade Research Facility's research into advanced technology, as well as anomalies, xenoforms, paranormal phenomenon, arcane entities and artefacts of note.\r\n\r\nProviding secure immurment for entities rated up to Thela level, Labs is divided into various sub-sectors focused variously on containment, advanced studies and field research.",
+      "target": "Laboratuvar Sektörü, GATE Cascade Araştırma Tesisi'nin ileri teknolojinin yanı sıra anomaliler, ksenoformlar, paranormal olgular, gizemli varlıklar ve kayda değer eserler üzerine yürüttüğü araştırmaların merkez üssüdür.\r\n\r\nThela seviyesine kadar derecelendirilmiş varlıklar için güvenli tecrit sağlayan Laboratuvarlar; muhafaza, ileri çalışmalar ve saha araştırmalarına odaklanan çeşitli alt sektörlere ayrılmıştır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Niketas_Subtitle",
+      "source_hash": "0x7ADB7DA6",
+      "source": "Leader of Canaan",
+      "target": "Canaan Lideri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OrderCaptain_Sections_Index1_SectionText",
+      "source_hash": "0xAE6709D4",
+      "source": "Legates are among the Order's most fervent believers, and sometimes called 'Perfecti', in acknowledgement of their Cathar-derived traditions.",
+      "target": "Legate'ler Düzen'in en ateşli müminleri arasındadır ve Kathar kökenli geleneklerine atfen zaman zaman 'Perfecti' olarak da adlandırılırlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OrderCaptain_Sections_Index0_SectionText",
+      "source_hash": "0xD4CCC8C5",
+      "source": "Legates of the Order achieve their command through a mixture of zealotry, combat victories, and sheer survival.\r\n\r\nAlthough the Order conducts extensive intelligence gathering in advance of any operation, a Legate’s role frequently involves leadership under unexpected, if not extraordinary conditions. As such, those who earn the role are trusted with a high degree of operational independence.",
+      "target": "Düzen'in Legate'leri komuta mevkilerine bağnazlık, muharebe zaferleri ve salt hayatta kalma becerisinin bir karışımıyla ulaşırlar.\r\n\r\nDüzen her operasyon öncesinde kapsamlı istihbarat toplasa da bir Legate'in rolü sıklıkla beklenmedik, hatta olağanüstü koşullar altında liderlik etmeyi gerektirir. Bu nedenle, bu unvanı kazananlara yüksek düzeyde operasyonel bağımsızlık tanınır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Leyak_Subtitle",
+      "source_hash": "0xE3863DA3",
+      "source": "Leyak",
+      "target": "Leyak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LeyakPest_Subtitle",
+      "source_hash": "0x4DAEA4E8",
+      "source": "Leyak Pest",
+      "target": "Leyak Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "JSanders_Sections_Index0_SectionText",
+      "source_hash": "0xE30B4029",
+      "source": "Like many young New Zealanders in search of warmth and a little adventure, Jimmy moved to Sydney in 1992, where he landed a job at a little-known research facility in the Outback. He should have read the fine print.\r\n\r\nLike similar service jobs on large isolated mines, his new role came with long periods on site, and little contact with the outside world, but fantastic pay. Jimmy was familiar with being far from civilization and having few friends. Everything else the job involved, less so.",
+      "target": "Sıcaklık ve biraz macera arayışındaki pek çok genç Yeni Zelandalı gibi Jimmy de 1992'de Sidney'e taşınmış ve taşrada pek bilinmeyen bir araştırma tesisinde iş bulmuştur. Küçük puntolu yazıları okumalıydı.\r\n\r\nBüyük ve izole madenlerdeki benzer hizmet işleri gibi yeni görevi de tesiste uzun süreler kalmayı ve dış dünyayla çok az temas kurmayı gerektiriyordu, ancak ücreti harikaydı. Jimmy uygarlıktan uzak olmaya ve az arkadaşı olmasına alışıktı. İşin gerektirdiği diğer her şeye ise pek değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "FlameRat_Sections_Index1_SectionText",
+      "source_hash": "0x0F0A0249",
+      "source": "Like the Saboters, Purgati draw their recruits from the ranks of Inquisitors. It is an opportunity to redeem the suspicion that this branch of the Order is held in - to employ technology in the service of protecting humanity, while expunging the reputation for cowardice that attends them.\r\n\r\nIn any case, they are far from the first to equate knowledge with flesh and flame.",
+      "target": "Saboterler gibi Purgati de üyelerini Engizisyoncular saflarından devşirir. Bu durum, Düzen'in bu koluna duyulan şüpheyi telafi etmek — insanlığı koruma hizmetinde teknolojiyi kullanırken üzerlerine yapışan korkaklık şöhretini silmek — için bir fırsattır.\r\n\r\nHer hâlükârda, bilgiyi et ve alevle bir tutan ilk kişiler olmaktan çok uzaktırlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Weather_BlackFog_Sections_Index0_SectionText",
+      "source_hash": "0xC976D1FF",
+      "source": "Little is known about the environmental phenomena associated with IS-0059. Difficult to contain, study has thus far been limited.\r\n\r\nThese epi-meteorological 'black fog' events are believed to align with manifestations of IS-0059, which are themselves preceded by sightings of insubstantial 'shades'. How these shades communicate or their exact purpose and origin is unknown. Dr. Hammond speculates they are 'materially altered entities, in service of IS-0059', but research is challenging.\r\n\r\nWhile the specific mechanism is unclear, Dr. Hammond has further noted that dissipation of the 'black fog' has, at times, coincided with TransRecon deployment to Anteverse 39.",
+      "target": "IS-0059 ile ilişkili çevresel olgular hakkında çok az şey bilinmektedir. Muhafaza edilmesi zor olduğundan çalışmalar şimdiye dek kısıtlı kalmıştır.\r\n\r\nBu epi-meteorolojik 'kara sis' olaylarının, öncesinde maddesiz 'gölgelerin' görülmesiyle beliren IS-0059 tezahürleriyle örtüştüğüne inanılmaktadır. Bu gölgelerin nasıl iletişim kurduğu veya kesin amaçları ile kökenleri bilinmemektedir. Dr. Hammond bunların 'IS-0059'un hizmetindeki maddesel olarak değişmiş varlıklar' olduğunu öne sürmektedir, ancak araştırma yapmak güçtür.\r\n\r\nKesin mekanizma belirsizliğini korurken Dr. Hammond ayrıca 'kara sis'in dağılmasının zaman zaman TransRecon'un Anteverse 39'a konuşlandırılmasıyla çakıştığını da kaydetmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MagmaPest_Subtitle",
+      "source_hash": "0x6DF6CF97",
+      "source": "Magma Pest",
+      "target": "Magma Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MagmaSkink_Subtitle",
+      "source_hash": "0x829D6FBF",
+      "source": "Magma Skink",
+      "target": "Magma Skink",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Manufacturing_Title",
+      "source_hash": "0x62A07D84",
+      "source": "Manufacturing West",
+      "target": "Batı İmalat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Marion_Title",
+      "source_hash": "0xCA5FCECC",
+      "source": "Marion",
+      "target": "Marion",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SHouston_Subtitle",
+      "source_hash": "0x56BD2D74",
+      "source": "Materials Chemist",
+      "target": "Malzeme Kimyageri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GIsling_Subtitle",
+      "source_hash": "0x9231CEBC",
+      "source": "Materials Engineer",
+      "target": "Malzeme Mühendisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "VPatel_Subtitle",
+      "source_hash": "0x9231CEBC",
+      "source": "Materials Engineer",
+      "target": "Malzeme Mühendisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OrderMedic_Subtitle",
+      "source_hash": "0x0207D9AD",
+      "source": "Medic",
+      "target": "Sıhhiyeci",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AStern_Subtitle",
+      "source_hash": "0xE3ABFB60",
+      "source": "Molecular Physicist",
+      "target": "Moleküler Fizikçi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GKMage_KillRequirementSection_SectionText",
+      "source_hash": "0x1000E439",
+      "source": "More than one Mystagogue has come from West Africa, where magical traditions have converged with underworld existence to forge a violent, visionary recruitment pool. Others have emerged from the cohorts of so-called ‘alternative’ religions.\r\n\r\nGatekeeper Assessors also seek out individuals who display early aptitude with ‘mystic’ objects, including curators, smugglers, and treasure hunters. In rare cases, Mystagogues have even come from the ranks of science; those who see past the veil of ‘magic’ to the causal forces of other realms.\r\n\r\nBy the time their training is completed, the universe looks like a very different place, and few are the Mystagogues who retain their concern for something as fleeting or fragile as the individual.",
+      "target": "Birden fazla Mistagog, büyü geleneklerinin yeraltı dünyası yaşamıyla birleşerek şiddetli ve vizyoner bir devşirme havuzu oluşturduğu Batı Afrika'dan gelmiştir. Diğerleri ise sözde 'alternatif' dinlerin topluluklarından ortaya çıkmıştır.\r\n\r\nGeçit Bekçisi Değerlendiricileri ayrıca küratörler, kaçakçılar ve hazine avcıları da dahil olmak üzere 'mistik' nesnelere erken yaşta yatkınlık gösteren bireyleri ararlar. Nadir durumlarda Mistagoglar bilim saflarından bile çıkmıştır; 'büyü' perdesinin ardındaki diğer diyarların nedensel güçlerini görebilenler arasından.\r\n\r\nEğitimleri tamamlandığında evren çok farklı bir yer gibi görünür ve birey kadar geçici veya kırılgan bir şeye duyduğu ilgiyi koruyan Mistagog sayısı çok azdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MushroomCarbuncle_Subtitle",
+      "source_hash": "0xE2ED2C07",
+      "source": "Mushroom Carbuncle",
+      "target": "Mantar Karbünkül",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MushroomPeccary_Subtitle",
+      "source_hash": "0x93C1D705",
+      "source": "Mushroom Peccary",
+      "target": "Mantar Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PetMutation_Title",
+      "source_hash": "0xEEE65DEE",
+      "source": "Mutating Pets",
+      "target": "Evcil Hayvan Mutasyonu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Composer_Sections_Index1_SectionText",
+      "source_hash": "0x2FDABD3E",
+      "source": "Named for the haunting and thus far untranslated 'melodies' it emits while moving, the Composers appeared in Flathill directly after GATE's first successful perforation experiments, bringing with them the mists that now enshroud the town.",
+      "target": "Hareket ederken çıkardığı tekinsiz ve henüz çözülememiş 'melodiler' nedeniyle bu adı alan Besteciler, GATE'in ilk başarılı perforasyon deneylerinin hemen ardından Flathill'de ortaya çıkmış ve kasabayı şu an saran sisleri de beraberinde getirmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GKPhyter_Sections_Index0_SectionText",
+      "source_hash": "0x8CA9FC68",
+      "source": "Neophytes are entry-level Gatekeepers, relatively recent initiates to the organization.\r\n\r\nThe moniker 'Phyter' is a shortened, derogatory term for newer Gatekeepers who have yet to earn a distinct specialization. Most recruits embrace it for the many years - sometimes decades - that it takes to specialize in the wilder ways of our many worlds.",
+      "target": "Neofitler, örgüte nispeten yeni katılmış giriş seviyesi Geçit Bekçileridir.\r\n\r\n'Phyter' lakabı, henüz belirgin bir uzmanlık kazanmamış yeni Geçit Bekçileri için kullanılan kısaltılmış ve küçümseyici bir terimdir. Çoğu acemi, pek çok dünyamızın daha vahşi yollarında uzmanlaşmanın gerektirdiği uzun yıllar — bazen on yıllar — boyunca bu lakabı benimser.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "NIbbles_Title",
+      "source_hash": "0xF9CC2508",
+      "source": "Nibbles",
+      "target": "Nibbles",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Niketas_Title",
+      "source_hash": "0x72D7A571",
+      "source": "Niketas",
+      "target": "Niketas",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "NighttimeAnom_Subtitle",
+      "source_hash": "0x28616965",
+      "source": "Nocturnal Anomaly",
+      "target": "Gece Anomalisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "NorthPole_Subtitle",
+      "source_hash": "0x80472E04",
+      "source": "North Pole",
+      "target": "Kuzey Kutbu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MGT_Nyth_Subtitle",
+      "source_hash": "0x11A04D5E",
+      "source": "Nyth the Gluttonous",
+      "target": "Obur Nyth",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "FogPeccary_Sections_Index0_OptionalLockedText",
+      "source_hash": "0x91AD6B9C",
+      "source": "Observations suggest Anteverse 1 seafood has a powerful draw on IS-0178.",
+      "target": "Gözlemler, Anteverse 1 deniz ürünlerinin IS-0178 üzerinde güçlü bir çekim yarattığını göstermektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Offices_Title",
+      "source_hash": "0x9DA8972C",
+      "source": "Office Sector",
+      "target": "Ofis Sektörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "RMoyer_Subtitle",
+      "source_hash": "0x4993A68D",
+      "source": "Office Sector Supervisor",
+      "target": "Ofis Sektörü Amiri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Security_Sections_Index0_SectionText",
+      "source_hash": "0x6E0EE9AE",
+      "source": "Officially designated the Cascade Defense Sector, the Security Sector sits at the center of the GATE Cascade Research Facility.\r\n\r\nThe sector was built as a self-sufficient, defensible 'home' for the GATE Defense Team, who are trusted with ensuring the physical, technical and informational safety of all staff and subjects.\r\n\r\nAt the core of the sector is one of GATE's main arteries to the outside world: the Large Surface Elevator. Connecting the subterranean facility to the rest of world, it is the fastest way to get into or out of the facility",
+      "target": "Resmî olarak Cascade Savunma Sektörü olarak adlandırılan Güvenlik Sektörü, GATE Cascade Araştırma Tesisi'nin merkezinde yer almaktadır.\r\n\r\nSektör; tüm personelin ve öznelerin fiziksel, teknik ve bilgi güvenliğini sağlamakla görevli GATE Savunma Ekibi için kendi kendine yeten, savunulabilir bir 'yuva' olarak inşa edilmiştir.\r\n\r\nSektörün kalbinde GATE'in dış dünyaya açılan ana damarlarından biri yer alır: Büyük Yüzey Asansörü. Yeraltı tesisini dünyanın geri kalanına bağlayan bu asansör, tesise girmenin veya tesisten çıkmanın en hızlı yoludur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Chemistry_Sections_Index0_SectionText",
+      "source_hash": "0x232DDCF9",
+      "source": "Once at least three Distillations have been successfully created, scientists may combine them at the Chemistry Bench into powerful new items with a variety of - generally - helpful effects.\r\n\r\nPlace a Distillation into each of the three Input flasks, then activate the bench. After a short time, a Concoction will result. Try experimenting with different inputs and check your GATEPal's Chemistry section for hints from previous research. \r\n\r\nIt's important to note that each Input flask can hold up to 8 of the same Distillation at a time, and most chemistry recipes will require more than 1 of a given Distillation to be successful. Unsuccessful combinations will produce an unstable flask, the effects of which when thrown are entirely unpredictable.",
+      "target": "En az üç Damıtma ürünü başarıyla oluşturulduktan sonra bilim insanları bunları Kimya Tezgâhı'nda birleştirerek genellikle faydalı etkilere sahip güçlü yeni eşyalar üretebilirler.\r\n\r\nÜç Giriş şişesinin her birine bir Damıtma ürünü yerleştirin, ardından tezgâhı etkinleştirin. Kısa bir süre sonra bir Karışım elde edilecektir. Farklı girdilerle denemeler yapın ve önceki araştırmalardan ipuçları için GATEPal'ınızın Kimya bölümünü kontrol edin. \r\n\r\nHer Giriş şişesinin aynı Damıtma ürününden tek seferde en fazla 8 adet alabildiğini ve çoğu kimya tarifinin başarılı olması için belirli bir Damıtma ürününden 1'den fazla gerektireceğini unutmamak önemlidir. Başarısız birleşimler, fırlatıldığında etkileri tamamen öngörülemez olan kararsız bir şişe üretecektir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TheUnlost_Sections_Index0_SectionText",
+      "source_hash": "0x294406B5",
+      "source": "One of the Gatekeeper's most renowned Seer squads, the Unlost are a reconnaissance unit specializing in data and soft target retrieval, under what the GATE Immurement Security Protocols 3.2 term 'non-conventional conditions'.",
+      "target": "Geçit Bekçileri'nin en ünlü Kâhin mangalarından biri olan Kaybolmayanlar, GATE Tecrit Güvenlik Protokolleri 3.2'nin 'geleneksel olmayan koşullar' olarak tanımladığı şartlar altında veri ve yumuşak hedef kurtarma konusunda uzmanlaşmış bir keşif birimidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Marion_Sections_Index0_SectionText",
+      "source_hash": "0xEB0357C0",
+      "source": "One of the few remaining denizens of Flathill, Marion worships the Composers like gods, convinced that they are harbingers of a greater fate.",
+      "target": "Flathill'in hayatta kalan birkaç sakininden biri olan Marion, daha büyük bir kaderin habercisi olduklarına inanarak Besteciler'e tanrı gibi tapmaktadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Praetorium_Subtitle",
+      "source_hash": "0x0F27E100",
+      "source": "Order Headquarters",
+      "target": "Düzen Karargâhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OrderClericum_Title",
+      "source_hash": "0x62FBC52F",
+      "source": "Order: Clericum",
+      "target": "Düzen: Clericum",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OrderMedic_Title",
+      "source_hash": "0xA1E3E1FF",
+      "source": "Order: Exsurgo",
+      "target": "Düzen: Exsurgo",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Breacher_Title",
+      "source_hash": "0x7CDF3408",
+      "source": "Order: Exulum",
+      "target": "Düzen: Exulum",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LabRat_Title",
+      "source_hash": "0xD9B8129D",
+      "source": "Order: Inquisitor",
+      "target": "Düzen: Inquisitor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Interfector_Title",
+      "source_hash": "0x3CF42954",
+      "source": "Order: Interfector ",
+      "target": "Düzen: Interfector ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OrderCaptain_Title",
+      "source_hash": "0x8F56F27B",
+      "source": "Order: Legate",
+      "target": "Düzen: Legate",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Rook_Title",
+      "source_hash": "0x1A3EDC45",
+      "source": "Order: Opprimo ",
+      "target": "Düzen: Opprimo ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "FlameRat_Title",
+      "source_hash": "0x2FC98823",
+      "source": "Order: Purgati",
+      "target": "Düzen: Purgati",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Sapper_Title",
+      "source_hash": "0x0B1D21CB",
+      "source": "Order: Saboter",
+      "target": "Düzen: Saboter",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Sniper_Title",
+      "source_hash": "0xCF71732A",
+      "source": "Order: Sagittari",
+      "target": "Düzen: Sagittari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OrderGrunt_Title",
+      "source_hash": "0x051B096F",
+      "source": "Order: Triarii",
+      "target": "Düzen: Triarii",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "CorruptBot_Sections_Index0_SectionText",
+      "source_hash": "0x0EBF083B",
+      "source": "Originally intended as a tool for TransRecon teams, the GATE Expedition Assistant Robot has been seeing more and more use in the field by the Gatekeepers, who use it to help contain, constrain, scout, and distract. Some of the robotics that return from the field appear to have [DATA REDACTED].",
+      "target": "Başlangıçta TransRecon ekipleri için bir araç olarak tasarlanan GATE Keşif Yardımcı Robotu, sahada Geçit Bekçileri tarafından muhafaza etme, kısıtlama, keşif yapma ve dikkat dağıtma amacıyla giderek daha fazla kullanılmaktadır. Sahadan dönen robotların bazılarının [VERİ SANSÜRLENDİ] olduğu görülmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Carbuncle_Sections_Index1_SectionText",
+      "source_hash": "0x8E6A4759",
+      "source": "Originating in Anteverse 2 IS-0171 is a stationary, sessile entity that traps its food with a retractable tentacle. Although highly aggressive, the creature is more of an encumbrance than a threat to larger prey.",
+      "target": "Kökeni Anteverse 2 olan IS-0171, avını geri çekilebilir bir dokunaçla tuzağa düşüren sabit, sapsız bir varlıktır. Son derece saldırgan olmasına karşın yaratık, daha büyük avlar için bir tehditten ziyade bir engel teşkil etmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ENewman_Subtitle",
+      "source_hash": "0x31C77870",
+      "source": "Particle Physicist",
+      "target": "Parçacık Fizikçisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SSukov_Subtitle",
+      "source_hash": "0x31C77870",
+      "source": "Particle Physicist",
+      "target": "Parçacık Fizikçisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "VPatel_Sections_Index1_SectionText",
+      "source_hash": "0xA6DDFF33",
+      "source": "Patel joined GATE's research staff at Haunch Facility in 1986, before transfering to Cascade at the behest of Sarah Frake in 1987.\r\n\r\nHer work in metallurgy and advanced alloys contributed heavily of the success of the Tachyonic Telemetry Targeting Unit project.",
+      "target": "Patel, 1986 yılında Haunch Tesisi'nde GATE araştırma kadrosuna katılmış, ardından 1987'de Sarah Frake'in talebi üzerine Cascade'e nakledilmiştir.\r\n\r\nMetalürji ve ileri alaşımlar üzerine yaptığı çalışmalar, Takiyonik Telemetri Hedefleme Ünitesi projesinin başarısına büyük katkı sağlamıştır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "VPatel_Sections_Index0_SectionText",
+      "source_hash": "0xDD995EB2",
+      "source": "Patel's engineering talent and acumen were identified and cultivated by a succession of research institutions long before her graduation from the James Franck Institute in 1983.",
+      "target": "Patel'in mühendislik yeteneği ve keskin zekâsı, 1983'te James Franck Enstitüsü'nden mezun olmadan çok önce bir dizi araştırma kurumu tarafından fark edilip geliştirilmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Peccary_Subtitle",
+      "source_hash": "0x1DE8C3F0",
+      "source": "Peccary",
+      "target": "Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PeccarySow_Subtitle",
+      "source_hash": "0x960495ED",
+      "source": "Peccary Sow",
+      "target": "Dişi Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AnteverseBees_Subtitle",
+      "source_hash": "0xACC1F15C",
+      "source": "Perforation Bees",
+      "target": "Perforasyon Arıları",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Pest_Subtitle",
+      "source_hash": "0x52913991",
+      "source": "Pest",
+      "target": "Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PetMutation_Subtitle",
+      "source_hash": "0xC4EA4F05",
+      "source": "Pet Variations",
+      "target": "Evcil Hayvan Varyasyonları",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "UThule_Subtitle",
+      "source_hash": "0x136126FB",
+      "source": "Physicist",
+      "target": "Fizikçi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "KHill_Subtitle",
+      "source_hash": "0x93523175",
+      "source": "Plant Supervisor",
+      "target": "Santral Amiri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PowerLeech_Subtitle",
+      "source_hash": "0x418A45E6",
+      "source": "Power Leech",
+      "target": "Güç Sülüğü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PowerServices_Title",
+      "source_hash": "0x906EAEDA",
+      "source": "Power Services",
+      "target": "Güç Hizmetleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Praetorium_Title",
+      "source_hash": "0xFD222C04",
+      "source": "Praetorium",
+      "target": "Praetorium",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Artefact_Subtitle",
+      "source_hash": "0xEE34EC07",
+      "source": "Pre-Human Artefact",
+      "target": "İnsan Öncesi Eser",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SouthIsland_Sections_Index0_SectionText",
+      "source_hash": "0x1BBE6293",
+      "source": "Presenting to the world as an ornithological research station, the GATE Finial Observation Facility is the organization's most recently established institute.\r\n\r\nSituated on the [REDACTED] Islands, the facility's site was chosen for the extraordinary convergence of geomagnetic and telluric forces that meet approximately 6 kilometers offshore and 3 kilometers deep, beneath the seabed. While even more intense loci are theorized to exist deeper in the planet's interior, no site known on the Earth's surface presents a more intense force nexus this close to the surface.",
+      "target": "Dış dünyaya ornitolojik bir araştırma istasyonu olarak tanıtılan GATE Finial Gözlem Tesisi, kurumun en son kurulan enstitüsüdür.\r\n\r\n[SANSÜRLENDİ] Adaları'nda yer alan tesisin konumu, kıyıdan yaklaşık 6 kilometre açıkta ve deniz tabanının 3 kilometre altında buluşan jeomanyetik ve tellürik kuvvetlerin olağanüstü yakınsaması nedeniyle seçilmiştir. Gezegenin iç kısımlarında daha da yoğun odakların var olduğu teorize edilse de Dünya yüzeyinde yüzeye bu kadar yakın ve bu denli yoğun bir kuvvet düğümü sunan başka bir yer bilinmemektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MGT_Nyth_Sections_Index0_SectionText",
+      "source_hash": "0x7AD94E02",
+      "source": "Previously unknown to GATE, A299-E is an uncontained, gelatinous gastropodal creature believed to originate from Anteverse 299. Recent perforation events have resulted in the entity (and what is presumed to be a section of its hive) manifesting in the defunct mines region of the GATE Cascade Research Facility.\r\n\r\nThe immense organism appears disoriented. No communication has been attempted, nor close study, but reports note its obsessive pursuit of nourishment, and a curious protruberance from its frontal skull.",
+      "target": "GATE tarafından daha önce bilinmeyen A299-E, kökeninin Anteverse 299 olduğuna inanılan, muhafaza altında olmayan, jelatinimsi bir karındanbacaklı yaratıktır. Yakın tarihli perforasyon olayları, varlığın (ve kovanının bir bölümü olduğu varsayılan yapının) GATE Cascade Araştırma Tesisi'nin terk edilmiş madenler bölgesinde tezahür etmesine yol açmıştır.\r\n\r\nDevasa organizma yönünü şaşırmış görünmektedir. Herhangi bir iletişim girişiminde veya yakın incelemede bulunulmamıştır; ancak raporlar besin arayışındaki takıntılı tutumuna ve ön kafatasından çıkan tuhaf bir çıkıntıya dikkat çekmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Weather_Rad_Title",
+      "source_hash": "0x353616D2",
+      "source": "Radiation Leak",
+      "target": "Radyasyon Sızıntısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "RattusPestis_Subtitle",
+      "source_hash": "0x3CA092A3",
+      "source": "Rattus Pestis",
+      "target": "Rattus Pestis",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Debris_Sections_Index1_SectionText",
+      "source_hash": "0x25D3D941",
+      "source": "Recovered from a cave in rural Exmoor, England, IS-0169 cannot be marked or damage in any way. Essentially massless, it moves with near zero inertia, lacking any kind of space time presence.\r\n\r\nPresumably a fragment of some larger object, GATE currently has no actual or theoretical framework for this item.",
+      "target": "İngiltere'nin kırsal Exmoor bölgesindeki bir mağaradan çıkarılan IS-0169, hiçbir şekilde işaretlenemez veya hasar verilemez. Esasen kütlesizdir; neredeyse sıfır eylemsizlikle hareket eder ve herhangi bir uzay-zaman varlığından yoksundur.\r\n\r\nMuhtemelen daha büyük bir nesnenin parçası olan bu öğe için GATE'in şu anda ne fiilî ne de teorik bir çerçevesi bulunmaktadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Threshold_Sections_Index1_SectionText",
+      "source_hash": "0x75573739",
+      "source": "Recovered from a farmhouse on an island off the coast of Maine in 1986, it was rapidly realised that IS-0017 induced permanent amnesia in any who passed through it.\r\n\r\nExcised and transported to the GATE Cascade Research Facility, it was further noted that the period of amnesiac experience varied with the speed of passage through the doorway, as well as the time of year.\r\n\r\nThe construction of the doorway has been identified as a type of teak endemic to Southern India, commonly used in boatbuilding.\r\n\r\nThe precise operation of IS-0017 remains a subject of active investigation. ",
+      "target": "1986 yılında Maine açıklarındaki bir adada bulunan bir çiftlik evinden çıkarılan IS-0017'nin, içinden geçen herkeste kalıcı amneziye yol açtığı kısa sürede anlaşılmıştır.\r\n\r\nYerinden sökülüp GATE Cascade Araştırma Tesisi'ne taşınan kapı eşiğinde, amnezik deneyimin süresinin kapıdan geçiş hızının yanı sıra yılın zamanına göre de değiştiği kaydedilmiştir.\r\n\r\nKapı eşiğinin yapısının, Güney Hindistan'a özgü ve yaygın olarak tekne yapımında kullanılan bir tik ağacı türü olduğu belirlenmiştir.\r\n\r\nIS-0017'nin kesin işleyişi aktif bir araştırma konusu olmaya devam etmektedir. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "HKettle_Sections_Index0_SectionText",
+      "source_hash": "0xE6B76676",
+      "source": "Regarded by many of those around him growing up as simple-minded, Hank Kettle never went to college. Instead he invented a new kind of friction-reducing paint out of sugar. It was enough to get Sarah Frake's attention, and shift him out of Ohio.\r\n\r\nA single-minded savant with a deep-seated debt to Frake, the rest is history.",
+      "target": "Büyürken çevresindeki pek çok kişi tarafından saf olarak görülen Hank Kettle hiç üniversiteye gitmemiştir. Bunun yerine şekerden yeni bir tür sürtünme azaltıcı boya icat etmiştir. Bu buluş Sarah Frake'in dikkatini çekmeye ve onu Ohio'dan çıkarmaya yetmiştir.\r\n\r\nFrake'e derin bir minnet borcu duyan tek odaklı bir dahi... gerisi malum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Salem_Sections_Index0_SectionText",
+      "source_hash": "0x1D110AD7",
+      "source": "Reliable data on Anteverse 168 is currently limited, but it is believed to be an occupied, Earth-like world.\r\n\r\nA preliminary TransRecon expedition has been dispatched, led by Dr. Lenora Riggs. \r\n\r\nHer report is pending.",
+      "target": "Anteverse 168 hakkındaki güvenilir veriler şu anda kısıtlıdır, ancak üzerinde yerleşim bulunan, Dünya benzeri bir dünya olduğuna inanılmaktadır.\r\n\r\nDr. Lenora Riggs önderliğinde bir ön TransRecon keşif seferi gönderilmiştir. \r\n\r\nRaporu beklenmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ACahn_Sections_Index0_SectionText",
+      "source_hash": "0x858C3FF6",
+      "source": "Renowned as curious.",
+      "target": "Meraklılığıyla tanınır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SWakeman_Sections_Index1_SectionText",
+      "source_hash": "0x5B413A19",
+      "source": "Renowned for his wide-ranging intellect and extraordinary creativity, Dr. Stewart Wakeman has been given an almost unprecedented degree of research freedom at GATE Cascade Research Facility. His exact position in the chain of command, however, and who exactly approves his more exploratory investigations, is unclear to most staff.",
+      "target": "Geniş kapsamlı zekâsı ve olağanüstü yaratıcılığıyla tanınan Dr. Stewart Wakeman'a GATE Cascade Araştırma Tesisi'nde neredeyse emsalsiz bir araştırma özgürlüğü tanınmıştır. Ancak emir komuta zincirindeki tam konumu ve daha keşifçi araştırmalarını tam olarak kimin onayladığı çoğu personel için belirsizdir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "DManse_Subtitle",
+      "source_hash": "0xF5A96F38",
+      "source": "Research Director",
+      "target": "Araştırma Direktörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "142_Subtitle",
+      "source_hash": "0xCDDF6466",
+      "source": "Reservoir Growth",
+      "target": "Rezervuar Büyümesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Residences_Title",
+      "source_hash": "0x4AB69622",
+      "source": "Residence Sector",
+      "target": "Konut Sektörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "LRiggs_Sections_Index0_SectionText",
+      "source_hash": "0x03685DA8",
+      "source": "Resourceful researcher and hardened survivor.",
+      "target": "Becerikli araştırmacı ve çetin bir hayatta kalma uzmanı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TEnderson_Sections_Index0_SectionText",
+      "source_hash": "0xC75765B2",
+      "source": "Responsible for overseeing and implementing containment processes and protocols across all GATE facilities, Enderson holds one of the organization's key positions.",
+      "target": "Tüm GATE tesislerindeki muhafaza süreçlerini ve protokollerini denetlemek ve uygulamaktan sorumlu olan Enderson, kurumun kilit mevkilerinden birini elinde tutmaktadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Rise_Title",
+      "source_hash": "0x389E6189",
+      "source": "Rise",
+      "target": "Rise",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SWakeman_Sections_Index0_SectionText",
+      "source_hash": "0xACCC9F44",
+      "source": "Robotics expert, software engineer and general information theorist.",
+      "target": "Robotik uzmanı, yazılım mühendisi ve genel bilgi kuramcısı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Weather_Blackout_Title",
+      "source_hash": "0x2E9F2EC2",
+      "source": "Rolling Blackouts",
+      "target": "Dönüşümlü Elektrik Kesintileri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Rook_Subtitle",
+      "source_hash": "0x1C68973E",
+      "source": "Rook",
+      "target": "Kale",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "VWinter_Subtitle",
+      "source_hash": "0xE4C18040",
+      "source": "Royal Range",
+      "target": "Kraliyet Sıradağları",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "STOLAS_Title",
+      "source_hash": "0x90C90F64",
+      "source": "STOLAS",
+      "target": "STOLAS",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Distillation_Sections_Index0_SectionText",
+      "source_hash": "0x86486831",
+      "source": "Samples recovered by GATE's dutiful TR teams are often composed of elements and compounds that do not observe the rules of modern chemistry. This prompts GATE researchers to take a more improvisational approach to discovering the properties of these intriguing substances.\r\n\r\nChemistry begins at the Distillation Bench, where you place - usually - organic items into the Input flask (left side). Once an item is in the flask, activating the bench begins the distilling process\r\n\r\nAfter a short period, a Distillation will be produced in the Output flask (right side). The precise output depends entirely on which items were added, and GATE encourages experimentation.\r\n\r\nSuccessful Distillations will be logged in the Distillation section of your GATEPal, including which Distillation resulted, and how many were produced by a given item.\r\n\r\nOnce you have a Distillation in-hand you may use it to produce a variety of Concoctions at the Chemistry Bench.",
+      "target": "GATE'in görevine bağlı TR ekipleri tarafından toplanan numuneler genellikle modern kimya kurallarına uymayan elementlerden ve bileşiklerden oluşmaktadır. Bu durum, GATE araştırmacılarını bu ilgi çekici maddelerin özelliklerini keşfetmek için daha doğaçlama bir yaklaşım benimsemeye yöneltmektedir.\r\n\r\nKimya süreci, genellikle organik öğeleri Giriş şişesine (sol taraf) yerleştirdiğiniz Damıtma Tezgâhı'nda başlar. Şişeye bir öğe konulduktan sonra tezgâhı etkinleştirmek damıtma işlemini başlatır.\r\n\r\nKısa bir sürenin ardından Çıkış şişesinde (sağ taraf) bir Damıtma ürünü elde edilecektir. Kesin çıktı tamamen hangi öğelerin eklendiğine bağlıdır ve GATE deney yapmayı teşvik eder.\r\n\r\nBaşarılı Damıtma işlemleri, hangi Damıtma ürününün elde edildiği ve belirli bir öğeden kaç adet üretildiği de dahil olmak üzere GATEPal'ınızın Damıtma bölümüne kaydedilecektir.\r\n\r\nElinizde bir Damıtma ürünü olduğunda, bunu Kimya Tezgâhı'nda çeşitli Karışımlar üretmek için kullanabilirsiniz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Sapper_Subtitle",
+      "source_hash": "0x4A1AD9FE",
+      "source": "Sapper",
+      "target": "İstihkâmcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SFrake_Title",
+      "source_hash": "0xB78B2647",
+      "source": "Sarah Frake",
+      "target": "Sarah Frake",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SecretProject_Subtitle",
+      "source_hash": "0x863BCE4D",
+      "source": "Sector 13 Project",
+      "target": "Sektör 13 Projesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SecurityBot_Subtitle",
+      "source_hash": "0x012DD6B3",
+      "source": "Security Bot",
+      "target": "Güvenlik Robotu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OfficerWarren_Subtitle",
+      "source_hash": "0xBC5CD815",
+      "source": "Security Officer",
+      "target": "Güvenlik Görevlisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Security_Title",
+      "source_hash": "0x6FA3EFE4",
+      "source": "Security Sector",
+      "target": "Güvenlik Sektörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AMayfield_Subtitle",
+      "source_hash": "0x7E07E570",
+      "source": "Senior Data Scientist",
+      "target": "Kıdemli Veri Bilimcisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "IDeal_Subtitle",
+      "source_hash": "0x3B21A0B3",
+      "source": "Senior Hydroplant Manager",
+      "target": "Kıdemli Hidro Santral Yöneticisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ACahn_Subtitle",
+      "source_hash": "0x88ACC243",
+      "source": "Senior Researcher",
+      "target": "Kıdemli Araştırmacı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Shadowgate_Subtitle",
+      "source_hash": "0xAD5337B3",
+      "source": "Shadowgate",
+      "target": "Shadowgate",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ShadowCreature_Subtitle",
+      "source_hash": "0xB168E482",
+      "source": "Shadowhopper",
+      "target": "Gölge Sıçrayanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Pillager_Sections_Index0_SectionText",
+      "source_hash": "0xEDE4A7AB",
+      "source": "Simple folk from sundry backgrounds, the locals of Canaan regard themselves as having adopted plain, pious lives far from the clamor and corruption of the wider world - hitherto unknown.\r\n\r\nIn reality, they follow their preacher Niketas blindly, accepting his edicts as 'the Path of Petrae'.\r\n\r\nHostile to any and all outsiders, the Canaanites see the works of 'the Enemy' everywhere, and one may be deemed a witch without even being aware. Indeed, the world, in their eyes, is one vast machine of deception, and anyone not 'of the Path' is - by definition - a tool of evil.\r\n\r\nIt would seem their diet, based heavily on a rather corrupted corn strain, has not helped with their critical thinking.",
+      "target": "Çeşitli geçmişlerden gelen sade insanlar olan Canaan yerlileri, kendilerini o zamana kadar bilinmeyen geniş dünyanın gürültüsünden ve yozlaşmasından uzak, sade ve dindar bir yaşam benimsemiş olarak görmektedir.\r\n\r\nGerçekte ise vaizleri Niketas'ı körü körüne takip ederek onun buyruklarını 'Petrae Yolu' olarak kabul etmektedirler.\r\n\r\nHer türden yabancıya karşı düşmanca davranan Canaanlılar, her yerde 'Düşman'ın işlerini görürler ve kişi farkında bile olmadan cadı ilan edilebilir. Doğrusu, onların gözünde dünya devasa bir aldatmaca makinesidir ve 'Yol'dan olmayan herkes — tanımı gereği — kötülüğün bir aracıdır.\r\n\r\nBüyük ölçüde oldukça bozulmuş bir mısır türüne dayanan beslenme düzenlerinin eleştirel düşünme becerilerine pek yardımcı olmadığı görülmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PlatedLamogi_Subtitle",
+      "source_hash": "0xB368D46B",
+      "source": "Sir Ogi",
+      "target": "Sör Ogi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Pest_Sections_Index1_SectionText",
+      "source_hash": "0x5A2B56CD",
+      "source": "Small and omnivorous, IS-0173-A is an aggressive monopod that attacks its prey with a highly extensible tongue.\r\n\r\nWhile it is clearly a sub-species of similar specimens, IS-0173-A also shows a degree of morphic continuity with other Anteverse 2 creatures such as IS-0171 and IS-0178.",
+      "target": "Küçük ve hepçil bir canlı olan IS-0173-A, avına son derece uzayabilen diliyle saldıran saldırgan bir tekayaklıdır.\r\n\r\nBenzer örneklerin açıkça bir alt türü olmakla birlikte IS-0173-A, IS-0171 ve IS-0178 gibi diğer Anteverse 2 yaratıklarıyla da belirli bir biçimsel süreklilik göstermektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Sniper_Subtitle",
+      "source_hash": "0x0DD9999F",
+      "source": "Sniper",
+      "target": "Keskin Nişancı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SnowPeccary_Subtitle",
+      "source_hash": "0xEB542FF4",
+      "source": "Snow Peccary",
+      "target": "Kar Pekarisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SnowPest_Subtitle",
+      "source_hash": "0x59B5FA89",
+      "source": "Snow Pest",
+      "target": "Kar Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SWakeman_Subtitle",
+      "source_hash": "0x5472E2DC",
+      "source": "Software Engineer",
+      "target": "Yazılım Mühendisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OrderMedic_Sections_Index0_SectionText",
+      "source_hash": "0xDA285DF2",
+      "source": "Soldier-medics grounded in traditions spanning more than two millennia, the Exsurgo are trained by the Order to operate under vastly more varied conditions than their conventional military counterparts.",
+      "target": "İki bin yılı aşkın bir geleneğe dayanan asker-sıhhiyeciler olan Exsurgo, Düzen tarafından geleneksel askerî muadillerinden çok daha çeşitli koşullar altında görev yapmak üzere eğitilmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PetMutation_Sections_Index0_SectionText",
+      "source_hash": "0x35698583",
+      "source": "Some creatures known to GATE scientists can undergo rapid mutation when exposed to elements and stimulus outside the norms of their natural environment.\r\n\r\nSometimes, when feeding a pet specific foods you may notice a sparkling effect along with their normal reaction. If you continue feeding that food to your pet, it will mutate into a new form, gaining a new appearance and abilities. Generally, it has been observed that only un-mutated pets can mutate into new forms.\r\n\r\nFood is not the only way to mutate a pet: In some cases, an enterprising scientist can combine a pet in their inventory with some gadgets at a crafting bench to create a bionically-enhanced new form.",
+      "target": "GATE bilim insanları tarafından bilinen bazı yaratıklar, doğal ortamlarının normları dışındaki elementlere ve uyaranlara maruz kaldıklarında hızlı mutasyon geçirebilirler.\r\n\r\nBazen bir evcil hayvanı belirli yiyeceklerle beslerken normal tepkilerinin yanında parıltılı bir efekt fark edebilirsiniz. Evcil hayvanınızı o yiyecekle beslemeye devam ederseniz yeni bir forma mutasyona uğrayacak, yeni bir görünüm ve yetenekler kazanacaktır. Genel olarak, yalnızca mutasyona uğramamış evcil hayvanların yeni formlara dönüşebildiği gözlemlenmiştir.\r\n\r\nBir evcil hayvanı mutasyona uğratmanın tek yolu yiyecek değildir: Bazı durumlarda girişimci bir bilim insanı, envanterindeki bir evcil hayvanı bir üretim tezgâhında birtakım cihazlarla birleştirerek biyonik olarak geliştirilmiş yeni bir form yaratabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ExorChief_Sections_Index0_SectionText",
+      "source_hash": "0xAF2E37C1",
+      "source": "Somewhere between mystic and monster, this creature appears to be a leader of the Exor in this realm, imparting messages that are oblique but unmistakeably warnings.",
+      "target": "Mistik ile canavar arasında bir yerde duran bu yaratık, bu diyardaki Exorların bir lideri gibi görünmekte ve üstü kapalı ancak şüphesiz birer uyarı niteliği taşıyan mesajlar iletmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SpaceLettuce_Subtitle",
+      "source_hash": "0x3868EB8F",
+      "source": "Space Lettuce",
+      "target": "Uzay Marulu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ArcadeMachine_Subtitle",
+      "source_hash": "0x66771947",
+      "source": "Space Queen",
+      "target": "Space Queen",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TheUnlost_Subtitle",
+      "source_hash": "0xE6B0A363",
+      "source": "Specialist Gatekeeper Unit",
+      "target": "Özel Geçit Bekçisi Birimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SpeedyLamogi_Subtitle",
+      "source_hash": "0xE7A74188",
+      "source": "Speedogi",
+      "target": "Hızogi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GISP_Sections_Index0_SectionText",
+      "source_hash": "0xFDA4285D",
+      "source": "Staff in the Security Sector are responsible for producing and promulgating immurement protocols for all GATE Facilities.\r\n\r\nThe Gate Immurement and Security Protocols, now in its third edition, second revision, are a cornerstone of this authority.\r\n\r\nUpdated regularly to reflect latest discoveries and best practices, the GISP provisions offer, amongst other things, guidance for all designations of immurement, field work, protective operations and communications.",
+      "target": "Güvenlik Sektörü'ndeki personel, tüm GATE Tesisleri için tecrit protokollerini hazırlamak ve yayımlamaktan sorumludur.\r\n\r\nŞu an üçüncü baskısının ikinci revizyonunda olan Gate Tecrit ve Güvenlik Protokolleri, bu yetkinin temel taşlarından biridir.\r\n\r\nEn son keşifleri ve en iyi uygulamaları yansıtacak şekilde düzenli olarak güncellenen GISP hükümleri, diğer hususların yanı sıra her türlü tecrit tanımı, saha çalışması, koruyucu operasyonlar ve iletişim için rehberlik sunmaktadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Composer_Sections_Index2_SectionText",
+      "source_hash": "0x6BC18910",
+      "source": "Subjects appear to be constrained in their territorial movement by geomagnetic and telluric currents endemic to the local area. This process is poorly understood at present. An alternate theory proposed by Dr. Abe Stern suggests that IS-0064’s exploration of the local area is limited by conditions in its home anteverse, which now obtrude in the vicinity of Flathill. Evidence for this possibility is still pending.",
+      "target": "Öznelerin bölgesel hareketlerinin yerel bölgeye özgü jeomanyetik ve tellürik akımlar tarafından kısıtlandığı görülmektedir. Bu süreç şu anda yeterince anlaşılamamıştır. Dr. Abe Stern tarafından önerilen alternatif bir teori ise IS-0064'ün yerel bölgeyi keşfinin, artık Flathill civarına taşan kendi ana anteverse'indeki koşullar tarafından sınırlandığını öne sürmektedir. Bu olasılığa dair kanıtlar hâlâ beklenmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Praetorium_Sections_Index1_SectionText",
+      "source_hash": "0x6EB4F16A",
+      "source": "Supremus Ordo Petrae addresses itself to the needs of humanity through a range of outward-facing institutions. Only its initiates, however, are permitted entry to the Praetorium.\r\n\r\nIn the history of the organisation, only three people outside the Order's ranks are ever believed to have gained access to this bastion. Only one was permitted to leave.",
+      "target": "Supremus Ordo Petrae, insanlığın ihtiyaçlarına dışa dönük bir dizi kurum aracılığıyla yanıt verir. Ancak Praetorium'a yalnızca inisiye edilmiş üyelerinin girmesine izin verilir.\r\n\r\nÖrgütün tarihinde Düzen safları dışından yalnızca üç kişinin bu kaleye erişim sağlayabildiğine inanılmaktadır. Yalnızca birinin ayrılmasına izin verilmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "OfficerWarren_Sections_Index0_SectionText",
+      "source_hash": "0x916BCCC4",
+      "source": "Sydney-sider turned subterranean security specialist, Warren signed up expecting good pay and a fairly relaxed job.\r\n\r\nThe shift to Cascade hasn't gone quite as expected for this ex-Coogee mall cop.",
+      "target": "Sidneyli bir yeraltı güvenlik uzmanına dönüşen Warren, iyi maaş ve oldukça rahat bir iş beklentisiyle kaydolmuştu.\r\n\r\nBu eski Coogee alışveriş merkezi güvenlik görevlisi için Cascade'e geçiş pek de beklendiği gibi gitmedi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Symphonist_Subtitle",
+      "source_hash": "0x23668183",
+      "source": "Symphonist",
+      "target": "Senfonist",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TEnderson_Title",
+      "source_hash": "0x8CB9DBC2",
+      "source": "T.R. Enderson",
+      "target": "T.R. Enderson",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "DarkLens_Subtitle",
+      "source_hash": "0x907D0018",
+      "source": "Tachyonic Telemetry Targeting (T3) Unit",
+      "target": "Takiyonik Telemetri Hedefleme (T3) Ünitesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "JSanders_Subtitle",
+      "source_hash": "0x2805FB0C",
+      "source": "Taco Guy",
+      "target": "Tacocu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PetTaming_Title",
+      "source_hash": "0xB539ABC7",
+      "source": "Taming Pets",
+      "target": "Evcil Hayvan Evcilleştirme",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TapeWisp_Subtitle",
+      "source_hash": "0x9DBCA4DB",
+      "source": "Tape Wisp",
+      "target": "Bant Işığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Tarasque_Subtitle",
+      "source_hash": "0xCFF9AD24",
+      "source": "Tarasque",
+      "target": "Tarasque",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "HeavyPeccary_Subtitle",
+      "source_hash": "0x960183B3",
+      "source": "Tareccary",
+      "target": "Zırhlı Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TempleOfStone_Title",
+      "source_hash": "0xC975301C",
+      "source": "Temple of Stone",
+      "target": "Taş Tapınağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "STengku_Subtitle",
+      "source_hash": "0x4283A49A",
+      "source": "Temporal Physicist",
+      "target": "Zamansal Fizikçi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TemporalTethering_Title",
+      "source_hash": "0xD849929C",
+      "source": "Temporal Tethering",
+      "target": "Zamansal Bağlanma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GKMage_Title",
+      "source_hash": "0x6C4ED9BA",
+      "source": "The Abyssal",
+      "target": "Uçurumcu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Weather_BlackFog_Title",
+      "source_hash": "0x72C8E898",
+      "source": "The Black Fog",
+      "target": "Kara Sis",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Blacksmith_Title",
+      "source_hash": "0x978180E4",
+      "source": "The Blacksmith",
+      "target": "Demirci",
+      "status": "translated"
+    }
+  ]
+}

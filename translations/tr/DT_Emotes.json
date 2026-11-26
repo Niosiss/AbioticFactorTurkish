@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_Emotes",
+  "namespace": "DT_Emotes",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_Emotes",
+      "key": "Yawn_EmoteSubtext",
+      "source_hash": "0x926B2845",
+      "source": "A display of boredom or exhaustion.",
+      "target": "Sıkıntı veya yorgunluk göstergesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Dance_Gate_EmoteSubtext",
+      "source_hash": "0x10D230E1",
+      "source": "A quirky dance of GATE scientists.",
+      "target": "GATE bilim insanlarının tuhaf dansı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Cheer_EmoteDisplayName",
+      "source_hash": "0x361AB949",
+      "source": "Cheer",
+      "target": "Tezahürat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Ahhh!_EmoteSubtext",
+      "source_hash": "0x9026FA41",
+      "source": "Cower behind your hands.",
+      "target": "Ellerinin arkasına sin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Ahhh!_EmoteDisplayName",
+      "source_hash": "0xFCD20761",
+      "source": "Fear",
+      "target": "Korku",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Dance_Gate_EmoteDisplayName",
+      "source_hash": "0x2286ABE9",
+      "source": "GATE Dance",
+      "target": "GATE Dansı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Greet_EmoteSubtext",
+      "source_hash": "0xBAB65BC5",
+      "source": "Give a friendly wave!",
+      "target": "Dostça el salla!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Sit_EmoteSubtext",
+      "source_hash": "0xD6EF2073",
+      "source": "Grants resting bonus",
+      "target": "Dinlenme bonusu verir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Sit_Mage_EmoteSubtext",
+      "source_hash": "0xD6EF2073",
+      "source": "Grants resting bonus",
+      "target": "Dinlenme bonusu verir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Greet_EmoteDisplayName",
+      "source_hash": "0x4F08897E",
+      "source": "Greet",
+      "target": "Selamla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Hmm_EmoteSubtext",
+      "source_hash": "0x78033CEC",
+      "source": "Have a little ponder.",
+      "target": "Biraz düşün.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Hmm_EmoteDisplayName",
+      "source_hash": "0xA35F95CA",
+      "source": "Hmm...",
+      "target": "Hmm...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Pager_EmoteDisplayName",
+      "source_hash": "0x4835CFE7",
+      "source": "Pager",
+      "target": "Çağrı Cihazı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Sit_EmoteDisplayName",
+      "source_hash": "0xB448EF21",
+      "source": "Sit on Floor",
+      "target": "Yere Otur",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Sit_Mage_EmoteDisplayName",
+      "source_hash": "0xB448EF21",
+      "source": "Sit on Floor",
+      "target": "Yere Otur",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Cheer_EmoteSubtext",
+      "source_hash": "0x3F41EB96",
+      "source": "Throw your arms in the air to celebrate!",
+      "target": "Kutlamak için kollarını havaya kaldır!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Pager_EmoteSubtext",
+      "source_hash": "0xD71B303B",
+      "source": "Use your pager to signal your location to others.",
+      "target": "Konumunu diğerlerine bildirmek için çağrı cihazını kullan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emotes",
+      "key": "Yawn_EmoteDisplayName",
+      "source_hash": "0x3702B531",
+      "source": "Yawn",
+      "target": "Esne",
+      "status": "translated"
+    }
+  ]
+}

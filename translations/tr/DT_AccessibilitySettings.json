@@ -1,0 +1,592 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_AccessibilitySettings",
+  "namespace": "DT_AccessibilitySettings",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSize_SubCategory",
+      "source_hash": "0x3470EF59",
+      "source": "Accessibility - UI",
+      "target": "Erişilebilirlik - Arayüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSpeedHovered_SubCategory",
+      "source_hash": "0x3470EF59",
+      "source": "Accessibility - UI",
+      "target": "Erişilebilirlik - Arayüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSpeed_SubCategory",
+      "source_hash": "0x3470EF59",
+      "source": "Accessibility - UI",
+      "target": "Erişilebilirlik - Arayüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UIInteractionRadialStick_SubCategory",
+      "source_hash": "0x3470EF59",
+      "source": "Accessibility - UI",
+      "target": "Erişilebilirlik - Arayüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UIRadialCloseCameraDelay_SubCategory",
+      "source_hash": "0x3470EF59",
+      "source": "Accessibility - UI",
+      "target": "Erişilebilirlik - Arayüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UIScrollSpeed_SubCategory",
+      "source_hash": "0x3470EF59",
+      "source": "Accessibility - UI",
+      "target": "Erişilebilirlik - Arayüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "AimAssistInteraction_DisplayName",
+      "source_hash": "0x099E8477",
+      "source": "Aim-Assisted Interaction",
+      "target": "Nişan Destekli Etkileşim",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "Arachnophobia_DisplayName",
+      "source_hash": "0x3E8CE46F",
+      "source": "Arachnophobia Mode",
+      "target": "Araknofobi Modu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "CameraShake_DisplayName",
+      "source_hash": "0xFB865201",
+      "source": "Camera Movement / Shake",
+      "target": "Kamera Hareketi / Sarsıntısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "Language_DisplayDescription",
+      "source_hash": "0x45E9B42B",
+      "source": "Change your desired language for menus and subtitles.",
+      "target": "Menüler ve altyazılar için istediğin dili değiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ColorblindMode_DisplayName",
+      "source_hash": "0x70AEBC7D",
+      "source": "Colorblind Mode",
+      "target": "Renk Körlüğü Modu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ColorblindStrength_DisplayName",
+      "source_hash": "0x3DC11C78",
+      "source": "Colorblind Strength",
+      "target": "Renk Körlüğü Şiddeti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSize_DisplayName",
+      "source_hash": "0x5FE1DE1C",
+      "source": "Controller Cursor Size",
+      "target": "Kontrolcü İmleç Boyutu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UIRadialCloseCameraDelay_DisplayName",
+      "source_hash": "0x7129889B",
+      "source": "Controller Radial Close Camera Delay",
+      "target": "Kontrolcü Radyal Menü Kamera Gecikmesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSpeed_DisplayName",
+      "source_hash": "0xE76DC142",
+      "source": "Controller UI Cursor Speed",
+      "target": "Kontrolcü Arayüz İmleç Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSpeedHovered_DisplayName",
+      "source_hash": "0x803D0603",
+      "source": "Controller UI Hovered Cursor Speed",
+      "target": "Kontrolcü Üzerinde İmleç Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UIScrollSpeed_DisplayName",
+      "source_hash": "0xCA93A983",
+      "source": "Controller UI Scroll Speed",
+      "target": "Kontrolcü Arayüz Kaydırma Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "SubtitleText_Options_Index1_Label",
+      "source_hash": "0x380F3E6F",
+      "source": "Default",
+      "target": "Varsayılan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UIRadialCloseCameraDelay_DisplayDescription",
+      "source_hash": "0xF4073DC4",
+      "source": "Delay after closing a radial menu until camera control is given back to the player.",
+      "target": "Radyal menü kapatıldıktan sonra kamera kontrolünün oyuncuya geri verilmesine kadar geçen gecikme.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSize_DisplayDescription",
+      "source_hash": "0x6A8E8D6C",
+      "source": "Determines how large your cursor is when using a controller. This may only work with some types of modes and cursors.",
+      "target": "Kontrolcü kullanırken imlecinin ne kadar büyük olacağını belirler. Bu yalnızca bazı mod ve imleç türlerinde çalışabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UIInteractionRadialStick_DisplayDescription",
+      "source_hash": "0x9B911341",
+      "source": "Determines which joystick to use when selecting items from an interaction radial menu on controllers.",
+      "target": "Kontrolcüde etkileşim radyal menüsünden öğe seçerken hangi çubuğun kullanılacağını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ColorblindMode_Options_Index1_Label",
+      "source_hash": "0x362C7B7F",
+      "source": "Deuteranopia",
+      "target": "Döteranopi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "DialogSubtitles_DisplayName",
+      "source_hash": "0xD03DAFA7",
+      "source": "Dialog Subtitles",
+      "target": "Diyalog Altyazıları",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "FlashlightFlicker_DisplayDescription",
+      "source_hash": "0xBF5197BE",
+      "source": "Disabling this will entirely remove flashlight and lantern flickering during certain events.",
+      "target": "Bunu devre dışı bırakmak, belirli olaylar sırasında el feneri ve fener titreşimini tamamen kaldırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "NoVomit_DisplayName",
+      "source_hash": "0xC21CEDFF",
+      "source": "Emetophobia Mode",
+      "target": "Emetofobi Modu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "FlashlightFlicker_DisplayName",
+      "source_hash": "0xD1985837",
+      "source": "Flashlight Flickering",
+      "target": "El Feneri Titreşimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "CameraShake_DisplayDescription",
+      "source_hash": "0x4CD49112",
+      "source": "Increase or reduce the amount of camera shake you experience. This includes world effects like explosion shake, but also camera movements from first-person animations.",
+      "target": "Yaşadığın kamera sarsıntısı miktarını artırır veya azaltır. Buna patlama sarsıntısı gibi dünya efektlerinin yanı sıra birinci şahıs animasyonlarındaki kamera hareketleri de dahildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UIInteractionRadialStick_DisplayName",
+      "source_hash": "0x481BDD32",
+      "source": "Interaction Radial Menu Joystick",
+      "target": "Etkileşim Radyal Menüsü Çubuğu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "Language_DisplayName",
+      "source_hash": "0x10E005DE",
+      "source": "Language",
+      "target": "Dil",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "SubtitleText_Options_Index3_Label",
+      "source_hash": "0x6095AB9E",
+      "source": "Large",
+      "target": "Büyük",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSize_Options_Index2_Label",
+      "source_hash": "0x6095AB9E",
+      "source": "Large",
+      "target": "Büyük",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "LargerText_DisplayName",
+      "source_hash": "0xCF6BAAAD",
+      "source": "Larger Text Size",
+      "target": "Daha Büyük Metin",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UIInteractionRadialStick_Options_Index0_Label",
+      "source_hash": "0x27CFEB88",
+      "source": "Left",
+      "target": "Sol",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "SubtitleText_Options_Index2_Label",
+      "source_hash": "0xCECAF0E2",
+      "source": "Medium",
+      "target": "Orta",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSize_Options_Index1_Label",
+      "source_hash": "0xCECAF0E2",
+      "source": "Medium",
+      "target": "Orta",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ColorblindMode_Options_Index0_Label",
+      "source_hash": "0x31EBEF0D",
+      "source": "Off",
+      "target": "Kapalı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ColorblindMode_Options_Index2_Label",
+      "source_hash": "0xA0A2ACD7",
+      "source": "Protanopia",
+      "target": "Protanopi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UIInteractionRadialStick_Options_Index1_Label",
+      "source_hash": "0x4F866C29",
+      "source": "Right",
+      "target": "Sağ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ShortHoldInteraction_DisplayName",
+      "source_hash": "0xD72EE340",
+      "source": "Shorter Hold Interaction",
+      "target": "Kısa Basılı Tutma Etkileşimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "SubtitleText_Options_Index0_Label",
+      "source_hash": "0x000ACF82",
+      "source": "Small",
+      "target": "Küçük",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSize_Options_Index0_Label",
+      "source_hash": "0x000ACF82",
+      "source": "Small",
+      "target": "Küçük",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "StaticInteractPrompt_DisplayName",
+      "source_hash": "0x70EF5C74",
+      "source": "Static Interact Prompt",
+      "target": "Sabit Etkileşim İstemi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "SubtitleBackground_DisplayName",
+      "source_hash": "0x48FD00D0",
+      "source": "Subtitle Background",
+      "target": "Altyazı Arka Planı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "SubtitleDirection_DisplayName",
+      "source_hash": "0x70D5A042",
+      "source": "Subtitle Direction",
+      "target": "Altyazı Yönü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "SubtitleText_DisplayName",
+      "source_hash": "0x604D3232",
+      "source": "Subtitle Text Size",
+      "target": "Altyazı Metin Boyutu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ShortHoldInteraction_DisplayDescription",
+      "source_hash": "0x025D3A94",
+      "source": "This decreases the time the button has to be held for a hold-button interaction to complete.",
+      "target": "Basılı tutma gerektiren bir etkileşimin tamamlanması için düğmenin basılı tutulması gereken süreyi azaltır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "LargerText_DisplayDescription",
+      "source_hash": "0x8CEDA04A",
+      "source": "This increases the size of text on terminals and a few other places, where possible. (This will not enlarge all text at this time.)",
+      "target": "Mümkün olan yerlerde terminallerdeki ve birkaç diğer alandaki metin boyutunu büyütür. (Şu an için tüm metinleri büyütmez.)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ToggleCrouch_DisplayDescription",
+      "source_hash": "0xD94DB3C1",
+      "source": "This option allows Crouch to be pressed instead of held in order to activate it.",
+      "target": "Bu seçenek, Çömelme eylemini etkinleştirmek için basılı tutmak yerine bir kez basılmasını sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ToggleSprint_DisplayDescription",
+      "source_hash": "0xA5CC27FD",
+      "source": "This option allows Sprint to be pressed instead of held in order to activate it.",
+      "target": "Bu seçenek, Koşma eylemini etkinleştirmek için basılı tutmak yerine bir kez basılmasını sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ToggleAim_DisplayDescription",
+      "source_hash": "0x59FEAE52",
+      "source": "This option allows Squinting/Aiming to be pressed instead of held in order to activate it.",
+      "target": "Bu seçenek, Göz Kısma/Nişan Alma eylemini etkinleştirmek için basılı tutmak yerine bir kez basılmasını sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ToggleShield_DisplayDescription",
+      "source_hash": "0xF52D8F00",
+      "source": "This option allows blocking with a shield to be pressed instead of held in order to activate it.",
+      "target": "Bu seçenek, kalkanla bloklama yapmak için basılı tutmak yerine bir kez basılmasını sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ToggleGear_DisplayDescription",
+      "source_hash": "0xB7054098",
+      "source": "This option allows certain special activated items to be pressed instead of held in order to activate them.",
+      "target": "Bu seçenek, belirli özel etkinleştirilen eşyaları kullanmak için basılı tutmak yerine bir kez basılmasını sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "AimAssistInteraction_DisplayDescription",
+      "source_hash": "0x249D5D13",
+      "source": "This option will make pickup interactions easier, not requiring as much precision when looking at items. Disable this to use the classic interaction system.",
+      "target": "Bu seçenek, eşyalara bakarken fazla hassasiyet gerektirmeden yerden alma etkileşimlerini kolaylaştırır. Klasik etkileşim sistemini kullanmak için bunu devre dışı bırak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "StaticInteractPrompt_DisplayDescription",
+      "source_hash": "0xE951A664",
+      "source": "This setting prevents the interaction prompt from moving around the screen or trying to stay lined up on the object.",
+      "target": "Bu ayar, etkileşim isteminin ekranda hareket etmesini veya nesneyle hizalı kalmaya çalışmasını engeller.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UIScrollSpeed_DisplayDescription",
+      "source_hash": "0xF09D3C82",
+      "source": "This will change how fast menus scroll with the right stick on a controller.",
+      "target": "Kontrolcüdeki sağ çubukla menülerin ne kadar hızlı kaydırılacağını değiştirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSpeedHovered_DisplayDescription",
+      "source_hash": "0xE76DA26F",
+      "source": "This will change how fast the controller software cursor moves when hovering over a UI item.",
+      "target": "Bir arayüz öğesinin üzerindeyken kontrolcü yazılım imlecinin ne kadar hızlı hareket edeceğini değiştirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "UICursorSpeed_DisplayDescription",
+      "source_hash": "0xC15F7FC7",
+      "source": "This will change how fast the controller software cursor moves.",
+      "target": "Kontrolcü yazılım imlecinin ne kadar hızlı hareket edeceğini değiştirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ColorblindStrength_DisplayDescription",
+      "source_hash": "0xF1B9A1FD",
+      "source": "This will determine how strong to make the colorblind filter.",
+      "target": "Renk körlüğü filtresinin ne kadar güçlü olacağını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "SubtitleText_DisplayDescription",
+      "source_hash": "0xD62EAE26",
+      "source": "This will determine the font size of subtitles. If you are having trouble reading the subtitles at their default size, increase this value.",
+      "target": "Altyazıların yazı tipi boyutunu belirler. Varsayılan boyutta altyazıları okumakta zorlanıyorsan bu değeri artır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "SubtitleBackground_DisplayDescription",
+      "source_hash": "0x490AB832",
+      "source": "This will determine the opacity of the background of subtitles. Setting this to zero will remove the background and may make subtitles more difficult to read.",
+      "target": "Altyazı arka planının opaklığını belirler. Sıfıra ayarlamak arka planı kaldırır ve altyazıların okunmasını zorlaştırabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "DialogSubtitles_DisplayDescription",
+      "source_hash": "0x18DFF87E",
+      "source": "This will display subtitles where possible, particularly focused on character dialog, but may not always encompass all potential dialog and enemy combat dialog.",
+      "target": "Mümkün olan yerlerde, özellikle karakter diyaloglarına odaklanan altyazıları gösterir; ancak her zaman tüm olası diyalogları ve düşman çatışma diyaloglarını kapsamayabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "SubtitleDirection_DisplayDescription",
+      "source_hash": "0xB01CD7B3",
+      "source": "This will show a directional arrow indicating where the source of a sound is when a subtitle appears.",
+      "target": "Altyazı göründüğünde sesin kaynağının yönünü gösteren bir yön oku gösterir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ColorblindMode_DisplayDescription",
+      "source_hash": "0x4D86A3AB",
+      "source": "This will tint the screen to make certain colors more vivid or more distinct from one another, depending on your type of colorblindness.",
+      "target": "Renk körlüğü türüne bağlı olarak belirli renkleri daha canlı veya birbirinden daha ayırt edilebilir kılmak için ekranı renklendirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "NoNeedles_DisplayDescription",
+      "source_hash": "0x9182056D",
+      "source": "This will turn off any syringe related visual and sound effects.",
+      "target": "Şırıngayla ilgili tüm görsel ve ses efektlerini kapatır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "NoVomit_DisplayDescription",
+      "source_hash": "0xD31E29D2",
+      "source": "This will turn off any vomit related visual and sound effects. Not retroactive.",
+      "target": "Kusmayla ilgili tüm görsel ve ses efektlerini kapatır. Geriye dönük işlemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "Arachnophobia_DisplayDescription",
+      "source_hash": "0x069CCED3",
+      "source": "This will turn off certain spider-like elements of certain enemies.",
+      "target": "Belirli düşmanların örümcek benzeri bazı unsurlarını kapatır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ToggleAim_DisplayName",
+      "source_hash": "0xBB4155A0",
+      "source": "Toggle Aiming",
+      "target": "Nişan Almayı Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ToggleCrouch_DisplayName",
+      "source_hash": "0xFD1A296B",
+      "source": "Toggle Crouch",
+      "target": "Çömelmeyi Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ToggleShield_DisplayName",
+      "source_hash": "0x0BF7A14E",
+      "source": "Toggle Shield Block",
+      "target": "Kalkan Bloğunu Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ToggleGear_DisplayName",
+      "source_hash": "0x1A2DB2C5",
+      "source": "Toggle Special Gear",
+      "target": "Özel Ekipmanı Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ToggleSprint_DisplayName",
+      "source_hash": "0x2F0A0196",
+      "source": "Toggle Sprint",
+      "target": "Koşmayı Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "ColorblindMode_Options_Index3_Label",
+      "source_hash": "0x396CF837",
+      "source": "Tritanopia",
+      "target": "Tritanopi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AccessibilitySettings",
+      "key": "NoNeedles_DisplayName",
+      "source_hash": "0xF7D9A811",
+      "source": "Trypanophobia Mode",
+      "target": "Tripanofobi Modu",
+      "status": "translated"
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_Compendium__part02",
+  "namespace": "DT_Compendium",
+  "part": 2,
+  "entries": [
+    {
+      "namespace": "DT_Compendium",
+      "key": "FogPeccary_Sections_Index0_SectionText",
+      "source_hash": "0x72185EC6",
+      "source": "DESIGNATION: Crucis (AG/CA/EX/IN)\r\n\r\nCONTAINMENT PROTOCOL: As with the originating Flathill Event, containment of IS-0178-I requires a full spectrum perforation suppression network with node-based, failsafe power supplies, located at least 2000m from any and all known telluric and/or geomagnetic focal points.\r\n\r\nStaff working with or near unsuppressed IS-0178-I specimens should also be aware the entity can emit a localized 'fog' with significant perforational characteristics. Although permanent dimensional phasing has not been observed, there is a serious risk of disorientation and equipment loss.\r\n\r\nPreliminary research by Dr. Idris Manbanko into IS-0178-A's transformative response to certain A1 foods 'indicates a hyper-potentiation of the entity's already accelerated evolutionary pace'. Manbanko has further speculated that the interaction of these two biospheres 'may represent the mutual amplification of two intentional systems'. The accuracy of this observation remains uncertain.",
+      "target": "SINIFLANDIRMA: Crucis (AG/CA/EX/IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: Kaynak Flathill Olayı'nda olduğu gibi, IS-0178-I'nın muhafazası da bilinen tüm tellürik ve/veya jeomanyetik odak noktalarından en az 2000 m uzakta konumlandırılmış, düğüm tabanlı ve arıza korumalı güç kaynaklarına sahip tam spektrumlu bir perforasyon bastırma ağı gerektirir.\r\n\r\nBastırılmamış IS-0178-I örnekleriyle veya yakınında çalışan personel, varlığın belirgin perforasyon özelliklerine sahip yerel bir 'sis' yayabileceğinin de farkında olmalıdır. Kalıcı boyutsal faz kayması gözlemlenmemiş olsa da ciddi yönelim bozukluğu ve ekipman kaybı riski mevcuttur.\r\n\r\nDr. Idris Manbanko'nun IS-0178-A'nın belirli A1 gıdalarına verdiği dönüştürücü tepki üzerine yaptığı ön araştırmalar, 'varlığın zaten hızlanmış olan evrimsel temposunda aşırı bir güçlenmeye işaret etmektedir'. Manbanko ayrıca bu iki biyosfer arasındaki etkileşimin 'iki kasıtlı sistemin karşılıklı olarak birbirini büyütmesini temsil ediyor olabileceğini' öne sürmüştür. Bu gözlemin doğruluğu hâlâ belirsizdir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Assassin_Sections_Index0_SectionText",
+      "source_hash": "0x63D8F3C8",
+      "source": "DESIGNATION: Crucis (AG/CA/IF)\r\n\r\nCONTAINMENT PROTOCOL: Standards for the safe immurement of IS-0139 subjects are currently under assessment by GISE. The following are provisional and do not constitute official GISP standards:\r\n\r\n- Full viral and pathogenic biohazard containment\r\n- Electrical insulation rated to 2MV\r\n- Motion-triggered IR monitoring\r\n- Grade 2 blast dampening",
+      "target": "SINIFLANDIRMA: Crucis (AG/CA/IF)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0139 öznelerinin güvenli tecridine yönelik standartlar şu anda GISE tarafından değerlendirilmektedir. Aşağıdakiler geçicidir ve resmî GISP standartlarını teşkil etmez:\r\n\r\n- Tam viral ve patojenik biyolojik tehlike muhafazası\r\n- 2 MV değerine kadar elektrik yalıtımı\r\n- Hareketle tetiklenen kızılötesi izleme\r\n- 2. Sınıf patlama sönümleme",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Snowman_Sections_Index0_SectionText",
+      "source_hash": "0xACE14A32",
+      "source": "DESIGNATION: Crucis (AG/CA/PY)\r\n\r\nCONTAINMENT PROTOCOL: IS-0127 must be stored in a hermetically sealed environment away from any and all sources of moisture, at a temperature of 2° C, varying by no more than 0.5° C.\r\n\r\nIf contained in proximity to a target, the target must be stored at 0° C or lower. Under no circumstances should IS-0127 ever be brought within 100cm of the central 'face' region of a target. Further, researchers are advised to keep IS-0127 away from all human or humanoid faces generally.\r\n\r\nIn the event of IS-0127 successfully unifying with a target, containment of the activated entity should only be undertaken by armed Gatekeeper staff.\r\n\r\nResearch personnel are to be aware that the entity appears to treat children under 12 years of age with an entirely separate personality, and exhibits none of the hostility markers seen when engaging with older children or adults.",
+      "target": "SINIFLANDIRMA: Crucis (AG/CA/PY)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0127, her türlü nem kaynağından uzak, hermetik olarak mühürlenmiş bir ortamda, en fazla 0,5° C sapmayla 2° C sıcaklıkta saklanmalıdır.\r\n\r\nBir hedefin yakınında muhafaza ediliyorsa, hedef 0° C veya daha düşük sıcaklıkta tutulmalıdır. IS-0127 hiçbir koşulda bir hedefin merkezî 'yüz' bölgesine 100 cm'den fazla yaklaştırılmamalıdır. Ayrıca araştırmacıların IS-0127'yi genel olarak tüm insan veya insansı yüzlerden uzak tutmaları tavsiye edilir.\r\n\r\nIS-0127'nin bir hedefle başarıyla birleşmesi durumunda, etkinleşen varlığın muhafazası yalnızca silahlı Geçit Bekçisi personeli tarafından üstlenilmelidir.\r\n\r\nAraştırma personeli, varlığın 12 yaşın altındaki çocuklara tamamen farklı bir kişilikle yaklaştığını ve daha büyük çocuklar ya da yetişkinlerle etkileşime girdiğinde görülen düşmanlık belirtilerinin hiçbirini sergilemediğini bilmelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MagmaSkink_Sections_Index0_SectionText",
+      "source_hash": "0x016A1E73",
+      "source": "DESIGNATION: Crucis (AG/EH)\r\n\r\nCONTAINMENT PROTOCOL: Auxiliary precautions above and beyond those required for safe containment of IS-0128-B's precursor are currently being assessed. Like those for IS-0173-H, construction recommendations under review include techniques borrowed from industrial steel manufacturing, and in the specific case of IS-0128-B, high temperature plasma storage.",
+      "target": "SINIFLANDIRMA: Crucis (AG/EH)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0128-B'nin öncülünün güvenli muhafazası için gerekenlerin ötesindeki ek önlemler şu anda değerlendirilmektedir. IS-0173-H için olanlara benzer biçimde, incelenmekte olan inşa önerileri arasında endüstriyel çelik üretiminden uyarlanan teknikler ve IS-0128-B özelinde yüksek sıcaklıkta plazma depolama yer almaktadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "VolatilePeccary_Sections_Index0_SectionText",
+      "source_hash": "0x1575A440",
+      "source": "DESIGNATION: Crucis (AG/EH)\r\n\r\nCONTAINMENT PROTOCOL: Enhanced by the entropic delta between Anteverse 2 and our own, IS-0178-G's exceptional aggression and speed render any attempt to research conscious specimens impossible.\r\n\r\nThis entity is to be kept permanently sedated under full IS-0178 containment by the order of the GATE Executive Committee. Research areas are to be covered with anti-corrosive coatings, and all personnel must observe full decontamination after exposure.",
+      "target": "SINIFLANDIRMA: Crucis (AG/EH)\r\n\r\nMUHAFAZA PROTOKOLÜ: Anteverse 2 ile kendi evrenimiz arasındaki entropik fark sayesinde güçlenen IS-0178-G'nin olağanüstü saldırganlığı ve hızı, bilinci açık örnekler üzerinde araştırma yapmaya yönelik her türlü girişimi imkânsız kılmaktadır.\r\n\r\nBu varlık, GATE Yürütme Komitesi'nin emriyle tam IS-0178 muhafazası altında kalıcı olarak sakinleştirilmiş hâlde tutulacaktır. Araştırma alanları aşınmaya karşı dirençli kaplamalarla kaplanmalı ve tüm personel maruziyet sonrasında tam arındırma uygulamalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MagmaPest_Sections_Index0_SectionText",
+      "source_hash": "0x6DD3E78D",
+      "source": "DESIGNATION: Crucis (AG/EH)\r\n\r\nCONTAINMENT PROTOCOL: In addition to the precautions recommended for any IS-0173 variant, all containment structures for IS-0173-H require a ceramic refractory coating on internal surfaces. Material construction standards are currently under review, but equivalent to or higher than an electric arc furnace. All flammable materials are expressly forbidden within IS-0173-H containment.",
+      "target": "SINIFLANDIRMA: Crucis (AG/EH)\r\n\r\nMUHAFAZA PROTOKOLÜ: Herhangi bir IS-0173 varyantı için önerilen önlemlere ek olarak, IS-0173-H'ye ait tüm muhafaza yapılarının iç yüzeylerinde seramik refrakter kaplama bulunması zorunludur. Malzeme inşa standartları hâlen incelenmektedir, ancak bir elektrik ark ocağına eşdeğer veya daha yüksek düzeydedir. IS-0173-H muhafaza alanı içinde her türlü yanıcı madde kesinlikle yasaktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PeccarySow_Sections_Index0_SectionText",
+      "source_hash": "0x916A910F",
+      "source": "DESIGNATION: Crucis (AG/EN)\r\n\r\nCONTAINMENT PROTOCOL: According to GISP 3.2 provisions, conventional IS-0178 containment design is sufficient for IS-0178-F. However researchers must observe the following personal precautions in the presence of the entity:\r\n\r\n- Any attempt to extract or otherwise harvest bodily fluids from IS-0178-F should only be conducted when the subject has been exposed to approved pheromonic suppressants\r\n- Do not attempt to imbibe fluids from IS-0178-F under any circumstances",
+      "target": "SINIFLANDIRMA: Crucis (AG/EN)\r\n\r\nMUHAFAZA PROTOKOLÜ: GISP 3.2 hükümlerine göre geleneksel IS-0178 muhafaza tasarımı IS-0178-F için yeterlidir. Ancak araştırmacılar varlığın huzurunda aşağıdaki kişisel önlemlere uymak zorundadır:\r\n\r\n- IS-0178-F'den vücut sıvısı çıkarma veya başka şekilde hasat etme girişimleri yalnızca özne onaylı feromon baskılayıcılara maruz bırakıldığında yapılmalıdır\r\n- IS-0178-F'den elde edilen sıvıları hiçbir koşulda içmeye kalkışmayınız",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Exor_Sections_Index0_SectionText",
+      "source_hash": "0xCF7D066B",
+      "source": "DESIGNATION: Crucis (AG/EN/IN)\r\n\r\nCONTAINMENT PROTOCOLS: All containment facilities for IS-0184-A require Grade 4 impact shielding and/or Grade 5 blast dampening in accordance with GISP ratings. All personnel conducting research on this subject must wear Grade 4 body armor with full electrical grounding, even when subject is sedated or unconscious. Direct interaction in any state is not advised.\r\n\r\nIS-0184-A should not be exposed to any flammable materials. Feed remotely.",
+      "target": "SINIFLANDIRMA: Crucis (AG/EN/IN)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0184-A için tüm muhafaza tesisleri GISP derecelendirmelerine uygun olarak 4. Sınıf darbe kalkanı ve/veya 5. Sınıf patlama sönümleme gerektirir. Bu özne üzerinde araştırma yürüten tüm personel, özne sakinleştirilmiş veya bilinci kapalı olsa dahi tam elektrik topraklamalı 4. Sınıf vücut zırhı giymelidir. Hiçbir durumda doğrudan etkileşim önerilmez.\r\n\r\nIS-0184-A hiçbir yanıcı maddeye maruz bırakılmamalıdır. Uzaktan besleyiniz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Exor_Volatile_Sections_Index0_SectionText",
+      "source_hash": "0x6D28FBB0",
+      "source": "DESIGNATION: Crucis (AG/EN/IN)\r\n\r\nCONTAINMENT PROTOCOLS: Full assessment of IS-0184-E immurement protocols: pending.\r\n\r\nThe origin of 0184-E's transformation is presumed to lie in fungal pathogens spread from Anteverse 2. These pathogens have themselves undergone significant mutation since prolifertating through Mist Reactor and beyond. Staff are advised that previous safety directives may be no longer be reliable. \r\n\r\nAny personnel interacting with 0184-E should wear complete radiological and fungal protection at all times. However, any encounter with IS-0184-E under anything less than full physical restraint, total sedation and/or complete discontinuation of life signs is highly discouraged to prevent irrevocable harm to researchers.\r\n\r\nProvisional storage protocols for this entity stipulate Grade 2 concrete-reinforced radiation shielding for all sites, and extremely small containment spaces to limit the entities achievable kinetic velocity.",
+      "target": "SINIFLANDIRMA: Crucis (AG/EN/IN)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0184-E tecrit protokollerinin tam değerlendirmesi: bekleniyor.\r\n\r\n0184-E'nin dönüşümünün kökeninin Anteverse 2'den yayılan mantar patojenlerine dayandığı varsayılmaktadır. Bu patojenler Sis Reaktörü boyunca ve ötesinde çoğaldıklarından bu yana ciddi mutasyonlar geçirmiştir. Personele önceki güvenlik yönergelerinin artık güvenilir olmayabileceği bildirilir.\r\n\r\n0184-E ile etkileşime giren tüm personel her zaman eksiksiz radyolojik ve mantar koruması giymelidir. Bununla birlikte araştırmacılara geri döndürülemez zarar verilmesini önlemek için, tam fiziksel kısıtlama, tam sedasyon ve/veya yaşam belirtilerinin tamamen sona erdirilmesi dışındaki herhangi bir durumda IS-0184-E ile karşılaşmaktan şiddetle kaçınılmalıdır.\r\n\r\nBu varlık için geçici depolama protokolleri, tüm sahalar için 2. Sınıf beton takviyeli radyasyon kalkanı ve varlığın ulaşabileceği kinetik hızı sınırlamak amacıyla son derece küçük muhafaza alanları şart koşmaktadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ExorMonk_Sections_Index0_SectionText",
+      "source_hash": "0x47D776A6",
+      "source": "DESIGNATION: Crucis (AG/GW/IN/R)\r\n\r\nCONTAINMENT PROTOCOLS: All IS-0184-B subjects require heavy shielding and perforation-suppressing containment. All immurement sites must avoid geomagnetically and tellurically active locations.\r\n\r\nFail-safe connection to back-up power is required at all times, as even a micro-lapse in suppression fields risks containment failure. The subject cannot be approached unless sedated, and should be fed remotely.",
+      "target": "SINIFLANDIRMA: Crucis (AG/GW/IN/R)\r\n\r\nMUHAFAZA PROTOKOLLERİ: Tüm IS-0184-B özneleri ağır kalkanlama ve perforasyon bastırıcı muhafaza gerektirir. Tüm tecrit sahaları jeomanyetik ve tellürik olarak aktif konumlardan kaçınmalıdır.\r\n\r\nBastırma alanlarındaki en ufak bir kesinti bile muhafaza arızası riski taşıdığından yedek güce her zaman arıza korumalı bağlantı zorunludur. Özneye sakinleştirilmediği sürece yaklaşılamaz ve uzaktan beslenmelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ExorPikeman_Sections_Index0_SectionText",
+      "source_hash": "0xD7DE6325",
+      "source": "DESIGNATION: Crucis (AG/GW/IN/R)\r\n\r\nCONTAINMENT PROTOCOLS: IS-0184-D must be kept in geomagnetically isolated conditions with permanent, fail-safe connection to back-up power. Full-spectrum perforation-suppressive measures must be observed at all times within 20 meters of the entity, as with the closely related IS-0184-B.\r\n\r\nFurther, IS-0184-D must not be permitted near sticks, branches, short poles, pikes, long-handled tools or any implement it might use as a weapon.",
+      "target": "SINIFLANDIRMA: Crucis (AG/GW/IN/R)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0184-D, yedek güce kalıcı ve arıza korumalı bağlantıyla jeomanyetik olarak yalıtılmış koşullarda tutulmalıdır. Yakın akrabası IS-0184-B'de olduğu gibi, varlığın 20 metre yakınında her zaman tam spektrumlu perforasyon bastırıcı önlemler uygulanmalıdır.\r\n\r\nAyrıca IS-0184-D'nin sopa, dal, kısa sırık, kargı, uzun saplı alet veya silah olarak kullanabileceği herhangi bir gerecin yakınına yaklaşmasına izin verilmemelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Skink_Sections_Index0_SectionText",
+      "source_hash": "0x16E59714",
+      "source": "DESIGNATION: Crucis (AG/IN)\r\n\r\nCONTAINMENT PROTOCOL: A previously identified, albeit unstudied entity from Anteverse 21, IS-0128 appears to be an extremophile organism with an affinity for radioactive environs.\r\n\r\nImmurement protocols for this entity have not yet been promulgated, but high-strength netting with electrical discharge appears to effectively contain IS-0128 for a short duration. After successive shocks, the creature can be picked up safely. Regardless, staff are advised to avoid the creature's acidic regurgitation at all costs.",
+      "target": "SINIFLANDIRMA: Crucis (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: Anteverse 21'den daha önce tanımlanmış ancak incelenmemiş bir varlık olan IS-0128, radyoaktif ortamlara yatkınlığı bulunan ekstremofil bir organizma gibi görünmektedir.\r\n\r\nBu varlık için tecrit protokolleri henüz yayımlanmamıştır; ancak elektrik deşarjlı yüksek mukavemetli ağların IS-0128'i kısa süreliğine etkili biçimde muhafaza ettiği görülmektedir. Art arda gelen şokların ardından yaratık güvenle ele alınabilir. Yine de personele, ne pahasına olursa olsun yaratığın asidik kusmuğundan kaçınması tavsiye edilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SpeedyLamogi_Sections_Index0_SectionText",
+      "source_hash": "0x2550B020",
+      "source": "DESIGNATION: Crucis (AG/IN)\r\n\r\nCONTAINMENT PROTOCOL: A subject of active research, IS-0307-B's securement procedures remain under advisement. However, in addition to recommended protocols for IS-0307-A, suggested precautions include:\r\n\r\n- Ensure containment volumes for IS-0307-B subjects are separated by at least 100ft from all EN, GW or IF subjects\r\n- Limit containment volume to 6x6ft to impede movement\r\n\r\nContrary to earlier suppositions, IS-0307 variants are now believed to have reacted to a bosonic organism introduced to IS-0083. Although the manner of infection is not yet understood, the suspected vector is IS-0235, which was contained in an adjacent cell.",
+      "target": "SINIFLANDIRMA: Crucis (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: Aktif bir araştırma konusu olan IS-0307-B'nin emniyete alınma prosedürleri değerlendirme aşamasındadır. Ancak IS-0307-A için önerilen protokollere ek olarak tavsiye edilen önlemler şunlardır:\r\n\r\n- IS-0307-B öznelerine ait muhafaza hacimlerinin tüm EN, GW veya IF öznelerinden en az 100 ft uzaklıkta olmasını sağlayınız\r\n- Hareketi kısıtlamak için muhafaza hacmini 6x6 ft ile sınırlayınız\r\n\r\nÖnceki varsayımların aksine, IS-0307 varyantlarının artık IS-0083'e dâhil olmuş bozonik bir organizmaya tepki verdiğine inanılmaktadır. Enfeksiyon biçimi henüz anlaşılmamış olsa da şüpheli taşıyıcı, bitişik bir hücrede muhafaza edilen IS-0235'tir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ArmoredExor_Sections_Index0_SectionText",
+      "source_hash": "0x626F114F",
+      "source": "DESIGNATION: Crucis (AG/IN)\r\n\r\nCONTAINMENT PROTOCOL: All IS-0184C containment sites must employ Grade 5 impact shielding, heavy blast dampening and electrical grounding rated to 2MW, with full acoustic baffling and an approved one-way accession portal.\r\n\r\nHowever, the combination of heavy chitnous armor, bioelectrical tracking projectiles and ultrasonic vocalizations has, in practice, meant that anything less than permanent sedation of IS-0184C carries considerable risk of injury or death to assigned researchers.\r\n\r\nThe subject is the most aggressive and destructive known variant of IS-0184A and IS-0184B, and provides further evidence for a growing weight of GATE research that indicates the intervention of an external agent in the evoution of this lifeform.",
+      "target": "SINIFLANDIRMA: Crucis (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: Tüm IS-0184C muhafaza sahaları; tam akustik yalıtım ve onaylı tek yönlü erişim portalıyla birlikte 5. Sınıf darbe kalkanı, ağır patlama sönümleme ve 2 MW değerinde elektrik topraklaması kullanmalıdır.\r\n\r\nBununla birlikte ağır kitin zırh, biyoelektrik güdümlü mermiler ve ultrasonik seslendirmelerin birleşimi, pratikte IS-0184C'nin kalıcı sedasyonunun altındaki her durumun görevli araştırmacılar için ciddi yaralanma veya ölüm riski taşıması anlamına gelmektedir.\r\n\r\nÖzne, IS-0184A ve IS-0184B'nin bilinen en saldırgan ve yıkıcı varyantıdır ve bu yaşam formunun evriminde dışsal bir etkenin müdahalesine işaret eden giderek artan GATE araştırma bulgularına yeni bir kanıt sunmaktadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "PlatedLamogi_Sections_Index0_SectionText",
+      "source_hash": "0xA2B23093",
+      "source": "DESIGNATION: Crucis (AG/IN)\r\n\r\nCONTAINMENT PROTOCOL: Although official precautions for securing IS-0307-C are still being formulated, GATE's draft recommendations include baseline IS-0307 protocols, and additionally:\r\n\r\n- Structural hardening of walls, floors, doors, and any architectural features within 3ft of the ground\r\n- Isolation from strong magnetic fields\r\n- Regular lubrication\r\n\r\nLike IS-0307-A and -B variants, the subject is suspected of being a vector for an aggressive pathogen (see IS-0083 and IS-0235), which is transmitted by means as-yet unknown. All IS-0307-C subjects should be contained at least 100ft from any EN, GW or IF entities, and treated by Level 3 GISP pathogenic and infectious biohazard protocols.",
+      "target": "SINIFLANDIRMA: Crucis (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0307-C'yi emniyete almaya yönelik resmî önlemler hâlen hazırlanmakta olsa da GATE'in taslak önerileri temel IS-0307 protokollerini ve bunlara ek olarak şunları içerir:\r\n\r\n- Duvarların, zeminlerin, kapıların ve yerden 3 ft yüksekliğe kadar olan tüm mimari unsurların yapısal olarak sertleştirilmesi\r\n- Güçlü manyetik alanlardan yalıtım\r\n- Düzenli yağlama\r\n\r\nIS-0307-A ve -B varyantları gibi, öznenin de henüz bilinmeyen yollarla bulaşan saldırgan bir patojenin (bkz. IS-0083 ve IS-0235) taşıyıcısı olduğundan şüphelenilmektedir. Tüm IS-0307-C özneleri herhangi bir EN, GW veya IF varlığından en az 100 ft uzakta muhafaza edilmeli ve 3. Düzey GISP patojenik ve bulaşıcı biyolojik tehlike protokollerine göre işlem görmelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "WinterSprite_Sections_Index0_SectionText",
+      "source_hash": "0x3FBCA448",
+      "source": "DESIGNATION: Crucis (AG/IN)\r\n\r\nCONTAINMENT PROTOCOL: Containment procedures for IS-0307 are part of an ongoing investigation led by Dr. Stern.\r\n\r\nWhile entirely effective containment protocols are not yet established, electromagnetic insulation and Faraday shielding is known to retard IS-0307's movement. When entering or egressing from such containment spaces, full spectrum EM-jamming equipment must be in operation.\r\n\r\nAny digital device, mechanism or hardware known to contain IS-0307 must be kept at least 40ft from unhardened video or digital equipment. ",
+      "target": "SINIFLANDIRMA: Crucis (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0307'ye yönelik muhafaza prosedürleri Dr. Stern liderliğinde yürütülen devam eden bir incelemenin parçasıdır.\r\n\r\nTamamen etkili muhafaza protokolleri henüz oluşturulmamış olsa da elektromanyetik yalıtım ve Faraday kalkanlamasının IS-0307'nin hareketini yavaşlattığı bilinmektedir. Bu tür muhafaza alanlarına girerken veya çıkarken tam spektrumlu EM karıştırıcı ekipman çalışır durumda olmalıdır.\r\n\r\nIS-0307 içerdiği bilinen herhangi bir dijital cihaz, mekanizma veya donanım, sertleştirilmemiş video veya dijital ekipmandan en az 40 ft uzakta tutulmalıdır. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Pest_Volatile_Sections_Index0_SectionText",
+      "source_hash": "0x05AC2888",
+      "source": "DESIGNATION: Crucis (AG/IN/EN)\r\n\r\nCONTAINMENT PROTOCOLS: Methods for approaching or studying IS-0173-C and other entities affected by 'volatile' phenomena are currently under investigation. The following provisional immurement standards are recommended:\r\n\r\n- Full viral and pathogenic biohazard containment, including corrosion resistant oxygen filters at all times.\r\n- Full body blast-resistant personal shielding.\r\n- Eyes and skin must remain covered at all times.\r\n- All storage sites should employ radiation shielding and grade 3 blast dampening.\r\n- All equipment must be irradiated in accordance with GISP decontamination procedures.",
+      "target": "SINIFLANDIRMA: Crucis (AG/IN/EN)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0173-C'ye ve 'uçucu' olgulardan etkilenen diğer varlıklara yaklaşma veya bunları inceleme yöntemleri hâlen araştırılmaktadır. Aşağıdaki geçici tecrit standartları önerilir:\r\n\r\n- Her zaman aşınmaya dayanıklı oksijen filtreleri dâhil olmak üzere tam viral ve patojenik biyolojik tehlike muhafazası.\r\n- Tüm vücudu kapsayan patlamaya dayanıklı kişisel kalkanlama.\r\n- Gözler ve cilt her zaman örtülü kalmalıdır.\r\n- Tüm depolama sahalarında radyasyon kalkanlaması ve 3. sınıf patlama sönümleme kullanılmalıdır.\r\n- Tüm ekipman GISP arındırma prosedürlerine uygun olarak ışınlanmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Peccary_Sections_Index0_SectionText",
+      "source_hash": "0x5ED25B59",
+      "source": "DESIGNATION: Crucis (AG/IN/PY)\r\n\r\nCONTAINMENT PROTOCOLS: Any containment space for IS-0178-A specimens must measure no more than 3x3m square, ensuring the subject is unable to attain a velocity greater than 5m/s.\r\n\r\nAll walls and flooring should be reinforced to GISP standards for blast shielding and be electrically grounded to 2MV. Subjects must be contained separately, and fed remotely.",
+      "target": "SINIFLANDIRMA: Crucis (AG/IN/PY)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0178-A örnekleri için hiçbir muhafaza alanı 3x3 m kareden büyük olmamalıdır; böylece öznenin 5 m/sn'den daha yüksek bir hıza ulaşması engellenmelidir.\r\n\r\nTüm duvarlar ve zeminler patlama kalkanlaması açısından GISP standartlarına göre güçlendirilmeli ve 2 MV değerinde elektrik topraklamasına sahip olmalıdır. Özneler ayrı ayrı muhafaza edilmeli ve uzaktan beslenmelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Composer_Sections_Index0_SectionText",
+      "source_hash": "0x4D774C72",
+      "source": "DESIGNATION: Crucis (AG/IV)\r\n\r\nCONTAINMENT PROTOCOL: Effective containment of non-adjusted IS-0064 specimens requires the facility be located at least 2000m from any perforation phenomenon. All locations are to be equipped with perforation-suppressing fields, back-up power and fully hermetically sealed. Acoustic baffling is recommended, as the long term effects of exposure to the Composer's 'songs' are currently unknown.",
+      "target": "SINIFLANDIRMA: Crucis (AG/IV)\r\n\r\nMUHAFAZA PROTOKOLÜ: Uyarlanmamış IS-0064 örneklerinin etkili biçimde muhafaza edilmesi, tesisin her türlü perforasyon olgusundan en az 2000 m uzakta konumlandırılmasını gerektirir. Tüm konumlar perforasyon bastırıcı alanlarla, yedek güçle donatılmalı ve tamamen hermetik olarak mühürlenmelidir. Besteci'nin 'şarkılarına' maruz kalmanın uzun vadeli etkileri şu anda bilinmediğinden akustik yalıtım önerilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "EnlightenedPest_Sections_Index0_SectionText",
+      "source_hash": "0x56D02FBC",
+      "source": "DESIGNATION: Crucis (AG/PY)\r\n\r\nCONTAINMENT PROTOCOL: All sites charged with holding IS-0173-F specimens must observe basic IS-0173-A protocols, and the following supplemental precautions:\r\n- Researchers are required to engage in 20 minutes of GATE-approved meditation activity before entering IS-0173-D containment\r\n- The following minerals are not permitted within 30 meters of IS-0173-F: Black Tourmaline, Hematite, Jasper\r\n- Avoid negative visualization, anxious distraction or prayer",
+      "target": "SINIFLANDIRMA: Crucis (AG/PY)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0173-F örneklerini barındırmakla görevli tüm sahalar temel IS-0173-A protokollerine ve aşağıdaki ek önlemlere uymalıdır:\r\n- Araştırmacıların IS-0173-D muhafaza alanına girmeden önce GATE onaylı 20 dakikalık meditasyon etkinliği yapması zorunludur\r\n- Şu minerallerin IS-0173-F'nin 30 metre yakınına sokulması yasaktır: Siyah Turmalin, Hematit, Jasper\r\n- Olumsuz imgelemeden, kaygılı dikkat dağınıklığından veya dua etmekten kaçınınız",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "RedChair_Sections_Index0_SectionText",
+      "source_hash": "0xB4E1D138",
+      "source": "DESIGNATION: Crucis (CA/EH/GW)\r\n\r\nCONTAINMENT PROTOCOLS: IS-0018 is to be kept in locked Crucis-level containment at all times. It may not be relocated, or its position shifted in any way without express permission of the GATE Executive Committee.\r\n\r\nResearch team staff may only approach IS-0018 when pursuing specific study objectives approved by the GATE Executive Committee. All such study is to be accompanied and monitored by a TransRecon unit of no fewer than four persons, equipped and armed according to manifest GCRF-ISP-0018A. Research team members must always be preceded by so-equipped TR team members if attempting to sit in the Red Chair.\r\n\r\nSitting, perching, lounging or loafing on or in the vicinity of IS-0018 is prohibited under all circumstances except those expressly provided for above.",
+      "target": "SINIFLANDIRMA: Crucis (CA/EH/GW)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0018 her zaman kilitli Crucis düzeyi muhafazada tutulacaktır. GATE Yürütme Komitesi'nin açık izni olmaksızın yeri değiştirilemez veya konumu hiçbir şekilde kaydırılamaz.\r\n\r\nAraştırma ekibi personeli, IS-0018'e yalnızca GATE Yürütme Komitesi tarafından onaylanan belirli inceleme hedeflerini yürütürken yaklaşabilir. Bu tür tüm incelemelere GCRF-ISP-0018A manifestosuna göre donatılmış ve silahlandırılmış en az dört kişilik bir TransRecon birimi eşlik etmeli ve gözetim sağlamalıdır. Kırmızı Sandalye'ye oturmaya teşebbüs eden araştırma ekibi üyelerinin önünde her zaman bu şekilde donatılmış TR ekibi üyeleri bulunmalıdır.\r\n\r\nYukarıda açıkça belirtilen durumlar dışında, IS-0018'in üzerinde veya yakınında oturmak, tünemek, uzanmak veya oyalanmak her koşulda yasaktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SunDisk_Sections_Index0_SectionText",
+      "source_hash": "0x2E237531",
+      "source": "DESIGNATION: Crucis (EN/EH/TL) [THEORIZED]\r\n\r\nCONTAINMENT PROTOCOL: Unconfirmed",
+      "target": "SINIFLANDIRMA: Crucis (EN/EH/TL) [TEORİK]\r\n\r\nMUHAFAZA PROTOKOLÜ: Doğrulanmamış",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "NighttimeAnom_Sections_Index0_SectionText",
+      "source_hash": "0x16127F6F",
+      "source": "DESIGNATION: Crucis (EN/IN/TL)\r\n\r\nCONTAINMENT PROTOCOLS: Pending.",
+      "target": "SINIFLANDIRMA: Crucis (EN/IN/TL)\r\n\r\nMUHAFAZA PROTOKOLLERİ: Beklemede.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TubofBlood_Sections_Index0_SectionText",
+      "source_hash": "0x52A7CBFC",
+      "source": "DESIGNATION: Crucis (GW/AG/IN)\r\n\r\nCONTAINMENT PROTOCOLS: Containment for IS-0013 may not be opened between the hours of 7pm to 7am under any circumstances. This directive overrides any previous or current GISP protocols. Cleaning should be conducted daily to prevent risk of decay and build up of bio-fluids.",
+      "target": "SINIFLANDIRMA: Crucis (GW/AG/IN)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0013'ün muhafazası 19.00 ile 07.00 saatleri arasında hiçbir koşulda açılamaz. Bu direktif önceki veya mevcut tüm GISP protokollerinin üzerinde yer alır. Çürüme ve biyolojik sıvı birikimi riskini önlemek için temizlik günlük olarak yapılmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ArcadeMachine_Sections_Index0_SectionText",
+      "source_hash": "0x941530C0",
+      "source": "DESIGNATION: Crucis (GW/EX/PY)\r\n\r\nCONTAINMENT PROTOCOL: IS-0083 is to be kept unpowered under Crucis containment protocols, except when being directly studied by Yellow Tier clearance staff and above.\r\n\r\nThe subject is only to be activated by TransRecon operatives fully trained in psycho-excursive protocols.",
+      "target": "SINIFLANDIRMA: Crucis (GW/EX/PY)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0083, Sarı Kademe ve üzeri yetkiye sahip personel tarafından doğrudan incelendiği zamanlar dışında Crucis muhafaza protokolleri kapsamında enerjisiz tutulacaktır.\r\n\r\nÖzne yalnızca psiko-gezinim protokolleri konusunda tam eğitimli TransRecon ajanları tarafından etkinleştirilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Threshold_Sections_Index0_SectionText",
+      "source_hash": "0x6C90BC25",
+      "source": "DESIGNATION: Crucis (LC/PY/EH)\r\n\r\nCONTAINMENT PROTOCOLS: Access to IS-0017 is granted only by express permission of Immurement Manager, T. Enderson. Personnel granted access are forbidden to pass through IS-0017.\r\n\r\nAny GATE staff determined to have breached these provisions will be subject to formal disciplinary proceedings, regardless of their mental state or recollection of events. Any investigation into the function of IS-0017 must conform with these protocols.",
+      "target": "SINIFLANDIRMA: Crucis (LC/PY/EH)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0017'ye erişim yalnızca Tecrit Müdürü T. Enderson'ın açık izniyle verilir. Erişim izni verilen personelin IS-0017'nin içinden geçmesi yasaktır.\r\n\r\nBu hükümleri ihlal ettiği belirlenen herhangi bir GATE personeli, zihinsel durumu veya olayları hatırlayıp hatırlamaması fark etmeksizin resmî disiplin işlemine tabi tutulacaktır. IS-0017'nin işlevine yönelik her türlü inceleme bu protokollere uymak zorundadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SecretProject_Sections_Index0_SectionText",
+      "source_hash": "0xFBFFE3D1",
+      "source": "DESIGNATION: Jura\r\n\r\nCONTAINMENT PROTOCOLS: All paperwork found from IS-0060 (paperwork referring to the \"Sector 13 Project\") is to be filed in a filing cabinet in the IS-0060 cell of Curie Wing and a Security Report must also be filed stating the full name and employee ID of the person who recovered the documents, when they first became aware of the documents, and where the documents were found.",
+      "target": "SINIFLANDIRMA: Jura\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0060'tan bulunan tüm evraklar (\"Sektör 13 Projesi\"ne atıfta bulunan evraklar) Curie Kanadı'ndaki IS-0060 hücresinde yer alan bir dosya dolabına kaldırılmalı ve belgeleri bulan kişinin tam adını, çalışan kimlik numarasını, belgelerden ilk ne zaman haberdar olduğunu ve belgelerin nerede bulunduğunu belirten bir Güvenlik Raporu düzenlenmelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TheShadow_Sections_Index0_SectionText",
+      "source_hash": "0xC989E570",
+      "source": "DESIGNATION: Jura (AV/AG/CA/EH/EN/IN/PY)\r\n\r\nCONTAINMENT PROTOCOLS: Unknown",
+      "target": "SINIFLANDIRMA: Jura (AV/AG/CA/EH/EN/IN/PY)\r\n\r\nMUHAFAZA PROTOKOLLERİ: Bilinmiyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Snowglobe_Sections_Index0_SectionText",
+      "source_hash": "0xBD7B783E",
+      "source": "DESIGNATION: Jura (AV/GW/R)\r\n\r\nCONTAINMENT PROTOCOL: IS-0105 must be kept at all times in a physically decoupled Crucis-level containment zone, isolated from all sources of motion, drift or residual momentum.\r\n\r\nThe item should only be touched or, under extreme circumstances, moved by approved TransRecon operatives equipped for long-term field deployment and cold weather survival.",
+      "target": "SINIFLANDIRMA: Jura (AV/GW/R)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0105, her türlü hareket, sürüklenme veya artık momentum kaynağından yalıtılmış, fiziksel olarak ayrıştırılmış Crucis düzeyi bir muhafaza bölgesinde her zaman tutulmalıdır.\r\n\r\nNesneye yalnızca uzun süreli saha görevlendirmesi ve soğuk hava hayatta kalma eğitimi almış onaylı TransRecon ajanları dokunmalı veya olağanüstü koşullar altında yerini değiştirmelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "KizzCola_Sections_Index0_SectionText",
+      "source_hash": "0x9D133417",
+      "source": "DESIGNATION: Jura (EN/IN)\r\n\r\nCONTAINMENT PROTOCOLS: IS-0053 is resistant to all known conventional containment systems and procedures. While no fatal incidents have been reported, GISP protocols advise 'moderate caution' when interacting with the subject. Immurement Management has deemed the entity low risk, but do not recommend ingesting any contents disgorged by IS-0053.",
+      "target": "SINIFLANDIRMA: Jura (EN/IN)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0053, bilinen tüm geleneksel muhafaza sistemlerine ve prosedürlerine dirençlidir. Ölümcül bir olay bildirilmemiş olsa da GISP protokolleri özneyle etkileşimde 'ölçülü dikkat' önermektedir. Tecrit Yönetimi varlığı düşük riskli olarak değerlendirmiştir; ancak IS-0053 tarafından dışarı püskürtülen hiçbir içeriğin yutulmasını önermemektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Perforations_Sections_Index0_SectionText",
+      "source_hash": "0x23290EB6",
+      "source": "DESIGNATION: Jura (EX/GW/IN/IV/R)\r\n\r\nCONTAINMENT PROTOCOLS: None.\r\n\r\nFirst sighted in Jerusalem in 1 BCE, but theorized to have occurred much earlier, GATE has no current measures to counteract or contain these external perforation events.\r\n\r\nThese perforations have been shown to involve coherent data transfer, leading investigators to believe they are preliminary attempts to survey or possibly enter our world.\r\n\r\nSuspected purposes include communication, resource extraction, colonization.\r\n\r\nMore study required.",
+      "target": "SINIFLANDIRMA: Jura (EX/GW/IN/IV/R)\r\n\r\nMUHAFAZA PROTOKOLLERİ: Yok.\r\n\r\nİlk kez MÖ 1 yılında Kudüs'te görülmüş ancak çok daha önce gerçekleştiği kuramsallaştırılmış olan bu dışsal perforasyon olaylarına karşı GATE'in elinde şu an için herhangi bir karşı önlem veya muhafaza yöntemi bulunmamaktadır.\r\n\r\nBu perforasyonların tutarlı veri aktarımı içerdiği gösterilmiştir; bu da araştırmacıları bunların dünyamızı incelemeye veya muhtemelen dünyamıza girmeye yönelik ön girişimler olduğuna inandırmaktadır.\r\n\r\nŞüphelenilen amaçlar arasında iletişim, kaynak çıkarma ve kolonizasyon yer almaktadır.\r\n\r\nDaha fazla inceleme gereklidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Paperweight_Sections_Index0_SectionText",
+      "source_hash": "0xFBD25C4C",
+      "source": "DESIGNATION: Jura (HL/R)\r\n\r\nCONTAINMENT PROTOCOL: Store IS-0166 upright at all times. Keep the subject away from sensitive or high-energy equipment until further notice. \r\n\r\nMonitor all exposed staff for compulsions to sketch, etch or otherwise represent IS-0166.",
+      "target": "SINIFLANDIRMA: Jura (HL/R)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0166'yı her zaman dik konumda saklayınız. İkinci bir duyuruya kadar özneyi hassas veya yüksek enerjili ekipmanlardan uzak tutunuz.\r\n\r\nMaruz kalan tüm personeli IS-0166'yı çizme, kazıma veya başka bir biçimde betimleme dürtülerine karşı gözlemleyiniz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ThePresence_Sections_Index0_SectionText",
+      "source_hash": "0x414A3928",
+      "source": "DESIGNATION: Jura (IN/LC)\r\n\r\nCONTAINMENT PROTOCOL: All staff are prohibited from entering the area until further notice. No research permitted.",
+      "target": "SINIFLANDIRMA: Jura (IN/LC)\r\n\r\nMUHAFAZA PROTOKOLÜ: İkinci bir duyuruya kadar tüm personelin alana girmesi yasaktır. Araştırma yapılmasına izin verilmez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "YellowPaint_Sections_Index0_SectionText",
+      "source_hash": "0xCD9287C9",
+      "source": "DESIGNATION: Jura (IN/LC)\r\n\r\nCONTAINMENT PROTOCOL: Precise methods for containing IS-1057 remain unknown.",
+      "target": "SINIFLANDIRMA: Jura (IN/LC)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-1057'nin muhafaza edilmesine yönelik kesin yöntemler henüz bilinmemektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "SpaceLettuce_Sections_Index0_SectionText",
+      "source_hash": "0x5423CB7C",
+      "source": "DESIGNATION: Ordo (EN/HL)\r\n\r\nCONTAINMENT PROTOCOL: General Ordo storage protocols apply (see GISP).",
+      "target": "SINIFLANDIRMA: Ordo (EN/HL)\r\n\r\nMUHAFAZA PROTOKOLÜ: Genel Ordo depolama protokolleri uygulanır (bkz. GISP).",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Artefact_Sections_Index0_SectionText",
+      "source_hash": "0xD978A39E",
+      "source": "DESIGNATION: Ordo (HL/PS)\r\n\r\nCONTAINMENT PROTOCOL: General Ordo storage protocols apply (see GISP 3.2).\r\n\r\nAlthough there are no known risks currently associated with IS-0172, its extraordinary and inexplicable ancience entails the possibility of as-yet unknown behaviors or qualities. However, nothing has come to light through full-spectrum nor Magnetic Resonance Imaging.\r\n\r\nT. R. Enderson noted that the artifact's immurement designation requires review and possibly elevation to a memetic hazard, if only for the urgency of the questions it raises about the human historical record and the potential effect of that knowledge on the general population.",
+      "target": "SINIFLANDIRMA: Ordo (HL/PS)\r\n\r\nMUHAFAZA PROTOKOLÜ: Genel Ordo depolama protokolleri uygulanır (bkz. GISP 3.2).\r\n\r\nŞu anda IS-0172 ile ilişkilendirilen bilinen bir risk bulunmamakla birlikte, olağanüstü ve açıklanamaz eskiliği henüz bilinmeyen davranış veya özelliklerin olasılığını beraberinde getirmektedir. Ancak ne tam spektrumlu taramada ne de Manyetik Rezonans Görüntüleme'de kayda değer bir bulguya rastlanmıştır.\r\n\r\nT. R. Enderson, eserin tecrit sınıflandırmasının gözden geçirilmesi ve insanlık tarihinin kayıtlarına dair ortaya çıkardığı soruların aciliyeti ile bu bilginin genel nüfus üzerindeki potansiyel etkisi nedeniyle muhtemelen memetik tehlike düzeyine yükseltilmesi gerektiğini belirtmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Bogman_Sections_Index0_SectionText",
+      "source_hash": "0xDC47D43D",
+      "source": "DESIGNATION: Pending\r\n\r\nCONTAINMENT PROTOCOLS: Containment protocols for these aggresive, semi-amphibious creatures are currently under review, but they are believed to have a sensivity to subsonic sound.\r\n\r\nWhile not yet an official designation, IS-0422 was discovered by Dr. Lenora Riggs in Anteverse 168. \r\n\r\nThe precise origins and evolution of IS-0422 are not yet understood, although Dr. Riggs theorizes that their presence in 168 may be connected to the Lodestone. If not endemic, their home anteverse is, at this stage, unknown.",
+      "target": "SINIFLANDIRMA: Beklemede\r\n\r\nMUHAFAZA PROTOKOLLERİ: Bu saldırgan, yarı amfibik yaratıklara yönelik muhafaza protokolleri şu anda gözden geçirilmektedir; ancak sesaltı seslere karşı hassasiyetleri olduğuna inanılmaktadır.\r\n\r\nHenüz resmî bir sınıflandırması bulunmayan IS-0422, Dr. Lenora Riggs tarafından Anteverse 168'de keşfedilmiştir.\r\n\r\nIS-0422'nin kesin kökeni ve evrimi henüz anlaşılamamıştır; ancak Dr. Riggs, 168'deki varlıklarının Mıknatıs Taşı ile bağlantılı olabileceğini kuramsallaştırmaktadır. Endemik değillerse, ana Anteverse'leri bu aşamada bilinmemektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MushroomCarbuncle_Sections_Index0_SectionText",
+      "source_hash": "0x50B678FF",
+      "source": "DESIGNATION: Sanc (AG/IN)\r\n\r\nCONTAINMENT PROTOCOL: All storage locations for IS-0171-B must be fully hermetically sealed and all research personnel interacting with live subjects must wear micro-grade, corrosion resistant oxygen filters at all times. All equipment must be irradiated and decontaminated in accordance with GISP anti-hyphatic procedures.",
+      "target": "SINIFLANDIRMA: Sanc (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0171-B için tüm depolama konumları tamamen hermetik olarak mühürlenmeli ve canlı öznelerle etkileşime giren tüm araştırma personeli her zaman mikro düzeyde, aşınmaya dayanıklı oksijen filtreleri takmalıdır. Tüm ekipman GISP hif karşıtı prosedürlerine uygun olarak ışınlanmalı ve arındırılmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MushroomPeccary_Sections_Index0_SectionText",
+      "source_hash": "0xCA5A54E2",
+      "source": "DESIGNATION: Sanc (AG/IN)\r\n\r\nCONTAINMENT PROTOCOL: All storage sites for IS-0178-B must be cleaned to a sterility standard equal to or above GISP minimums for viral and pathogenic containment. Daily checks for mycelium spread must be implemented, and any spores, growths or blooms immediately removed.\r\n\r\nAs with its clade-member IS-0178-A, all walls and flooring should be reinforced to GISP standards. Feed remotely.",
+      "target": "SINIFLANDIRMA: Sanc (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0178-B için tüm depolama sahaları viral ve patojenik muhafazaya yönelik GISP asgari standartlarına eşit veya daha yüksek bir sterilite düzeyine temizlenmelidir. Miselyum yayılımı için günlük kontroller yapılmalı ve tüm sporlar, büyümeler veya çiçeklenmeler derhâl temizlenmelidir.\r\n\r\nKlad üyesi IS-0178-A'da olduğu gibi tüm duvarlar ve zeminler GISP standartlarına göre güçlendirilmelidir. Uzaktan besleyiniz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "AnteverseBees_Sections_Index0_SectionText",
+      "source_hash": "0x395EA3C2",
+      "source": "DESIGNATION: Sanc (AG/IN)\r\n\r\nCONTAINMENT PROTOCOLS: Containment of a single swarm of IS-0413 can be effected by placing a mature Queen in a standard beehive-like housing. No further contact should be made with IS-0413, nor should any action be undertaken to agitate IS-0413 without adequate personal protection.\r\n\r\nHigh-nutrient liquid sources nearby must be refilled routinely to avoid migration of the hive colony, which must also be well-separated from any other instance of IS-0413.\r\n\r\nUnder these conditions, a honey-like substance may be regularly extracted from the hive. Testing indicates this high-viscosity (~2700 cps) liquid is safe for consumption, but studies into its effects and nutritional value are ongoing.\r\n\r\nThe origin of IS-0413 is currently unknown, but the parallels with local evolution are under active research. Superficially similar to bees, the creatures naturally create a hive-like, fractal structure which they inhabit en masse. An additional note has been recorded showing IS-0413 has been observed across several anteverse locations, including 2, 9, 15 and 33, indicating possible migration through what can only be described as 'bee-sized perforations'.",
+      "target": "SINIFLANDIRMA: Sanc (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLLERİ: Tek bir IS-0413 sürüsünün muhafazası, olgun bir Kraliçe'nin standart kovan benzeri bir barınağa yerleştirilmesiyle sağlanabilir. Yeterli kişisel koruma olmaksızın IS-0413 ile başka hiçbir temas kurulmamalı ve IS-0413'ü huzursuz edecek hiçbir eylemde bulunulmamalıdır.\r\n\r\nKovan kolonisinin göç etmesini önlemek için yakındaki yüksek besinli sıvı kaynakları düzenli olarak doldurulmalı ve koloni başka herhangi bir IS-0413 örneğinden iyice ayrılmış tutulmalıdır.\r\n\r\nBu koşullar altında kovandan düzenli olarak bal benzeri bir madde çıkarılabilir. Testler bu yüksek viskoziteli (~2700 cps) sıvının tüketim için güvenli olduğunu göstermektedir; ancak etkileri ve besin değeri üzerine çalışmalar sürmektedir.\r\n\r\nIS-0413'ün kökeni şu anda bilinmemektedir; fakat yerel evrimle olan paralellikler aktif olarak araştırılmaktadır. Yüzeysel olarak arılara benzeyen yaratıklar, topluca içinde yaşadıkları kovan benzeri fraktal bir yapıyı doğal olarak inşa ederler. Ek bir notta IS-0413'ün 2, 9, 15 ve 33 dâhil olmak üzere çeşitli Anteverse konumlarında gözlemlendiği kaydedilmiştir; bu da yalnızca 'arı boyutunda perforasyonlar' olarak tanımlanabilecek yollarla olası bir göçe işaret etmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Carbuncle_Sections_Index0_SectionText",
+      "source_hash": "0x22A826F1",
+      "source": "DESIGNATION: Sanc (AG/IN)\r\n\r\nCONTAINMENT PROTOCOLS: IS-0171-A is to be isolated by a perimeter cordon with a radius of 12ft or greater at all times. No personnel may approach within 10ft unless wearing full face and body protective wear conforming to GISP bio-protective standards at all times. Full decontamination required on all equipment exposed to IS-0171-A.",
+      "target": "SINIFLANDIRMA: Sanc (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0171-A her zaman yarıçapı 12 ft veya daha büyük bir güvenlik çemberiyle yalıtılmalıdır. GISP biyolojik koruma standartlarına uygun tam yüz ve vücut koruyucu giysi giymeyen hiçbir personel 10 ft'ten fazla yaklaşamaz. IS-0171-A'ya maruz kalan tüm ekipmanda tam arındırma zorunludur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Pest_Sections_Index0_SectionText",
+      "source_hash": "0x909CB43D",
+      "source": "DESIGNATION: Sanc (AG/IN)\r\n\r\nCONTAINMENT PROTOCOLS: IS-0173-A is to be separated from researchers by barriers a minimum of 8ft in height at all times, unless subject is sedated or dead. Acoustic baffling is suggested for all containment environments and loud noises or use of power equipment is strongly discouraged. Subject is to be fed remotely.",
+      "target": "SINIFLANDIRMA: Sanc (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLLERİ: Özne sakinleştirilmiş veya ölü olmadığı sürece IS-0173-A, araştırmacılardan her zaman en az 8 ft yüksekliğinde bariyerlerle ayrılmalıdır. Tüm muhafaza ortamları için akustik yalıtım önerilir; yüksek seslerden veya elektrikli ekipman kullanımından şiddetle kaçınılmalıdır. Özne uzaktan beslenmelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ElectroPest_Sections_Index0_SectionText",
+      "source_hash": "0xB3CE792C",
+      "source": "DESIGNATION: Sanc (AG/IN) \r\n\r\nCONTAINMENT PROTOCOL: All specimens of IS-0173-B should be kept in non-metallic environments at all times and must be kept fully electrically isolated using containers lined with non-conductive rubber padding. Observe all other containment provisions belonging to IS-0173-A, noting that any interaction with the subject, even sedated, must be performed with all equipment fully electrically grounded.",
+      "target": "SINIFLANDIRMA: Sanc (AG/IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: Tüm IS-0173-B örnekleri her zaman metal olmayan ortamlarda tutulmalı ve iletken olmayan kauçuk dolguyla kaplı kaplar kullanılarak elektrik açısından tamamen yalıtılmış olmalıdır. Özneyle — sakinleştirilmiş olsa bile — yapılacak her türlü etkileşimin tüm ekipman tam olarak topraklanmış hâlde gerçekleştirilmesi gerektiğini unutmadan IS-0173-A'ya ait diğer tüm muhafaza hükümlerine uyunuz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Coworker_Sections_Index0_SectionText",
+      "source_hash": "0x4EE40774",
+      "source": "DESIGNATION: Sanc (AV/AG/CA)\r\n\r\nCONTAINMENT PROTOCOL: All staff are directed to treat IS-0223, if encountered, as a legitmate employee. Do not question or interrogate the subject. Provide with food if requested.",
+      "target": "SINIFLANDIRMA: Sanc (AV/AG/CA)\r\n\r\nMUHAFAZA PROTOKOLÜ: Tüm personele, karşılaşılması hâlinde IS-0223'e meşru bir çalışan gibi davranması talimatı verilir. Özneyi sorgulamayınız veya sorguya çekmeyiniz. Talep ederse yiyecek sağlayınız.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MovingBox_Sections_Index0_SectionText",
+      "source_hash": "0xE61DC26C",
+      "source": "DESIGNATION: Sanc (AV/HL/IN)\r\n\r\nCONTAINMENT PROTOCOLS: Attempts to contain or confine IS-0247 have been unsuccessful to date. While conventional architecture may restrict the entity's movement for hours at a time, it will eventually remove itself even from Jura-level containment locations. No known perforation-dampening systems have impeded its movements.\r\n\r\nHypothesized to be an artificial creation, IS-0247 has a noted tendency to accompany and mimic certain upright bipedal organisms. It was first identified in the GATE Cascade Research Facility following the original Transrecon expedition to Anteverse 1, appearing to have followed the TR team home.\r\n\r\nThe entity will store items placed within it for an indefinite period. Its inner storage capacity is known to exceed its outer dimensions, suggesting non-Euclidean internal workings. While this has the potential for utility, the irregularity of IS-0247's appearances is a limiting factor.",
+      "target": "SINIFLANDIRMA: Sanc (AV/HL/IN)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0247'yi muhafaza etme veya hapsetme girişimleri bugüne kadar başarısız olmuştur. Geleneksel mimari varlığın hareketini saatlerce kısıtlayabilse de sonunda Jura düzeyindeki muhafaza alanlarından bile kendini çıkarabilmektedir. Bilinen hiçbir perforasyon sönümleme sistemi hareketlerini engelleyememiştir.\r\n\r\nYapay bir yaratım olduğu varsayılan IS-0247, belirli dik iki ayaklı organizmalara eşlik etme ve onları taklit etme yönünde belirgin bir eğilime sahiptir. İlk olarak Anteverse 1'e düzenlenen ilk TransRecon keşif gezisinin ardından TR ekibini eve kadar takip etmiş gibi görünerek GATE Cascade Araştırma Tesisi'nde tespit edilmiştir.\r\n\r\nVarlık, içine konulan eşyaları belirsiz bir süre boyunca saklayabilmektedir. İç depolama kapasitesinin dış boyutlarını aştığı bilinmektedir; bu da Öklid dışı bir iç işleyişe işaret etmektedir. Bu durum fayda sağlama potansiyeli taşısa da IS-0247'nin ortaya çıkışlarının düzensizliği sınırlayıcı bir etkendir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Shotgun_Sections_Index0_SectionText",
+      "source_hash": "0xE959F3A9",
+      "source": "DESIGNATION: Sanc (EH/LC/PS)\r\n\r\nCONTAINMENT PROTOCOL: Observe storage protocols for IS-0099 as with any conventional firearm: separate the subject from easily accessed ammunition; always treat the subject as if was loaded; do not point it at anyone; oil and clean it regularly; and test-fire carefully wearing ear and vision protection. \r\n\r\nAdditionally, when test-firing IS-0099 ensure no personnel are present within a 50m radius and no valuable or sensitive machinery, stores, equipment, weaponry, infrastructure, architecture or structurally significant material is present within a 30° arc extending 2500m downrange.",
+      "target": "SINIFLANDIRMA: Sanc (EH/LC/PS)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0099 için herhangi bir geleneksel ateşli silahta olduğu gibi depolama protokollerine uyunuz: özneyi kolayca erişilebilen mühimmattan ayrı tutunuz; özneye her zaman doluymuş gibi muamele ediniz; kimseye doğrultmayınız; düzenli olarak yağlayıp temizleyiniz ve kulak ile göz koruması takarak dikkatle deneme atışı yapınız.\r\n\r\nAyrıca IS-0099 ile deneme atışı yaparken 50 m yarıçap içinde hiçbir personelin bulunmadığından ve atış hattı boyunca 2500 m uzanan 30°'lik bir yay içinde hiçbir değerli veya hassas makine, depo, ekipman, silah, altyapı, mimari unsur ya da yapısal açıdan önemli malzeme olmadığından emin olunuz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "CreepingCrystal_Sections_Index0_SectionText",
+      "source_hash": "0x4AB41328",
+      "source": "DESIGNATION: Sanc (EN/HL/IN/PS)\r\n\r\nCONTAINMENT PROTOCOL: IS-0094 must be connected to a dedicated 'harvesting' system managed by a regularly-serviced control system. This system and all peripherals must be connected to fail-safe backup power. In the event of extended electrical failure, IS-0094 is to be incinerated after no-more than 36 hours. Under no circumstances is IS-0094 allowed contact with any other entity or artefact from Anteverse 17.",
+      "target": "SINIFLANDIRMA: Sanc (EN/HL/IN/PS)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0094, düzenli bakımı yapılan bir kontrol sistemince yönetilen özel bir 'hasat' sistemine bağlı olmalıdır. Bu sistem ve tüm çevre birimleri arıza korumalı yedek güce bağlanmalıdır. Uzun süreli bir elektrik kesintisi durumunda IS-0094 en fazla 36 saat içinde yakılarak imha edilecektir. IS-0094'ün Anteverse 17'den gelen başka hiçbir varlık veya eserle temas etmesine hiçbir koşulda izin verilmez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "MirrorWorld_Sections_Index0_SectionText",
+      "source_hash": "0x1A3B21D0",
+      "source": "DESIGNATION: Sanc (EX/GW/TL)\r\n\r\nCONTAINMENT PROTOCOL: All TR or research personnel visiting Anteverse 36 are required to: \r\n\r\n- Establish a locational beacon at the primary egress point. \r\n\r\n- Review position and confirm bearings every 200m if progressing further than 500m from the primary egress point.\r\n\r\n- Establish satellite beacons every 2500m if proceeding further than 5000m in any direction.",
+      "target": "SINIFLANDIRMA: Sanc (EX/GW/TL)\r\n\r\nMUHAFAZA PROTOKOLÜ: Anteverse 36'yı ziyaret eden tüm TR veya araştırma personelinin şunları yapması zorunludur:\r\n\r\n- Birincil çıkış noktasında bir konum işaretçisi kurmak.\r\n\r\n- Birincil çıkış noktasından 500 m'den daha uzağa ilerleniyorsa her 200 m'de bir konumu gözden geçirip kerterizleri doğrulamak.\r\n\r\n- Herhangi bir yönde 5000 m'den daha uzağa gidiliyorsa her 2500 m'de bir uydu işaretçileri yerleştirmek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GlowingShard_Sections_Index0_SectionText",
+      "source_hash": "0x1AA36C2D",
+      "source": "DESIGNATION: Sanc (HL/LC)\r\n\r\nCONTAINMENT PROTOCOL: Personnel are advised not to stare directly at IS-0010 for extended periods during nocturnal hours.\r\n\r\nAny staff researching or removing IS-0010 from containment must sign the release form stipulating the exact period of release.",
+      "target": "SINIFLANDIRMA: Sanc (HL/LC)\r\n\r\nMUHAFAZA PROTOKOLÜ: Personele gece saatlerinde IS-0010'a uzun süre doğrudan bakmaması tavsiye edilir.\r\n\r\nIS-0010'u araştıran veya muhafazadan çıkaran her personel, çıkış süresini kesin olarak belirten teslim formunu imzalamalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TheMinder_Sections_Index0_SectionText",
+      "source_hash": "0x4983D9DB",
+      "source": "DESIGNATION: Sanc (HL/LC/R)\r\n\r\nCONTAINMENT PROTOCOL: All personnel in regular contact with IS-0111 must maintain a daily 'mood log' well as undertake weekly psychometric benchmarking.\r\n\r\nDo not place hands near IS-0111's feeding aperture, and avoid making high-pitched, purring or buzzing noises within 12ft or less of the subject.",
+      "target": "SINIFLANDIRMA: Sanc (HL/LC/R)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0111 ile düzenli temas hâlindeki tüm personel günlük bir 'ruh hâli kaydı' tutmalı ve haftalık psikometrik değerlendirmelere katılmalıdır.\r\n\r\nEllerinizi IS-0111'in beslenme açıklığının yakınına koymayınız ve öznenin 12 ft veya daha yakınında tiz, mırıldanma ya da vızıltı benzeri sesler çıkarmaktan kaçınınız.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "GravityCube_Sections_Index0_SectionText",
+      "source_hash": "0x1D1CD4CA",
+      "source": "DESIGNATION: Sanc (HL/LC/R)\r\n\r\nCONTAINMENT PROTOCOLS: IS-0052 must be kept clear of:\r\n\r\n- gravitationally sensitive equipment\r\n- temporally dynamic systems\r\n- relativistic active research subjects\r\n- all perforation events\r\n\r\nAny staff handling IS-0052 are required to wear heavy impact protective clothing at all times.",
+      "target": "SINIFLANDIRMA: Sanc (HL/LC/R)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0052 şunlardan uzak tutulmalıdır:\r\n\r\n- yerçekimine duyarlı ekipmanlar\r\n- zamansal olarak dinamik sistemler\r\n- göreli açıdan aktif araştırma özneleri\r\n- tüm perforasyon olayları\r\n\r\nIS-0052 ile temas eden tüm personel her zaman ağır darbe koruyucu giysi giymek zorundadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "BeliefVirus_Sections_Index0_SectionText",
+      "source_hash": "0x1D0D77E2",
+      "source": "DESIGNATION: Sanc (IF/PY)\r\n\r\nCONTAINMENT PROTOCOL: IS-0093 may be stored under conventional pathogenic or infectious biohazard protocols. However, only those researchers who refuse to acknowledge its existence are permitted access to its containment cell.\r\n\r\nStaff must be carefully vetted for belief, and any who accept the reality of this micro-organism are to prevented from working on, studying or otherwise investigating IS-0093.",
+      "target": "SINIFLANDIRMA: Sanc (IF/PY)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0093 geleneksel patojenik veya bulaşıcı biyolojik tehlike protokolleri altında saklanabilir. Ancak muhafaza hücresine yalnızca varlığını kabul etmeyi reddeden araştırmacıların girmesine izin verilir.\r\n\r\nPersonel inanç açısından dikkatle elenmeli ve bu mikroorganizmanın gerçekliğini kabul eden herkesin IS-0093 üzerinde çalışması, onu incelemesi veya başka bir şekilde araştırması engellenmelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "VerdantSkink_Sections_Index0_SectionText",
+      "source_hash": "0x21CFE82B",
+      "source": "DESIGNATION: Sanc (IN)\r\n\r\nCONTAINMENT PROTOCOL: IS-0128-C is subject to similar containment precautions as IS-0128-A and -B, but restrictions on research access are less stringent.\r\n\r\nAlthough personnel working in proximity of this entity should avoid sudden or startling movements, the addition of low dosage aspirated fluoxetine to the containment air supply has shown a significant reduction in IS-0128-C incidents. Personnel are, however, cautioned to watch for a sense of wellness, healthful feelings, or general well-being. Anyone suffering these symptoms should exit the immediate vicinity of IS-0128-C immediately.\r\n\r\nAll staff attempting to study or interact with IS-0128-C should ensure their clothing or protective wear is machine washable.",
+      "target": "SINIFLANDIRMA: Sanc (IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0128-C, IS-0128-A ve -B ile benzer muhafaza önlemlerine tabidir; ancak araştırma erişimine yönelik kısıtlamalar daha az katıdır.\r\n\r\nBu varlığın yakınında çalışan personel ani veya ürkütücü hareketlerden kaçınmalıysa da muhafaza hava beslemesine düşük dozda aspire edilmiş fluoksetin eklenmesinin IS-0128-C vakalarında belirgin bir azalma sağladığı görülmüştür. Bununla birlikte personel, bir esenlik hissine, sağlıklı hissetme hâline veya genel bir iyi oluş duygusuna karşı dikkatli olmaları konusunda uyarılır. Bu belirtileri yaşayan herkes IS-0128-C'nin yakın çevresinden derhâl ayrılmalıdır.\r\n\r\nIS-0128-C'yi incelemeye veya onunla etkileşime girmeye çalışan tüm personel, giysilerinin ya da koruyucu kıyafetlerinin makinede yıkanabilir olduğundan emin olmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "142_Sections_Index0_SectionText",
+      "source_hash": "0x6E3EC308",
+      "source": "DESIGNATION: Sanc (IN)\r\n\r\nCONTAINMENT PROTOCOL: Pending.\r\n\r\nAccording to the official incident report, a fragment of IS-0142 was accidentally dropped into the Cascade Reservoir during transport to containment. Due to inaccuate inventory processes, this was only determined several weeks after the fact. By this time the organism had already grown over an extensive region of the reservoir. All subsequent efforts to eradicate IS-0142 have proven fultile.\r\n\r\nOriginating in Anteverse XIII, IS-0142 has been theorized by Dr. Wakeman to be a biomechanical computation device of considerable sophistication, and possibly an artificial lifeform in its own right. The subject eludes easy categorization, and confirmatory research is pending. The subject is provisionally designated Sanc.\r\n\r\nObservers of the entity note that its activity appears to be intensifying at the center of the reservoir. Further, the glowworms endemic to the area seem to congregate directly above this point.",
+      "target": "SINIFLANDIRMA: Sanc (IN)\r\n\r\nMUHAFAZA PROTOKOLÜ: Beklemede.\r\n\r\nResmî olay raporuna göre IS-0142'nin bir parçası muhafazaya nakil sırasında kazara Cascade Rezervuarı'na düşürülmüştür. Hatalı envanter süreçleri nedeniyle bu durum ancak olaydan birkaç hafta sonra tespit edilebilmiştir. O zamana dek organizma rezervuarın geniş bir bölümünü kaplayacak şekilde büyümüştü. IS-0142'yi ortadan kaldırmaya yönelik sonraki tüm çabalar sonuçsuz kalmıştır.\r\n\r\nAnteverse XIII kökenli IS-0142'nin, Dr. Wakeman tarafından hatırı sayılır karmaşıklıkta biyomekanik bir hesaplama aygıtı ve muhtemelen kendi başına yapay bir yaşam formu olduğu kuramsallaştırılmıştır. Özne kolayca sınıflandırılamamaktadır ve doğrulayıcı araştırmalar sürmektedir. Özneye geçici olarak Sanc sınıflandırması verilmiştir.\r\n\r\nVarlığı gözlemleyenler, faaliyetinin rezervuarın merkezinde yoğunlaşıyor göründüğünü belirtmektedir. Dahası bölgeye endemik ışıklı kurtçukların doğrudan bu noktanın üzerinde toplandığı görülmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Timebrake_Sections_Index0_SectionText",
+      "source_hash": "0xD8DF4C0E",
+      "source": "DESIGNATION: Sanc (IV/TL)\r\n\r\nCONTAINMENT PROTOCOLS: It is essential to personnel safety that all research into IS-0014 remains non-contact until further notice.\r\n\r\nBringing any physical items or objects into close proximity with the subject is prohibited. Personal physical contact with the subject must not occur: observe a perimeter of at least 3ft from the subject at all times. Non-invasive or EM study is permitted, but appears almost entirely ineffective.",
+      "target": "SINIFLANDIRMA: Sanc (IV/TL)\r\n\r\nMUHAFAZA PROTOKOLLERİ: Personel güvenliği açısından IS-0014 üzerine yapılan tüm araştırmaların ikinci bir duyuruya kadar temassız kalması elzemdir.\r\n\r\nÖznenin yakınına herhangi bir fiziksel eşya veya nesne getirilmesi yasaktır. Özneyle kişisel fiziksel temas kurulmamalıdır: her zaman özneden en az 3 ft'lik bir güvenlik mesafesi koruyunuz. Tahribatsız veya EM incelemeye izin verilir ancak neredeyse tamamen etkisiz görünmektedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "TheTable_Sections_Index0_SectionText",
+      "source_hash": "0x03726919",
+      "source": "DESIGNATION: Sanc (LC/PY)\r\n\r\nCONTAINMENT PROTOCOL: The effects of IS-0513 diminish rapidly with visual distance. As such, all personnel are directed to avoid looking directly at the subject except for specific or approved research purposes.",
+      "target": "SINIFLANDIRMA: Sanc (LC/PY)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0513'ün etkileri görsel mesafeyle birlikte hızla azalır. Bu nedenle tüm personele, belirli veya onaylı araştırma amaçları dışında özneye doğrudan bakmaktan kaçınmaları talimatı verilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "ShadowgateAnomalies_Sections_Index0_SectionText",
+      "source_hash": "0xCD35F045",
+      "source": "DESIGNATION: Sanc (LC/R)\r\n\r\nCONTAINMENT PROTOCOLS: Although designated an Immured Subject, IS-0154 is fundamentally self-contained.\r\n\r\nAppearing after Gatekeepers installed an aura lock on the 'migratory' Intrados facility, IS-0154 is regarded as a highly radioactive residue of this area's time spent lost in a perforational limbo.\r\n\r\nDetached from time as we perceive it, the anomalies are stranded between our dimension and a theoretical infinity of others, grounding in no specific reality... Or so remains the leading theory.",
+      "target": "SINIFLANDIRMA: Sanc (LC/R)\r\n\r\nMUHAFAZA PROTOKOLLERİ: Tecrit Öznesi olarak sınıflandırılmış olmasına rağmen IS-0154 temelde kendi kendini muhafaza etmektedir.\r\n\r\nGeçit Bekçileri'nin 'göçebe' Intrados tesisine bir aura kilidi yerleştirmesinin ardından ortaya çıkan IS-0154, bu alanın perforasyonel bir arafta kayıp geçirdiği sürenin son derece radyoaktif bir kalıntısı olarak değerlendirilmektedir.\r\n\r\nBizim algıladığımız biçimiyle zamandan kopmuş olan anomaliler, bizim boyutumuz ile kuramsal bir sonsuzluktaki diğer boyutlar arasında mahsur kalmış durumdadır ve belirli hiçbir gerçekliğe tutunmamaktadır... En azından önde gelen kuram bu yöndedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Debris_Sections_Index0_SectionText",
+      "source_hash": "0x453F56E8",
+      "source": "DESIGNATION: Sanc (R)\r\n\r\nCONTAINMENT PROTOCOL: IS-0169 must be fixed or held in place at all times, connected to a centrally monitored alarm system that registers any lapse of contact with the restraint mechanisms.\r\n\r\nEnsure containment doors remain closed when cell unoccupied. Recommended dimensions of containment: no larger than 3x3m.",
+      "target": "SINIFLANDIRMA: Sanc (R)\r\n\r\nMUHAFAZA PROTOKOLÜ: IS-0169 her zaman sabitlenmeli veya yerinde tutulmalı, sabitleme mekanizmalarıyla temastaki herhangi bir kesintiyi kaydeden merkezî olarak izlenen bir alarm sistemine bağlı olmalıdır.\r\n\r\nHücre boşken muhafaza kapılarının kapalı kaldığından emin olunuz. Önerilen muhafaza boyutları: 3x3 m'den büyük olmamalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Compendium",
+      "key": "Reaper_Sections_Index0_SectionText",
+      "source_hash": "0xD4209451",
+      "source": "DESIGNATION: Solutus (AG/IN/IV)\r\n\r\nCONTAINMENT PROTOCOLS: No known protocols or procedures for containing or impeding IS-0059 currently exist. The entity is able to enter and exit locations, including the Cascade Facility, seemingly at will. Factors influencing its arrival and departure remain speculative.\r\n\r\nWhile high-energy electromagnetic energy appears to briefly halt or temporarily disperse IS-0059, conventional weapons systems used on the entity have had no notable effect.\r\n\r\nIt must be observed that any and all data garnered in relation to IS-0059 has been acquired under difficult or ad hoc circumstances. There have been no opportunities to study the subject under controlled conditions.",
+      "target": "SINIFLANDIRMA: Solutus (AG/IN/IV)\r\n\r\nMUHAFAZA PROTOKOLLERİ: IS-0059'u muhafaza etmeye veya engellemeye yönelik bilinen hiçbir protokol ya da prosedür şu anda mevcut değildir. Varlık, Cascade Tesisi de dâhil olmak üzere konumlara görünüşe göre dilediği gibi girip çıkabilmektedir. Gelişini ve gidişini etkileyen etkenler hâlâ spekülasyon konusudur.\r\n\r\nYüksek enerjili elektromanyetik enerji IS-0059'u kısa süreliğine durduruyor veya geçici olarak dağıtıyor görünse de varlık üzerinde kullanılan konvansiyonel silah sistemlerinin kayda değer bir etkisi olmamıştır.\r\n\r\nIS-0059 ile ilgili olarak elde edilen her türlü verinin zorlu veya doğaçlama koşullar altında toplandığı belirtilmelidir. Özneyi kontrollü koşullar altında inceleme fırsatı bulunmamıştır.",
+      "status": "translated"
+    }
+  ]
+}

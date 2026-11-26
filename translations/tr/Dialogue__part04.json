@@ -1,0 +1,1016 @@
+{
+  "schema_version": 1,
+  "file_id": "Dialogue__part04",
+  "namespace": "Dialogue",
+  "part": 4,
+  "entries": [
+    {
+      "namespace": "Dialogue",
+      "key": "6BBFAF0A4C9A591FBF62FCAFCC274747_28A5EA9400000000",
+      "source_hash": "0xEEBFC59A",
+      "source": "Dr. Laciter's portal chamber is on the top level of the atrium ... or it was last time I looked.",
+      "target": "Dr. Laciter'ın portal odası atriyumun en üst katında ... ya da en son baktığımda oradaydı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9BF3D7BF4415F9727078F9B42795010B_F5807AEF00000000",
+      "source_hash": "0xBC2BE42C",
+      "source": "Dr. Manse reporting. Confirming my theory, we exposed a 'Carbuncle' to fissile material regularly for six weeks. [9.0]As a result the next stage of its life cycle produced an entirely new variant of the Peccary, [16.0]with astonishing new behaviours. [17.7]The speed these creatures absorb ambient conditions and adapt is extraordinary. [23.0]Almost ... as though they were designed for it. [28.0]Mimeticism is a strange business, and many times creation has settled on the same solutions. [35.0]But the more parallels I find, and the more I understand its life cycle, [39.0]the more uneasy I become speaking of 'evolution'. [43.7]In short, I hope I am wrong.",
+      "target": "Dr. Manse bildiriyor. Teorimi doğrular nitelikte, bir 'Karbünkül'ü altı hafta boyunca düzenli olarak fisil maddeye maruz bıraktık. [9.0]Sonuç olarak yaşam döngüsünün bir sonraki aşaması, şaşırtıcı yeni davranışlara sahip [16.0]tamamen yeni bir Pekari türü ortaya çıkardı. [17.7]Bu yaratıkların ortam koşullarını soğurma ve uyum sağlama hızı olağanüstü. [23.0]Neredeyse ... bunun için tasarlanmışlar gibi. [28.0]Mimetizm tuhaf bir iştir ve yaratılış pek çok kez aynı çözümlere yönelmiştir. [35.0]Fakat ne kadar çok paralellik bulursam ve yaşam döngüsünü ne kadar iyi anlarsam, [39.0]'evrim'den söz ederken o kadar huzursuz oluyorum. [43.7]Kısacası, umarım yanılıyorumdur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "141F738E469667838CA02C9322D6A857_F5807AEF00000000",
+      "source_hash": "0xDA7DDFAC",
+      "source": "Dr. Manse reporting. [1.33]At last I have visited Shadowgate, but can scarcely fathom what I witnessed there. [6.9]The Gatekeepers have contained a beast beyond reckoning. [10.63]They claim it has been worshipped as a god, [13.13]and reviled as a demon more than once in our history. And I credit this. [18.53]Our research has proven beyond doubt that so many deities of the past [22.63]were little more than attempts by hostile entities to intrude into, or even colonise, our universe. [29.63]Yet seeing one in the flesh is another matter altogether. [34.19]The Gatekeepers were typically evasive about their intentions, and I will need to monitor them closely. [40.1]A captive god may prove all too tempting.",
+      "target": "Dr. Manse bildiriyor. [1.33]Nihayet Shadowgate'i ziyaret ettim ama orada tanık olduklarımı zar zor kavrayabiliyorum. [6.9]Geçit Bekçileri akıl almaz bir canavarı muhafaza altına almış. [10.63]Tarihimizde birden fazla kez ona tanrı diye tapıldığını [13.13]ve iblis diye lanetlendiğini iddia ediyorlar. Buna inanıyorum da. [18.53]Araştırmalarımız geçmişteki pek çok ilahın, [22.63]düşman varlıkların evrenimize sızma, hatta onu kolonileştirme girişimlerinden başka bir şey olmadığını şüpheye yer bırakmayacak şekilde kanıtladı. [29.63]Yine de birini kanlı canlı görmek bambaşka bir mesele. [34.19]Geçit Bekçileri niyetleri konusunda her zamanki gibi kaçamak davrandı; onları yakından izlemem gerekecek. [40.1]Esir alınmış bir tanrı fazla baştan çıkarıcı olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7CE593A04BAFB297D99983B6F684EB24_F5807AEF00000000",
+      "source_hash": "0x19625C13",
+      "source": "Dr. Manse reporting. [1.4]I received a note from Keystone today. [3.95]Annette herself contacted me about temporal perforations, urging me to continue - even expand - our work. [12.2]It is one thing to open connections in space. [15.3]But I am still concerned that perforations in time risk outcomes we may all live to regret. [21.4]But if Annette wishes the research to continue, my misgivings are of little account.",
+      "target": "Dr. Manse bildiriyor. [1.4]Bugün Keystone'dan bir not aldım. [3.95]Zamansal perforasyonlar hakkında bizzat Annette benimle iletişime geçti ve çalışmalarımızı sürdürmemi - hatta genişletmemi - istedi. [12.2]Uzayda bağlantılar açmak bir şeydir. [15.3]Ama zamandaki perforasyonların hepimizin pişman olacağı sonuçlar doğurma riski taşıdığı konusunda hâlâ endişeliyim. [21.4]Yine de Annette araştırmanın sürmesini istiyorsa, benim çekincelerimin pek bir hükmü yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "BC8F3682483DD62D715BD39D55B72D7A_F5807AEF00000000",
+      "source_hash": "0xD82C6EBA",
+      "source": "Dr. Manse reporting. [1.7]IS One-Seven-Eight, the Peccary [4.7]as it was so ineptly-dubbed by one of my puerile co-workers, [8.9]is more intelligent than it first seemed. [11.8]In fact, it grows smarter and more capable over the course of its life cycle, [16.5]before morphing into the later lifecycle phase. [19.8]Dr Manbanko even managed to teach it a few simple tricks, [23.7]with only minor burns, I believe.",
+      "target": "Dr. Manse bildiriyor. [1.7]Çocuksu meslektaşlarımdan biri tarafından pek de beceriksizce Pekari diye adlandırılan [4.7]IS Bir-Yedi-Sekiz, [8.9]ilk göründüğünden daha zeki. [11.8]Hatta yaşam döngüsünün ilerleyen aşamasına dönüşmeden önce [16.5]süreç boyunca giderek daha akıllı ve becerikli hâle geliyor. [19.8]Dr. Manbanko ona birkaç basit numara bile öğretmeyi başardı; [23.7]sanırım yalnızca hafif yanıklarla atlattı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "12BE0080481C4FD42BEFC18A40690C30_F5807AEF00000000",
+      "source_hash": "0x20725905",
+      "source": "Dr. Manse reporting. [1.7]On the advice of Keystone, GATE has established a facility here in Flathill. [7]We judge it unwise to advertise our activities, [10.17]so for the time being, our presence is, ah, necessarily clandestine... [15.8]If not a bit syrupy. [18.17]The location was selected for the convergence of certain geomagnetic forces, [22.3]that amplify the power of our perforation equipment. [25.7]We stand poised on the brink of an entirely new technology, [29.7]I am convinced of it.",
+      "target": "Dr. Manse bildiriyor. [1.7]Keystone'un tavsiyesi üzerine GATE burada, Flathill'de bir tesis kurdu. [7]Faaliyetlerimizi duyurmayı akıllıca bulmuyoruz, [10.17]bu yüzden şimdilik varlığımız, ah, zorunlu olarak gizli... [15.8]Biraz fazla ağdalı olmasa da. [18.17]Konum, perforasyon ekipmanımızın gücünü artıran [22.3]belirli jeomanyetik kuvvetlerin kesişimi nedeniyle seçildi. [25.7]Tamamen yeni bir teknolojinin eşiğinde duruyoruz, [29.7]bundan eminim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3670860242A08B37696C8E89858C8327_F5807AEF00000000",
+      "source_hash": "0x0C1030F3",
+      "source": "Dr. Manse reporting. [2.0]I am lodging a record of note about Badwell's latest security request. [7.15]How can she expect us to pursue our work if we're censoring ourselves in fear of external monitoring? [13.25]Surely that is her team's concern. [16.0]If there is some risk that outsiders are intruding on our communications, [20.19]the fault is in the GATE defense team, not the work of its researchers.",
+      "target": "Dr. Manse bildiriyor. [2.0]Badwell'in son güvenlik talebi hakkında resmî bir kayıt düşüyorum. [7.15]Dışarıdan izlenme korkusuyla kendimizi sansürlersek çalışmalarımızı nasıl sürdürmemizi bekleyebilir? [13.25]Elbette bu onun ekibinin meselesi. [16.0]İletişimimize dışarıdan sızma riski varsa, [20.19]kusur araştırmacılarının çalışmasında değil, GATE savunma ekibindedir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0487B38B428B8CF6324D2C8F27B222E1_F5807AEF00000000",
+      "source_hash": "0x0079B2A2",
+      "source": "Dr. Manse reporting. [2.32]The tendency of portals to reset to their original point in time continues to challenge understanding. [9.24]Dr. Ross suggested that the expansion of the scalar field is not infinite, [13.6]rather bounded by the null-space in which each of these anteverses resides. [18.92]It's a little simplistic, but... she may have something there.",
+      "target": "Dr. Manse bildiriyor. [2.32]Portalların zamandaki ilk noktalarına sıfırlanma eğilimi kavrayışımızı zorlamaya devam ediyor. [9.24]Dr. Ross skaler alanın genişlemesinin sonsuz olmadığını, [13.6]bilakis her bir anteverse'ün içinde bulunduğu boşluk-uzay tarafından sınırlandığını öne sürdü. [18.92]Biraz fazla basit kaçıyor ama... haklılık payı olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B2C5FFEC42D0BF8ADB3074BBB553ED7A_F5807AEF00000000",
+      "source_hash": "0x934211AB",
+      "source": "Dr. Manse, Cascade Facility. [2.16]When people ask where we found IS Oh-one-seven-two, I tell them the truth. [7.81]It was recovered from a kebab restaurant in rural Turkey, where it was being used as a doorstop. [14.05]The fact that it is, by a factor of tens, the oldest known manufactured object on Earth, [20.58]forged from alloys not to be invented for another 1.7 million years, was irrelevant [27]to the owner, who accepted, in exchange, 50 lira and a small rock. [32.95]We are no closer to identifying its creators.",
+      "target": "Dr. Manse, Cascade Tesisi. [2.16]İnsanlar IS Sıfır-bir-yedi-iki'yi nerede bulduğumuzu sorduğunda onlara gerçeği söylüyorum. [7.81]Türkiye kırsalındaki bir kebapçıdan, kapı tutucu olarak kullanıldığı yerden alındı. [14.05]Dünya'da bilinen en eski üretilmiş nesneden onlarca kat daha eski olması, [20.58]henüz 1,7 milyon yıl daha icat edilmeyecek alaşımlardan dövülmüş olması [27]50 lira ve küçük bir taş karşılığında takası kabul eden dükkân sahibinin umurunda değildi. [32.95]Yaratıcılarını tespit etmeye ise hiç yaklaşamadık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5FFA966D463AF44659416A92C75909F1_F5807AEF00000000",
+      "source_hash": "0x219729B1",
+      "source": "Dr. Manse, Cascade Facility. [2.2]Dr. Rigg's first TransRecon foray into the new Anteverse has delivered more questions than answers. [9.5]I'm still working through her report. [11.8]It's unfortunate that video recording doesn't work over there, [15.4]but she claims to have found an Exor settlement - she specifically called it a 'village' - [21.2]with some kind of monument at its center. [23.75]I've spoken to her about my theories, and it seems this edifice may hold the confirmation we seek.",
+      "target": "Dr. Manse, Cascade Tesisi. [2.2]Dr. Riggs'in yeni Anteverse'e yaptığı ilk TransRecon keşfi, yanıtlardan çok soru getirdi. [9.5]Raporunu hâlâ inceliyorum. [11.8]Orada video kaydının çalışmaması talihsizlik, [15.4]ancak merkezinde bir tür anıt bulunan bir Exor yerleşimi bulduğunu iddia ediyor - özellikle 'köy' dediği bir yer - [21.2]Teorilerim hakkında onunla konuştum; [23.75]görünüşe göre aradığımız doğrulama bu yapıda gizli olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "BE39DAF4466295AAF60A5EB5C73854A0_F5807AEF00000000",
+      "source_hash": "0xAAAEB917",
+      "source": "Dr. Manse, Cascade Facility. [2.36]Immured Subject One-Eight-Four - these X-ers, or \"the Exor\", as Lenora - [9.13]ah, Dr Riggs - insists on calling it - [13.09]is a highly aggressive, bipedal... uh, humanoid originating - we believe - in Anteverse II. [22.15]We've now tracked One-Eight-Four through the four known stages in its life cycle, [26.19]and intriguingly, several divergent adult forms. [30.27]How or why it attains these forms, we are yet to determine.",
+      "target": "Dr. Manse, Cascade Tesisi. [2.36]Tecrit Öznesi Bir-Sekiz-Dört - şu X'ler ya da Lenora'nın - [9.13]ah, Dr. Riggs'in - ısrarla dediği gibi \"Exor\"lar - [13.09]inandığımıza göre Anteverse II kökenli, son derece saldırgan, iki ayaklı... ıı, insansı bir varlık. [22.15]Bir-Sekiz-Dört'ü yaşam döngüsünün bilinen dört evresi boyunca takip ettik [26.19]ve ilginç biçimde birkaç farklı yetişkin formuna rastladık. [30.27]Bu formlara nasıl veya neden ulaştığını henüz belirleyemedik.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4A6B0D4A41EE50949EBE208E0DEBA0C0_F5807AEF00000000",
+      "source_hash": "0xF66D6D35",
+      "source": "Dr. Manse, Cascade Facility. [2.3]That hat. That damned hat. [5.8]We took IS Oh-Three through the usual paces after recovering it from a collector in (redacted). [11.55]Nothing out of the ordinary, so we moved on to situational testing. [15.92]I'm aware, of course, that protocols dictate no testing with primary research staff, [21.94]but the hat seemed innocuous enough, despite it's morbid progenity. [27.28]After all, if we can't run a few simple tests on a simple beaverskin hat, [32.63]why send us all \"down under\" in every conceivable sense of the phrase? [38.62]I digress. [40.5]During today's testing I allowed Dr. Peters to run a few exercises she'd had in mind, but we've learned very little. [47.72]At first, she would place the hat on her head, then casually remove it, [51.95]as if that was always her plan, despite voicing her intent to keep it there only moments before. [57.35]Duct tape? She couldn't get it off fast enough. [61.0]At least we had the foresight to protect her hair. [63.73]Then she instructed myself and Dr. Janek to hold the hat down on her head, \"no matter what.\" [70.10]She's already forgiven us, but I still can't help feeling that I owe her a lunch. [74.92]The hat remains on a coat rack in Dr. Peter's office until renovations are complete on the extended containment blocks. [82.08]As for her outburst, the imagination with which she invoked our doom for those few seconds was, well... [90.0]perhaps the hat also enhances one's vocabulary.",
+      "target": "Dr. Manse, Cascade Tesisi. [2.3]O şapka. O lanet olası şapka. [5.8]IS Sıfır-Üç'ü (sansürlendi) bölgesindeki bir koleksiyoncudan aldıktan sonra her zamanki testlerden geçirdik. [11.55]Sıra dışı bir şey yoktu, bu yüzden durumsal testlere geçtik. [15.92]Protokollerin birincil araştırma personeliyle test yapılmasını yasakladığının elbette farkındayım, [21.94]ama şapka, kasvetli kökenine rağmen yeterince zararsız görünüyordu. [27.28]Hem basit bir kunduz derisi şapka üzerinde birkaç basit test bile yapamayacaksak, [32.63]neden hepimizi bu ifadenin her anlamıyla \"yerin dibine\" göndersinler ki? [38.62]Konudan saptım. [40.5]Bugünkü testler sırasında Dr. Peters'ın aklındaki birkaç egzersizi yapmasına izin verdim ama çok az şey öğrendik. [47.72]İlk başta şapkayı başına koyuyor, sonra hiç umursamadan çıkarıyordu; [51.95]sanki başından beri planı buymuş gibi, üstelik sadece birkaç saniye önce başında tutmaya niyetli olduğunu söylemesine rağmen. [57.35]Tamir Bandı mı? Yeterince hızlı çıkaramadı bile. [61.0]En azından saçlarını koruyacak kadar öngörülüydük. [63.73]Sonra bana ve Dr. Janek'e \"ne olursa olsun\" şapkayı başında bastırıp tutmamızı söyledi. [70.10]Bizi çoktan affetti ama yine de ona bir öğle yemeği borçluymuşum gibi hissetmekten kendimi alamıyorum. [74.92]Genişletilmiş muhafaza bloklarındaki tadilat tamamlanana kadar şapka Dr. Peters'ın ofisindeki askılıkta duruyor. [82.08]Öfke patlamasına gelince; o birkaç saniye boyunca başımıza felaketler yağdırırken sergilediği hayal gücü, şey... [90.0]belki de şapka insanın kelime dağarcığını da genişletiyordur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "975A21FA4F576FEDBF66F59C8D7E0BCC_F5807AEF00000000",
+      "source_hash": "0x533007DE",
+      "source": "Dr. Manse, Cascade Facility. [2.46]The tub ... of blood ... [4.82]Dramatic, I know, but this entity gives me -- in scientific terms -- [11.15]the heeby jeebies, and it's uniquely dangerous. [15.22]We've locked it in a cell and that seems to work well enough. [18.79]It doesn't liquify or slip through drains, as Tang feared. [22.67]It's solid enough, and prefers to stay near its point of origin. [26.48]We send cleaners through every morning to spray down the walls. [30.29]IS-0013 tends to touch everything in sight when it crawls out of its metallic cocoon. [36.34]We found the tub - more of a metal trough - in[40]REDACTED after reports of a blood-covered night time boogeyman. [45]The Gatekeepers performed a snatch-and-grab mission while it hibernated, though they claim it woke twice on the flight here. [52.3]I've reviewed the footage, it's messy. [55.5]I'm not sure we can ascertain its goal, or where it goes when the tub refills. [60.8]We've run tests on the blood to dismal results - zero genetic matches. [66]But we'll keep giving it a stir... uh, figuratively speaking.",
+      "target": "Dr. Manse, Cascade Tesisi. [2.46]Kan ... küveti ... [4.82]Dramatik, biliyorum, ama bu varlık bana -- bilimsel terimlerle ifade etmek gerekirse -- [11.15]ürperti veriyor ve benzersiz derecede tehlikeli. [15.22]Onu bir hücreye kilitledik ve bu şimdilik yeterince işe yarıyor görünüyor. [18.79]Tang'ın korktuğu gibi sıvılaşıp giderlerden sızmıyor. [22.67]Yeterince katı ve çıkış noktasına yakın kalmayı tercih ediyor. [26.48]Duvarları yıkamaları için her sabah temizlikçileri içeri gönderiyoruz. [30.29]IS-0013 metalik kozasından sürünerek çıktığında görüş alanındaki her şeye dokunma eğiliminde. [36.34]Küveti - daha doğrusu metal bir tekneyi -[40]SANSÜRLENDİ bölgesinde, kana bulanmış bir gece öcüsü ihbarlarının ardından bulduk. [45]Geçit Bekçileri o kış uykusundayken bir kapkaç operasyonu düzenledi; gerçi buraya uçuş sırasında iki kez uyandığını iddia ediyorlar. [52.3]Görüntüleri inceledim, oldukça dağınık. [55.5]Amacını ya da küvet yeniden dolduğunda nereye gittiğini tespit edebilir miyiz emin değilim. [60.8]Kan üzerinde testler yaptık ama sonuçlar iç karartıcı - sıfır genetik eşleşme. [66]Yine de onu karıştırmaya devam edeceğiz... ıı, mecazi anlamda.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "47E384F5444B303199DDA3BC2C32810B_F5807AEF00000000",
+      "source_hash": "0x8A3F27BF",
+      "source": "Dr. Manse, Cascade Facility. [2.73]091 is contained at last. [6.1]As long as we project a strong X-Ray beam, and it remains steady, it seems to be no risk to anyone. [12.75]Dr. Stern can sleep easy, but we do fear it may \"switch\" to another individual before long. [18.93]The team have started refering to it as 'the Leyak', its local name - [24.55]even Enderson, it seems.[27.05]I suppose Cascade is its home now.",
+      "target": "Dr. Manse, Cascade Tesisi. [2.73]091 nihayet muhafaza altına alındı. [6.1]Güçlü bir X-Işını demeti yansıttığımız ve bu demet sabit kaldığı sürece kimse için risk oluşturmuyor görünüyor. [12.75]Dr. Stern rahat uyuyabilir, ancak çok geçmeden başka bir kişiye \"geçiş\" yapmasından korkuyoruz. [18.93]Ekip ondan yerel adı olan 'Leyak' diye söz etmeye başladı - [24.55]görünüşe göre Enderson bile.[27.05]Sanırım artık Cascade onun evi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0AEECBB44BE48FC9CD067CB1D0B5851E_F5807AEF00000000",
+      "source_hash": "0xD0760B2C",
+      "source": "Dr. Manse, Cascade Facility. [2.8]Further to my previous note on IS Oh-One-Two, the shapeshifter has requested it be released in Anteverse 2. [10.7]While this is unusual, I see no reason, at this stage not to grant him a small... [16.2]OVERRIDE: PERMANENT DIRECTIVE TO ALL STAFF, ALL LEVELS: [20.0]No further communication with IS Oh-One-Two is permitted. [23.6]All contact must be reported immediately. [26.2]If it speaks, silence it. [28.2]If it escapes containment, subdue it by any means available. [31.4]In all cases, summon Gatekeeper assistance immediately.",
+      "target": "Dr. Manse, Cascade Tesisi. [2.8]IS Sıfır-Bir-İki hakkındaki önceki notuma ek olarak, şekil değiştirici Anteverse 2'ye serbest bırakılmayı talep etti. [10.7]Bu sıra dışı olsa da bu aşamada ona küçük bir... [16.2]GEÇERSİZ KILMA: TÜM PERSONELE, TÜM SEVİYELERE KALICI DİREKTİF: [20.0]IS Sıfır-Bir-İki ile bundan böyle hiçbir iletişim kurulmasına izin verilmez. [23.6]Her türlü temas derhâl bildirilmelidir. [26.2]Konuşursa susturun. [28.2]Muhafazadan kaçarsa mevcut tüm imkânlarla etkisiz hâle getirin. [31.4]Tüm durumlarda derhâl Geçit Bekçisi desteği çağırın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0CEF6CAA4523170FBE8BB1A298551827_F5807AEF00000000",
+      "source_hash": "0xA59DC122",
+      "source": "Dr. Manse, Cascade Facility. [2:18]Reporting on IS One-Three-Eight. [4.43]A unique entity, One-Three-Eight has the distinction of being both an immurement subject and an entire anteverse in one. [12.46]I cannot emphasize how important it is that we invest any required resources in ensuring the train does not stop. [21.05]We have compelling data to suggest that a cessation of the train's forward motion [25.1]would have apocalyptic ramifications. I will explain more shortly.",
+      "target": "Dr. Manse, Cascade Tesisi. [2:18]IS Bir-Üç-Sekiz hakkında rapor veriliyor. [4.43]Eşsiz bir varlık olan Bir-Üç-Sekiz, hem bir tecrit öznesi hem de tek başına bütün bir anteverse olma özelliğini taşıyor. [12.46]Trenin durmamasını sağlamak için gereken her türlü kaynağı ayırmamızın ne kadar önemli olduğunu ne kadar vurgulasam azdır. [21.05]Trenin ileri hareketinin durmasının [25.1]kıyametvari sonuçlar doğuracağına işaret eden ikna edici verilerimiz var. Kısa süre içinde daha ayrıntılı açıklayacağım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6207C4204BF79AA8F2A845BC12DF79E0_F5807AEF00000000",
+      "source_hash": "0x4C6A35CF",
+      "source": "Dr. Pendleton and I had a frank exchange of views today. [4.47]I described I.S. Oh-Five-Five as a noxious weed, and suggested that recent events in the Reactors have borne this out. [12.02]But she insisted that Anteverse flowers had a beauty to them. [16.52]I was not in the mood for a lesson in aesthetics, and pointed out that so does a mushroom cloud.",
+      "target": "Dr. Pendleton ile bugün açık sözlü bir fikir alışverişinde bulunduk. [4.47]I.S. Sıfır-Beş-Beş'i zararlı bir ot olarak tanımladım ve Reaktörler'deki son olayların da bunu doğruladığını öne sürdüm. [12.02]Ama o, Anteverse çiçeklerinin kendine özgü bir güzelliği olduğunda ısrar etti. [16.52]Estetik dersi dinleyecek havada değildim ve mantar bulutunun da öyle olduğunu belirttim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "41B598414F3AD2862E3081875CA65F98_F5807AEF00000000",
+      "source_hash": "0x6C112948",
+      "source": "Dr. Pendleton questioned the Exor's similarity to humanity's own morphology, and I referred to her to crabs. [7.25]Their form has evolved independently on Earth on at least five separate occasions. [12.33]It would seem that evolution resolves certain environmental challenges in a remarkably consistent fashion ... [19.22]There is, of course, another explanation for the Exor's apparent similarity to ourselves, [23.53]but without the necessary data, I refuse to indulge Pendleton's penchant for unnecessary speculation. [31.22]And besides, they look closer to birds, if you ask me.",
+      "target": "Dr. Pendleton, Exor'un insanlığın kendi morfolojisine olan benzerliğini sorguladı; ben de ona yengeçleri örnek gösterdim. [7.25]Onların formu Dünya'da en az beş ayrı seferde bağımsız olarak evrimleşmiştir. [12.33]Görünüşe göre evrim, belirli çevresel zorlukları dikkat çekici derecede tutarlı bir biçimde çözüyor ... [19.22]Elbette Exor'un bize olan belirgin benzerliğinin başka bir açıklaması daha var, [23.53]ancak gerekli veriler olmadan Pendleton'ın gereksiz spekülasyon düşkünlüğüne prim vermeyi reddediyorum. [31.22]Hem bana sorarsanız kuşlara daha çok benziyorlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "086771F04C2E78C6D234B48F91935FA1_84DFBE1600000000",
+      "source_hash": "0x9285055E",
+      "source": "Dr. Stern said someone was working on some kind of thermo-cell in their spare time. [7.5]He talks more rubbish than any man I've ever met, but now I'm here, I might as well try and track it down. [16.9]At the very least it might heat up a coffee.",
+      "target": "Dr. Stern birinin boş zamanlarında bir tür termo-hücre üzerinde çalıştığını söyledi. [7.5]Tanıdığım herkesten daha çok saçmalıyor ama hazır buradayken gidip şunu bulmaya çalışayım bari. [16.9]En azından kahveyi ısıtabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8E6A35074FF3AE6E83C616AB6EBFE160_32D32A1D00000000",
+      "source_hash": "0x50358238",
+      "source": "Dr. Sun's office is just off the main garage.[3.7]It should be unlocked. I think I unlocked it?",
+      "target": "Dr. Sun'ın ofisi hemen ana garajın yanında.[3.7]Kilidi açık olmalı. Açmıştım sanırım?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4F8B5C6342CD8B9E544A4CA86DDA734F_F5807AEF00000000",
+      "source_hash": "0xF39CAC0C",
+      "source": "Dr. Tengku appears to have made a breakthrough, but we've had false starts before. [5.22]But this time, her results seem reproduceable. [8.89]I almost can't believe it. [10.94]Tengku has discovered a new kind of bosonic matter, a sort of negative photon. [16.43]And in so doing unlocked an entirely new mathematics. [20.81]Exactly what this means for research here at Cascade is unclear. [24.55]We are charting new territory, and making new discoveries almost daily. [29.6]I feel we have passed through the looking glass.",
+      "target": "Dr. Tengku bir çığır açmış gibi görünüyor, gerçi daha önce de yanıltıcı başlangıçlarımız olmuştu. [5.22]Ama bu kez sonuçları tekrarlanabilir görünüyor. [8.89]Neredeyse inanamıyorum. [10.94]Tengku yeni bir tür bozonik madde, bir çeşit negatif foton keşfetti. [16.43]Ve bunu yaparken tamamen yeni bir matematiğin kapısını araladı. [20.81]Bunun Cascade'deki araştırmalar için tam olarak ne anlama geldiği belirsiz. [24.55]Yeni toprakların haritasını çıkarıyor ve neredeyse her gün yeni keşifler yapıyoruz. [29.6]Aynanın öte yanına geçmişiz gibi hissediyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "202EA17A4E6178C2D168D3B79017A814_0A72555000000000",
+      "source_hash": "0x5F005E43",
+      "source": "Dream cheese.",
+      "target": "Rüya peyniri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4F69E35C4A2003B1F9944ABBF1687253_7E44BA3100000000",
+      "source_hash": "0xF0BA86B9",
+      "source": "Electrical systems will be powering down shortly. [4.5]Please prepare all critical systems for offline operation. [10]Have a safe and secure evening.",
+      "target": "Elektrik sistemleri kısa süre içinde kapanacaktır. [4.5]Lütfen tüm kritik sistemleri çevrimdışı çalışmaya hazırlayınız. [10]Güvenli ve emniyetli bir akşam geçiriniz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "99C6EEF74C250F339589769D4E4475B5_98DBDC4800000000",
+      "source_hash": "0x07491E9F",
+      "source": "Energy shield recharging.",
+      "target": "Enerji kalkanı şarj oluyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "58B2AF9A4EA7610AD88F6A959639CAFD_78497A6600000000",
+      "source_hash": "0xB2678FB9",
+      "source": "Euh..tu vas pas passer par le portail là?",
+      "target": "Şey.. o portaldan geçmeyeceksin değil mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D5C9872C40A867C8BAE2B0AEEAD17076_28A5EA9400000000",
+      "source_hash": "0x2FD7E5FA",
+      "source": "Even though they're harnessing ethereal forces from the darkest reaches of an unspeakable abyss[6.68]it doesn't mean they're invincible. [9.35]You've proved that much already. [11.98]What it does mean, is that we're just going to have to dig a little deeper. [16.49]Maybe take a walk around the woods and see what we find. [20.3]Because there's no getting around it - we need to access that facility.[25.6]And they're not going to be happy to see us.",
+      "target": "Dile getirilemez bir uçurumun en karanlık köşelerinden uhrevi güçler devşiriyor olsalar bile[6.68]bu yenilmez oldukları anlamına gelmez. [9.35]Bunu zaten kanıtladın. [11.98]Bu sadece biraz daha derine inmemiz gerektiği anlamına geliyor. [16.49]Belki ormanda biraz dolaşıp ne bulacağımıza bakarız. [20.3]Çünkü bundan kaçış yok - o tesise girmemiz gerekiyor.[25.6]Ve bizi gördüklerine hiç sevinmeyecekler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "69CDC0734C281F2D5A43D0A73BF646F9_1E3C2DE000000000",
+      "source_hash": "0x7FC28628",
+      "source": "Ever since things started to change, I felt different ... like my brain was ... growing ... [7.7]It hurts.\r\n",
+      "target": "Her şey değişmeye başladığından beri kendimi farklı hissediyorum ... sanki beynim ... büyüyormuş gibi ... [7.7]Acıyor.\r\n",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0AB8244945BF3A8C81344FB339CD8002_550B9CF900000000",
+      "source_hash": "0x37DA909A",
+      "source": "Evil one!",
+      "target": "Kötülük tohumu!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A0A4A3BD499BAF0EE28BCDA42348DAA7_550B9CF900000000",
+      "source_hash": "0x37DA909A",
+      "source": "Evil one!",
+      "target": "Kötülük tohumu!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B39526EB4BAEA35216DEC98F3A99C8B2_F2E10BE100000000",
+      "source_hash": "0xAFBF1F2C",
+      "source": "Excuse me, I have to go right away.",
+      "target": "Affedersiniz, hemen gitmem gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "24A2E5334F39B9D1032A1F869C35AA5B_9EEEEC2D00000000",
+      "source_hash": "0x79A1012C",
+      "source": "Explain yourself! Why must vehicle persist in its motion?! ?Tell me this instant! ",
+      "target": "Açıkla kendini! Bu araç neden hareketini sürdürmek zorunda?! Derhâl söyle bana! ",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "ECFAB7A3434187EC6062DB99BF7338AE_F2E10BE100000000",
+      "source_hash": "0x67523F35",
+      "source": "Extraordinary!",
+      "target": "Olağanüstü!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F61ACC44441145B97F87AFA461B72299_F2E10BE100000000",
+      "source_hash": "0x660AE999",
+      "source": "F-Food. I need to find food.",
+      "target": "Y-Yemek. Yemek bulmam lazım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D8BE3DA84D6F3D52F1C64CB7252BE215_18C7EC2900000000",
+      "source_hash": "0x90AB2525",
+      "source": "Facility's lookin' pretty rough - and you're hangin' around like a bad smell. [5]I'd be looking at pushing through to manufacturing if I were you. [9]But I'm not. So ... that's on you.",
+      "target": "Tesis epey kötü görünüyor - sen de burada kötü koku gibi dolanıp duruyorsun. [5]Senin yerinde olsam İmalat'a doğru ilerlemeye bakardım. [9]Ama ben sen değilim. O yüzden ... sen bilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B79AD4634D3C643468DDF8ABEDA73854_550B9CF900000000",
+      "source_hash": "0xA0677887",
+      "source": "False friend!",
+      "target": "Sahte dost!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "BFD99BF84AEE63B7C52DFBBE4420B5E2_EE2A79A700000000",
+      "source_hash": "0xF20EB17A",
+      "source": "Faring thee well, stranger?",
+      "target": "Hâlin nice ola, yabancı?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "FF55132D44D3D9B39338E5A16E06D125_F2E10BE100000000",
+      "source_hash": "0x73219E9C",
+      "source": "Fascinating ... ",
+      "target": "Büyüleyici ... ",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E43657D749D662A9038E86B1DBCD0794_27E759D300000000",
+      "source_hash": "0x5A9F1905",
+      "source": "Fellow GATE employee, I am K18. [4.5]Dr. Wakeman entrusted me to care for the plants and vegetation in this sector. [9.7]Some new office plants were unexpectedly added to my routine, but I have adapated to this change. I hope you are pleased. [18.4]The plants are growing so well, in fact, one has blocked the entrance to The Reactors; a fungal bloom. [26.3]The growth covers the lower entrance, and may require a neutralizing agent. [31.7]I was not given access to such chemicals, but if you wish further access to the facility, perhaps you can procure some. [40.0]Please enjoy the vegetation.",
+      "target": "Değerli GATE çalışanı, ben K18. [4.5]Dr. Wakeman bu sektördeki bitki ve yeşilliklerle ilgilenme görevini bana emanet etti. [9.7]Rutinime beklenmedik şekilde bazı yeni ofis bitkileri eklendi ama bu değişikliğe uyum sağladım. Umarım memnunsunuzdur. [18.4]Bitkiler o kadar iyi gelişiyor ki, içlerinden biri Reaktörler girişini tıkadı; bir mantar patlaması. [26.3]Bu oluşum alt girişi kaplıyor ve nötralize edici bir madde gerektirebilir. [31.7]Bana bu tür kimyasallara erişim verilmedi, ancak tesiste daha ileri gitmek istiyorsanız belki bir yerden temin edebilirsiniz. [40.0]Lütfen bitkilerin tadını çıkarın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "743E25B34AC69AF3EC865494EF2A2D9F_AD7A481D00000000",
+      "source_hash": "0x990632E4",
+      "source": "Final answers, ends, effects and resolutions remain the pale dreams of hopeless men for whom the world will never reveal its few, faint truths.",
+      "target": "Nihai yanıtlar, sonlar, etkiler ve çözümler; dünyanın o birkaç cılız hakikatini asla açmayacağı umutsuz insanların solgun düşleri olarak kalır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A82238BA4B669D94CED041A96F11057B_B19337C300000000",
+      "source_hash": "0x43B1ECD3",
+      "source": "Fine.",
+      "target": "Pekâlâ.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "168640D64BDD838D2A4F05AFEE8EBDDD_C12F856600000000",
+      "source_hash": "0x14E3670E",
+      "source": "Fire is the original GIFT!",
+      "target": "Ateş ilk ARMAĞANDIR!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F417A9334AA55F0ABEEAACBD2657ED86_D73DE1F100000000",
+      "source_hash": "0xB8772A48",
+      "source": "Fixing the power system can't be all that difficult, it's not quantum physics.",
+      "target": "Güç sistemini onarmak o kadar da zor olamaz ya, kuantum fiziği değil sonuçta.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8C8DCFC542347C5C01D23F849E34B1C1_1E3C2DE000000000",
+      "source_hash": "0x04C18C61",
+      "source": "Flying fish!",
+      "target": "Uçan balık!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B2BDF63044696303F335A1B4705A4333_98DBDC4800000000",
+      "source_hash": "0xE05DF680",
+      "source": "Focusing shield energy.",
+      "target": "Kalkan enerjisi odaklanıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6F46E1BB4A5795741BFEAD9D26E6C6D0_F5807AEF00000000",
+      "source_hash": "0x8EA40ACD",
+      "source": "Following a malfunction of the Dark Lens, [2.67]one of our TR teams was transported unexpectedly from Anteverse 16 to 23. [8.10]Unfortunately, that location has been contaminated by A16's native symbiote. [13.15]How such a temporal disjunction occured, I am determined to discover. [17.39]Dr. Janek has questions to answer. [20.3]As to the long term results of this cross-contamination, I shudder to think.",
+      "target": "Karanlık Mercek'teki bir arızanın ardından, [2.67]TR ekiplerimizden biri beklenmedik biçimde Anteverse 16'dan 23'e ışınlandı. [8.10]Ne yazık ki o bölge A16'nın yerli simbiyotu tarafından kirletilmiş durumda. [13.15]Böyle bir zamansal kopukluğun nasıl meydana geldiğini bulmaya kararlıyım. [17.39]Dr. Janek'in yanıtlaması gereken sorular var. [20.3]Bu çapraz bulaşmanın uzun vadeli sonuçlarını ise düşünmekten bile ürperiyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DEA7A1F14E4845027F606696C678EA0B_500EBB0800000000",
+      "source_hash": "0xACD8B570",
+      "source": "For what I do now, and what I intend, I will be annulled, of this I am assured. [5.34]But if we act swiftly, history may absolve me, and history is all we have. No eternity for which I will be heralded! [12.98]The only stone the stone beneath our feet. Supremus. Ordo. Petrae. [18.83]I accept this fate, for the ends are too great to consider any other course.",
+      "target": "Şimdi yaptığım ve niyetlendiğim şey yüzünden yok sayılacağım, bundan eminim. [5.34]Ama hızlı davranırsak tarih beni aklayabilir ve sahip olduğumuz tek şey tarihtir. Adımıza methiyeler düzülecek bir sonsuzluk yok! [12.98]Tek taş, ayaklarımızın altındaki taştır. Supremus. Ordo. Petrae. [18.83]Bu kaderi kabul ediyorum, çünkü amaçlar başka bir yol düşünemeyecek kadar büyük.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "581DEAD9459F1765759025BF0A578B93_D66552D400000000",
+      "source_hash": "0xA6F378A0",
+      "source": "For what do you seek?",
+      "target": "Aradığın nedir?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "983020594BAA3F810BB8F99458A0A826_08CBFFCB00000000",
+      "source_hash": "0xA6F378A0",
+      "source": "For what do you seek?",
+      "target": "Aradığın nedir?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8952273D439757E85EB3619AAE107943_500EBB0800000000",
+      "source_hash": "0x2F786880",
+      "source": "For what we intend, I will surely be annulled, [2.7]but we must act swiftly, while my brethren are still distracted by their assault on your facilities. [8.07]We must proceed!",
+      "target": "Niyetlendiğimiz şey yüzünden elbette yok sayılacağım, [2.7]ama kardeşlerimin dikkati tesislerinize yaptıkları saldırıyla dağılmışken hızlı hareket etmeliyiz. [8.07]İlerlemeliyiz!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D7379CAD4C042858AB2D72B281861E8F_09CA50D600000000",
+      "source_hash": "0x0A2CECC3",
+      "source": "Frake wanted some provisions, but I'll be damned if I know where to find them. [3.85]A little light on basic amenities, down here. [6.75]Reminds me of the time the GKs wiped out that horde from Anteverse 83, [10.75]but it's an army of religious cuckoos rather than a bunch of those water-bat-clone things. [16]I'm starting to feel like the Gatekeepers aren't all that interested in helping out either. [21.45]This is what happens when you outsource, I tried to tell them, but HR doesn't listen to engineers.",
+      "target": "Frake biraz erzak istedi ama nereden bulacağımı biliyorsam ne olayım. [3.85]Aşağıda temel imkânlar biraz kıt. [6.75]Bana Geçit Bekçileri'nin Anteverse 83'ten gelen o sürüyü temizlediği zamanı hatırlattı, [10.75]ama bu kez o su-yarasa-klon şeyleri yerine bir sürü dinî kaçıktan oluşan bir ordu var. [16]Geçit Bekçileri'nin de yardım etmeye pek hevesli olmadığını hissetmeye başlıyorum. [21.45]Dışarıdan taşeron tutarsanız böyle olur işte, onlara söylemeye çalıştım ama İK mühendisleri dinlemiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "708AEF494DF79E6525E8EBB81429EFBA_58FA765C00000000",
+      "source_hash": "0xF1800EA2",
+      "source": "Frake wants to blow a hole in the floor? [3.2]She's too smart for her own good sometimes, but what choice we got? [8.8]I can trade you parts to fix the pumps, sure. [12.8]But there's a couple things I need first - price'a doin business - cause Frake ain't the only one with plans. [20.7]I'll buzz the list to ya. [22.5]One more thing - you're gonna have to unlock the tram station, too. [28.2]One'a Frake's people, said there's a gateway in there. [31.4]If that portal leads where I think it does, some'a what's on that list is on the other side. [37.7]I'll give you specs for a Tram Key, should open the station right up.",
+      "target": "Frake zeminde bir delik mi açmak istiyor? [3.2]Bazen kendi iyiliği için fazla zeki, ama başka ne seçeneğimiz var? [8.8]Pompaları tamir edecek parçaları takas edebilirim tabii. [12.8]Ama önce ihtiyacım olan birkaç şey var - işin raconu bu - çünkü planları olan tek kişi Frake değil. [20.7]Listeyi sana yollarım. [22.5]Bir şey daha - tramvay istasyonunun kilidini de açman gerekecek. [28.2]Frake'in adamlarından biri içeride bir geçit olduğunu söyledi. [31.4]O portal sandığım yere çıkıyorsa, listedekilerden bazıları diğer taraftadır. [37.7]Sana bir Tramvay Anahtarı tarifi vereceğim, istasyonu şıp diye açacaktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D50D3DDE469F3200AF3C0EAC5502F24A_AF4702B100000000",
+      "source_hash": "0xA06EA071",
+      "source": "Frake wants to overload the synchroton? [2.5]And it's not gonna take half this facility with it?",
+      "target": "Frake senkrotronu aşırı yüklemek mi istiyor? [2.5]Ve bu tesisin yarısını da beraberinde götürmeyecek, öyle mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "C33A049841EB5BD7679F08A752373199_98DBDC4800000000",
+      "source_hash": "0xECCB6E40",
+      "source": "Friend .. I can ... protect you now. I'm ... stronger. Thank you.",
+      "target": "Dostum .. artık ... seni koruyabilirim. Daha ... güçlüyüm. Teşekkür ederim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F6D76EB347CA0711975099BEE4A63BE3_28A5EA9400000000",
+      "source_hash": "0xE9408D12",
+      "source": "Friend, they're nearly there - please, do whatever you have to, so we can escape this nightmare.",
+      "target": "Dostum, neredeyse geldiler - lütfen, ne gerekiyorsa yap da şu kâbustan kaçabilelim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4872DAE3463AF9F4B1E700B1FEA29B1E_30E7C36C00000000",
+      "source_hash": "0xADBB237F",
+      "source": "Friends, let this truth reach your souls. [5.12]The deceiver's work surrounds us. [8.75]Guided by Petrae, we named this blessed place Canaan, and strive to make it so ... [17.25]but there is no such place on this earth. [20.45]For does not Petrae tells us that we shall never inherit paradise lest we abjure this cage, this world, this flesh entirely? [31.88]This world, our very bodies, were crafted to capture and tether us in torment. [40.35]Yea, the enemy is close, and conspires against us - his harridans have removed our Lodestone! [48.35]But we were not defeated! [50.25]We have claimed his tools, and shall turn his weapons of deceit against him! [55.9]By the very wheels of damnation, we will open a Gateway to Truth! [61.35]Parting the curtain that conceals, we will purify our souls to meet with glory in that distant place! [71.5]Then shall the door to paradise unlock and the treasures of eternity appear!",
+      "target": "Dostlarım, bırakın bu hakikat ruhlarınıza ulaşsın. [5.12]Sahtekârın işi dört bir yanımızı sarmış. [8.75]Petrae'nin rehberliğinde bu kutlu yere Canaan adını verdik ve onu öyle kılmaya çabalıyoruz ... [17.25]fakat yeryüzünde böyle bir yer yoktur. [20.45]Zira Petrae bize bu kafesi, bu dünyayı, bu eti bütünüyle inkâr etmedikçe cennete asla mirasçı olamayacağımızı söylemez mi? [31.88]Bu dünya, hatta bizzat bedenlerimiz, bizi azap içinde yakalayıp bağlamak için yaratılmıştır. [40.35]Evet, düşman yakındadır ve bize karşı kumpas kurmaktadır - cadıları Mıknatıs Taşı'mızı alıp götürdü! [48.35]Ama yenilmedik! [50.25]Onun araçlarını ele geçirdik ve hile silahlarını bizzat kendisine çevireceğiz! [55.9]Lanet çarklarının ta kendisiyle Hakikate Açılan Bir Geçit aralayacağız! [61.35]Gizleyen perdeyi aralayarak, o uzak diyarda ihtişamla buluşmak üzere ruhlarımızı arındıracağız! [71.5]İşte o zaman cennetin kapısı açılacak ve sonsuzluğun hazineleri görünecek!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F34B93A34174953768D21DAF14E8A089_EE2A79A700000000",
+      "source_hash": "0x8A8CE94B",
+      "source": "GATE hired me as a chrono-physicist.  [3.2]Now, I'm a fisherman.  [5.75]There's worse fates. I guess.",
+      "target": "GATE beni krono-fizikçi olarak işe almıştı.  [3.2]Şimdi ise balıkçıyım.  [5.75]Daha kötü kaderler de var sanırım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2689470345E555BAFEA6A8A94D162658_32D32A1D00000000",
+      "source_hash": "0x9D1755E8",
+      "source": "GATE, is it? I never heard of that division ...",
+      "target": "GATE mi? O birimi hiç duymadım ...",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "AE47106249170222F30BD7B3EF9484FE_4A06EE5400000000",
+      "source_hash": "0x3C42AECF",
+      "source": "GOOD EVENING everyone! [4.0]The day is ending and with it, yourselves. [9.0]Sleep, and know we watch over you, common folk, creatures, beasts, invaders, aliens ... [19.0]And anything else out there in the darkness! [22.0]We're waiting for you.",
+      "target": "HERKESE İYİ AKŞAMLAR! [4.0]Gün sona eriyor, onunla birlikte siz de. [9.0]Uyuyun ve bilin ki sizi izliyoruz; sıradan insanlar, yaratıklar, canavarlar, istilacılar, uzaylılar ... [19.0]Ve karanlıkta dışarıdaki diğer her şey! [22.0]Sizi bekliyoruz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8EE5AE8346DAC4F93EBC07983B000FA8_D5875C8A00000000",
+      "source_hash": "0x4A2B40B4",
+      "source": "Gah, gymnasiums. I hate them. Sweaty shrines to insecurity.",
+      "target": "Öf, spor salonları. Nefret ederim. Özgüvensizliğin ter kokan tapınakları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "29DCC70744EF7B6724EED58365ADBBE4_28A5EA9400000000",
+      "source_hash": "0xA9F03615",
+      "source": "Gatekeepers? I'd call them single-minded, but that barely begins to cover it. [6.34]Let's just say, in terms of their thinking, black and white would be an improvement. [12.38]As far as they care, it's just black. All the way down.",
+      "target": "Geçit Bekçileri mi? Onlara saplantılı derdim ama bu durumu anlatmaya bile yaklaşmaz. [6.34]Şöyle söyleyeyim, düşünce tarzları açısından siyah ve beyaz bile bir ilerleme sayılır. [12.38]Onlara kalsa her şey sadece siyah. En dibine kadar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A3178CD241F40B9D8EF5EF8913DC29A6_587DB37A00000000",
+      "source_hash": "0x16640E20",
+      "source": "Get a move on!",
+      "target": "Harekete geç!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6F27ED0E4DFEE2C9C506889BDEEB4916_EF8738C000000000",
+      "source_hash": "0xAEF35CFF",
+      "source": "Getting a little cold, isn't it.",
+      "target": "Hava biraz soğumaya başladı, değil mi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DBC484BD4F6E93E32801D8B539A33B81_4D54ED2D00000000",
+      "source_hash": "0xC12170BB",
+      "source": "Getting a little crowded down here.",
+      "target": "Aşağısı biraz kalabalıklaşmaya başladı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "EF3AAD2A45FC031F175AC98EA650D0C9_EF8738C000000000",
+      "source_hash": "0x261DB712",
+      "source": "Getting warm now.",
+      "target": "Şimdi ısınmaya başladı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "323DD029416C6C5B28CC51ADDC184CBF_32D32A1D00000000",
+      "source_hash": "0x9E7ACB77",
+      "source": "Glad you're back.",
+      "target": "Döndüğüne sevindim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "27AE2657463288B2FCC4A6A99220BA66_7E44BA3100000000",
+      "source_hash": "0x22CBF1A1",
+      "source": "Good evening. Today's power and primary illumination in this sector will be ceasing shortly. [6.8]Have a safe and successful evening.",
+      "target": "İyi akşamlar. Bu sektördeki bugünkü güç ve ana aydınlatma kısa süre içinde kesilecektir. [6.8]Güvenli ve verimli bir akşam geçiriniz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "EA04647446E348810D612E91121B0965_B493B93F00000000",
+      "source_hash": "0x365CC735",
+      "source": "Good grief, I'd do anything for another day of paperwork.",
+      "target": "Aman Tanrım, bir gün daha evrak işi yapmak için her şeyi verirdim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "45FF6EC04198A6036EC75B991300BA5B_AF4702B100000000",
+      "source_hash": "0x4A06195A",
+      "source": "Good luck finding what you need - I'll try and keep these guys busy.",
+      "target": "Aradığını bulmada bol şans - ben de bunları oyalamaya çalışacağım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6291942E46160545A91CC5AD9A4A9E40_09195BA800000000",
+      "source_hash": "0xBDECA44C",
+      "source": "Good luck out there.",
+      "target": "Dışarıda bol şans.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5BBD8A0941039C872823E9A9FFDC77AE_5D63EF4100000000",
+      "source_hash": "0xC05C524A",
+      "source": "Good luck out there. I'll stay here and let any other survivors know what's what.[5.5]I think I saw Dr. Riggs jumping around somewhere. And one of the food workers.[10.6]Heavens knows how he's doing. I imagine he's quite the popsicle by now.",
+      "target": "Dışarıda bol şans. Ben burada kalıp diğer sağ kalanlara durumu anlatacağım.[5.5]Sanırım Dr. Riggs'i bir yerlerde zıplarken gördüm. Bir de yemekhane çalışanlarından birini.[10.6]Tanrı bilir ne hâldedir. Şimdiye çoktan buz kalıbına dönmüştür herhâlde.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "02EE0AEA4D967DE89814C08BDFC94EF4_7E44BA3100000000",
+      "source_hash": "0x58B1CB6F",
+      "source": "Good morning - attention ALL Hydroplant personnel. [6.0]This sector has been designated an official defensive boundary.[11.2]Safety protocols are suspended in this sector and all zones beyond until further notice. [20.8]Thank you for your understanding.",
+      "target": "Günaydın - TÜM Hidro Santral personelinin dikkatine. [6.0]Bu sektör resmî savunma sınırı olarak belirlenmiştir.[11.2]İkinci bir bildirime kadar bu sektörde ve ötesindeki tüm bölgelerde güvenlik protokolleri askıya alınmıştır. [20.8]Anlayışınız için teşekkür ederiz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "407690274D80F763823B5A8D3BC90CC1_7E44BA3100000000",
+      "source_hash": "0x63C8BF62",
+      "source": "Good morning. [1.7]The Cascade Defense -[3.8](Unknown)[4.8]... is currently at Alert Level Five, please ensure -[13.2](Unknown)[16.9]All security operations are - are -  and protocols [21.6](Unknown)[26.5] ... executed immediately. [30]Have a safe and secure day.",
+      "target": "Günaydın. [1.7]Cascade Savunma -[3.8](Bilinmiyor)[4.8]... şu anda Beşinci Alarm Seviyesindedir, lütfen -[13.2](Bilinmiyor)[16.9]Tüm güvenlik operasyonları ve - ve - protokoller [21.6](Bilinmiyor)[26.5] ... derhâl uygulansın. [30]Güvenli ve emniyetli bir gün geçiriniz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2276229049B67E585B21CC9A2E670577_EE2A79A700000000",
+      "source_hash": "0x89A5DABA",
+      "source": "Good morrow, friend.",
+      "target": "Günaydın ola, dostum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7A83ADEE4692C650C976C097C9F3FB19_98DBDC4800000000",
+      "source_hash": "0x06442544",
+      "source": "Good night, friend",
+      "target": "İyi geceler, dostum",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "46AC57974096E2FA5F1EFF95AA008E66_B19337C300000000",
+      "source_hash": "0x4C5C3E8E",
+      "source": "Good stuff.",
+      "target": "Güzel şey.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5E7F650A4ADC7D4E5B1378A27B4CF326_9D66FB2200000000",
+      "source_hash": "0x44FA23B3",
+      "source": "Good to see you.",
+      "target": "Seni görmek güzel.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5A8FB517483C8A9085658AAB772DAD9C_18C7EC2900000000",
+      "source_hash": "0xFC10A601",
+      "source": "Gotta admit, I figured an underground facility'd be a bit more safe than this.",
+      "target": "İtiraf etmeliyim, yeraltı tesisinin bundan biraz daha güvenli olacağını sanmıştım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "733A01B646408B19E6A4BFB79D3E1E42_D280DA7100000000",
+      "source_hash": "0x49938566",
+      "source": "Gotta be good for ya ... or not.",
+      "target": "Sana iyi gelmeli ... ya da gelmez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "47BAF1B647F241BD52DA12B7937E3876_C12F856600000000",
+      "source_hash": "0xC9E0A000",
+      "source": "Grieve not the FIRE tree! It burns BRIGHT!",
+      "target": "ATEŞ ağacı için yas tutma! PARIL PARIL yanıyor!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "AC721F1A407843F9D3FB7CAA127AE531_D280DA7100000000",
+      "source_hash": "0x2ED1559E",
+      "source": "Grub's up.",
+      "target": "Yemek hazır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9D8D56174246FC87BD129699D99AFAFE_F2E10BE100000000",
+      "source_hash": "0x62C368E3",
+      "source": "H ... 2 ... Oooooh",
+      "target": "H ... 2 ... Oooooh",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "688ECFE94D45A19A5841E38ADEE23E2E_EF8738C000000000",
+      "source_hash": "0xED07B23E",
+      "source": "Ha! Rather good.",
+      "target": "Ha! Epey iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7A8C728E40670BDB45AF25981F11D98E_18C7EC2900000000",
+      "source_hash": "0xB206B0D2",
+      "source": "Ha, you got through into Manufacturing. [3]Guess you ran into some issues, or you wouldn't be back here. [7.5]Or you just looking for the 'suggestion box'?",
+      "target": "Ha, İmalat'a geçmeyi başardın demek. [3]Birkaç sorunla karşılaştın herhâlde, yoksa buraya geri dönmezdin. [7.5]Yoksa sadece 'dilek ve şikâyet kutusunu' mu arıyorsun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "15C0F0CF4E17403CB6C0E48604F1C9A9_EE2A79A700000000",
+      "source_hash": "0x7C274102",
+      "source": "Hail be thou.",
+      "target": "Selam olsun sana.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "93C6A6BE4D2CD4D0EBF491857B591534_9EAF573B00000000",
+      "source_hash": "0x50BFBD8A",
+      "source": "Halt Witch! Come any further and ye will feel the rippers!",
+      "target": "Dur Cadı! Bir adım daha atarsan parçalayıcıları tadarsın!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B8353B9A488B0FCE8BD82E98055FFEA4_0A72555000000000",
+      "source_hash": "0x15ADA72B",
+      "source": "Happy.",
+      "target": "Mutlu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "686D0BB545866C65E55586867DD8718E_6D94EB0D00000000",
+      "source_hash": "0x8EDAF297",
+      "source": "Has she ever misguided us? ... She has not.",
+      "target": "Bizi hiç yanlış yönlendirdi mi? ... Yönlendirmedi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "1E22D9014308A2B62782DEA459978203_84DFBE1600000000",
+      "source_hash": "0xECFAE2C4",
+      "source": "Have we ... met?",
+      "target": "Biz ... tanışıyor muyuz?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A642A7CE424C4334990A539522646D51_08CBFFCB00000000",
+      "source_hash": "0x952D2A2E",
+      "source": "Have you a need?",
+      "target": "Bir ihtiyacın mı var?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0E559A544C15EA27BC058BAA87CA028E_32D32A1D00000000",
+      "source_hash": "0x21AFB38E",
+      "source": "Have you checked the Radar?[2.3]Something's happening near Dish F, uh, the one straight out the window there.[9.5]I feel like you're ... the best person ... to look into that.[16.0]I have to keep focused on the interference, I HAVE to get to the bottom of this.",
+      "target": "Radarı kontrol ettin mi?[2.3]F Çanağı'nın yakınlarında bir şeyler oluyor, şey, şu pencereden tam karşıdaki.[9.5]Buna bakmak için ... en doğru kişi ... sensin gibi hissediyorum.[16.0]Benim parazite odaklanmam lazım, bunun dibine İNMEK zorundayım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DFB93D4F4545AD7973B3178EAF3B6021_EF8738C000000000",
+      "source_hash": "0xCE611BB8",
+      "source": "Have you ever actually met Annette Garrick?",
+      "target": "Annette Garrick ile gerçekten tanıştın mı hiç?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D2EBF1354B61CE4659B3339DDE467368_28A5EA9400000000",
+      "source_hash": "0xF01EA042",
+      "source": "Have you ever been to Finial before?",
+      "target": "Daha önce hiç Finial'a gittin mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "469E99F24D4C75E35BFBB795232A4512_F2E10BE100000000",
+      "source_hash": "0x1C4D8732",
+      "source": "Have you ever seen anything like this?",
+      "target": "Daha önce hiç böyle bir şey gördün mü?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8F3A47F040421C3A566D44A5E63A55DC_F2E10BE100000000",
+      "source_hash": "0x1C4D8732",
+      "source": "Have you ever seen anything like this?",
+      "target": "Daha önce hiç böyle bir şey gördün mü?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5D841E0C43EC04AE27D3859BE056F332_84DFBE1600000000",
+      "source_hash": "0xB3ED1E61",
+      "source": "Have you got any more?",
+      "target": "Başka var mı sende?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "49421D7E4FF65B474E1E5A99D724F527_0630D2E000000000",
+      "source_hash": "0xE0FCF87C",
+      "source": "Have you heard it ... speak?[2.5]What on earth is it saying?",
+      "target": "Konuştuğunu ... duydun mu?[2.5]Allah aşkına ne diyor bu?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "FA448C6D4D791732511B90B5003A855D_4D54ED2D00000000",
+      "source_hash": "0x3F1D6146",
+      "source": "Have you met the Blacksmith yet? [2.0]He's a strange one, but his fabrication work is excellent. [6.0]Seems he can make just about anything.",
+      "target": "Demirci ile tanıştın mı? [2.0]Tuhaf biri ama imalat işçiliği mükemmel. [6.0]Neredeyse her şeyi yapabiliyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A2523B754EC334BEB34F3A9BB760E795_587DB37A00000000",
+      "source_hash": "0x5008DE7A",
+      "source": "Have you seen Douglas?",
+      "target": "Douglas'ı gördün mü?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8F50738B48C98217946B08B278BDEFC3_1E8E4DD100000000",
+      "source_hash": "0x81C50046",
+      "source": "Have you seen Frake? I don't know if she made it out or not ...",
+      "target": "Frake'i gördün mü? Çıkabildi mi çıkamadı mı bilmiyorum ...",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8750BCFC4A8A1251558DE0B68BE02C0A_1E3C2DE000000000",
+      "source_hash": "0x49F22F00",
+      "source": "Have you seen Maxine?",
+      "target": "Maxine'i gördün mü?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5553EEDE45E2E747DE804F8A658D9BE1_98535A7300000000",
+      "source_hash": "0x3AEEF1FA",
+      "source": "Have you seen that strange material growing on the vacuum chamber? [5]They've totally let this sector go.",
+      "target": "Vakum odasında büyüyen o tuhaf maddeyi gördün mü? [5]Bu sektörü tamamen kendi hâline bırakmışlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DAC675D049EDB3D81821E09D5AB5F223_09B430A600000000",
+      "source_hash": "0x9FFB4162",
+      "source": "He's one of the smartest men I've ever met, but survival instincts aren't exactly Abe's strong suit.",
+      "target": "Tanıdığım en zeki adamlardan biri ama hayatta kalma içgüdüleri Abe'in pek güçlü olduğu bir alan değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F13F9A6749B900785A3BBB8DEB4DD639_96C2A83A00000000",
+      "source_hash": "0x5D85EE23",
+      "source": "Head down to the elevator, yeah? Okay.",
+      "target": "Asansöre doğru in, tamam mı? Güzel.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "438CF8BB4B5642930DCC2EAC236A9570_58FA765C00000000",
+      "source_hash": "0x1F98F29D",
+      "source": "Heard the explosion from here. Place shook like a snowglobe. [5.3]But what are you doin' back? Need somethin?",
+      "target": "Patlamayı buradan duydum. Ortalık kar küresi gibi sallandı. [5.3]Ama neden geri döndün? Bir şey mi lazım?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A63A608D4087CFCD46CAC7BF4718F7BE_F2E10BE100000000",
+      "source_hash": "0x22025FA3",
+      "source": "Heellllp!",
+      "target": "İmdaaaat!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "01BB254F4328F6346F5A2DB93C2FD3E8_98535A7300000000",
+      "source_hash": "0x7666431E",
+      "source": "Hello ... Hmm ... (Click)[3] What about now? Ah! [5]This is Dr. Abe - Abraham - Stern, ah, concerning immurement procedures for IS Two Three Five. [12.8]While I haven't had a tremendous amount of time with Two Three Five,[18.7]... certain phenomena would seem to suggest that our containment procedures are, well, they may be insufficient. [28]The general attitude appears to be that Two Three Five is a harmless curiosity[34]but close examination of the video cassette tape in which it currently abides has revealed small[41.3]... even exiguous amounts of a substance that concerns me considerably. [47.5]I performed some preliminary investigations, basic classifications with Dr. Ross[54.5]But we were unable to determine whether the residue was biological or chemical, or even solid, for that matter.[65]Slightly embarrassing, but for the record, I recommend assigning someone to investigate this ... [73]Ah ...properly ... [76]Reasonably soon ... [79]Oh.",
+      "target": "Alo ... Hım ... (Tık)[3] Peki şimdi? Ah! [5]Ben Dr. Abe - Abraham - Stern, şey, IS İki Üç Beş için tecrit prosedürleri hakkında. [12.8]İki Üç Beş ile çok fazla vakit geçirmemiş olsam da,[18.7]... bazı fenomenler muhafaza prosedürlerimizin, şey, yetersiz olabileceğini düşündürüyor. [28]Genel kanı İki Üç Beş'in zararsız bir tuhaflık olduğu yönünde[34]ancak şu anda içinde barındığı video kasetin yakından incelenmesi, küçük[41.3]... hatta eser miktarda ama beni ciddi şekilde endişelendiren bir maddeyi ortaya çıkardı. [47.5]Dr. Ross ile bazı ön incelemeler, temel sınıflandırmalar yaptık[54.5]fakat kalıntının biyolojik mi kimyasal mı, hatta katı mı olduğunu bile belirleyemedik.[65]Biraz utanç verici ama kayda geçsin diye bunu incelemek üzere birini görevlendirmeyi öneriyorum ... [73]Şey ... düzgünce ... [76]Makul derecede yakında ... [79]Ah.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E487D5EB4E6B0F2D17D472A51CDDCDC5_98DBDC4800000000",
+      "source_hash": "0x19900B4D",
+      "source": "Hello friend, I'm glad you are still breathing.[4.66]I came to help, but I am not sure I succeeded.[9.65]I remember this feeling - it is fear.[15.18]At least we are together.",
+      "target": "Merhaba dostum, hâlâ nefes aldığına sevindim.[4.66]Yardım etmeye geldim ama başarabildim mi emin değilim.[9.65]Bu hissi hatırlıyorum - bu korku.[15.18]En azından birlikteyiz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "63BE104847ACA933E4B66697837E1E24_98DBDC4800000000",
+      "source_hash": "0xAC045637",
+      "source": "Hello friend.",
+      "target": "Merhaba dostum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B76327304DCA154042526586670DE76A_98DBDC4800000000",
+      "source_hash": "0xAC045637",
+      "source": "Hello friend.",
+      "target": "Merhaba dostum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "16314FEA43EA29A9915876822C3CABEE_27E759D300000000",
+      "source_hash": "0xAACEDA59",
+      "source": "Hello friend. Even though you have damaged the foliage, I am still pleased to see you. [6.8]I am afraid, however, I will have to report your behaviour to Dr. Wakeman. [12.4]He will be negatively appreciative. [15.7]I will forgive you, but it may take some time.",
+      "target": "Merhaba dostum. Bitki örtüsüne zarar vermiş olsan da seni gördüğüme hâlâ memnunum. [6.8]Ancak korkarım bu davranışını Dr. Wakeman'a bildirmek zorundayım. [12.4]Bunu olumsuz karşılayacaktır. [15.7]Seni affedeceğim ama biraz zaman alabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2F6F588E48F0C3299CD96D8A3166ACF1_98DBDC4800000000",
+      "source_hash": "0xFE9D43BF",
+      "source": "Hello, friend ... It is good to be with you.",
+      "target": "Merhaba dostum ... Seninle olmak güzel.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7834BA2E427270980DFAD488FC6DF6CB_27E759D300000000",
+      "source_hash": "0xA928FCE7",
+      "source": "Hello, organic friend.",
+      "target": "Merhaba, organik dostum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7F21B72047D49D2960B015A6DA8F269A_D5875C8A00000000",
+      "source_hash": "0x4126090F",
+      "source": "Hello?",
+      "target": "Alo?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6BB300774B41999B67D8A1A63FD484F4_AF4702B100000000",
+      "source_hash": "0x23996929",
+      "source": "Hello? Anyone hear me?",
+      "target": "Alo? Beni duyan var mı?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6944031F4998680DA115DB85BC9A14E2_D73DE1F100000000",
+      "source_hash": "0xAA090890",
+      "source": "Hello? Over here!",
+      "target": "Hey? Buradayım!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "1C0EE07B417EB9B3EDBEECA5C55FBA0F_B10FECBF00000000",
+      "source_hash": "0xF869E711",
+      "source": "Here we go.",
+      "target": "Hadi bakalım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3094F5B5427B3A1020CDC89222C9A098_9D66FB2200000000",
+      "source_hash": "0xCD839ECB",
+      "source": "Hey I like your style, I mean that. [2.24]Safe, functional, sorta classy. You're hitting all the right points here. [7.55]I mean sure, you've clearly kinda lost it over the last few days, but ... well, I trust you ... [13.99]I ... I trust AT you. [16.45]I have trust OF you. [19.35]Trusty-ness ... ish.",
+      "target": "Hey, tarzını beğendim, ciddiyim. [2.24]Güvenli, işlevsel, biraz da şık. Tam isabet. [7.55]Yani tamam, son birkaç gündür kafayı biraz sıyırdığın belli ama ... şey, sana güveniyorum ... [13.99]Sana ... güven DUYUYORUM. [16.45]Sana güvenim TAM. [19.35]Güvenilirlik ... gibi bir şey.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "C6CDE1AD47238996C20BDFB30DA5F830_D280DA7100000000",
+      "source_hash": "0xD3E132C4",
+      "source": "Hey Prospector! ... That's what they tell us to call the, uh ... customers.[5.7]Sorry.",
+      "target": "Hey Arayıcı! ... Şey, müşterilere böyle dememizi söylüyorlar.[5.7]Kusura bakma.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "CBC83F1445AE0F9A51E3FE83E2BBDAB5_A783C72500000000",
+      "source_hash": "0xFC55CE6F",
+      "source": "Hey it's not safe out here! The place is totally overrun. [5]We got sent down to hold the line, but they pushed us back - there's goddamn snipers everywhere! [11]They got everyone. We need someone who knows the sector, but we're totally pinned down. [17]I think there's survivors in the Electrical Station - maybe they had some kind of plan, but what am I supposed to do? [24]We weren't prepared for this, no-one was.",
+      "target": "Hey, burası güvenli değil! Ortalık tamamen istila edilmiş. [5]Hattı tutmamız için bizi aşağı gönderdiler ama bizi geri püskürttüler - her yerde lanet olası keskin nişancılar var! [11]Herkesi vurdular. Sektörü bilen birine ihtiyacımız var ama tamamen kıstırıldık. [17]Sanırım Elektrik İstasyonu'nda sağ kalanlar var - belki bir planları vardır ama ben ne yapabilirim ki? [24]Buna hazırlıklı değildik, kimse değildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "1A1D437D4B5A983078ABA29816B9BC21_D280DA7100000000",
+      "source_hash": "0xAAB67B18",
+      "source": "Hey!",
+      "target": "Hey!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A2052ACD4BF67392C649E0A5C46EAFA7_587DB37A00000000",
+      "source_hash": "0xAEFC9FF6",
+      "source": "Hey, Research Division!",
+      "target": "Hey, Araştırma Bölümü!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B8540C344FD5BA9AAEBD21A93435FE00_18C7EC2900000000",
+      "source_hash": "0x32C4C9A2",
+      "source": "Hey, do I know you?",
+      "target": "Hey, seni tanıyor muyum?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9F6D475849D43139D33849A786F40081_9D66FB2200000000",
+      "source_hash": "0x1AC85C3E",
+      "source": "Hey, good to see you! [1.5]And just - just wait - I know how it looks! [4.45]Look, normally, I'm all about the Gatekeepers - love those guys, especially when they're around ... [8.4]but they, they did shut down the fusion generator, and caused a bit of a mess. [13.92]Now don't get me wrong, they had the right idea! [15.87]We have been invaded - and the last thing we want to do is to give those genocidal antiquarians a free pass to, [21.1]you know, that other facility - I totally get that! [23.77]But there's the thing, nuclear power is one of the safest sources of energy there is, [28.47]but you - you can't just go 'turning it off' whenever you feel like it! [31.24]Y'know, it's not - it's not a television, it's not ... You get it. [35.94]You seem capable. I am a little busy. [39.35]So if you could get the nuclear reactors back online, we can restart the central fusion generator and sort this place out! [45.54]Someone's already taken care of the Dusk Reactor, so the other three just need ... a little work. [50.74]They all look like this bad boy behind me, but actually operational. [55.14]This one's not gonna help anybody. [57.15]... Oh, ah, one thing, a small ... rule? They're pretty intense about security down here. (Laughs) Who knew, right?! [65.28]I'm gonna just leave that one with you, but ... these are ... unusual times ... so, ah ... [70.4]I didn't give you this information, okay ... totally wasn't me, alright ... haha. [74.9]Any questions?",
+      "target": "Hey, seni görmek güzel! [1.5]Ve bir - bir saniye - dışarıdan nasıl göründüğünü biliyorum! [4.45]Bak, normalde Geçit Bekçileri'ne bayılırım - harika adamlardır, özellikle etraftayken ... [8.4]ama füzyon jeneratörünü kapattılar ve ortalığı biraz dağıttılar. [13.92]Yanlış anlama, fikirleri doğruydu! [15.87]İstilaya uğradık - ve isteyeceğimiz en son şey o soykırımcı antikacılara [21.1]malum diğer tesise serbest geçiş vermek - bunu tamamen anlıyorum! [23.77]Ama mesele şu ki, nükleer enerji var olan en güvenli enerji kaynaklarından biridir, [28.47]fakat öyle canın istediğinde gidip 'şalterini indiremezsin'! [31.24]Bilirsin, bu bir - bu bir televizyon değil, bu ... Anladın işte. [35.94]Becerikli görünüyorsun. Ben biraz meşgulüm. [39.35]Yani nükleer reaktörleri tekrar çevrimiçi hâle getirebilirsen, merkezî füzyon jeneratörünü yeniden başlatıp burayı düzene sokabiliriz! [45.54]Biri Alacakaranlık Reaktörü'nü çoktan halletmiş, yani diğer üçünün sadece ... biraz bakıma ihtiyacı var. [50.74]Hepsi arkamdaki şu canavara benziyor ama çalışır durumda olanlarına. [55.14]Bu kimseye fayda sağlamayacak. [57.15]... Ha, şey, bir de küçük ... bir kural? Aşağıda güvenlik konusunda epey katılar. (Güler) Kim bilebilirdi, değil mi?! [65.28]Bunu sana bırakıyorum ama ... bunlar ... olağanüstü zamanlar ... yani, şey ... [70.4]Bu bilgiyi sana ben vermedim, tamam mı ... kesinlikle ben değildim, anlaştık mı ... haha. [74.9]Sorun var mı?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3AC0E7C84780DE30FC3D14A7CA878A35_09CA50D600000000",
+      "source_hash": "0x07F7655B",
+      "source": "Hey, how's that first day going?",
+      "target": "Hey, ilk günün nasıl gidiyor?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "98424E15440C8317E9619DB7E9B08633_9D66FB2200000000",
+      "source_hash": "0xEBF7A5DC",
+      "source": "Hey, it's not the first time this place has turned into a battle zone, don't even get me started. [4.49]You would not believe the beefs they have down here. [7.82]We'll - we'll bounce back. ... We'll bounce back.",
+      "target": "Hey, buranın savaş alanına döndüğü ilk sefer değil, hiç konuyu açtırma bana. [4.49]Aşağıda ne husumetler döndüğüne inanamazsın. [7.82]Toparlanacağız - toparlanacağız. ... Toparlanacağız.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "855E8B4B41032AF18751209C392BD367_D280DA7100000000",
+      "source_hash": "0x16E372E8",
+      "source": "Hey, like this is still bad, I guess[3.6]but there's worse places ... than floating ... underground ... in space ... kinda?",
+      "target": "Hey, yani bu hâlâ kötü sanırım[3.6]ama yeraltında ... uzayda ... süzülmekten ... daha kötü yerler de vardır herhâlde?",
+      "status": "translated"
+    }
+  ]
+}

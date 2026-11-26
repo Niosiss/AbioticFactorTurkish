@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Craftables__part01",
+  "namespace": "ItemTable_Craftables",
+  "part": 1,
+  "entries": [
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_holy_ItemName",
+      "source_hash": "0x061DF7DC",
+      "source": "\"Holy\" Coating",
+      "target": "\"Kutsal\" Kaplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_holy_ItemName",
+      "source_hash": "0x3E1CF730",
+      "source": "\"Holy\" Flask",
+      "target": "\"Kutsal\" Şişe",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "testtarget_ItemFlavorText",
+      "source_hash": "0x33295958",
+      "source": "* Ping *",
+      "target": "* Çın *",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "gardencartridge_308_ItemName",
+      "source_hash": "0x4EBF92C6",
+      "source": ".308 Ammo Cartridge",
+      "target": ".308 Mühimmat Kartuşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "gardencartridge_magnum_ItemName",
+      "source_hash": "0xDDE3D96A",
+      "source": ".357 Ammo Cartridge",
+      "target": ".357 Mühimmat Kartuşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_yellow_ItemName",
+      "source_hash": "0xDE161A0C",
+      "source": "1057 Paint",
+      "target": "1057 Boyası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "gardencartridge_12g_ItemName",
+      "source_hash": "0x59D3B89B",
+      "source": "12g Buckshot Cartridge",
+      "target": "12 Kalibre Saçma Kartuşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "gardencartridge_556_ItemName",
+      "source_hash": "0xD0E60589",
+      "source": "5.56 Ammo Cartridge",
+      "target": "5.56 Mühimmat Kartuşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "gardencartridge_9mm_ItemName",
+      "source_hash": "0x829583CA",
+      "source": "9mm Ammo Cartridge",
+      "target": "9mm Mühimmat Kartuşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_bolt_lodestone_ItemDescription",
+      "source_hash": "0xBC1B4368",
+      "source": "A bolt with otherworldly properties, capable of igniting targets, even through armor.",
+      "target": "Zırhı bile delip hedefleri tutuşturabilen, öteki dünyaya özgü özelliklere sahip bir ok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_bolt_shock_ItemDescription",
+      "source_hash": "0xDC307E4A",
+      "source": "A bolt with stunning capabilities.",
+      "target": "Sersemletme özelliğine sahip bir ok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "bridge_t1_ItemDescription",
+      "source_hash": "0xF6EEF8B3",
+      "source": "A bridge made of wood, used for traversing pits big and small, with enough structural support.",
+      "target": "Yeterli yapısal destekle irili ufaklı çukurları aşmak için kullanılan ahşap köprü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "stove_4spots_ItemDescription",
+      "source_hash": "0x5ADC8150",
+      "source": "A carbon-lined stove with four stove-top spots for cooking multiple meals at once.",
+      "target": "Aynı anda birden fazla yemek pişirmek için dört gözlü, karbon kaplamalı ocak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "gardencartridge_blank_ItemDescription",
+      "source_hash": "0x1ED7617D",
+      "source": "A cartridge for the digital garden plot with no data written to it yet.",
+      "target": "Henüz üzerine veri yazılmamış dijital bahçe parseli kartuşu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tacklebox_ItemDescription",
+      "source_hash": "0xB1E4393F",
+      "source": "A chair built for one purpose: fishing.",
+      "target": "Tek bir amaç için yapılmış sandalye: balıkçılık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "snowman_crafted_ItemDescription",
+      "source_hash": "0xB3DA9EEC",
+      "source": "A classic frozen figure in all ways but one.",
+      "target": "Tek bir yönü dışında her şeyiyle klasik bir donmuş figür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_disruptor_ItemDescription",
+      "source_hash": "0x4157D07B",
+      "source": "A coating that causes weapons to vibrate on a frequency attuned for piercing hardlight structures, dealing devastating damage to shields and force fields.",
+      "target": "Silahların sert ışık yapılarını delmeye ayarlı bir frekansta titreşmesini sağlayan, kalkanlara ve güç alanlarına yıkıcı hasar veren kaplama.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PlantFood_T2_ItemDescription",
+      "source_hash": "0xF80161A9",
+      "source": "A complex plant food used to fertilize crops and help them grow rapidly.",
+      "target": "Ekinleri gübrelemek ve hızla büyümelerine yardımcı olmak için kullanılan gelişmiş bitki besini.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "lodestone_cracked_ItemDescription",
+      "source_hash": "0xC2D5E0FF",
+      "source": "A composite Lodestone, forged from many scattered fragments, requiring intense heat to reanimate its arcane essence.",
+      "target": "Dağılmış birçok parçadan dövülmüş, gizemli özünü yeniden canlandırmak için yoğun ısı gerektiren bileşik bir Mıknatıs Taşı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_electrifying_ItemDescription",
+      "source_hash": "0xB57204A8",
+      "source": "A concoction that supercharges your body's electromagnetic field, turning it into a weapon against would-be assailants.",
+      "target": "Vücudunun elektromanyetik alanını aşırı yükleyerek olası saldırganlara karşı bir silaha dönüştüren karışım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storagecrate_void_ItemDescription",
+      "source_hash": "0x5D394B4B",
+      "source": "A container with multiple instances yet a singular repository.",
+      "target": "Birden fazla örneği olmasına rağmen tek bir depoyu paylaşan sandık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tramkey_ItemDescription",
+      "source_hash": "0x363AB404",
+      "source": "A crafted key, one-time use, made for accessing stations and other areas that are prohibited.",
+      "target": "Yasaklı istasyonlara ve diğer alanlara erişmek için üretilmiş tek kullanımlık anahtar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_yellow_ItemDescription",
+      "source_hash": "0xA29708E0",
+      "source": "A curious yellow pigment, good for coloring items like barricades and bridges.",
+      "target": "Barikat ve köprü gibi eşyaları renklendirmek için ideal, ilginç bir sarı pigment.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cushion_ItemDescription",
+      "source_hash": "0x27B8D389",
+      "source": "A cushion for dampening falls. This will not prevent all ranges of fall damage.",
+      "target": "Düşüşleri yumuşatan bir minder. Her türlü düşme hasarını tamamen engellemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_giganto_ItemDescription",
+      "source_hash": "0x99AF1AB7",
+      "source": "A dangerous mixture that will imbue your tiny body with the might of a Tarasque.",
+      "target": "Minik bedenine bir Tarasque'un gücünü aşılayacak tehlikeli bir karışım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storagecrate_military_ItemDescription",
+      "source_hash": "0x9919696E",
+      "source": "A decent-sized crate, hauled here by the military.",
+      "target": "Ordu tarafından buraya taşınmış, makul büyüklükte bir sandık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_foggy_ItemDescription",
+      "source_hash": "0x90A0C343",
+      "source": "A dense vapor imbued with the energies of Anteverse 1.",
+      "target": "Anteverse 1 enerjileriyle aşılanmış yoğun bir buhar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ElectricFan_ItemDescription",
+      "source_hash": "0x2F84F1E6",
+      "source": "A deployable fan with spinning blades. Extremely dangerous when powered on.",
+      "target": "Dönen bıçaklara sahip, yerleştirilebilir bir vantilatör. Güç verildiğinde son derece tehlikelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "teleporter_pad_ItemDescription",
+      "source_hash": "0x11F24945",
+      "source": "A deployable gateway that can connect to another gateway - just about anywhere - as long as it's powered.",
+      "target": "Güç verildiği sürece hemen her yerdeki başka bir geçide bağlanabilen, yerleştirilebilir bir geçit.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "SeeSaw_ItemDescription",
+      "source_hash": "0x8E8C2D4B",
+      "source": "A deployable jump pad that requires downward force on the opposite end.",
+      "target": "Çalışması için karşı ucuna aşağı yönlü kuvvet gerektiren, yerleştirilebilir bir zıplama platformu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "JumpPad_ItemDescription",
+      "source_hash": "0xAD2F1DF9",
+      "source": "A deployable pad that throws the user up at high velocity.",
+      "target": "Kullanıcıyı yüksek hızla yukarı fırlatan, yerleştirilebilir bir platform.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_acid_ItemDescription",
+      "source_hash": "0x460CD37C",
+      "source": "A destructive coating that deals bonus acid damage to enemies hit with the applied weapon.",
+      "target": "Uygulandığı silahla vurulan düşmanlara fazladan asit hasarı veren yakıcı bir kaplama.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "petpointer_ItemDescription",
+      "source_hash": "0x18B5F688",
+      "source": "A device allowing a scientist to issue commands to tamed pets. ",
+      "target": "Bir bilim insanının evcilleştirilmiş hayvanlara komut vermesini sağlayan cihaz. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "sync_ItemDescription",
+      "source_hash": "0x700EFDA4",
+      "source": "A device for transmitting data from one brain to another, capable of syncing all journals, Compendium entries and recipes between scientists.",
+      "target": "Bir beyinden diğerine veri aktaran; bilim insanları arasında tüm günlükleri, Ansiklopedi girdilerini ve tarifleri eşitleyebilen cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PowerTimer_ItemDescription",
+      "source_hash": "0x431E059E",
+      "source": "A device placed on Power Sockets to restrict power during certain times of day and intervals.",
+      "target": "Günün belirli saatlerinde ve aralıklarında gücü kısıtlamak için Güç Prizlerine takılan cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tmog_ItemDescription",
+      "source_hash": "0xB902BDCC",
+      "source": "A device that allows scientists to change the appearance of their gear as well as their body.",
+      "target": "Bilim insanlarının hem ekipmanlarının hem de vücutlarının görünümünü değiştirmesini sağlayan cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Noisemaker_ItemDescription",
+      "source_hash": "0x2C1EA20D",
+      "source": "A device that emits a beeping noise to attract enemies, then a damaging detonation.",
+      "target": "Düşmanları çekmek için bip sesi çıkaran, ardından hasar veren bir patlama gerçekleştiren cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storagecrate_void_ItemFlavorText",
+      "source_hash": "0x2F580868",
+      "source": "A device that harnesses Dr. Janek's superpositional 'network' theory, permitting new additions to an entangled system via a little adiabatic slight of hand.",
+      "target": "Dr. Janek'in süperpozisyonlu 'ağ' teorisinden yararlanan, ufak bir adyabatik el çabukluğuyla dolanık bir sisteme yeni eklemeler yapılmasını sağlayan cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "walkietalkie_ItemDescription",
+      "source_hash": "0xEB0867F7",
+      "source": "A device used for communicating with other walkie-talkie holders at long distances. Hold in your hand to enable long-distance voice communication.",
+      "target": "Diğer telsiz sahipleriyle uzun mesafeden iletişim kurmak için kullanılan cihaz. Uzun mesafeli sesli iletişim için elinde tut.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "mugnade_ItemFlavorText",
+      "source_hash": "0x3D50B132",
+      "source": "A different kind of wakeup.",
+      "target": "Farklı türden bir uyanış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_disc_plasma_ItemDescription",
+      "source_hash": "0x393D1BEC",
+      "source": "A disc aflame with charged up plasma, exploding on contact.",
+      "target": "Yüklü plazmayla alev almış, temas anında patlayan disk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_disc_lodestone_ItemDescription",
+      "source_hash": "0xE45F0E78",
+      "source": "A disc from another world, capable of igniting targets, even through armor.",
+      "target": "Başka bir dünyadan gelen, zırhı bile delip hedefleri tutuşturabilen disk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "soupbowl_ItemDescription",
+      "source_hash": "0x97109665",
+      "source": "A drinking receptacle for holding a large portion of soup.",
+      "target": "Büyük bir porsiyon çorba alabilen içecek kabı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_unstable_ItemDescription",
+      "source_hash": "0x85739832",
+      "source": "A failed chemistry concoction. Explodes with unpredictable effects when thrown.",
+      "target": "Başarısız bir kimya karışımı. Fırlatıldığında öngörülemez etkilerle patlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PestTeleporter_ItemDescription",
+      "source_hash": "0x00903616",
+      "source": "A fantastic device capable of converting resources into freshly teleported Pests.",
+      "target": "Kaynakları taze ışınlanmış Haşerelere dönüştürebilen harika bir cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "armorstand_wood_F_ItemDescription",
+      "source_hash": "0x001AFA7A",
+      "source": "A fellow scientist who will wear whatever you want her to wear, as long as you ask nicely.",
+      "target": "Nazikçe istediğin sürece ne istersen giyecek bir meslektaş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "armorstand_wood_M_ItemDescription",
+      "source_hash": "0x90DF5F02",
+      "source": "A fellow scientist who will wear whatever you want him to wear, as long as you ask nicely.",
+      "target": "Nazikçe istediğin sürece ne istersen giyecek bir meslektaş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "xmastree_ItemDescription",
+      "source_hash": "0xF9C2506D",
+      "source": "A festive tree made from bits, baubles, and just a bit of holiday magic. Er, holiday science.",
+      "target": "Ivır zıvır, süsler ve birazcık da tatil büyüsüyle yapılmış şenlikli bir ağaç. Yani, tatil bilimiyle.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "inhibitor_exor_ItemDescription",
+      "source_hash": "0xD3CC6268",
+      "source": "A fetish that Exor are highly superstitious of, preventing them from appearing in the area when powered. This will not prevent assaults or portal storms.",
+      "target": "Exor'ların batıl inançla korktuğu, güç verildiğinde bölgede belirmelerini engelleyen bir fetiş. Baskınları veya portal fırtınalarını engellemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "armor_stand_ItemDescription",
+      "source_hash": "0x90E33582",
+      "source": "A friendly skeleton, useful for displaying armor and other equipment.",
+      "target": "Zırhları ve diğer ekipmanları sergilemek için kullanışlı, dost canlısı bir iskelet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_panic_ItemDescription",
+      "source_hash": "0x75ACDB28",
+      "source": "A gaseous bomb that induces nightmarish hallucinations, causing enemies to panic and attack each other.",
+      "target": "Kâbus gibi halüsinasyonlar tetikleyen, düşmanların panikleyip birbirine saldırmasına yol açan gaz bombası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Lantern_ItemDescription",
+      "source_hash": "0x69527885",
+      "source": "A handheld light source with an area of effect rather than a directed beam.",
+      "target": "Yönlendirilmiş bir ışın yerine alan aydınlatması sağlayan taşınabilir ışık kaynağı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "binoculars_ItemDescription",
+      "source_hash": "0xE5F26330",
+      "source": "A handy gadget for gazing long distances.",
+      "target": "Uzak mesafelere bakmak için kullanışlı bir alet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "keypad_hacker_ItemFlavorText",
+      "source_hash": "0x2A31574A",
+      "source": "A hastily improvised piece of security spoofery, but no less impressive for it.",
+      "target": "Aceleyle uydurulmuş bir güvenlik aldatmacası ama yine de hayli etkileyici.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storagecrate_t4_ItemDescription",
+      "source_hash": "0x9529937B",
+      "source": "A high-capacity, low footprint powered storage system larger inside than out.",
+      "target": "İçi dışından büyük, yüksek kapasiteli ve az yer kaplayan elektrikli depolama sistemi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "megalight_turret_ItemDescription",
+      "source_hash": "0x24F5A4E6",
+      "source": "A high-powered, stationary tower capable of turning away or suppressing x-ray sensitive entities.",
+      "target": "X-ışınına duyarlı varlıkları uzaklaştırabilen veya bastırabilen yüksek güçlü, sabit kule.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "detcord_ItemDescription",
+      "source_hash": "0x051A90C2",
+      "source": "A high-speed fuse used for sending heat from one side to the other.",
+      "target": "Isıyı bir uçtan diğer uca iletmek için kullanılan yüksek hızlı fitil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Tripmine_t2_ItemDescription",
+      "source_hash": "0xDAE64403",
+      "source": "A high-tier tripmine that detonates with incredible force when things cross its path.",
+      "target": "Önünden bir şey geçtiğinde muazzam bir güçle patlayan üst düzey bubi mayını.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_rocket_ItemDescription",
+      "source_hash": "0x17EBCC69",
+      "source": "A highly explosive self-propelled rocket with a single purpose.",
+      "target": "Tek bir amacı olan, yüksek patlayıcılı kendinden itişli roket.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "TeslaCoil_ItemDescription",
+      "source_hash": "0x277D21B6",
+      "source": "A highly-charged electrical device that will zap anyone and anything that comes near it.",
+      "target": "Yakınına gelen herkesi ve her şeyi çarpacak yüksek yüklü elektrik cihazı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "scarecrow_symph_ItemDescription",
+      "source_hash": "0x75BDDB93",
+      "source": "A horn-based stationary weapon to turn away creatures from the fog. When powered, this may also attract a misty trader from time to time.",
+      "target": "Sisten gelen yaratıkları uzaklaştırmak için korna tabanlı sabit silah. Güç verildiğinde zaman zaman sisli bir tüccarı da çekebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "fishtrap_ItemDescription",
+      "source_hash": "0x7ECB6394",
+      "source": "A jury-rigged device for catching fish. Requires bait to function and must be deployed on the surface of fishable water.",
+      "target": "Balık tutmak için uydurulmuş bir düzenek. Çalışması için yem gerektirir ve balık tutulabilir su yüzeyine yerleştirilmelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "battery_carbon_ItemDescription",
+      "source_hash": "0x47F9B344",
+      "source": "A large battery that can store incoming electricity and provide that electricity when none is available.",
+      "target": "Gelen elektriği depolayabilen ve elektrik kesildiğinde bu enerjiyi sağlayabilen büyük batarya.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cauldron_ItemDescription",
+      "source_hash": "0x4953E370",
+      "source": "A large cauldron that, when filled, can be painted to colorize the glowing ink within.",
+      "target": "Doldurulduğunda içindeki parlayan mürekkebi renklendirmek için boyanabilen büyük kazan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cookingpot_makeshift_ItemDescription",
+      "source_hash": "0x90854342",
+      "source": "A large cooking pot made from... well, it's close enough.",
+      "target": "Şeyden yapılmış büyük bir tencere... neyse, iş görür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storagecrate_makeshift_t3_ItemDescription",
+      "source_hash": "0x279ED685",
+      "source": "A large crate made of heavy carbon.",
+      "target": "Ağır karbondan yapılmış büyük sandık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "autosalvager_ItemDescription",
+      "source_hash": "0xA9201FE9",
+      "source": "A large machine that automatically salvages any items dropped into it.",
+      "target": "İçine atılan her eşyayı otomatik olarak parçalayan büyük makine.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "shelf_l_ItemDescription",
+      "source_hash": "0xC70AF4AA",
+      "source": "A large shelf, capable of supporting large objects and containers.",
+      "target": "Büyük nesneleri ve sandıkları taşıyabilen büyük raf.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Ramp_ItemDescription",
+      "source_hash": "0x68DC8992",
+      "source": "A large slanted ramp, strong enough to support vehicle movement.",
+      "target": "Araç hareketini destekleyecek kadar sağlam, büyük eğimli rampa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "standing_lamp_ItemDescription",
+      "source_hash": "0x83049816",
+      "source": "A large, powerful lamp.",
+      "target": "Büyük ve güçlü bir lamba.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "bridge_t2_ItemDescription",
+      "source_hash": "0xC9D38EF9",
+      "source": "A larger bridge, strong and wide enough for vehicles, with enough structural support.",
+      "target": "Yeterli yapısal destekle araçların geçebileceği kadar sağlam ve geniş, daha büyük bir köprü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "grimoire_ItemDescription",
+      "source_hash": "0xECA39083",
+      "source": "A leathery, ostentatious tome consisting of random illustrations, inane symbology, and some ink that occasionally plays a few simple tricks of the light.",
+      "target": "Rastgele çizimler, anlamsız semboller ve ara sıra basit ışık oyunları yapan bir mürekkepten oluşan, deri kaplı gösterişli bir cilt.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "toilet_makeshift_ItemDescription",
+      "source_hash": "0x0935849B",
+      "source": "A less technologically advanced solution to an everyday problem.",
+      "target": "Gündelik bir soruna daha az teknolojik bir çözüm.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "decon_shower_ItemDescription",
+      "source_hash": "0xC2FA0B7D",
+      "source": "A less-than-private shower that swiftly cleanses all dirt, grime, blood and radiation from an individual who stands in it.",
+      "target": "Altında duran kişinin üzerindeki tüm kiri, pası, kanı ve radyasyonu hızla temizleyen, pek de mahrem olmayan bir duş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "mugnade_ItemDescription",
+      "source_hash": "0x402170AC",
+      "source": "A makeshift, throwable fragmentation grenade that detonates on impact.",
+      "target": "Çarpma anında patlayan, el yapımı fırlatılabilir parça tesirli el bombası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "battery_quantum_ItemDescription",
+      "source_hash": "0x10FEAE89",
+      "source": "A massive battery that can store incoming electricity and provide that electricity when none is available. This battery is also shielded and will block the effects of otherwordly parasites.",
+      "target": "Gelen elektriği depolayabilen ve elektrik kesildiğinde bu enerjiyi sağlayabilen devasa batarya. Bu batarya ayrıca zırhlıdır ve öteki dünyadan gelen parazitlerin etkilerini engeller.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "oven_t2_ItemFlavorText",
+      "source_hash": "0xA97A196A",
+      "source": "A mechanical mind created for war, now with all its calculations focused on making sure your cake comes out perfect.",
+      "target": "Savaş için yaratılmış mekanik bir zihin; artık tüm hesaplamaları kekinin mükemmel pişmesini sağlamaya odaklanmış durumda.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "lever_ItemDescription",
+      "source_hash": "0x822889FF",
+      "source": "A mechnical lever that can toggle whether or not power is allowed to flow through it.",
+      "target": "İçinden güç akışına izin verilip verilmeyeceğini açıp kapatabilen mekanik bir kol.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storagecrate_makeshift_t2_ItemDescription",
+      "source_hash": "0xE03DD38B",
+      "source": "A medium crate made of reinforced wood.",
+      "target": "Güçlendirilmiş ahşaptan yapılmış orta boy sandık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storage_hazardcrate_ItemDescription",
+      "source_hash": "0xDFB079F6",
+      "source": "A medium-sized crate for storing hazardous materials without leaking any radiation.",
+      "target": "Tehlikeli maddeleri radyasyon sızdırmadan depolamak için orta boy sandık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "shelf_m_ItemDescription",
+      "source_hash": "0x4A8724F9",
+      "source": "A medium-sized shelf, large enough for bigger crates and objects.",
+      "target": "Daha büyük sandıklar ve nesneler için yeterli büyüklükte orta boy raf.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "battery_industrial_ItemDescription",
+      "source_hash": "0xF60E7F06",
+      "source": "A mid-sized battery that can store incoming electricity and provide that electricity when none is available.",
+      "target": "Gelen elektriği depolayabilen ve elektrik kesildiğinde bu enerjiyi sağlayabilen orta boy batarya.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "mushroomfarm_ItemDescription",
+      "source_hash": "0xFD452966",
+      "source": "A mildewed and rot-heavy arrangement for the growing of mushrooms. Best placed near stagnant water and away from bright lights.",
+      "target": "Mantar yetiştirmek için küflü ve çürüme ağırlıklı bir düzenek. Durgun suyun yanına ve parlak ışıklardan uzağa yerleştirilmesi en iyisidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_fizzy_ItemDescription",
+      "source_hash": "0x7798F98E",
+      "source": "A mix of sugar and other stimulants practically vibrating with energy.",
+      "target": "Neredeyse enerjiden titreyen, şeker ve diğer uyarıcıların karışımı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_portal_ItemDescription",
+      "source_hash": "0x001AEFE3",
+      "source": "A mixture that creates a micro-perforation when agitated, pulling a random - and likely agitated - denizen of Anteverse 2 through at the point of impact.",
+      "target": "Çalkalandığında mikro perforasyon oluşturan ve çarpma noktasında Anteverse 2'nin rastgele —ve muhtemelen öfkeli— bir sakinini içeri çeken karışım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_pheromone_ItemDescription",
+      "source_hash": "0xC6720B25",
+      "source": "A mixture that releases a pleasant and soothing scent when thrown, which pacifies lower order Anteverse 2 creatures.",
+      "target": "Fırlatıldığında hoş ve yatıştırıcı bir koku yayarak alt düzey Anteverse 2 yaratıklarını sakinleştiren karışım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_speedy_ItemDescription",
+      "source_hash": "0xEA5A5DB4",
+      "source": "A mixture that turbo-charges your metabolism, allowing you to run at superhuman speeds.",
+      "target": "Metabolizmanı aşırı hızlandırarak insanüstü hızlarda koşmanı sağlayan karışım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "beacon_ItemDescription",
+      "source_hash": "0x9DE912AF",
+      "source": "A nameable positional marker unconstrained by conventional occlusion.",
+      "target": "Geleneksel görüş engellerine takılmayan, adlandırılabilir konum işaretçisi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_berserker_ItemDescription",
+      "source_hash": "0x8E8321B3",
+      "source": "A potent cocktail that boosts adrenaline and suppresses pain response, making you unkillable while increasing damage and speed for a brief period.",
+      "target": "Adrenalini artıran ve acı tepkisini bastıran, kısa bir süreliğine seni öldürülemez kılarken hasarını ve hızını artıran güçlü bir kokteyl.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_restorative_ItemDescription",
+      "source_hash": "0x192D3E00",
+      "source": "A potent healing concoction. Drink it to rapidly restore your health.",
+      "target": "Güçlü bir iyileştirme karışımı. Sağlığını hızla yenilemek için iç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "gardenplot_digital_ItemDescription",
+      "source_hash": "0x01734F13",
+      "source": "A powered console for gradually printing objects from specialized cartridge templates.",
+      "target": "Özel kartuş şablonlarından kademeli olarak nesne basan elektrikli konsol.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "crate_charging_ItemDescription",
+      "source_hash": "0xA43364F2",
+      "source": "A powered storage unit that gradually charges any battery-powered items within. ",
+      "target": "İçindeki pille çalışan eşyaları kademeli olarak şarj eden elektrikli depolama birimi. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_brainpower_ItemDescription",
+      "source_hash": "0x46A8163E",
+      "source": "A powerful stimulant that enhances your cognitive abilities and learning.",
+      "target": "Bilişsel yeteneklerini ve öğrenme hızını artıran güçlü bir uyarıcı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "beehive_ItemDescription",
+      "source_hash": "0xB3487DD5",
+      "source": "A quaint little home for a hundred or so busy little friends. Requires nearby nourishment to function.",
+      "target": "Yüz kadar çalışkan küçük dost için şirin bir yuva. Çalışması için yakında besin gerektirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "inhibitor_order_ItemDescription",
+      "source_hash": "0x71936D51",
+      "source": "A radio scrambler that confuses Order troop communication, preventing them from appearing in the area when powered. This will not prevent assaults or portal storms.",
+      "target": "Düzen birliklerinin iletişimini karıştırarak güç verildiğinde bölgede belirmelerini engelleyen telsiz karıştırıcı. Baskınları veya portal fırtınalarını engellemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "238_ItemDescription",
+      "source_hash": "0x2C5E4449",
+      "source": "A radiological compound of foreign alien metals and otherworldly shavings from arcane instrumentation. There's a lot of fissile energy contained inside of this small package.",
+      "target": "Yabancı uzaylı metalleri ve gizemli aletlerden çıkan öteki dünya talaşlarından oluşan radyolojik bir bileşik. Bu küçük paketin içinde bol miktarda bölünebilir enerji var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "healingkit_ItemDescription",
+      "source_hash": "0x9A2540E9",
+      "source": "A re-useable, throwable healing device which provides healing in a radius. Requires charging between use.",
+      "target": "Belirli bir yarıçapta iyileştirme sağlayan, yeniden kullanılabilir fırlatılabilir iyileştirme cihazı. Kullanımlar arasında şarj edilmesi gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cart_aquarium_ItemDescription",
+      "source_hash": "0xDF04B5BD",
+      "source": "A robust, illuminated Platform Cart which will preserve fish for a much longer duration.",
+      "target": "Balıkları çok daha uzun süre taze tutan, sağlam ve aydınlatmalı bir Platform Arabası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_rocket_cluster_ItemDescription",
+      "source_hash": "0x46E21270",
+      "source": "A rocket filled with a chaotic cluster of explosive grenades.",
+      "target": "Kaotik bir patlayıcı el bombası kümesiyle dolu roket.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_rocket_penetrator_ItemDescription",
+      "source_hash": "0xF4D6B747",
+      "source": "A rocket that trades explosive power for unmitigated penetration through multiple targets.",
+      "target": "Birden fazla hedefin içinden kesintisiz geçebilmek için patlama gücünden ödün veren roket.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "petbed_ItemDescription",
+      "source_hash": "0xF30151E0",
+      "source": "A safe and comfortable resting spot for average-sized critters.",
+      "target": "Orta boy yaratıklar için güvenli ve rahat bir dinlenme yeri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "petbed_small_ItemDescription",
+      "source_hash": "0x146C8791",
+      "source": "A safe and comfortable resting spot for small critters.",
+      "target": "Küçük yaratıklar için güvenli ve rahat bir dinlenme yeri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "inhibitor_pest_ItemDescription",
+      "source_hash": "0x22608A4F",
+      "source": "A scarecrow that scares off Pests in an area, preventing them from appearing when powered. This will not prevent assaults or portal storms.",
+      "target": "Güç verildiğinde bölgedeki Haşereleri korkutup belirmelerini engelleyen korkuluk. Baskınları veya portal fırtınalarını engellemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "pestdummy_ItemDescription",
+      "source_hash": "0x7C3ABAE5",
+      "source": "A scrappy Pest look-alike while serving no real function at all.",
+      "target": "Hiçbir gerçek işlevi olmasa da derme çatma bir Haşere benzeri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "parchment_ItemDescription",
+      "source_hash": "0xACD097CD",
+      "source": "A sheet of parchment, imbued with the strange chemicals found amidst Gatekeeper belongings.",
+      "target": "Geçit Bekçilerinin eşyaları arasında bulunan tuhaf kimyasallarla aşılanmış parşömen kâğıdı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_void_ItemDescription",
+      "source_hash": "0x4A9AA7FE",
+      "source": "A shimmering liquid rendered from Anteverse 17  samples.",
+      "target": "Anteverse 17 örneklerinden elde edilmiş parıldayan bir sıvı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Tripmine_ItemDescription",
+      "source_hash": "0xF56C2AB7",
+      "source": "A short-range makeshift tripmine that sprays deadly projectiles when tripped. Can be refilled with more screws.",
+      "target": "Tetiklendiğinde ölümcül parçalar saçan kısa menzilli el yapımı bubi mayını. Daha fazla vidayla yeniden doldurulabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "testtarget_ItemDescription",
+      "source_hash": "0x53ED6C31",
+      "source": "A simple and effective target for testing weapon accuracy and damage.",
+      "target": "Silah isabetini ve hasarını test etmek için basit ve etkili bir hedef.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Bed_Tier1_ItemDescription",
+      "source_hash": "0x6127A342",
+      "source": "A simple bed that's comfier than a couch, but not much more than that. Can be used as a respawn point.",
+      "target": "Kanepeden biraz daha rahat ama pek de fazlası olmayan basit bir yatak. Yeniden doğma noktası olarak kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PlantFood_T1_ItemDescription",
+      "source_hash": "0x89DD0939",
+      "source": "A simple plant food used to fertilize crops and help them grow more quickly.",
+      "target": "Ekinleri gübrelemek ve daha hızlı büyümelerine yardımcı olmak için kullanılan basit bitki besini.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "wall_light_ItemDescription",
+      "source_hash": "0x86C92583",
+      "source": "A simple, sturdy lamp that can be mounted on walls.",
+      "target": "Duvarlara monte edilebilen basit, sağlam bir lamba.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "fieldbattery_ItemDescription",
+      "source_hash": "0xE3CE1F42",
+      "source": "A single-use energy cell filled with a uniquely anteversian substance, aerosolized and absorbable by most battery-powered device for quick recharges.",
+      "target": "Hızlı şarj için pille çalışan çoğu cihaz tarafından emilebilen, aerosol haline getirilmiş eşsiz bir Anteverse maddesiyle dolu tek kullanımlık enerji hücresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_somnivorous_ItemDescription",
+      "source_hash": "0x0B2D3633",
+      "source": "A sinister substance that leeches energy from intelligent creatures when applied to a weapon.",
+      "target": "Bir silaha uygulandığında zeki yaratıklardan enerji emen uğursuz bir madde.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "barricade_office_ItemDescription",
+      "source_hash": "0x48EC66C6",
+      "source": "A small barricade made of... whatever was lying around.",
+      "target": "Etrafta ne varsa... ondan yapılmış küçük bir barikat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "battery_makeshift_ItemDescription",
+      "source_hash": "0x199BD12F",
+      "source": "A small battery that can store incoming electricity and provide that electricity when none is available.",
+      "target": "Gelen elektriği depolayabilen ve elektrik kesildiğinde bu enerjiyi sağlayabilen küçük batarya.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storagecrate_makeshift_ItemDescription",
+      "source_hash": "0xA0EABB89",
+      "source": "A small crate out of wood and plastic found around the office.",
+      "target": "Ofis çevresinde bulunan ahşap ve plastikten yapılmış küçük sandık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ChargingStation_ItemDescription",
+      "source_hash": "0x2F39E448",
+      "source": "A small deployable device that restores the battery of any item.",
+      "target": "Herhangi bir eşyanın pilini yenileyen, yerleştirilebilir küçük cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "GlowStick_ItemDescription",
+      "source_hash": "0x5A0672D9",
+      "source": "A small hand-held and throwable light.",
+      "target": "Elde tutulabilen ve fırlatılabilen küçük ışık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ItemStand_Fancy_ItemDescription",
+      "source_hash": "0x6C6A8925",
+      "source": "A small metal-trimmed stand for displaying your favorite items.",
+      "target": "En sevdiğin eşyaları sergilemek için metal kenarlı küçük stant.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "shelf_s_ItemDescription",
+      "source_hash": "0x038802C2",
+      "source": "A small shelf, large enough for small crates and some other objects.",
+      "target": "Küçük sandıklar ve bazı diğer nesneler için yeterli büyüklükte küçük raf.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Ramp_Small_ItemDescription",
+      "source_hash": "0x62DE30D1",
+      "source": "A small slanted ramp, mostly for mantling and ascending, but may have other uses too.",
+      "target": "Çoğunlukla tırmanmak ve yükselmek için kullanılan ama başka amaçlara da yarayabilen küçük eğimli rampa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ItemStand_Wall_ItemDescription",
+      "source_hash": "0x49F8CA3F",
+      "source": "A small stand for displaying your favorite items, mountable on walls.",
+      "target": "En sevdiğin eşyaları sergilemek için duvarlara monte edilebilen küçük stant.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ItemStand_ItemDescription",
+      "source_hash": "0xF1B39C61",
+      "source": "A small stand for displaying your favorite items.",
+      "target": "En sevdiğin eşyaları sergilemek için küçük stant.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "makeshift_flashlight_ItemDescription",
+      "source_hash": "0xB873CD6E",
+      "source": "A small, crude flashlight. The battery is poor, but it'll do.",
+      "target": "Küçük, kaba bir el feneri. Pili zayıf ama iş görür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "trap_shock_ItemDescription",
+      "source_hash": "0xCD0F8E4C",
+      "source": "A sophisticated scientific stunning device, deployed to kill or ensnare. Reuseable, but requires recharging when depleted.",
+      "target": "Öldürmek veya yakalamak için yerleştirilen gelişmiş bilimsel şok cihazı. Yeniden kullanılabilir ancak tükendiğinde şarj edilmelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_quantum_ItemDescription",
+      "source_hash": "0xD0CCC3A9",
+      "source": "A space-time warping mixture that permits weapons to expend resources they do not possess. All attacks have a chance to not expend ammo or other resources.",
+      "target": "Silahların sahip olmadığı kaynakları harcamasına izin veren uzay-zaman bükücü karışım. Tüm saldırıların cephane veya başka kaynak harcamama şansı vardır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_phasing_ItemDescription",
+      "source_hash": "0x3464E77B",
+      "source": "A strange concoction that renders you temporarily insubtantial, allowing some incoming attacks to pass through you without harm. ",
+      "target": "Seni geçici olarak maddesizleştiren ve bazı gelen saldırıların sana zarar vermeden içinden geçmesini sağlayan tuhaf bir karışım. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_antiheat_ItemDescription",
+      "source_hash": "0x1E7BB26C",
+      "source": "A strange mixture that causes your body to repel all heat, making you immune to all forms of fire.",
+      "target": "Vücudunun tüm ısıyı itmesini sağlayarak seni her türlü ateşe karşı bağışık kılan tuhaf bir karışım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_foggy_ItemDescription",
+      "source_hash": "0xEF3BE294",
+      "source": "A strange substance that renders a weapon partially incorporeal, allowing it to pierce defenses more easily.",
+      "target": "Bir silahı kısmen cisimsizleştirerek savunmaları daha kolay delmesini sağlayan tuhaf bir madde.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "splint_ItemDescription",
+      "source_hash": "0x3358B1ED",
+      "source": "A sturdy support for reducing the impact of bone injuries and aids in healing the bone more rapidly.",
+      "target": "Kemik yaralanmalarının etkisini azaltan ve kemiğin daha hızlı iyileşmesine yardımcı olan sağlam destek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cart_hazard_ItemDescription",
+      "source_hash": "0x5DEDFBFC",
+      "source": "A sturdy, illuminated Platform Cart built for carrying a small number of hazardous materials. Blocks most of the radiation from the items inside but is not safe as long-term storage.",
+      "target": "Az sayıda tehlikeli maddeyi taşımak için yapılmış sağlam, aydınlatmalı Platform Arabası. İçindeki eşyalardan gelen radyasyonun çoğunu engeller ancak uzun süreli depolama için güvenli değildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "thecure_ItemDescription",
+      "source_hash": "0x9BF0BF82",
+      "source": "A syringe containing the cure for IS-0102.",
+      "target": "IS-0102'nin tedavisini içeren şırınga.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "moisture_teleporter_ItemDescription",
+      "source_hash": "0x6D004C9C",
+      "source": "A teleportation device capable of periodically pulling clean water from the air and sending it to nearby liquid containers.",
+      "target": "Havadan düzenli olarak temiz su çekip yakındaki sıvı kaplarına gönderebilen ışınlama cihazı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "net_ItemDescription",
+      "source_hash": "0x3370EFB3",
+      "source": "A throwable net, great for temporarily trapping small creatures, leaving them vulnerable. This net might even confuse a larger creature for a short while.",
+      "target": "Küçük yaratıkları geçici olarak yakalayıp savunmasız bırakmak için harika bir fırlatma ağı. Daha büyük bir yaratığın bile kafasını kısa süreliğine karıştırabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "dropshield_ItemDescription",
+      "source_hash": "0x691AFB7A",
+      "source": "A throwable shield that protects from harm and allows projectiles to pass through one side of it.",
+      "target": "Zarardan koruyan ve mermilerin bir tarafından geçmesine izin veren fırlatılabilir kalkan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PestWheel_ItemDescription",
+      "source_hash": "0xDA32B903",
+      "source": "A type of Pest Cage that allows the tamed Pest to temporarily generate electrical energy.",
+      "target": "Evcilleştirilmiş Haşerenin geçici olarak elektrik enerjisi üretmesini sağlayan bir tür Haşere Kafesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "database_ItemDescription",
+      "source_hash": "0x1B409395",
+      "source": "A unified distribution-transport terminal able to query and call-up items from storage in the vicinity, and various other applications. Requires power.",
+      "target": "Çevredeki depolardan eşya sorgulayıp çağırabilen ve çeşitli başka uygulamalara sahip birleşik dağıtım-aktarım terminali. Güç gerektirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cart_ItemDescription",
+      "source_hash": "0x67D8211F",
+      "source": "A useful storage cart, for carrying large amounts of goods from one place to another.",
+      "target": "Büyük miktarda malzemeyi bir yerden başka bir yere taşımak için kullanışlı bir yük arabası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_noxious_ItemDescription",
+      "source_hash": "0x7CDCAF54",
+      "source": "A useless pile of toxic slop.",
+      "target": "İşe yaramaz bir zehirli balçık yığını.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "bridge_hardlight_small_ItemDescription",
+      "source_hash": "0x2D32ECD1",
+      "source": "A very advanced energy bridge, powered by lasers and able to extend across great distances.",
+      "target": "Lazerlerle çalışan ve büyük mesafelere uzanabilen çok gelişmiş bir enerji köprüsü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "oven_ItemDescription",
+      "source_hash": "0x7515D732",
+      "source": "A very fancy oven for baking things.",
+      "target": "Bir şeyler pişirmek için çok şık bir fırın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "barricade_carbon_ItemDescription",
+      "source_hash": "0xE9C51F44",
+      "source": "A very strong barricade made of high-tech materials, raising a secondary shield when powered.",
+      "target": "Yüksek teknoloji malzemelerden yapılmış, güç verildiğinde ikincil bir kalkan kaldıran çok sağlam barikat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_concussive_ItemDescription",
+      "source_hash": "0x8EC5CA0D",
+      "source": "A volatile mixture that explodes with a wave of concussive force when thrown.",
+      "target": "Fırlatıldığında sarsıcı bir güç dalgasıyla patlayan uçucu bir karışım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "pumpkin_carved_ItemDescription",
+      "source_hash": "0x3463DBB2",
+      "source": "A well-executed Jack-o-lantern, all things considered. Carving can be changed by using a knife and color can be changed with paint.",
+      "target": "Her şeye rağmen gayet iyi yapılmış bir Cadılar Bayramı kabağı. Oyması bıçakla, rengi ise boyayla değiştirilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "bridge_hardlight_large_ItemDescription",
+      "source_hash": "0x41279277",
+      "source": "A wide and very advanced energy bridge, powered by lasers and able to extend across great distances.",
+      "target": "Lazerlerle çalışan ve büyük mesafelere uzanabilen geniş ve çok gelişmiş bir enerji köprüsü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "barrel_crafted_ItemDescription",
+      "source_hash": "0x9D11076B",
+      "source": "A wooden barrel crafted from reinforced wood and a lot of rustic ambition.",
+      "target": "Güçlendirilmiş ahşaptan ve bolca kırsal azimle yapılmış ahşap fıçı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_acidbolt_ItemName",
+      "source_hash": "0x26C2142A",
+      "source": "Acid Bolt",
+      "target": "Asit Oku",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_acid_ItemName",
+      "source_hash": "0x7BD2B710",
+      "source": "Acid Coating",
+      "target": "Asit Kaplaması",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "oven_t2_ItemName",
+      "source_hash": "0x83DAC1CB",
+      "source": "Advanced Oven",
+      "target": "Gelişmiş Fırın",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_alien_ItemName",
+      "source_hash": "0x983562F3",
+      "source": "Alien Distillation",
+      "target": "Uzaylı Damıtığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "plugboard_ItemDescription",
+      "source_hash": "0x5982CFE9",
+      "source": "Allows connecting even more devices into a single Power Socket. Can be mounted on almost any surface.",
+      "target": "Tek bir Güç Prizine daha da fazla cihaz bağlamayı sağlar. Neredeyse her yüzeye monte edilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "plugstrips_ItemDescription",
+      "source_hash": "0x82285AE1",
+      "source": "Allows connecting multiple devices into a single Power Socket. Can be mounted on almost any surface.",
+      "target": "Tek bir Güç Prizine birden fazla cihaz bağlamayı sağlar. Neredeyse her yüzeye monte edilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_endothermic_ItemDescription",
+      "source_hash": "0x711741AE",
+      "source": "Always cold to the touch no matter what environment or other substance it's exposed to.",
+      "target": "Hangi ortama veya maddeye maruz kalırsa kalsın dokunulduğunda her zaman soğuktur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_megaton_ItemDescription",
+      "source_hash": "0xADA5AF09",
+      "source": "An EXTREMELY volatile mixture. Any damage to the glass will unleash a catastrophic explosion.",
+      "target": "SON DERECE uçucu bir karışım. Camdaki en ufak hasar yıkıcı bir patlamayı tetikler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_quill_ItemDescription",
+      "source_hash": "0x9AFD7C3B",
+      "source": "An Exor quill with a bit of homing science to spice things up.",
+      "target": "İşleri biraz renklendirmek için hedef güdümlü bilim eklenmiş bir Exor dikeni.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_acidbolt_ItemDescription",
+      "source_hash": "0x024B80E5",
+      "source": "An acid-coated bolt that melts away armor.",
+      "target": "Zırhı eriten asit kaplı bir ok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_black_ItemDescription",
+      "source_hash": "0xABF4F8D5",
+      "source": "An ad hoc black pigment, but good enough for coloring items like barricades and bridges.",
+      "target": "Gelişigüzel bir siyah pigment ama barikat ve köprü gibi eşyaları renklendirmek için yeterince iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_blue_ItemDescription",
+      "source_hash": "0x33ED86C4",
+      "source": "An ad hoc blue pigment, but good enough for coloring items like barricades and bridges.",
+      "target": "Gelişigüzel bir mavi pigment ama barikat ve köprü gibi eşyaları renklendirmek için yeterince iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_brown_ItemDescription",
+      "source_hash": "0xFB4D048E",
+      "source": "An ad hoc brown pigment, but good enough for coloring items like barricades and bridges.",
+      "target": "Gelişigüzel bir kahverengi pigment ama barikat ve köprü gibi eşyaları renklendirmek için yeterince iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_cyan_ItemDescription",
+      "source_hash": "0x342E7636",
+      "source": "An ad hoc cyan pigment, but good enough for coloring items like barricades and bridges.",
+      "target": "Gelişigüzel bir camgöbeği pigment ama barikat ve köprü gibi eşyaları renklendirmek için yeterince iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_green_ItemDescription",
+      "source_hash": "0xBD0C5B67",
+      "source": "An ad hoc green pigment, but good enough for coloring items like barricades and bridges.",
+      "target": "Gelişigüzel bir yeşil pigment ama barikat ve köprü gibi eşyaları renklendirmek için yeterince iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_lime_ItemDescription",
+      "source_hash": "0x27F43344",
+      "source": "An ad hoc lime pigment, but good enough for coloring items like barricades and bridges.",
+      "target": "Gelişigüzel bir açık yeşil pigment ama barikat ve köprü gibi eşyaları renklendirmek için yeterince iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_orange_ItemDescription",
+      "source_hash": "0xACFBF8CF",
+      "source": "An ad hoc orange pigment, but good enough for coloring items like barricades and bridges.",
+      "target": "Gelişigüzel bir turuncu pigment ama barikat ve köprü gibi eşyaları renklendirmek için yeterince iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_pink_ItemDescription",
+      "source_hash": "0x0F877EAC",
+      "source": "An ad hoc pink pigment, but good enough for coloring items like barricades and bridges.",
+      "target": "Gelişigüzel bir pembe pigment ama barikat ve köprü gibi eşyaları renklendirmek için yeterince iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_purple_ItemDescription",
+      "source_hash": "0xE63423FE",
+      "source": "An ad hoc purple pigment, but good enough for coloring items like barricades and bridges.",
+      "target": "Gelişigüzel bir mor pigment ama barikat ve köprü gibi eşyaları renklendirmek için yeterince iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_red_ItemDescription",
+      "source_hash": "0xF91F2BD6",
+      "source": "An ad hoc red pigment, but good enough for coloring items like barricades and bridges.",
+      "target": "Gelişigüzel bir kırmızı pigment ama barikat ve köprü gibi eşyaları renklendirmek için yeterince iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_white_ItemDescription",
+      "source_hash": "0x3D6E40E7",
+      "source": "An ad hoc white pigment, but good enough for coloring items like barricades and bridges.",
+      "target": "Gelişigüzel bir beyaz pigment ama barikat ve köprü gibi eşyaları renklendirmek için yeterince iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Bed_Tier3_ItemDescription",
+      "source_hash": "0x33F733D9",
+      "source": "An advanced bed that's much comfier than a couch, heals sleepers and insulates against enemies. Can be used as a respawn point.",
+      "target": "Kanepeden çok daha rahat, uyuyanları iyileştiren ve düşmanlara karşı yalıtım sağlayan gelişmiş bir yatak. Yeniden doğma noktası olarak kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Bed_Tier2_ItemDescription",
+      "source_hash": "0x5E4C33A5",
+      "source": "An advanced bed that's much comfier than a couch. Can be used as a respawn point.",
+      "target": "Kanepeden çok daha rahat gelişmiş bir yatak. Yeniden doğma noktası olarak kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_reforging_ItemDescription",
+      "source_hash": "0xC02078A8",
+      "source": "An advanced coating that gives inorganic material regenerative properties, allowing it to slowly repair durability over time.",
+      "target": "İnorganik malzemeye yenileyici özellikler kazandırarak zamanla sağlamlığını yavaşça onarmasını sağlayan gelişmiş kaplama.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "neutrino_emitter_ItemDescription",
+      "source_hash": "0x265798A4",
+      "source": "An advanced, laser-powered device that counteracts the intensity of radiation in a given area.",
+      "target": "Belirli bir alandaki radyasyon yoğunluğunu dengeleyen, lazerle çalışan gelişmiş bir cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "testdummy_ItemDescription",
+      "source_hash": "0x679DCE91",
+      "source": "An agreeable test subject that will report how much damage your weapons do.",
+      "target": "Silahlarının ne kadar hasar verdiğini bildirecek uyumlu bir denek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "laser_turret_ItemDescription",
+      "source_hash": "0xAF8E0779",
+      "source": "An auto-targeting high-energy laser turret.",
+      "target": "Otomatik hedef alan yüksek enerjili lazer tareti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_curative_ItemDescription",
+      "source_hash": "0xE98DC8B8",
+      "source": "An eclectic mix of processed interdimensional ingredients that boosts the human immune system and cures most minor ailments.",
+      "target": "İnsan bağışıklık sistemini güçlendiren ve çoğu hafif rahatsızlığı iyileştiren, işlenmiş boyutlararası bileşenlerden oluşan eklektik bir karışım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distribution_pad_ItemDescription",
+      "source_hash": "0xB4217DE8",
+      "source": "An electrical pad that teleports items of a similar type into nearby storage containers.",
+      "target": "Benzer türdeki eşyaları yakındaki depolama sandıklarına ışınlayan elektrikli platform.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "charging_pad_ItemDescription",
+      "source_hash": "0x22822732",
+      "source": "An electrically charged pad that will instantly charge the items of anyone who stands on it.",
+      "target": "Üzerinde duran herkesin eşyalarını anında şarj eden elektrik yüklü platform.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "electrongrenade_ItemDescription",
+      "source_hash": "0xE10EB041",
+      "source": "An electrifying grenade that sends crystalline shards in all directions and can stun enemies.",
+      "target": "Her yöne kristal parçaları saçan ve düşmanları sersemletebilen elektrikli el bombası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "HotwireKit_SUV_ItemDescription",
+      "source_hash": "0xDE4E2329",
+      "source": "An electronic device to allow GATE SUVs to become driveable.",
+      "target": "GATE SUV'larının sürülebilir hale gelmesini sağlayan elektronik cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "HotwireKit_SecurityCart_ItemDescription",
+      "source_hash": "0xCAB6F25F",
+      "source": "An electronic device to allow GATE Security Carts to become driveable.",
+      "target": "GATE Güvenlik Arabalarının sürülebilir hale gelmesini sağlayan elektronik cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "exercisebike_ItemDescription",
+      "source_hash": "0xE2EB019A",
+      "source": "An exercycle that simultaneously increases sprinting fitness and generates useable power.",
+      "target": "Aynı anda hem koşu kondisyonunu artıran hem de kullanılabilir elektrik üreten egzersiz bisikleti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "AlienThermite_ItemDescription",
+      "source_hash": "0x2EA854C8",
+      "source": "An explosive charge made from alien residue.",
+      "target": "Uzaylı kalıntılarından yapılmış patlayıcı yük.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "thermite_molotov_ItemDescription",
+      "source_hash": "0x2EA854C8",
+      "source": "An explosive charge made from alien residue.",
+      "target": "Uzaylı kalıntılarından yapılmış patlayıcı yük.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_corrosive_ItemDescription",
+      "source_hash": "0x2BADE465",
+      "source": "An extremely reactive acid that rapidly disintegrates most traditional forms of armor plating, increasing the damage that affected enemies take.",
+      "target": "Geleneksel zırh kaplamalarının çoğunu hızla parçalayarak etkilenen düşmanların aldığı hasarı artıran son derece tepkimeye açık bir asit.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PlantFood_T3_ItemDescription",
+      "source_hash": "0x119723CE",
+      "source": "An incredible plant food used to supercharge your plants and make them grow at the speed of light.",
+      "target": "Bitkilerini süper güçlendirmek ve ışık hızında büyümelerini sağlamak için kullanılan inanılmaz bitki besini.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_glitch_ItemDescription",
+      "source_hash": "0x7BA2BC7E",
+      "source": "An incredible, digital paint that seems to peer right through the substance of our world, into information itself.",
+      "target": "Dünyamızın maddesinin tam içinden geçip bilginin kendisine bakıyor gibi görünen inanılmaz bir dijital boya.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "petbed_luxury_ItemDescription",
+      "source_hash": "0x30B3B91F",
+      "source": "An indulgently comfortable sofa for your most special critters to lounge on.",
+      "target": "En özel yaratıklarının üzerinde keyif yapması için son derece rahat bir kanepe.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_fleshy_ItemFlavorText",
+      "source_hash": "0x1BBC69DD",
+      "source": "An oily film has condensed on the outside of the tube.",
+      "target": "Tüpün dış yüzeyinde yağlı bir tabaka yoğunlaşmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_reinforcing_ItemDescription",
+      "source_hash": "0x1667767C",
+      "source": "An unpleasantly oily mixture that will harden your flesh, greatly increasing your armor for a short time.",
+      "target": "Etini sertleştirerek kısa bir süreliğine zırhını büyük ölçüde artıran, hoş olmayan yağlı bir karışım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "keypad_hacker_t3_ItemFlavorText",
+      "source_hash": "0xE4535047",
+      "source": "An unusual key to an outlandish kingdom.",
+      "target": "Tuhaf bir krallığın sıra dışı anahtarı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cart_t2_ItemDescription",
+      "source_hash": "0x08B5DEAB",
+      "source": "An upgrade to the regular Platform Cart featuring built-in headlights.",
+      "target": "Standart Platform Arabasının dahili farlara sahip gelişmiş sürümü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PlantFood_T1_ItemName",
+      "source_hash": "0x7606854D",
+      "source": "Anomalous Compost (T1)",
+      "target": "Anomalili Kompost (K1)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PlantFood_T2_ItemName",
+      "source_hash": "0x1F90DD46",
+      "source": "Anomalous Fertilizer (T2)",
+      "target": "Anomalili Gübre (K2)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PlantFood_T3_ItemName",
+      "source_hash": "0x3B4C41DE",
+      "source": "Anomalous Plant Food (T3)",
+      "target": "Anomalili Bitki Besini (K3)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "bait_antefish_ItemName",
+      "source_hash": "0x5DCE5A47",
+      "source": "Antefish Bait",
+      "target": "Antebalık Yemi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "AlienThermite_ItemName",
+      "source_hash": "0x0F446CD9",
+      "source": "Antethermite",
+      "target": "Antetermit",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_antiheat_ItemName",
+      "source_hash": "0x65832872",
+      "source": "Antiheat Tincture",
+      "target": "Isı Önleyici Tentür",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_wildcard_ItemName",
+      "source_hash": "0xEB4859D3",
+      "source": "Any Distillation",
+      "target": "Herhangi Bir Damıtık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_thermal_ItemDescription",
+      "source_hash": "0xC45F1975",
+      "source": "Apply to a weapon to make it sufficiently hot to ignite enemies.",
+      "target": "Düşmanları tutuşturacak kadar ısınması için bir silaha uygula.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cart_aquarium_ItemName",
+      "source_hash": "0xF747751C",
+      "source": "Aquarium Cart",
+      "target": "Akvaryum Arabası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "armor_stand_ItemName",
+      "source_hash": "0xE88002BB",
+      "source": "Armor Stand",
+      "target": "Zırh Standı",
+      "status": "translated"
+    }
+  ]
+}

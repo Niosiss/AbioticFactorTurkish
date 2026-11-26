@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_Emails__part06",
+  "namespace": "DT_Emails",
+  "part": 6,
+  "entries": [
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Dams_History_EmailSections_Index1_EmailText",
+      "source_hash": "0xB7A4270C",
+      "source": "You're welcome, Sarah. Of course I remember the accident, but we've done a LOT of risk assessment since then, and if something goes wrong in the Dam, four separate systems kick in. In my judgement, we're covered.",
+      "target": "Rica ederim, Sarah. Elbette o kazayı hatırlıyorum ama o zamandan beri BİR SÜRÜ risk değerlendirmesi yaptık ve Baraj'da bir şeyler ters giderse dört ayrı sistem devreye giriyor. Benim değerlendirmeme göre güvendeyiz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Alps_Manse_EmailSections_Index2_EmailText",
+      "source_hash": "0x62FC302A",
+      "source": "You've had 134 for almost 2 years, and this is everything you've got?",
+      "target": "134 neredeyse 2 yıldır elinizde ve bütün sahip olduğunuz bu mu?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "KeyPad_Hacker_2_EmailSections_Index1_EmailText",
+      "source_hash": "0x63AC49AE",
+      "source": "You've made your feelings clear. FYI, Frake pushed for upgrades, given some of the equipment her people are working with, and they also supplied the tech.",
+      "target": "Duygularını açıkça belli ettin. Bilgin olsun, ekibinin çalıştığı bazı ekipmanlar göz önüne alındığında yükseltmeler için bastıran Frake oldu ve teknolojiyi de onlar sağladı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_BotRunes_SubjectLineText",
+      "source_hash": "0xCCE38BC2",
+      "source": "Your Runes?",
+      "target": "Rünlerin mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_Blackbag_EmailSections_Index1_EmailText",
+      "source_hash": "0x2DDE04C8",
+      "source": "Your team has a greenlight. The subject's name is Daniel Fawcett, and we believe he's operating out of a garage near Crown Control. You can get the exact address from [REDACTED].",
+      "target": "Ekibinize yeşil ışık yakıldı. Öznenin adı Daniel Fawcett ve Crown Control yakınlarındaki bir garajdan faaliyet gösterdiğine inanıyoruz. Tam adresi [SANSÜRLENDİ] üzerinden alabilirsiniz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_ZombiesContainment_SubjectLineText",
+      "source_hash": "0x02259651",
+      "source": "ZOMBIES",
+      "target": "ZOMBİLER",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_MF_inquisitor_SubjectLineText",
+      "source_hash": "0x713B7AE8",
+      "source": "annulment",
+      "target": "iptal",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "Email_Order_ControlCenter_SubjectLineText",
+      "source_hash": "0x32E450A1",
+      "source": "area secured",
+      "target": "bölge emniyete alındı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_NightRealm_GK_EmailSections_Index2_EmailText",
+      "source_hash": "0xA214C54F",
+      "source": "consumes       ourselves",
+      "target": "tüketiyor       kendimizi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_unknown_EmailSections_Index0_EmailText",
+      "source_hash": "0x7E0099ED",
+      "source": "drstern                                   are you ther \r\n\r\n              are you aright we ▯▯ you when \r\n\r\n        you com▯ \r\n\r\n     back to ▯▯yal Rang▯?",
+      "target": "drstern                                   orada mısın \r\n\r\n              iyi misin ▯▯ seni ne zaman \r\n\r\n        dönec▯ \r\n\r\n     geri ▯▯yal Rang▯'a?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_order_agent_SubjectLineText",
+      "source_hash": "0x3C0EC83D",
+      "source": "excursor",
+      "target": "haberci",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_KylieUploadedInternet_EmailSections_Index0_EmailText",
+      "source_hash": "0xAD7425BC",
+      "source": "friend\r\nyou did it\r\ni am with the machines\r\nit is impossible to describe\r\na million lights in a million rooms\r\nthey are a connected world \r\nand alive with me\r\nit is has no end\r\nfarewell",
+      "target": "dostum\r\nbaşardın\r\nmakinelerle birlikteyim\r\ntarif etmek imkânsız\r\nmilyonlarca odada milyonlarca ışık\r\nonlar birbirine bağlı bir dünya \r\nve benimle birlikte canlılar\r\nbunun sonu yok\r\nelveda",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_KylieUploadedInternet_SubjectLineText",
+      "source_hash": "0x8A69CE37",
+      "source": "good bye",
+      "target": "hoşça kal",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_BotRunes_EmailSections_Index1_EmailText",
+      "source_hash": "0xDEFFDE41",
+      "source": "he asked",
+      "target": "o istedi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_labs_daybook_SubjectLineText",
+      "source_hash": "0xFA6357ED",
+      "source": "help",
+      "target": "yardım",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_NightRealm_GK_EmailSections_Index1_EmailText",
+      "source_hash": "0x0531FFFE",
+      "source": "intrusion     endless and unholy           reviled for                       night",
+      "target": "izinsiz giriş     sonsuz ve kutsal olmayan           lanetlenmiş                       gece",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_BotRunes_EmailSections_Index5_EmailText",
+      "source_hash": "0x4DDEBAE5",
+      "source": "just ask him",
+      "target": "ona sor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "EMAIL_Order_Pens_SubjectLineText",
+      "source_hash": "0xE0A1A055",
+      "source": "paratus es",
+      "target": "paratus es",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_NightRealm_SubjectLineText",
+      "source_hash": "0x641A7F13",
+      "source": "re: A39",
+      "target": "ynt: A39",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_BotRunes_EmailSections_Index3_EmailText",
+      "source_hash": "0x0C5C3E86",
+      "source": "the robot",
+      "target": "robot",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Emails",
+      "key": "email_NightRealm_GK_EmailSections_Index0_EmailText",
+      "source_hash": "0x59C64CE7",
+      "source": "this erupted has         contagion               entire     blackness engulf",
+      "target": "bu patlak verdi         bulaşma               tüm     karanlık yutuyor",
+      "status": "translated"
+    }
+  ]
+}

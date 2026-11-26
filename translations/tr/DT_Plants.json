@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_Plants",
+  "namespace": "DT_Plants",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_Plants",
+      "key": "Carrot_DisplayName",
+      "source_hash": "0x302C8CCF",
+      "source": "\"Carrot\" Plant",
+      "target": "\"Havuç\" Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "EggPlant_DisplayName",
+      "source_hash": "0x1BED9C85",
+      "source": "\"Egg\" Plant",
+      "target": "\"Yumurta\" Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "308_DisplayName",
+      "source_hash": "0xA7BB7C8F",
+      "source": ".308 Ammo \"Plant\"",
+      "target": ".308 Mühimmat \"Bitkisi\"",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Magnum_DisplayName",
+      "source_hash": "0x4667DFC5",
+      "source": ".357 Magnum Ammo \"Plant\"",
+      "target": ".357 Magnum Mühimmat \"Bitkisi\"",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "12g_DisplayName",
+      "source_hash": "0x8F946CAC",
+      "source": "12g Buckshot \"Plant\"",
+      "target": "12 Kalibre Saçma \"Bitkisi\"",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "556_DisplayName",
+      "source_hash": "0x66A4D654",
+      "source": "5.56 Ammo \"Plant\"",
+      "target": "5.56 Mühimmat \"Bitkisi\"",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "9mm_DisplayName",
+      "source_hash": "0x0FB43A60",
+      "source": "9mm Ammo \"Plant\"",
+      "target": "9mm Mühimmat \"Bitkisi\"",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Antelight_DisplayName",
+      "source_hash": "0xFC5DDFB1",
+      "source": "Antelight",
+      "target": "Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Wheat_DisplayName",
+      "source_hash": "0x39825970",
+      "source": "Anteverse Wheat",
+      "target": "Anteverse Buğdayı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Antelight_blue_DisplayName",
+      "source_hash": "0x61663F5B",
+      "source": "Blue Antelight",
+      "target": "Mavi Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Corn_DisplayName",
+      "source_hash": "0xBEF252E0",
+      "source": "Corn Plant",
+      "target": "Mısır Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Antelight_space_DisplayName",
+      "source_hash": "0x23B2A6C7",
+      "source": "Digital Space Antelight",
+      "target": "Dijital Uzay Anteışığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "GlowTulip_DisplayName",
+      "source_hash": "0x0D72AF60",
+      "source": "Glow Tulip",
+      "target": "Parlayan Lale",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Antelight_GRN_DisplayName",
+      "source_hash": "0xCD07E199",
+      "source": "Green Antelight",
+      "target": "Yeşil Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Greyeb_DisplayName",
+      "source_hash": "0x42D650F5",
+      "source": "Greyeb",
+      "target": "Greyeb",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Pepper_DisplayName",
+      "source_hash": "0xFA85E783",
+      "source": "Hot Pepper \"Plant\"",
+      "target": "Acı Biber \"Bitkisi\"",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Lamogi_DisplayName",
+      "source_hash": "0xB03D13E5",
+      "source": "Lamogi \"Plant\"",
+      "target": "Lamogi \"Bitkisi\"",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Nyxshade_DisplayName",
+      "source_hash": "0x3E4A27C6",
+      "source": "Nyxshade",
+      "target": "Nyxshade",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Antelight_orange_DisplayName",
+      "source_hash": "0x822D1FD1",
+      "source": "Orange Antelight",
+      "target": "Turuncu Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Antelight_pink_DisplayName",
+      "source_hash": "0x26F2E926",
+      "source": "Pink Antelight",
+      "target": "Pembe Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Potato_DisplayName",
+      "source_hash": "0xFA0F0FDD",
+      "source": "Potato Plant",
+      "target": "Patates Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Pumpkin_DisplayName",
+      "source_hash": "0x2DFB5A6F",
+      "source": "Pumpkin Plant",
+      "target": "Bal Kabağı Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Antelight_RGB_DisplayName",
+      "source_hash": "0xCE59F5C2",
+      "source": "Radiant Antelight",
+      "target": "Parlak Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Antelight_red_DisplayName",
+      "source_hash": "0x232A25D2",
+      "source": "Red Antelight",
+      "target": "Kırmızı Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "RopePlant_DisplayName",
+      "source_hash": "0xD2E52183",
+      "source": "Rope Plant",
+      "target": "Halat Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Shadowberry_DisplayName",
+      "source_hash": "0xE3DEEF9A",
+      "source": "Shadowberry Plant",
+      "target": "Gölge Böğürtleni Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "VinePlant_DisplayName",
+      "source_hash": "0x774D5377",
+      "source": "Snag Vine",
+      "target": "Sarmaşık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "LettucePlant_DisplayName",
+      "source_hash": "0x3868EB8F",
+      "source": "Space Lettuce",
+      "target": "Uzay Marulu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "SuperTomato_DisplayName",
+      "source_hash": "0xD3E0B8DF",
+      "source": "Super Tomato Plant",
+      "target": "Süper Domates Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Tomato_DisplayName",
+      "source_hash": "0x2D18ACEB",
+      "source": "Tomato Plant",
+      "target": "Domates Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Plants",
+      "key": "Rice_DisplayName",
+      "source_hash": "0xBF194037",
+      "source": "Xanterium Rice Plant",
+      "target": "Xanterium Pirinç Bitkisi",
+      "status": "translated"
+    }
+  ]
+}

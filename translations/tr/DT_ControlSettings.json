@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_ControlSettings",
+  "namespace": "DT_ControlSettings",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistAdhesion_DisplayName",
+      "source_hash": "0x73C89BDC",
+      "source": "Controller Aim Adhesion",
+      "target": "Kontrolcü Nişan Yapışması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistCorrection_DisplayName",
+      "source_hash": "0x50E546D6",
+      "source": "Controller Aim Correction",
+      "target": "Kontrolcü Nişan Düzeltme",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistFriction_DisplayName",
+      "source_hash": "0x2D415650",
+      "source": "Controller Aim Friction",
+      "target": "Kontrolcü Nişan Sürtünmesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "LeftRadialDeadzone_DisplayName",
+      "source_hash": "0xFA5262A1",
+      "source": "Controller Left Stick Radial Deadzone",
+      "target": "Sol Çubuk Radyal Ölü Bölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "LeftAxialDeadzoneX_DisplayName",
+      "source_hash": "0xCEBF58DB",
+      "source": "Controller Left Stick X Axial Deadzone",
+      "target": "Sol Çubuk X Ekseni Ölü Bölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "LeftAxialDeadzoneY_DisplayName",
+      "source_hash": "0x418A754E",
+      "source": "Controller Left Stick Y Axial Deadzone",
+      "target": "Sol Çubuk Y Ekseni Ölü Bölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistMotion_DisplayName",
+      "source_hash": "0x170D250D",
+      "source": "Controller Motion Sensor",
+      "target": "Kontrolcü Hareket Sensörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "MotionXSensitivity_DisplayName",
+      "source_hash": "0xBA774289",
+      "source": "Controller Motion Sensor X Sensitivity",
+      "target": "Hareket Sensörü X Hassasiyeti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "MotionYSensitivity_DisplayName",
+      "source_hash": "0xD3BBBE84",
+      "source": "Controller Motion Sensor Y Sensitivity",
+      "target": "Hareket Sensörü Y Hassasiyeti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "RadialDeadzone_DisplayName",
+      "source_hash": "0x7E237AB2",
+      "source": "Controller Right Stick Radial Deadzone",
+      "target": "Sağ Çubuk Radyal Ölü Bölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AxialDeadzoneX_DisplayName",
+      "source_hash": "0x42D75DEC",
+      "source": "Controller Right Stick X Axial Deadzone",
+      "target": "Sağ Çubuk X Ekseni Ölü Bölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "GamepadXSensitivity_DisplayName",
+      "source_hash": "0x9BEC08F0",
+      "source": "Controller Right Stick X Sensitivity (Default: 10)",
+      "target": "Sağ Çubuk X Hassasiyeti (Varsayılan: 10)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AxialDeadzoneY_DisplayName",
+      "source_hash": "0xCDE27079",
+      "source": "Controller Right Stick Y Axial Deadzone",
+      "target": "Sağ Çubuk Y Ekseni Ölü Bölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "GamepadYSensitivity_DisplayName",
+      "source_hash": "0x5DA6C848",
+      "source": "Controller Right Stick Y Sensitivity (Default: 10)",
+      "target": "Sağ Çubuk Y Hassasiyeti (Varsayılan: 10)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "InvertYAxis_DisplayName",
+      "source_hash": "0xB18E91C3",
+      "source": "Invert Y-Axis",
+      "target": "Y Eksenini Ters Çevir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistAdhesion_SubCategory",
+      "source_hash": "0x74B5F839",
+      "source": "Look Controls",
+      "target": "Bakış Kontrolleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistCorrection_SubCategory",
+      "source_hash": "0x74B5F839",
+      "source": "Look Controls",
+      "target": "Bakış Kontrolleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistFriction_SubCategory",
+      "source_hash": "0x74B5F839",
+      "source": "Look Controls",
+      "target": "Bakış Kontrolleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistMotion_SubCategory",
+      "source_hash": "0x74B5F839",
+      "source": "Look Controls",
+      "target": "Bakış Kontrolleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "MouseXSensitivity_DisplayName",
+      "source_hash": "0x42A61E2D",
+      "source": "Mouse X Sensitivity (Default: 10)",
+      "target": "Fare X Hassasiyeti (Varsayılan: 10)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "MouseYSensitivity_DisplayName",
+      "source_hash": "0x84ECDE95",
+      "source": "Mouse Y Sensitivity (Default: 10)",
+      "target": "Fare Y Hassasiyeti (Varsayılan: 10)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistMotion_DisplayDescription",
+      "source_hash": "0xDF7B920F",
+      "source": "This will allow for controller motion sensor function to assist in fine-tuned aiming on controller.",
+      "target": "Kontrolcüde hassas nişan almaya yardımcı olmak için hareket sensörü işlevini etkinleştirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistCorrection_DisplayDescription",
+      "source_hash": "0x996EC702",
+      "source": "This will assist slightly correcting weapon firing direction on controller.",
+      "target": "Kontrolcüde silah ateşleme yönünü hafifçe düzeltmeye yardımcı olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistAdhesion_DisplayDescription",
+      "source_hash": "0xDA895046",
+      "source": "This will assist turning the camera based on movement relative to a target.",
+      "target": "Bir hedefe göre harekete bağlı olarak kamerayı döndürmeye yardımcı olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "LeftRadialDeadzone_DisplayDescription",
+      "source_hash": "0xBF5C5D7F",
+      "source": "This will determine how much input is ignored in a circle around the left stick's resting position.",
+      "target": "Sol çubuğun dinlenme konumu etrafındaki dairesel alanda ne kadar girdinin yok sayılacağını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "RadialDeadzone_DisplayDescription",
+      "source_hash": "0x03F07AB7",
+      "source": "This will determine how much input is ignored in a circle around the right stick's resting position.",
+      "target": "Sağ çubuğun dinlenme konumu etrafındaki dairesel alanda ne kadar girdinin yok sayılacağını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "LeftAxialDeadzoneX_DisplayDescription",
+      "source_hash": "0xB0688927",
+      "source": "This will determine how much input is ignored in the left/right direction of the left stick's resting position.",
+      "target": "Sol çubuğun dinlenme konumunun sol/sağ yönünde ne kadar girdinin yok sayılacağını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AxialDeadzoneX_DisplayDescription",
+      "source_hash": "0xAC5C2E70",
+      "source": "This will determine how much input is ignored in the left/right direction of the right stick's resting position.",
+      "target": "Sağ çubuğun dinlenme konumunun sol/sağ yönünde ne kadar girdinin yok sayılacağını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "LeftAxialDeadzoneY_DisplayDescription",
+      "source_hash": "0x4899DEFF",
+      "source": "This will determine how much input is ignored in the up/down direction of the left stick's resting position.",
+      "target": "Sol çubuğun dinlenme konumunun yukarı/aşağı yönünde ne kadar girdinin yok sayılacağını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AxialDeadzoneY_DisplayDescription",
+      "source_hash": "0x988E2DE1",
+      "source": "This will determine how much input is ignored in the up/down direction of the right stick's resting position.",
+      "target": "Sağ çubuğun dinlenme konumunun yukarı/aşağı yönünde ne kadar girdinin yok sayılacağını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "MotionXSensitivity_DisplayDescription",
+      "source_hash": "0x5257BACC",
+      "source": "This will determine the left-right looking and aiming speed of your camera when motion sensor function is active.",
+      "target": "Hareket sensörü işlevi etkinken kameranın sağa-sola bakma ve nişan alma hızını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "MouseXSensitivity_DisplayDescription",
+      "source_hash": "0xB8F852E4",
+      "source": "This will determine the left-right looking and aiming speed of your camera when using keyboard and mouse.",
+      "target": "Klavye ve fare kullanırken kameranın sağa-sola bakma ve nişan alma hızını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "GamepadXSensitivity_DisplayDescription",
+      "source_hash": "0xA41CFA04",
+      "source": "This will determine the left-right looking and aiming speed of your right stick when using a controller.",
+      "target": "Kontrolcü kullanırken sağ çubuğun sağa-sola bakma ve nişan alma hızını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "MotionYSensitivity_DisplayDescription",
+      "source_hash": "0xE083893C",
+      "source": "This will determine the up-down looking and aiming speed of your camera when motion sensor function is active.",
+      "target": "Hareket sensörü işlevi etkinken kameranın yukarı-aşağı bakma ve nişan alma hızını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "MouseYSensitivity_DisplayDescription",
+      "source_hash": "0x1165E6A2",
+      "source": "This will determine the up-down looking and aiming speed of your camera when using keyboard and mouse.",
+      "target": "Klavye ve fare kullanırken kameranın yukarı-aşağı bakma ve nişan alma hızını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "GamepadYSensitivity_DisplayDescription",
+      "source_hash": "0x229DFBEB",
+      "source": "This will determine the up-down looking and aiming speed of your right stick when using a controller.",
+      "target": "Kontrolcü kullanırken sağ çubuğun yukarı-aşağı bakma ve nişan alma hızını belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "InvertYAxis_DisplayDescription",
+      "source_hash": "0x091574D2",
+      "source": "This will reverse the up-down movement of your controls. Some people prefer this because brains work in mysterious ways.",
+      "target": "Kontrollerinin yukarı-aşağı hareketini tersine çevirir. Bazıları bunu tercih eder çünkü beyin gizemli şekillerde çalışır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ControlSettings",
+      "key": "AimAssistFriction_DisplayDescription",
+      "source_hash": "0x71E99BDA",
+      "source": "This will slow down camera inputs when panning over important targets.",
+      "target": "Önemli hedeflerin üzerinden geçerken kamera girdilerini yavaşlatır.",
+      "status": "translated"
+    }
+  ]
+}

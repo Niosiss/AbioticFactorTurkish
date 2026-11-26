@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_AudioSettings",
+  "namespace": "DT_AudioSettings",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MonoMix_DisplayName",
+      "source_hash": "0x10955D8A",
+      "source": "3D Audio",
+      "target": "3B Ses",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "AmbientVolume_DisplayName",
+      "source_hash": "0x047ED6FE",
+      "source": "Ambient Volume",
+      "target": "Ortam Sesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MonoMix_SubCategory",
+      "source_hash": "0x7DC06560",
+      "source": "Audio",
+      "target": "Ses",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "BreathingSFXVolume_DisplayName",
+      "source_hash": "0x63B784D4",
+      "source": "Breathing SFX",
+      "target": "Nefes Ses Efektleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "EatDrinkSFXVolume_DisplayName",
+      "source_hash": "0xAB9F86F2",
+      "source": "Eating / Drinking SFX",
+      "target": "Yeme / İçme Ses Efektleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "FootstepsVolume_DisplayName",
+      "source_hash": "0xE8F7C784",
+      "source": "Footsteps Volume",
+      "target": "Adım Sesleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "HighPitchSFXVolume_DisplayName",
+      "source_hash": "0x39E0CDD2",
+      "source": "High Pitched SFX",
+      "target": "Tiz Ses Efektleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "HummingSFXVolume_DisplayName",
+      "source_hash": "0x1A61A97B",
+      "source": "Humming SFX",
+      "target": "Uğultu Ses Efektleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MasterVolume_DisplayName",
+      "source_hash": "0x0B737C7A",
+      "source": "Master Volume",
+      "target": "Ana Ses",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MicrophoneLoopback_DisplayName",
+      "source_hash": "0xF3ED95AE",
+      "source": "Microphone Loopback",
+      "target": "Mikrofon Geri Beslemesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MicrophoneVolume_DisplayName",
+      "source_hash": "0x8D892B93",
+      "source": "Microphone Volume",
+      "target": "Mikrofon Sesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MusicVolume_DisplayName",
+      "source_hash": "0xC84EE92D",
+      "source": "Music Volume",
+      "target": "Müzik Sesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "NPCDialogVolume_DisplayName",
+      "source_hash": "0x26FE13D6",
+      "source": "NPC Dialog Volume",
+      "target": "NPC Diyalog Sesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "PagerVolume_DisplayName",
+      "source_hash": "0xBF9FB8D2",
+      "source": "Pager Volume",
+      "target": "Çağrı Cihazı Sesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "PlayerDialogVolume_DisplayName",
+      "source_hash": "0x6FDF22FD",
+      "source": "Player Dialog Volume",
+      "target": "Oyuncu Diyalog Sesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "LoudAmbientSounds_DisplayName",
+      "source_hash": "0xE7E60BC5",
+      "source": "Random World Sounds",
+      "target": "Rastgele Dünya Sesleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "RepetitiveSFXVolume_DisplayName",
+      "source_hash": "0xFBD3B208",
+      "source": "Repetitive SFX",
+      "target": "Tekrarlayan Ses Efektleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "SFXVolume_DisplayName",
+      "source_hash": "0xCAF4F01E",
+      "source": "SFX Volume",
+      "target": "Ses Efektleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "PushToTalkEnabled_DisplayDescription",
+      "source_hash": "0x255725E3",
+      "source": "This determines if you have to hold down a key in order to send your voice to other players. Leaving this off will mean you have an open microphone and anything you say could be heard by other players in the game.",
+      "target": "Sesini diğer oyunculara iletmek için bir tuşu basılı tutman gerekip gerekmediğini belirler. Bunu kapalı bırakmak mikrofonunun açık kalacağı ve söylediğin her şeyin oyundaki diğer oyuncular tarafından duyulabileceği anlamına gelir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "LoudAmbientSounds_DisplayDescription",
+      "source_hash": "0x72B2A6B1",
+      "source": "This will allow loud ambient sounds to be randomly heard in the world. Turning this off will disable these sounds (screams, roars, etc.) but they may still play for other players in the game.",
+      "target": "Dünyada yüksek sesli ortam seslerinin rastgele duyulmasına izin verir. Bunu kapatmak bu sesleri (çığlıklar, kükremeler vb.) devre dışı bırakır ancak oyundaki diğer oyuncular için çalmaya devam edebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MonoMix_DisplayDescription",
+      "source_hash": "0x6D7E47C1",
+      "source": "This will determine how audio is played, either in Stereo (default) or Mono. If set to false, audio will be played 2-dimensionally without directionality. This is typically used for those who may be hard of hearing or require audio to come from a single speaker.",
+      "target": "Sesin Stereo (varsayılan) veya Mono olarak nasıl çalınacağını belirler. Devre dışı bırakılırsa ses yönsüz, 2 boyutlu olarak çalınır. Bu genellikle işitme güçlüğü çeken veya sesin tek bir hoparlörden gelmesini isteyenler için kullanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MicrophoneVolume_DisplayDescription",
+      "source_hash": "0xF3457C87",
+      "source": "This will determine how loud your volume is. If other players are telling you that you're too loud or too quiet, adjust this value.",
+      "target": "Sesinin ne kadar yüksek olduğunu belirler. Diğer oyuncular sesinin çok yüksek veya çok kısık olduğunu söylüyorsa bu değeri ayarla.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MasterVolume_DisplayDescription",
+      "source_hash": "0xF63301FD",
+      "source": "This will determine overall volume of sounds in the game. This will affect every other sound effect channel, overall.",
+      "target": "Oyundaki seslerin genel düzeyini belirler. Diğer tüm ses efekti kanallarını genel olarak etkiler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "VOIPActivationThreshold_DisplayDescription",
+      "source_hash": "0x3BAC8BDA",
+      "source": "This will determine the minimum volume that needs to be reached before the microphone will record.",
+      "target": "Mikrofonun kayıt yapmaya başlaması için ulaşılması gereken en düşük ses düzeyini belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "FootstepsVolume_DisplayDescription",
+      "source_hash": "0x7798AECA",
+      "source": "This will determine the sound of footsteps in the game. This includes player and enemy footsteps.",
+      "target": "Oyundaki adım seslerinin düzeyini belirler. Buna oyuncu ve düşman adımları dahildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "VOIPVolume_DisplayDescription",
+      "source_hash": "0x306B379E",
+      "source": "This will determine the sound volume of other players microphones. If other players are generally too quiet or too loud, you'll want to adjust this slider.",
+      "target": "Diğer oyuncuların mikrofonlarının ses düzeyini belirler. Diğer oyuncuların sesi genelde çok kısık veya çok yüksekse bu kaydırıcıyı ayarlayabilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "NPCDialogVolume_DisplayDescription",
+      "source_hash": "0x9CA61B37",
+      "source": "This will determine the volume of NPC dialog, such as when a friendly NPC is telling you a tale.",
+      "target": "Dost bir NPC'nin sana bir hikâye anlatması gibi durumlardaki NPC diyaloglarının ses düzeyini belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "SFXVolume_DisplayDescription",
+      "source_hash": "0x27C13606",
+      "source": "This will determine the volume of environmental and action sounds, for the most part.. Some enemy vocalizations are considered sounds and not NPC Dialog.",
+      "target": "Çevresel ve eylem seslerinin düzeyini belirler. Bazı düşman sesleri NPC Diyalogu değil ses efekti olarak kabul edilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "HighPitchSFXVolume_DisplayDescription",
+      "source_hash": "0xB6328982",
+      "source": "This will determine the volume of many high pitched sound effects. While this definition can vary scientist to scientist, it should cover most sounds of this type.",
+      "target": "Birçok tiz ses efektinin düzeyini belirler. Bu tanım bilim insanından bilim insanına değişebilse de bu türdeki çoğu sesi kapsar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "HummingSFXVolume_DisplayDescription",
+      "source_hash": "0x9AF4EB21",
+      "source": "This will determine the volume of many humming sound effects, like fluorescent lights, fans or electrical transformers.",
+      "target": "Floresan lambalar, fanlar veya elektrik trafoları gibi birçok uğultu ses efektinin düzeyini belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "RepetitiveSFXVolume_DisplayDescription",
+      "source_hash": "0x630BED6F",
+      "source": "This will determine the volume of many repetitive sound effects, like tapping, faucet drips, or geiger counter sounds.",
+      "target": "Tıklama, musluk damlaması veya Geiger sayacı sesleri gibi tekrarlayan birçok ses efektinin düzeyini belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "BreathingSFXVolume_DisplayDescription",
+      "source_hash": "0x1AB0F0BE",
+      "source": "This will determine the volume of most breathing sounds, especially those from your own character.",
+      "target": "Çoğu nefes alma sesinin, özellikle de kendi karakterinin nefes seslerinin düzeyini belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "EatDrinkSFXVolume_DisplayDescription",
+      "source_hash": "0xAE16007B",
+      "source": "This will determine the volume of most eating and drinking sounds.",
+      "target": "Çoğu yeme ve içme sesinin düzeyini belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MusicVolume_DisplayDescription",
+      "source_hash": "0xF7A92CDD",
+      "source": "This will determine the volume of music. This also controls short musical stings, but will not control things like music emenating from a TV, which is controlled by the SFX Volume slider.",
+      "target": "Müziğin ses düzeyini belirler. Kısa müzik vurgularını da kontrol eder ancak televizyondan gelen müzik gibi sesleri etkilemez; bunlar Ses Efektleri kaydırıcısıyla kontrol edilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "AmbientVolume_DisplayDescription",
+      "source_hash": "0xB5B390BA",
+      "source": "This will determine the volume of non-specific ambient sounds and ambient sound loops. Sounds from specific sources are typically controlled by the SFX Volume slider.",
+      "target": "Belirli bir kaynağı olmayan ortam seslerinin ve ortam sesi döngülerinin düzeyini belirler. Belirli kaynaklardan gelen sesler genellikle Ses Efektleri kaydırıcısıyla kontrol edilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "PlayerDialogVolume_DisplayDescription",
+      "source_hash": "0x09A098A6",
+      "source": "This will determine the volume of your character and other players' characters when speaking.",
+      "target": "Kendi karakterinin ve diğer oyuncuların karakterlerinin konuşma ses düzeyini belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "PagerVolume_DisplayDescription",
+      "source_hash": "0x46EA0F79",
+      "source": "This will determine the volume of yours and other player's pagers.",
+      "target": "Kendi çağrı cihazının ve diğer oyuncuların çağrı cihazlarının ses düzeyini belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MinimizedVolume_DisplayDescription",
+      "source_hash": "0xD379C865",
+      "source": "This will determine whether or not the game continues playing audio when minimized.",
+      "target": "Oyunun simge durumuna küçültüldüğünde ses çalmaya devam edip etmeyeceğini belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "VOIPMicrophone_DisplayDescription",
+      "source_hash": "0xF80E8A51",
+      "source": "This will determine which microphone you're using when speaking to other players. Microphone ranges officially supported: 8000 Hz, 12000 Hz, 16000 Hz, 24000 Hz, 48000 Hz. \r\n\r\nWe also resample 32000 and 96000, which should function as expected.\r\n\r\nIf your microphone is set to use 44100, it may cause your voice to be high pitched.",
+      "target": "Diğer oyuncularla konuşurken hangi mikrofonu kullanacağını belirler. Resmî olarak desteklenen mikrofon aralıkları: 8000 Hz, 12000 Hz, 16000 Hz, 24000 Hz, 48000 Hz. \r\n\r\n32000 ve 96000 değerlerini de yeniden örnekliyoruz; bunlar beklendiği gibi çalışmalıdır.\r\n\r\nMikrofonun 44100 kullanacak şekilde ayarlıysa sesinin tiz çıkmasına neden olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MicrophoneLoopback_DisplayDescription",
+      "source_hash": "0x013BF8E2",
+      "source": "This will enable you to hear your own microphone, which may help you adjust your volume and will also probably be super annoying.",
+      "target": "Kendi mikrofonunu duymanı sağlar; bu ses düzeyini ayarlamana yardımcı olabilir ve muhtemelen çok sinir bozucu olacaktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "PushToTalkEnabled_DisplayName",
+      "source_hash": "0x28C471BE",
+      "source": "Use Push To Talk",
+      "target": "Bas-Konuş Kullan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "VOIPActivationThreshold_DisplayName",
+      "source_hash": "0xED8AF9BF",
+      "source": "VOIP Activation Threshold",
+      "target": "VOIP Etkinleştirme Eşiği",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "VOIPMicrophone_DisplayName",
+      "source_hash": "0x2F6B5E01",
+      "source": "VOIP Microphone",
+      "target": "VOIP Mikrofonu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "VOIPVolume_DisplayName",
+      "source_hash": "0x886DEEDF",
+      "source": "VOIP Volume",
+      "target": "VOIP Sesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_AudioSettings",
+      "key": "MinimizedVolume_DisplayName",
+      "source_hash": "0xC393C2AE",
+      "source": "Volume While Minimized",
+      "target": "Küçültüldüğünde Ses",
+      "status": "translated"
+    }
+  ]
+}

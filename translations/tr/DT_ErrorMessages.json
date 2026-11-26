@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_ErrorMessages",
+  "namespace": "DT_ErrorMessages",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_ErrorMessages",
+      "key": "Steam_StatLoadFail_DisplayDescription",
+      "source_hash": "0x5C1B23DF",
+      "source": "An error occurred.",
+      "target": "Bir hata oluştu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ErrorMessages",
+      "key": "PlayerDeleteRequest_DisplayName",
+      "source_hash": "0x4E0A3815",
+      "source": "Character Data Deleted",
+      "target": "Karakter Verileri Silindi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ErrorMessages",
+      "key": "Steam_StatLoadFail_DisplayName",
+      "source_hash": "0x4B7D33AB",
+      "source": "Steam Stat Load Fail",
+      "target": "Steam İstatistik Yükleme Hatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ErrorMessages",
+      "key": "PlayerDeleteRequest_DisplayDescription",
+      "source_hash": "0x5A7A5F7D",
+      "source": "Your character belonging to the world you were in has been deleted. You may rejoin the server and start a new character.",
+      "target": "Bulunduğun dünyaya ait karakterin silindi. Sunucuya yeniden katılıp yeni bir karakterle başlayabilirsin.",
+      "status": "translated"
+    }
+  ]
+}

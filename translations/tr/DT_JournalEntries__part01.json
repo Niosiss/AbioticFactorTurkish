@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_JournalEntries__part01",
+  "namespace": "DT_JournalEntries",
+  "part": 1,
+  "entries": [
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Cahn_01_Title",
+      "source_hash": "0xD93FB535",
+      "source": "1, 2, 3, 4",
+      "target": "1, 2, 3, 4",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_06_Title",
+      "source_hash": "0x374CB91D",
+      "source": "A RESET",
+      "target": "SIFIRLAMA",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_04_Title",
+      "source_hash": "0xCDE21E67",
+      "source": "A WALK IN THE DARK",
+      "target": "KARANLIKTA YÜRÜYÜŞ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "End_Janet_Title",
+      "source_hash": "0x7CE8CC8E",
+      "source": "ABE IS MISSING",
+      "target": "ABE KAYIP",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Thule_Title",
+      "source_hash": "0x811C41D9",
+      "source": "ACCESS THE CONTAINMENT BLOCK",
+      "target": "MUHAFAZA BLOĞUNA ERİŞ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "End_Cahn_01_Title",
+      "source_hash": "0x2812A28C",
+      "source": "ALTARPIECE",
+      "target": "SUNAK",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Salem_Riggs_Title",
+      "source_hash": "0x4F86884F",
+      "source": "ANY WITCH WAY",
+      "target": "HER TÜRLÜ CADILIK",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Residences_AbeandJanet_Note",
+      "source_hash": "0xC9823D20",
+      "source": "Abe and Janet made it up here - somehow. They believe the Gatekeepers are preparing to use the Dark Lens to trap us in the facility permanently. That sounds ... dire.",
+      "target": "Abe ve Janet bir şekilde buraya kadar çıkmayı başarmışlar. Geçit Bekçileri'nin bizi kalıcı olarak tesise hapsetmek için Karanlık Mercek'i kullanmaya hazırlandığına inanıyorlar. Kulağa... vahim geliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_AbeJanet_Note",
+      "source_hash": "0x135D9CD9",
+      "source": "Abe and Janet seem to have made it through relatively unscathed - somehow - but they're not particularly impressed with the state of things in Reactors.",
+      "target": "Abe ve Janet bir şekilde nispeten yara almadan geçmiş gibi görünüyor ama Reaktörler'deki gidişattan pek etkilenmiş sayılmazlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_AbeandJanet_Note",
+      "source_hash": "0x089F1E8C",
+      "source": "Abe and Janet's security clearance has been revoked. They need access to equipment in Containment Block, where they used to work, apparently, although I'm not exactly sure what they're planning ...",
+      "target": "Abe ve Janet'in güvenlik yetkisi iptal edilmiş. Görünüşe göre eskiden çalıştıkları Muhafaza Bloğu'ndaki ekipmanlara erişmeleri gerekiyor ama tam olarak ne planladıklarından emin değilim...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Abe_WakemansThermalCell_Note",
+      "source_hash": "0x15EE707F",
+      "source": "According to Abe, many researchers had private projects they worked on in their rooms, especially Dr. Wakeman. There may be equipment in one of their dorms that we could help us get through the ice shroud into the Shopping District, once we've sorted out this storm situation.",
+      "target": "Abe'e göre birçok araştırmacı, özellikle de Dr. Wakeman, odalarında yürüttükleri özel projelere sahipmiş. Şu fırtına meselesini çözdükten sonra, buz örtüsünü aşıp Alışveriş Bölgesi'ne geçmemize yarayacak bir ekipman yurt odalarından birinde olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "VignettesReset_Note",
+      "source_hash": "0x53B93A14",
+      "source": "According to Dr. Arendt, portal destinations reset back to the same moment after a certain period ... temporal tethering?",
+      "target": "Dr. Arendt'e göre portal varış noktaları belirli bir sürenin ardından aynı ana sıfırlanıyor... zamansal bağlanma mı?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Cahn_01_Note",
+      "source_hash": "0xC0F44BF5",
+      "source": "According to Dr. Cahn, I just need to find a way through the ice sheath encasing the Shopping District, then locate the Gatekeepers, overpower them, and use the Dark Lens to get out of here ...\r\n\r\nNo problem.",
+      "target": "Dr. Cahn'a göre tek yapmam gereken Alışveriş Bölgesi'ni saran buz kılıfının içinden bir yol bulmak, sonra Geçit Bekçileri'ni bulup alt etmek ve buradan çıkmak için Karanlık Mercek'i kullanmak...\r\n\r\nÇocuk oyuncağı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Warren_Silos_Note",
+      "source_hash": "0x1DE3C064",
+      "source": "According to Warren, some scientists ignored him and went to the Silos on Level 3, rather than Manufacturing.",
+      "target": "Warren'a göre bazı bilim insanları onu dinlemeyip İmalat yerine 3. Seviye'deki Silolara gitmiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Blacksmith_00_Note",
+      "source_hash": "0xE8967FB2",
+      "source": "According to the Blacksmith, I should head for the Surface Tunnel. But first I need to hack through the Security doors near his workshop. He can also trade items if I bring him materials. Could be useful.",
+      "target": "Demirci'ye göre Yüzey Tüneli'ne yönelmeliyim. Ama önce atölyesinin yakınındaki Güvenlik kapılarını hackleyerek geçmem gerekiyor. Ona malzeme getirirsem eşya takası da yapabiliyormuş. İşe yarayabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Antethermite_Note",
+      "source_hash": "0x70F894AE",
+      "source": "According to the researchers, there is a material in Anteverse II B that can burn through the webbing that has overrun the vacuum chamber door.",
+      "target": "Araştırmacılara göre Anteverse II B'de, vakum odası kapısını kaplayan ağı yakıp geçebilecek bir madde varmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Tengku_Note",
+      "source_hash": "0x7B6A2505",
+      "source": "Alice Hong came out of Security Sector, and locked the blast door behind her. Something in there scared the living daylights out of her. There's no way through from this side... Perhaps that's for the best.",
+      "target": "Alice Hong Güvenlik Sektörü'nden çıkıp arkasından patlama kapısını kilitlemiş. İçerideki bir şey ödünü patlatmış. Bu taraftan geçiş yok... Belki de böylesi daha iyidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_LeyakEssence_Note",
+      "source_hash": "0xA098873F",
+      "source": "Apparently IS-0091 - the Leyak - produces a unique substance when exposed to high energy x-rays ...",
+      "target": "Görünüşe göre IS-0091 — yani Leyak — yüksek enerjili X-ışınlarına maruz kaldığında eşsiz bir madde üretiyor...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Anvils_Note",
+      "source_hash": "0x3A6098F9",
+      "source": "Apparently there are anvils in a supply room on Level 3.",
+      "target": "Görünüşe göre 3. Seviye'deki bir malzeme odasında örsler varmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Pens_KH3_Note",
+      "source_hash": "0xB9300158",
+      "source": "Apparently, Pens and the Adjustment Wing both have high tech materials that could be useful. I should search carefully for these.",
+      "target": "Görünüşe göre Kafesler ve Ayarlama Kanadı'nın her ikisinde de işe yarayabilecek yüksek teknolojili malzemeler var. Bunları dikkatle aramalıyım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "LABS_Containment_RT_01_Note",
+      "source_hash": "0xB5CA25FA",
+      "source": "Apparently, portals tend to ground their entries near their exits. I may be able to use them to find \"shortcuts\" through the facility ... Could be what I need to get to the Control Center? It's certainly worth a shot.",
+      "target": "Görünüşe göre portallar girişlerini çıkışlarının yakınına topraklama eğiliminde. Bunları kullanarak tesis içinde \"kestirmeler\" bulabilirim... Kontrol Merkezi'ne ulaşmak için ihtiyacım olan şey bu olabilir mi? Kesinlikle denemeye değer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_07_Title",
+      "source_hash": "0x54043953",
+      "source": "BE HERE NOW",
+      "target": "ŞİMDİ BURADA OL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_CraneGuy_Title",
+      "source_hash": "0xE3330740",
+      "source": "BEACHHEAD",
+      "target": "KÖPRÜBAŞI",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Petra_Tarasque_Title",
+      "source_hash": "0x2E35AD45",
+      "source": "BIG JUICE",
+      "target": "BÜYÜK ÖZSU",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Bridges_Title",
+      "source_hash": "0x61B56F45",
+      "source": "BRIDGE THE CHASM",
+      "target": "UÇURUMU AŞ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_NetworkTransmitter_Title",
+      "source_hash": "0x9CC819BA",
+      "source": "BRING THE TRANSMITTER ONLINE",
+      "target": "VERİCİYİ ÇEVRİMİÇİ YAP",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Bed_Title",
+      "source_hash": "0xF9C90AB6",
+      "source": "BUILD A BED",
+      "target": "YATAK YAP",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "BuildCraftingBench2_Title",
+      "source_hash": "0xA50BE88C",
+      "source": "BUILD A CRAFTING BENCH",
+      "target": "ÜRETİM TEZGÂHI KUR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "BuildCraftingBench_Title",
+      "source_hash": "0xA50BE88C",
+      "source": "BUILD A CRAFTING BENCH",
+      "target": "ÜRETİM TEZGÂHI KUR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_AbeJanet_Title",
+      "source_hash": "0x37CD68BB",
+      "source": "CATS AND DOGS",
+      "target": "KEDİLER VE KÖPEKLER",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Residences_AbeandJanet_02_Title",
+      "source_hash": "0xE420C06C",
+      "source": "COLD IMPASSE",
+      "target": "SOĞUK ÇIKMAZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Salem_Guard_Title",
+      "source_hash": "0xF112FB6D",
+      "source": "COLD WELCOME",
+      "target": "SOĞUK KARŞILAMA",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Intro_OrdoContainment_Title",
+      "source_hash": "0xB1FE5EFE",
+      "source": "CONTAINMENT PROTOCOLS",
+      "target": "MUHAFAZA PROTOKOLLERİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "KeyPadHacker2_Title",
+      "source_hash": "0x121401DC",
+      "source": "CRAFT A KEYPAD HACKER",
+      "target": "TUŞ TAKIMI KIRICI ÜRET",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Dr_Jager_Craftingbench_Title",
+      "source_hash": "0xDEDC3808",
+      "source": "CRAFTING BENCH",
+      "target": "ÜRETİM TEZGÂHI",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Blacksmith_00_Title",
+      "source_hash": "0xFAD22C6D",
+      "source": "CRAFTY",
+      "target": "BECERİKLİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Bridges_Note",
+      "source_hash": "0xF935BC3D",
+      "source": "Cahn thinks I should explore Helmholtz wing, but first I need to find a way across the chasm, without getting shot by those turrets.",
+      "target": "Cahn Helmholtz kanadını keşfetmem gerektiğini düşünüyor ama önce o taretler tarafından vurulmadan uçurumu aşmanın bir yolunu bulmalıyım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "AnteverseC_Void_Note",
+      "source_hash": "0xFC999C4A",
+      "source": "Choosing something that cannot be undone I was seen by myriad eyes of [UNTRANSLATEABLE].",
+      "target": "Geri alınamayacak bir şeyi seçerken [ÇEVRİLEMEZ] varlığının sayısız gözü tarafından görüldüm.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Winter_Fili_Note",
+      "source_hash": "0xAB79A525",
+      "source": "Commander Fili says there's something wrong with the Royal Range, a sickness that's changed things ...\r\n\r\nIf I want to get out of here, she told me to collect 8 Royal Crowns, whatever those are.",
+      "target": "Komutan Fili, Royal Range'de bir terslik olduğunu, işleri değiştiren bir hastalık bulunduğunu söylüyor...\r\n\r\nBuradan çıkmak istiyorsam 8 Kraliyet Tacı toplamamı söyledi, artık onlar her neyse.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Elanor_DL_Title",
+      "source_hash": "0xE2F5177D",
+      "source": "DARK LENS",
+      "target": "KARANLIK MERCEK",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Flathill_Marion_Title",
+      "source_hash": "0xF722C8CF",
+      "source": "DEACTIVATE PORTAL DEVICES",
+      "target": "PORTAL CİHAZLARINI DEVRE DIŞI BIRAK",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Shadowgate_Cahn_Title",
+      "source_hash": "0x47517CB9",
+      "source": "DESTROY THE CONTAINMENT",
+      "target": "MUHAFAZAYI YOK ET",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Douglas_Title",
+      "source_hash": "0xA64347F3",
+      "source": "DOUG-LESS",
+      "target": "DOUG'SIZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Frake_Title",
+      "source_hash": "0x53035652",
+      "source": "DOWN THE HOLE",
+      "target": "DELİKTEN AŞAĞI",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "End_Cahn_01_Note",
+      "source_hash": "0x9A1D63CD",
+      "source": "Dr. Cahn and Dr. Thule differ on most things - including, apparently, whether Dr. Cahn is even human - but it seems likely that activating the altar on the hill is our only way off this island.",
+      "target": "Dr. Cahn ve Dr. Thule çoğu konuda ayrışıyor — görünüşe göre Dr. Cahn'ın insan olup olmadığı konusunda bile — ama tepedeki sunağı etkinleştirmek bu adadan kurtulmamızın tek yolu gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Cahn_02_Note",
+      "source_hash": "0xEB2AEF27",
+      "source": "Dr. Cahn believes he can get us to the Surface Elevator in Security Sector, but first I need to retrieve a substance from the Mycofields in Anteverse 2, which removes the webbing on the Vacuum Chamber door.\r\n\r\nApparently there may be a portal in Dr. Laciter's test chamber, wherever that is.\r\n\r\nIt's better than no plan at all, I suppose.",
+      "target": "Dr. Cahn bizi Güvenlik Sektörü'ndeki Yüzey Asansörü'ne ulaştırabileceğine inanıyor, ama önce Vakum Odası kapısındaki ağı temizleyecek bir maddeyi Anteverse 2'deki Miko Tarlaları'ndan getirmem gerekiyor.\r\n\r\nGörünüşe göre Dr. Laciter'ın test odasında bir portal olabilirmiş, artık orası neresiyse.\r\n\r\nHiç plan olmamasından iyidir sanırım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Shadowgate_Cahn_Note",
+      "source_hash": "0x4594CCE0",
+      "source": "Dr. Cahn believes we owe a debt as scientists to send this creature back into the abyss from which it came, and undo the madness of the Gatekeepers.",
+      "target": "Dr. Cahn, bilim insanları olarak bu yaratığı geldiği dipsiz uçuruma geri göndermeye ve Geçit Bekçileri'nin deliliğini tersine çevirmeye borçlu olduğumuza inanıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Cahn02_Note",
+      "source_hash": "0xCC97F5BC",
+      "source": "Dr. Cahn has been digging around, and says the Gatekeepers' waygate is powered by a Fusion Generator in the center of the sector. \r\n\r\nIf we want to reopen the portal, we have to reactivate all four Nuclear Reactors needed to ignite the Fusion Generator.\r\n\r\nHe thinks restoring power to Dusk Reactor may have opened the way to Cloud Reactor.",
+      "target": "Dr. Cahn biraz araştırma yapmış ve Geçit Bekçileri'nin yol geçidinin, sektörün merkezindeki bir Füzyon Jeneratörü ile çalıştığını söylüyor.\r\n\r\nPortalı yeniden açmak istiyorsak, Füzyon Jeneratörü'nü ateşlemek için gereken dört Nükleer Reaktörün tamamını yeniden etkinleştirmeliyiz.\r\n\r\nAlacakaranlık Reaktörü'ne gücü geri vermenin Bulut Reaktörü'ne giden yolu açmış olabileceğini düşünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Cahn_Containment_Note",
+      "source_hash": "0x49BEBDFC",
+      "source": "Dr. Cahn locked himself in a containment cell for protection, and now he's stuck. He's certain he can get through the Vacuum Chamber to the Surface Elevator, if I can get him out of there.\r\n\r\nSo I need to find a way to the Control Center, then reset the security system ... How hard could it be?",
+      "target": "Dr. Cahn korunmak için kendini bir muhafaza hücresine kilitlemiş ve şimdi içeride mahsur kalmış. Onu oradan çıkarabilirsem Vakum Odası'ndan geçip Yüzey Asansörü'ne ulaşabileceğinden emin.\r\n\r\nYani Kontrol Merkezi'ne giden bir yol bulmam, ardından güvenlik sistemini sıfırlamam gerekiyor... Ne kadar zor olabilir ki?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Security_Cahn_Entry_Note",
+      "source_hash": "0xCF15BF51",
+      "source": "Dr. Cahn said something about 'unimaginable creatures', then told me to find a way to the Surface Elevator in the center of this Sector.",
+      "target": "Dr. Cahn 'akıl almaz yaratıklar' hakkında bir şeyler söyledi, sonra da bu Sektörün merkezindeki Yüzey Asansörü'ne giden bir yol bulmamı istedi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "SECURITY_Cahn_02_Note",
+      "source_hash": "0x21E73BE3",
+      "source": "Dr. Cahn thinks we can access the Hydroplant if we drain the water from the cave. Sounds reasonable.",
+      "target": "Dr. Cahn mağaradaki suyu tahliye edersek Hidro Santral'e erişebileceğimizi düşünüyor. Mantıklı geliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Alps_Dupont_Note",
+      "source_hash": "0xC5BCB195",
+      "source": "Dr. Dupont believes there may be a portal in the Yeti containment zone, wherever that is ... but attempting to reach it would be extremely dangerous.",
+      "target": "Dr. Dupont, Yeti muhafaza bölgesinde — artık orası neresiyse — bir portal olabileceğine inanıyor... ama oraya ulaşmaya çalışmak son derece tehlikeli olurmuş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Hill_02_Note",
+      "source_hash": "0xF5C6A6E1",
+      "source": "Dr. Hill says that now all four nuclear reactors are online, we can ignite the Fusion Generator ... if we can just get past the eletrical mishap.",
+      "target": "Dr. Hill dört nükleer reaktörün tamamı artık çevrimiçi olduğuna göre Füzyon Jeneratörü'nü ateşleyebileceğimizi söylüyor... tabii şu elektrik arızasını aşabilirsek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Hill_01_Note",
+      "source_hash": "0x8F47FC8F",
+      "source": "Dr. Hill wants to get the four nuclear reactors back online, so he can ignite the Fusion Generator, restore power to this sector, and start getting it back to ... something like normal. He's optimistic, I'll give him that.",
+      "target": "Dr. Hill dört nükleer reaktörü tekrar çevrimiçi hâle getirmek istiyor; böylece Füzyon Jeneratörü'nü ateşleyip bu sektöre gücü geri verebilecek ve burayı... normale yakın bir hâle döndürmeye başlayabilecek. İyimsermiş, hakkını vereyim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Neutrino_Detector_Note",
+      "source_hash": "0x20E92AB7",
+      "source": "Dr. Hoff says there could be a portal inside the neutrino detector ... and a way out of here ... unfortunately the entrance is underwater, and I don't have gills.",
+      "target": "Dr. Hoff nötrino dedektörünün içinde bir portal — ve buradan bir çıkış yolu — olabileceğini söylüyor... ne yazık ki giriş suyun altında ve benim solungaçlarım yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_06_Note",
+      "source_hash": "0x0496A091",
+      "source": "Dr. Hud believes Satellite Dish D needs to be reset, then the system will fully operational.\r\n\r\nWe'll see.\r\n\r\nDish D is northeast, across the river, below the wind turbines.",
+      "target": "Dr. Hud, D Uydu Çanağı'nın sıfırlanması gerektiğine, ardından sistemin tam olarak çalışacağına inanıyor.\r\n\r\nGöreceğiz.\r\n\r\nD Çanağı kuzeydoğuda, nehrin karşı kıyısında, rüzgâr türbinlerinin altında.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_02.5_Note",
+      "source_hash": "0xE3C9CC15",
+      "source": "Dr. Hud is ready to try activating the array, and wants me to come back to the base to join him.",
+      "target": "Dr. Hud diziyi etkinleştirmeyi denemeye hazır ve ona katılmam için üsse geri dönmemi istiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_07_Note",
+      "source_hash": "0x794C2B1F",
+      "source": "Dr. Hud wants you to come back to the base and see something ... urgently.",
+      "target": "Dr. Hud üsse geri dönmeni ve bir şeyi görmeni istiyor... acilen.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Dr_Jager_Craftingbench_Note",
+      "source_hash": "0x7DB72D66",
+      "source": "Dr. Jager thinks I may need to set up somewhere to get to work, if I want to fix this door for him.",
+      "target": "Dr. Jager, onun için bu kapıyı tamir etmek istiyorsam çalışmaya başlamak için bir yere tezgâh kurmam gerekebileceğini düşünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "PLANT_ManseHolo01_Note",
+      "source_hash": "0xBA93F0A4",
+      "source": "Dr. Manse says the portal in this area is one of GATE's oldest. It connects to another location in Anteverse II, where this biological infestation is emanating from - and not for the first time, apparently.",
+      "target": "Dr. Manse bu bölgedeki portalın GATE'in en eskilerinden biri olduğunu söylüyor. Bu biyolojik istilanın yayıldığı Anteverse II'deki başka bir konuma bağlanıyor — ve görünüşe göre ilk kez de değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Dam_01_Note",
+      "source_hash": "0x060A2EF4",
+      "source": "Dr. Newman reports that there is a perforation that repeatedly appears near the monitoring room, beneath the west end of the Hydroplant.",
+      "target": "Dr. Newman, Hidro Santral'in batı ucunun altındaki izleme odasının yakınında tekrar tekrar beliren bir perforasyon olduğunu bildiriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Elanor_DL_Note",
+      "source_hash": "0x722C26BB",
+      "source": "Dr. Newman says the invaders removed the Dark Lens, unleashing portal chaos on the facility. ",
+      "target": "Dr. Newman istilacıların Karanlık Mercek'i yerinden sökerek tesisin üzerine portal kaosunu saldığını söylüyor. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Newman_Note",
+      "source_hash": "0x493CE0BD",
+      "source": "Dr. Newman suggests there's a crew of Gatekeepers at the top of Botanical Wing who may have a way through the force field.\r\n\r\nI hope it's who I think it is.",
+      "target": "Dr. Newman, Botanik Kanadı'nın tepesinde güç alanından geçmenin bir yolunu bilebilecek bir grup Geçit Bekçisi olduğunu öne sürüyor.\r\n\r\nUmarım sandığım kişidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Petra_Tarasque_Note",
+      "source_hash": "0x72F37F1D",
+      "source": "Dr. Peters is the only survivor of the team that trapped the Tarasque in Containment. She says its fluids are powerful enough to sustain an entire portal network, but getting them ... is another question",
+      "target": "Dr. Peters, Tarasque'ı Muhafaza'ya hapseden ekipten hayatta kalan tek kişi. Sıvılarının tüm bir portal ağını besleyecek kadar güçlü olduğunu söylüyor, ama onları almak... başka bir mesele",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dam_Quercy_Note",
+      "source_hash": "0x2C026123",
+      "source": "Dr. Quercy is clearly upset ... and speaking French ... She  seems to be saying something about Voussoir Facility? I wish I understood her better, it could be important ...",
+      "target": "Dr. Quercy'nin keyfi açıkça kaçık... ve Fransızca konuşuyor... Voussoir Tesisi hakkında bir şeyler söylüyor gibi? Keşke onu daha iyi anlasaydım, önemli olabilir...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Dr_Regal_Note",
+      "source_hash": "0x042F1867",
+      "source": "Dr. Regal says his power cells have all been taken to Silo 3.",
+      "target": "Dr. Regal tüm güç hücrelerinin Silo 3'e götürüldüğünü söylüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "AnteverseC_ManseHolo_Note",
+      "source_hash": "0x5486D527",
+      "source": "Dr. Riggs believes that somewhere in the Exor Village lies a secret 'kill switch' that can undo all manner of life, potentially removing this infestation of Anteverse fungus, which is covering the center of Power Services.",
+      "target": "Dr. Riggs, Exor Köyü'nde bir yerde her türlü yaşamı ortadan kaldırabilecek gizli bir 'kapatma anahtarı' bulunduğuna ve bunun Güç Hizmetleri'nin merkezini kaplayan bu Anteverse mantarı istilasını temizleyebileceğine inanıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Salem_Riggs_Note",
+      "source_hash": "0xCC664D49",
+      "source": "Dr. Riggs has been hiding out in the swamp for weeks, but believes the Lodestone contains components that could help repair the GATE portal equipment. \r\n\r\nIf I can find a way to disassemble the Lodestone, perhaps by using the anvil in the village, I may be able to reactivate our damaged perforation gear.\r\n\r\nShe seems certain the manic village preacher has something to do with it, and I'm likely to find him in the chapel on the hilltop.",
+      "target": "Dr. Riggs haftalardır bataklıkta saklanıyor ama Mıknatıs Taşı'nın, GATE portal ekipmanını onarmaya yardımcı olabilecek bileşenler içerdiğine inanıyor. \r\n\r\nMıknatıs Taşı'nı parçalamanın bir yolunu bulabilirsem — belki köydeki örsü kullanarak — hasarlı perforasyon teçhizatımızı yeniden etkinleştirebilirim.\r\n\r\nO kaçık köy vaizinin bununla bir ilgisi olduğundan emin görünüyor; muhtemelen onu tepedeki şapelde bulurum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Riggs_Note",
+      "source_hash": "0xB99BBEDD",
+      "source": "Dr. Riggs says that it's essential we prevent the Gatekeepers leaving with the Dark Lens, or the rest of the world is in serious trouble.",
+      "target": "Dr. Riggs, Geçit Bekçileri'nin Karanlık Mercek ile ayrılmasını engellememizin şart olduğunu, aksi hâlde dünyanın geri kalanının başının ciddi belada olacağını söylüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Riggs_02_Note",
+      "source_hash": "0xD4DD0BF5",
+      "source": "Dr. Riggs seems to be suggesting it might be time to find a new universe. I wish her luck, but I'm still fairly attached to this one. ... More or less.",
+      "target": "Dr. Riggs yeni bir evren bulma vaktinin gelmiş olabileceğini ima ediyor gibi. Ona bol şans dilerim ama ben hâlâ bu evrene epey bağlıyım. ... Az çok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_DrShepherd_Note",
+      "source_hash": "0xF03579DC",
+      "source": "Dr. Shepherd clearly has no interest in walking all the way through Manufacturing to get out of here.",
+      "target": "Dr. Shepherd'ın buradan çıkmak için ta İmalat boyunca yürümeye hiç niyeti olmadığı açık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Shepherd_Note",
+      "source_hash": "0x13621EF6",
+      "source": "Dr. Shepherd is convinced that Keystone sent the Gatekeepers in to retrieve the Dark Lens, and make sure nothing - and no-one - else escaped. A straightforward clean-up job?",
+      "target": "Dr. Shepherd, Keystone'un Karanlık Mercek'i geri almak ve başka hiçbir şeyin — ve hiç kimsenin — kaçmamasını sağlamak için Geçit Bekçileri'ni içeri gönderdiğine ikna olmuş durumda. Basit bir temizlik operasyonu mu?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dam_Tang_Note",
+      "source_hash": "0xE2A4D573",
+      "source": "Dr. Tang believes there is equipment in Reactors and myriad connections to other parts of the facility ... technology that could assist us, and secret routes that may offer a way out of here ...",
+      "target": "Dr. Tang, Reaktörler'de ekipmanlar ve tesisin diğer kısımlarına uzanan sayısız bağlantı olduğuna inanıyor... bize yardımcı olabilecek teknoloji ve buradan bir çıkış yolu sunabilecek gizli rotalar...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dam_Tang_02_Note",
+      "source_hash": "0xB56606D6",
+      "source": "Dr. Tang suggested that we could reactivate the Central Transmitter by devising a piece of equipment to shield it from the radiation surge that's interfering with it.",
+      "target": "Dr. Tang, Merkezi Verici'yi ona müdahale eden radyasyon dalgasından koruyacak bir ekipman geliştirerek vericiyi yeniden etkinleştirebileceğimizi önerdi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Thule_Vents_Note",
+      "source_hash": "0x718C4D4A",
+      "source": "Dr. Thule refuses to crawl through vents to let Dr. Jager into the cafeteria.",
+      "target": "Dr. Thule, Dr. Jager'ı kafeteryaya almak için havalandırmalardan sürünmeyi reddediyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Thule_Note",
+      "source_hash": "0xC03E2D23",
+      "source": "Dr. Thule wants to get through the Vacuum Chamber to the Surface Elevator in Security Sector, but the door is covered in some weird alien goo. He thinks there's tools in the Containment Block to help remove it ... but first, we'd have to find a way past the security systems.",
+      "target": "Dr. Thule, Vakum Odası'ndan geçip Güvenlik Sektörü'ndeki Yüzey Asansörü'ne ulaşmak istiyor ama kapı tuhaf bir uzaylı yapışkanıyla kaplı. Muhafaza Bloğu'nda bunu temizlemeye yarayacak aletler olduğunu düşünüyor... ama önce güvenlik sistemlerini aşmanın bir yolunu bulmamız gerekecek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_rat_Note",
+      "source_hash": "0x046CF67D",
+      "source": "Dr. Wakeman has been experimenting with neuro-transference technology, if the strange box in his closet is any confirmation. ... And it really wants cheese.",
+      "target": "Dr. Wakeman nöro-aktarım teknolojisiyle deneyler yapıyormuş — dolabındaki o tuhaf kutu bir kanıtsa tabii. ... Ve gerçekten peynir istiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Intro_ECP_Title",
+      "source_hash": "0xBF0ACC23",
+      "source": "ECP",
+      "target": "AMP",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_HastaTria_SD_Title",
+      "source_hash": "0x23CE5BEF",
+      "source": "ENLIGHTENED",
+      "target": "AYDINLANMIŞ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "LABS_Pens_RT_01_Title",
+      "source_hash": "0xC3EADB1D",
+      "source": "ESCAPED SPECIMEN",
+      "target": "KAÇAK NUMUNE",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_LeyakEssence_Title",
+      "source_hash": "0x460431A8",
+      "source": "ESSENTIAL",
+      "target": "ÖZÜN ÖZÜ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "GoToLevel2Security_Title",
+      "source_hash": "0x62D47489",
+      "source": "EVACUATE THE FACILITY",
+      "target": "TESİSİ TAHLİYE ET",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MetWarren_Title",
+      "source_hash": "0x369A9A05",
+      "source": "EVACUATE VIA MANUFACTURING",
+      "target": "İMALAT ÜZERİNDEN TAHLİYE OL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "AnteverseC_ExorChief_01_Title",
+      "source_hash": "0x194BA6D0",
+      "source": "EXPELLED",
+      "target": "KOVULDU",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Witch_Note",
+      "source_hash": "0x98DFC277",
+      "source": "Even by her standards, the Sister of the Unlost is speaking in riddles. Something about hearing unheard music and ceasing a dance, but ... I'm still dancing? None of this makes any sense. If she knows something, she sure isn't telling me.",
+      "target": "Kendi standartlarına göre bile Kaybolmayanların Rahibesi bilmecelerle konuşuyor. Duyulmamış bir müziği duymak ve bir dansı durdurmak hakkında bir şeyler, ama... ben hâlâ dans mı ediyorum? Bunların hiçbiri mantıklı değil. Bir şey biliyorsa bile kesinlikle bana söylemiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "FindFrake_Title",
+      "source_hash": "0xC84537FC",
+      "source": "FIND FRAKE",
+      "target": "FRAKE'İ BUL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "AnteverseC_ManseHolo_Title",
+      "source_hash": "0x5E16125C",
+      "source": "FIND THE KILL SWITCH",
+      "target": "KAPATMA ANAHTARINI BUL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Elanor_Title",
+      "source_hash": "0x979C63AA",
+      "source": "FIND THREE DEVICES",
+      "target": "ÜÇ CİHAZI BUL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_02.5_Title",
+      "source_hash": "0xD4383760",
+      "source": "FIRE IT UP",
+      "target": "ATEŞLE",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Kylie_Title",
+      "source_hash": "0xB274DEB7",
+      "source": "FIX THE BRIDGE",
+      "target": "KÖPRÜYÜ ONAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_PipeColours_Title",
+      "source_hash": "0xDED532EF",
+      "source": "FOLLOW THE PIPES",
+      "target": "BORULARI TAKİP ET",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Hill_01_Title",
+      "source_hash": "0xEFB42170",
+      "source": "FOUR FLAMES",
+      "target": "DÖRT ALEV",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Salem_BurnedScientist_Title",
+      "source_hash": "0x4B1875C7",
+      "source": "FROM THE ASHES",
+      "target": "KÜLLERDEN",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_rat_Title",
+      "source_hash": "0x22388B90",
+      "source": "FROMAGE",
+      "target": "PEYNİR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_PipeColours_Note",
+      "source_hash": "0xF6134486",
+      "source": "Frake told her people to follow the colored pipes through Manufacturing - red, yellow, green - that lead to the broken electron pumps.",
+      "target": "Frake ekibine İmalat boyunca bozuk elektron pompalarına giden renkli boruları — kırmızı, sarı, yeşil — takip etmelerini söylemiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Frake_Note",
+      "source_hash": "0xA7E7E32D",
+      "source": "Frake was looking for a way out, and it sounds like she had a similar idea - get the waygate back online.",
+      "target": "Frake bir çıkış yolu arıyormuş ve görünüşe göre aklına benzer bir fikir gelmiş — yol geçidini tekrar çevrimiçi hâle getirmek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Frake_01_Note",
+      "source_hash": "0x8B0531EB",
+      "source": "Frake's team is working with the Blacksmith to make replacement parts for the electron pumps, so they can overload the synchrotron and blow a hole into the next sector.\r\n\r\nOnce they've got the parts, Frake told her people to follow the colored pipes through Manufacturing - red, yellow, green - that lead to the broken electron pumps.",
+      "target": "Frake'in ekibi, senkrotronu aşırı yükleyip bir sonraki sektöre delik açabilmek amacıyla elektron pompaları için yedek parçalar üretmek üzere Demirci ile birlikte çalışıyor.\r\n\r\nParçaları aldıktan sonra Frake, ekibine İmalat boyunca bozuk elektron pompalarına giden renkli boruları — kırmızı, sarı, yeşil — takip etmelerini söylemiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Intro_OrdoContainment_Note",
+      "source_hash": "0xE44568CC",
+      "source": "GATE operates several tiers of containment protocols. The lowest is 'Ordo', indicating an item, artefact or entity is deemed benign or low risk and requires only basic precautions. There are several tiers above this, but I'll need a higher security clearance than 'Blue' to learn about them.",
+      "target": "GATE çeşitli kademelerde muhafaza protokolleri işletmektedir. En düşüğü 'Ordo'dur; bir eşyanın, eserin veya varlığın zararsız ya da düşük riskli sayıldığını ve yalnızca temel önlemler gerektirdiğini gösterir. Bunun üzerinde birkaç kademe daha var, ancak bunları öğrenmek için 'Mavi'den daha yüksek bir güvenlik yetkisine ihtiyacım olacak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Cahn01_Title",
+      "source_hash": "0x138A18F2",
+      "source": "GATEKEEPER EGRESS",
+      "target": "GEÇİT BEKÇİSİ ÇIKIŞI",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Jonas_Gatekeepers_Title",
+      "source_hash": "0x5A1838D1",
+      "source": "GATEKEEPERS GONE",
+      "target": "GEÇİT BEKÇİLERİ GİTTİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Intro_GATEPal_Title",
+      "source_hash": "0xD0C1257C",
+      "source": "GATEPal",
+      "target": "GATEPal",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "SecurityBots_Title",
+      "source_hash": "0xB4479136",
+      "source": "GET CPUS FROM SECURITY BOTS",
+      "target": "GÜVENLİK ROBOTLARINDAN İŞLEMCİ AL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_AbeandJanet_Title",
+      "source_hash": "0xAAE4A4D3",
+      "source": "GET INTO THE CONTAINMENT BLOCK",
+      "target": "MUHAFAZA BLOĞUNA GİR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Frake_01_Title",
+      "source_hash": "0x61C0530F",
+      "source": "GET PARTS, FOLLOW THE PIPES",
+      "target": "PARÇALARI AL, BORULARI TAKİP ET",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Dr_Roberts_Title",
+      "source_hash": "0x8230EE61",
+      "source": "GET POWER CELLS FROM SILO 3",
+      "target": "SİLO 3'TEN GÜÇ HÜCRESİ AL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "GetThroughMines_Title",
+      "source_hash": "0x9B6C01F6",
+      "source": "GET THROUGH MINES",
+      "target": "MADENLERDEN GEÇ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Cahn_Containment_Title",
+      "source_hash": "0xC54B7809",
+      "source": "GET TO THE CONTROL CENTER",
+      "target": "KONTROL MERKEZİNE ULAŞ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Hank_Title",
+      "source_hash": "0x8CB1CB86",
+      "source": "GET TO THE SURFACE TUNNEL",
+      "target": "YÜZEY TÜNELİNE ULAŞ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "GoToLevel2Security2_Title",
+      "source_hash": "0x534CBFD7",
+      "source": "GO TO LEVEL 2",
+      "target": "2. SEVİYEYE GİT",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "GoToManufacturing_Title",
+      "source_hash": "0x555A05F3",
+      "source": "GO TO MANUFACTURING",
+      "target": "İMALAT'A GİT",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Janet_Guns_Title",
+      "source_hash": "0x8AB7F567",
+      "source": "GUN UP",
+      "target": "SİLAHLAN",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Cahn01_Note",
+      "source_hash": "0x7E69E87B",
+      "source": "Gatekeepers have overun the Reactors - neo-mauraders, insane special ops employed by GATE to deal with the most dangerous entities in our world. Today, apparently, that includes me.\r\n\r\nDr. Cahn says the Gatekeepers enter and exit the facility via some kind of waygate, but they've shut down the nuclear reactors that power it. Each reactor has a unique name.\r\n\r\nI need to power them back on, starting with Dusk Reactor.",
+      "target": "Geçit Bekçileri Reaktörler'i istila etmiş — dünyamızdaki en tehlikeli varlıklarla başa çıkmak için GATE tarafından tutulan neo-yağmacılar, kaçık özel harekâtçılar. Görünüşe göre bugün buna ben de dâhilim.\r\n\r\nDr. Cahn, Geçit Bekçileri'nin tesise bir tür yol geçidi aracılığıyla girip çıktığını, ancak onu besleyen nükleer reaktörleri kapattıklarını söylüyor. Her reaktörün kendine özgü bir adı var.\r\n\r\nAlacakaranlık Reaktörü'nden başlayarak onları tekrar çalıştırmam gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "SiloScientist_Title",
+      "source_hash": "0x4AE33534",
+      "source": "HACK INTO SILO 3?",
+      "target": "SİLO 3'E SIZ?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_MinionRadRoom_Title",
+      "source_hash": "0xD60D113D",
+      "source": "HE STAYS, I GO",
+      "target": "O KALIR, BEN GİDERİM",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_HastaTria_Title",
+      "source_hash": "0x4D01D639",
+      "source": "HEAT RAY",
+      "target": "ISI IŞINI",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Anvils_Title",
+      "source_hash": "0x46016979",
+      "source": "HEAVY METAL",
+      "target": "AĞIR METAL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Thule_Title",
+      "source_hash": "0x6D7C4D0C",
+      "source": "HELP DR. JAGER",
+      "target": "DR. JAGER'A YARDIM ET",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Salem_Fisherman_Title",
+      "source_hash": "0x36133D68",
+      "source": "HIDING IN PLAIN SIGHT",
+      "target": "GÖZ ÖNÜNDE SAKLANMAK",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "SECURITY_Cahn_02_Title",
+      "source_hash": "0xFA269CCD",
+      "source": "HYDROPLANT",
+      "target": "HİDRO SANTRAL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Hank_Note",
+      "source_hash": "0xBE040A6F",
+      "source": "Hank's trying to stop a chemical meltdown, but he says I should get out of here, and find my way to the Surface Tunnel.",
+      "target": "Hank kimyasal bir erimeyi durdurmaya çalışıyor ama benim buradan çıkmam ve Yüzey Tüneli'ne giden yolu bulmam gerektiğini söylüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_HastaTria_SD_Note",
+      "source_hash": "0x01501633",
+      "source": "Hasta Tria says that touching the Sun Disk has rendered me impervious to the unearthly chill of the Residence Sector, so I am ready to venture forth to find the Dark Lens.\r\n\r\nWe shall see.",
+      "target": "Hasta Tria, Güneş Diski'ne dokunmanın beni Konut Sektörü'ndeki o dünya dışı soğuğa karşı bağışıklı kıldığını söylüyor; dolayısıyla Karanlık Mercek'i bulmak için yola çıkmaya hazırım.\r\n\r\nGöreceğiz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "AnteverseC_Void_Title",
+      "source_hash": "0x2959A2C0",
+      "source": "I DON'T REMEMBER WRITING THIS",
+      "target": "BUNU YAZDIĞIMI HATIRLAMIYORUM",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "End_Cahn_02_Note",
+      "source_hash": "0x2D4A3CCC",
+      "source": "I can't quite believe it. Dr. Cahn just admitted he is actually an I.S. So he isn't Dr. Cahn at all! Who could have seen this coming?!\r\n\r\nCan he be trusted? He just seems to want to go home, though, like the rest of us.",
+      "target": "Pek inanamıyorum. Dr. Cahn az önce aslında bir I.S. olduğunu itiraf etti. Yani hiç Dr. Cahn değilmiş! Bunu kim öngörebilirdi ki?!\r\n\r\nOna güvenilebilir mi? Yine de tıpkı hepimiz gibi sadece eve dönmek istiyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "AnteverseC_ExorChief_01_Note",
+      "source_hash": "0x3F2BE60D",
+      "source": "I don't know what just happened, but I'm not feeling welcomed.",
+      "target": "Az önce ne olduğunu bilmiyorum ama pek hoş karşılandığımı hissetmiyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Flathill_Marion_Note",
+      "source_hash": "0xE0C26333",
+      "source": "I don't know whether to trust them, but the freak in Flathill thinks I can 'open a way' out by removing power cells from three 'devices' ...",
+      "target": "Onlara güvenip güvenemeyeceğimi bilmiyorum ama Flathill'deki o tuhaf tip, üç 'cihaz'dan güç hücrelerini çıkararak dışarı 'bir yol açabileceğimi' düşünüyor...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Residences_Witch_Note",
+      "source_hash": "0x69E557E1",
+      "source": "I don't understand everything the Witch is saying. She's given up hope, as if everything had already happened, and seems to think I will do something ... because I already have? Just when I thought Gatekeepers couldn't get any crazier ...",
+      "target": "Cadı'nın söylediği her şeyi anlamıyorum. Sanki her şey çoktan olup bitmiş gibi umudunu kesmiş ve benim bir şey yapacağımı düşünüyor gibi... çünkü çoktan yapmış mıyım? Tam Geçit Bekçileri'nin bundan daha deli olamayacağını düşündüğüm anda...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_UnlostSister_01_Note",
+      "source_hash": "0x9EDC4C63",
+      "source": "I feel like the Sister of the Unlost is trying to tell me something, about a place I'm going to go, or come back from ... or have already been?\r\n\r\nClear as mud, as usual.",
+      "target": "Kaybolmayanların Rahibesi bana gideceğim, geri döneceğim... ya da çoktan gitmiş olduğum bir yer hakkında bir şey anlatmaya çalışıyor gibi hissediyorum.\r\n\r\nHer zamanki gibi çamur kadar berrak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "End_JotunWall_Note",
+      "source_hash": "0xE36E1B22",
+      "source": "I found my way somewhere extremely unexpected, a GATE facility I'd never heard of. I was held prisoner and then released, in order to avoid a 'temporal break' ... apparently.\r\n\r\nWhat did they mean? Who was that woman speaking? Where was that place?",
+      "target": "Kendimi son derece beklenmedik bir yerde, adını hiç duymadığım bir GATE tesisinde buldum. Görünüşe göre bir 'zamansal kırılmayı' önlemek için esir alındım ve ardından serbest bırakıldım.\r\n\r\nNe demek istediler? Konuşan o kadın kimdi? Orası neresiydi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Witch_Note",
+      "source_hash": "0x5C3D078F",
+      "source": "I just met a Gatekeeper. She told me that beyond lay darkness ... and depths where we 'could not co-exist' ... What on earth is she trying to warn me about ... ?",
+      "target": "Az önce bir Geçit Bekçisi ile karşılaştım. Bana ileride karanlık... ve 'bir arada var olamayacağımız' derinlikler olduğunu söyledi... Tanrı aşkına beni ne konusunda uyarmaya çalışıyor...?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "SecurityBots_Note",
+      "source_hash": "0xF166650F",
+      "source": "I need to be careful of the security bots. Apparently, damaging their pods can activate them.",
+      "target": "Güvenlik robotlarına dikkat etmem gerekiyor. Görünüşe göre bölmelerine zarar vermek onları etkinleştirebiliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Douglas_Note",
+      "source_hash": "0x1018F351",
+      "source": "I'm not convinced this guy knows anything useful. I'm actually wondering how he got his job in the first place.",
+      "target": "Bu adamın işe yarar bir şey bildiğine ikna olmuş değilim. Aslında en başta bu işi nasıl kaptığını merak ediyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "End_JotunWall_Title",
+      "source_hash": "0x1790FD66",
+      "source": "I, ANOMALY",
+      "target": "BEN, ANOMALİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Tarasque_Ichor_Title",
+      "source_hash": "0x62F14201",
+      "source": "ICHOR",
+      "target": "İKOR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Hill_02_Title",
+      "source_hash": "0x7C5344F6",
+      "source": "IGNITION TIME",
+      "target": "ATEŞLEME ZAMANI",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dam_Tang_02_Title",
+      "source_hash": "0xD962D23E",
+      "source": "INTERFERENCE",
+      "target": "PARAZİT",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Warren_Silos_Title",
+      "source_hash": "0xC4DD7F51",
+      "source": "INVESTIGATE LEVEL 3 SILOS",
+      "target": "3. SEVİYE SİLOLARI ARAŞTIR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Antethermite_Title",
+      "source_hash": "0x88593481",
+      "source": "IT BURNS",
+      "target": "YAKIYOR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Riggs_Title",
+      "source_hash": "0x5FC87D55",
+      "source": "IT CANNOT BE PERMITTED",
+      "target": "BUNA İZİN VERİLEMEZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Sec_REaperEssence_Title",
+      "source_hash": "0x31E96C0A",
+      "source": "IT HATES HIGH ENERGY EM",
+      "target": "YÜKSEK ENERJİLİ EM'DEN NEFRET EDİYOR",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Dr_Roberts_Note",
+      "source_hash": "0x8D4BB42E",
+      "source": "If Dr. Roberts is right, there are power cells in the Silos on Level 3.",
+      "target": "Dr. Roberts haklıysa 3. Seviye'deki Silolarda güç hücreleri var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_WakemanEmail_Note",
+      "source_hash": "0xD1B2C844",
+      "source": "If I understand this email exchange correctly, Dr. Wakeman had a plan to upload someone named Kylie into a robot body, and he was working on it in a laboratory somewhere in the Botanical Wing.",
+      "target": "Bu e-posta yazışmasını doğru anladıysam, Dr. Wakeman'ın Kylie adlı birini bir robot bedenine yükleme planı varmış ve bunun üzerinde Botanik Kanadı'nda bir yerdeki laboratuvarda çalışıyormuş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Mgt_Maggot_Note",
+      "source_hash": "0x8B3F4101",
+      "source": "If I understand what it's saying, the Larva creature seems to be lost, as if it has no idea how it came to be here.",
+      "target": "Söylediklerini doğru anlıyorsam Larva yaratığı kaybolmuş gibi görünüyor, sanki buraya nasıl geldiğine dair hiçbir fikri yokmuş gibi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_NetworkTransmitter_Note",
+      "source_hash": "0x8E76EA55",
+      "source": "If I want to bring the Central Network Transmitter back online, it's on top of H Building somewhere, according to Isaiah. Something is interfering with the signal. I need to find a way to restore it.\r\n\r\nApparently the flow control module's up there too ...\r\n\r\nAlright.",
+      "target": "Merkezi Ağ Vericisi'ni tekrar çevrimiçi yapmak istiyorsam, Isaiah'ya göre H Binası'nın tepesinde bir yerdeymiş. Bir şey sinyale müdahale ediyor. Onu düzeltmenin bir yolunu bulmam gerekiyor.\r\n\r\nGörünüşe göre akış kontrol modülü de yukarıdaymış...\r\n\r\nPekâlâ.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "GoToLevel2Security2_Note",
+      "source_hash": "0x5AB27903",
+      "source": "If I want to get out of here, I need to get help from the Security staff",
+      "target": "Buradan çıkmak istiyorsam Güvenlik personelinden yardım almam gerekiyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_SpillwayComputer_Note",
+      "source_hash": "0xE37B69B7",
+      "source": "If I want to reboot the Spillway Computer, it's somewhere in the Waterfall Apartments, over the bridge past ... the waterfall.",
+      "target": "Dolusavak Bilgisayarı'nı yeniden başlatmak istiyorsam, Şelale Daireleri'nde bir yerdeymiş — köprünün ötesinde... şelaleyi geçince.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Bed_Note",
+      "source_hash": "0xA407F76F",
+      "source": "If I'm going to be here much longer, I need somewhere to sleep. Perhaps I should make a bed?",
+      "target": "Burada daha uzun süre kalacaksam uyuyacak bir yere ihtiyacım var. Belki bir yatak yapmalıyım?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Elanor_Note",
+      "source_hash": "0xEBC7DA5C",
+      "source": "If I'm going to open the Spillway's flow control and get out of here, I need to reactivate three devices:\r\n\r\n> Reboot Spillway Computer\r\n> Unlock the Flow Valves\r\n> Bring the Central Network Transmitter back online",
+      "target": "Dolusavağın akış kontrolünü açıp buradan çıkmak istiyorsam üç cihazı yeniden etkinleştirmem gerekiyor:\r\n\r\n> Dolusavak Bilgisayarı'nı Yeniden Başlat\r\n> Akış Vanalarının Kilidini Aç\r\n> Merkezi Ağ Vericisi'ni tekrar çevrimiçi yap",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "BuildCraftingBench_Note",
+      "source_hash": "0x5327DD61",
+      "source": "If I'm going to survive this, I need a place to work.",
+      "target": "Bundan sağ çıkacaksam çalışacak bir yere ihtiyacım var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Crucible_Note",
+      "source_hash": "0xD1CE4758",
+      "source": "If the crucible were to accidentally spill, it could do huge damage to the Foundry",
+      "target": "Pota yanlışlıkla devrilirse Dökümhane'ye çok büyük zarar verebilir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_PowerSystem_Note",
+      "source_hash": "0xB1D9AF61",
+      "source": "Isaiah says the first thing we should do is reset the Dam power system after the quakes triggered a shutdown.",
+      "target": "Isaiah, sarsıntılar kapanmayı tetikledikten sonra yapmamız gereken ilk şeyin Baraj güç sistemini sıfırlamak olduğunu söylüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_05_Note",
+      "source_hash": "0x03A5FE9E",
+      "source": "It appears Dr. Hud has received a clear signal!",
+      "target": "Görünüşe göre Dr. Hud net bir sinyal almış!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Salem_Guard_Note",
+      "source_hash": "0x26585ACB",
+      "source": "It appears the guardsman of this strange community believes I'm some kind of witch or demon. He's rather disinclined to let me in. I may have to find another way.",
+      "target": "Görünüşe göre bu tuhaf topluluğun muhafızı benim bir tür cadı ya da iblis olduğuma inanıyor. Beni içeri almaya pek hevesli değil. Başka bir yol bulmam gerekebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Thule_Note",
+      "source_hash": "0xCF66BD09",
+      "source": "It doesn't seem like Dr. Thule is going to help Dr. Jager, who's waiting at the cafeteria door.",
+      "target": "Dr. Thule kafeterya kapısında bekleyen Dr. Jager'a yardım edecek gibi görünmüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Jimmy_Note",
+      "source_hash": "0xD2865178",
+      "source": "It seems I managed to pass the Sun Disk's 'touch' to Jimmy, the taco stand guy. Interesting.",
+      "target": "Görünüşe göre Güneş Diski'nin 'dokunuşunu' taco tezgâhındaki adam Jimmy'ye geçirmeyi başardım. İlginç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Assaults_Note",
+      "source_hash": "0xF0E6ED3F",
+      "source": "It seems as though my base isn't quite as secure as I thought, as though I could be attacked at any time. Probably best to put up some proper defenses.",
+      "target": "Görünüşe göre üssüm sandığım kadar güvenli değil, sanki her an saldırıya uğrayabilirmişim gibi. En iyisi düzgün savunmalar kurmak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Labs_Tarasque_Ichor_Note",
+      "source_hash": "0xD346BFFF",
+      "source": "It sounds like Dr. Laciter, whoever that is, was looking for a way to open portals using Tarasque blood? I wonder if he succeeded ...",
+      "target": "Anlaşılan Dr. Laciter — kimse artık — Tarasque kanı kullanarak portal açmanın bir yolunu arıyormuş? Acaba başardı mı...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Tengku_01_Note",
+      "source_hash": "0x00075612",
+      "source": "It sounds like Dr. Tengku is getting close to breaking point. I guess she's been stuck down here long enough. All she wants is to get out of here.",
+      "target": "Dr. Tengku kırılma noktasına yaklaşmış gibi görünüyor. Sanırım burada aşağıda yeterince uzun süre mahsur kalmış. Tek istediği buradan çıkmak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Sec_REaperEssence_Note",
+      "source_hash": "0x13C37754",
+      "source": "It sounds like IS-0059 produces an unusual material when struck with certain kinds of high energy EM radiation.",
+      "target": "Görünüşe göre IS-0059, belirli türde yüksek enerjili EM radyasyonuna maruz kaldığında sıra dışı bir madde üretiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Megalight_Note",
+      "source_hash": "0xC6EF18E7",
+      "source": "It sounds like there's an aquatic subject, IS-0023, that REALLY doesn't like x-ray radiation ...",
+      "target": "Görünüşe göre X-ışını radyasyonundan HİÇ hoşlanmayan sucul bir özne, IS-0023 varmış...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Abe_Containment_Note",
+      "source_hash": "0x83BBDA15",
+      "source": "It's possible that when we escaped Flathill, we let the Composers out too. Not ideal.",
+      "target": "Flathill'den kaçtığımızda Bestecileri de dışarı salmış olmamız mümkün. Pek ideal değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dam_Quercy_Title",
+      "source_hash": "0xBD95465C",
+      "source": "JE NE COMPRENDS",
+      "target": "JE NE COMPRENDS",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "End_Janet_Note",
+      "source_hash": "0xBE36DBED",
+      "source": "Janet has lost track of Abe. Hopefully only temporarily, and not temporally.",
+      "target": "Janet, Abe'in izini kaybetmiş. Umarım yalnızca geçici bir süreliğinedir, zamansal değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Janet_Guns_Note",
+      "source_hash": "0xA331AF03",
+      "source": "Janet may have lost the plot, but she's right about one thing: we need GUNS to get out of here.",
+      "target": "Janet aklını kaçırmış olabilir ama tek bir konuda haklı: Buradan çıkmak için SİLAHLARA ihtiyacımız var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Jonas_Gatekeepers_Note",
+      "source_hash": "0xF6C0A897",
+      "source": "Jonas, a member of the Defense Team, says that the Gatekeepers abandoned his team to defend the Dam alone, and pushed on towards Reactors.\r\n\r\nHe's not sure what's so important for them down in Reactors, but they don't sound like the types to answer questions.",
+      "target": "Savunma Ekibi üyesi Jonas, Geçit Bekçileri'nin ekibini Baraj'ı tek başına savunmaya terk edip Reaktörler'e doğru ilerlediğini söylüyor.\r\n\r\nAşağıda Reaktörler'de onlar için bu kadar önemli olan şeyin ne olduğundan emin değil ama soru yanıtlayacak tiplere benzemiyorlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dams_Kylie_Note",
+      "source_hash": "0x1B75DCB1",
+      "source": "Kylie, whoever she was, seems to have had her brain installed into a machine, and now that Wakeman is gone, she's trapped in there.\r\n\r\nShe believes that if I can repair the neural-bridge, she may be able to 'upload' into some kind of hardware.\r\n\r\nHow hard could it be?",
+      "target": "Kylie — her kim idiyse — beyni bir makineye yerleştirilmiş gibi görünüyor ve artık Wakeman da gittiğine göre orada sıkışıp kalmış.\r\n\r\nNöral köprüyü onarabilirsem bir tür donanıma 'yüklenebileceğine' inanıyor.\r\n\r\nNe kadar zor olabilir ki?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_08_Title",
+      "source_hash": "0x7F29C349",
+      "source": "LAST DAY",
+      "target": "SON GÜN",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Shepherd_Title",
+      "source_hash": "0x7FF0B352",
+      "source": "LOCKDOWN",
+      "target": "KARANTİNA",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Residences_AbeandJanet_Title",
+      "source_hash": "0x7FF0B352",
+      "source": "LOCKDOWN",
+      "target": "KARANTİNA",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Mgt_Maggot_Title",
+      "source_hash": "0x10EC512E",
+      "source": "LOST LARVA",
+      "target": "KAYIP LARVA",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_05_Title",
+      "source_hash": "0xDF53339B",
+      "source": "LOUD AND CLEAR",
+      "target": "NET VE AÇIK",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "KeyPadHacker2_Note",
+      "source_hash": "0x22A98157",
+      "source": "Looks like security doors in this sector could be vulnerable to hacking. Apparently the CPUs from Security Bots contain security data ...",
+      "target": "Görünüşe göre bu sektördeki güvenlik kapıları hacklenmeye karşı savunmasız olabilir. Anlaşılan Güvenlik Robotları'nın işlemcileri güvenlik verileri içeriyormuş...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_MinionRadRoom_Note",
+      "source_hash": "0x9672AA2D",
+      "source": "Looks like the engineer in the materials processing plant is going down with the ship, but he was clear: I need to head through the mines for the surface tunnel.",
+      "target": "Görünüşe göre malzeme işleme tesisindeki mühendis gemiyle birlikte batacak, ama net konuştu: Yüzey tüneline ulaşmak için madenlerden geçmem gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MF_Frake_03_Title",
+      "source_hash": "0x4CC0710C",
+      "source": "MAKE IT THROUGH LABS",
+      "target": "LABORATUVARDAN SAĞ ÇIK",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Forklift_Warning_Title",
+      "source_hash": "0xD9A5D76E",
+      "source": "MILITARY IN THE FACILITY?",
+      "target": "TESİSTE ASKERLER Mİ VAR?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_Riggs_02_Title",
+      "source_hash": "0xD6758378",
+      "source": "MULTIVERSE?",
+      "target": "ÇOKLU EVREN Mİ?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Intro_GATEPal_Note",
+      "source_hash": "0x6566CF83",
+      "source": "My GATEPal stores useful data and communications. Assuming it works like the ones at Springer Facility, it'll be locked to my security clearance, so it only provides data for sectors I've got access to.",
+      "target": "GATEPal'im faydalı verileri ve iletişimleri saklar. Springer Tesisi'ndekiler gibi çalışıyorsa güvenlik yetkime kilitli olacaktır; yani yalnızca erişimim olan sektörlere dair verileri gösterir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "ManufacDanger_Title",
+      "source_hash": "0x94B0DA0D",
+      "source": "NEED BETTER ARMOR AND WEAPONS",
+      "target": "DAHA İYİ ZIRH VE SİLAH LAZIM",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "WarningMFPrepare_Title",
+      "source_hash": "0x94B0DA0D",
+      "source": "NEED BETTER ARMOR AND WEAPONS",
+      "target": "DAHA İYİ ZIRH VE SİLAH LAZIM",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "End_UnlostSister_Title",
+      "source_hash": "0x39D42A64",
+      "source": "NO END",
+      "target": "SONU YOK",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Res_UnlostSister_01_Title",
+      "source_hash": "0x1A0DE5B0",
+      "source": "NONE IS TRUE",
+      "target": "HİÇBİRİ DOĞRU DEĞİL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_DrShepherd_Title",
+      "source_hash": "0x9A9599E7",
+      "source": "NOT WALKING",
+      "target": "YÜRÜMEM",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "BuildCraftingBench2_Note",
+      "source_hash": "0x64A1FBDC",
+      "source": "Not much I can do without setting up a crafting area of some kind.",
+      "target": "Bir tür üretim alanı kurmadan yapabileceğim pek bir şey yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Sec_SurfaceElevator_Note",
+      "source_hash": "0x18FABCD8",
+      "source": "Now the Surface Elevator is out of action, Dr. Ahmed wants to search for equipment that could get us through the Security Doors ...",
+      "target": "Yüzey Asansörü devre dışı kaldığına göre, Dr. Ahmed Güvenlik Kapıları'ndan geçmemizi sağlayabilecek ekipmanlar aramak istiyor...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "PLANT_ManseHolo01_Title",
+      "source_hash": "0x113ADE3B",
+      "source": "OLD PORTAL",
+      "target": "ESKİ PORTAL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Security_VisitCanaan_Title",
+      "source_hash": "0xEA006373",
+      "source": "ON CANAAN'S SIDE",
+      "target": "CANAAN TARAFINDA",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Abe_Containment_Title",
+      "source_hash": "0x8246A19E",
+      "source": "OOPS",
+      "target": "EYVAH",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "GruntOutsideFlathill_Title",
+      "source_hash": "0x72436CB3",
+      "source": "OPEN THE PORTAL?",
+      "target": "PORTALI AÇ?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Intro_PowerSockets_Note",
+      "source_hash": "0xBD70A07C",
+      "source": "One of the first things GATE did when it bought this ex-Lithium mine in 1977 was install a completely new power and electrical system. Due to safety regulations, it only operates during daylight hours.",
+      "target": "GATE'in 1977'de bu eski Lityum madenini satın aldığında yaptığı ilk şeylerden biri tamamen yeni bir güç ve elektrik sistemi kurmak oldu. Güvenlik yönetmelikleri gereği yalnızca gündüz saatlerinde çalışıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Hud_03_Title",
+      "source_hash": "0xBBF59BE6",
+      "source": "PEER REVIEW",
+      "target": "AKRAN DEĞERLENDİRMESİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Dam_01_Title",
+      "source_hash": "0x705AE3EE",
+      "source": "PERSISTENT PORTAL",
+      "target": "KALICI PORTAL",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "LABS_Containment_RT_01_Title",
+      "source_hash": "0x9B2F43E1",
+      "source": "PORTAL SHORTCUTS",
+      "target": "PORTAL KESTİRMELERİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Assaults_Title",
+      "source_hash": "0x0376420B",
+      "source": "PORTAL STORMS",
+      "target": "PORTAL FIRTINALARI",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Intro_PowerSockets_Title",
+      "source_hash": "0x32E5B95D",
+      "source": "POWER",
+      "target": "GÜÇ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Dr_Regal_Title",
+      "source_hash": "0xB27DB1D2",
+      "source": "POWER CELLS IN SILO 3",
+      "target": "SİLO 3'TEKİ GÜÇ HÜCRELERİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_Receptionist_02_Title",
+      "source_hash": "0xAE549817",
+      "source": "POWER CELLS ON LEVEL 3?",
+      "target": "3. SEVİYEDE GÜÇ HÜCRESİ Mİ?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Cahn02_Title",
+      "source_hash": "0xBF8CD75D",
+      "source": "POWER ON",
+      "target": "GÜÇ AÇIK",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Office_No_Power_At_Night_Title",
+      "source_hash": "0x165F6014",
+      "source": "POWERLESS",
+      "target": "GÜÇSÜZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Reactors_Tengku_01_Title",
+      "source_hash": "0x165F6014",
+      "source": "POWERLESS",
+      "target": "GÜÇSÜZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "MX_Guardhouse_Title",
+      "source_hash": "0xE83E94BF",
+      "source": "QUIET ON THE WESTERN FRONT",
+      "target": "BATI CEPHESİNDE YENİ BİR ŞEY YOK",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_JournalEntries",
+      "key": "Dam_Tang_Title",
+      "source_hash": "0x9DE61029",
+      "source": "REACTORS LABYRINTH",
+      "target": "REAKTÖRLER LABİRENTİ",
+      "status": "translated"
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_Skills",
+  "namespace": "StringTable_Skills",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_accuracy",
+      "source_hash": "0x0395D0F7",
+      "source": "Accuracy",
+      "target": "İsabet",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_agriculture",
+      "source_hash": "0x56D17B49",
+      "source": "Agriculture",
+      "target": "Tarım",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_bluntmelee",
+      "source_hash": "0xE29A440A",
+      "source": "Blunt Melee",
+      "target": "Ezici Yakın Dövüş",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_category_combat",
+      "source_hash": "0x82E6B326",
+      "source": "Combat",
+      "target": "Savaş",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_construction",
+      "source_hash": "0x5F3F0E0D",
+      "source": "Construction",
+      "target": "İnşaat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_cooking",
+      "source_hash": "0x32A43524",
+      "source": "Cooking",
+      "target": "Aşçılık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_category_crafting",
+      "source_hash": "0xC9B0F1A8",
+      "source": "Crafting",
+      "target": "Üretim",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_crafting",
+      "source_hash": "0xC9B0F1A8",
+      "source": "Crafting",
+      "target": "Üretim",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_throwing",
+      "source_hash": "0x3587E724",
+      "source": "Each level increases how far you can throw objects of all kinds. XP is primarily gained by throwing weapons, grenades, throwable devices and even miscellaneous objects.",
+      "target": "Her seviye, her tür nesneyi ne kadar uzağa fırlatabileceğini artırır. TP esas olarak silah, el bombası, fırlatılabilir cihazlar ve hatta çeşitli nesneler fırlatarak kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_agriculture",
+      "source_hash": "0x6D7762B1",
+      "source": "Each level increases how fast plants planted by you regrow once they're harvested. XP is primarily gained by planting, tending to and harvesting plants.",
+      "target": "Her seviye, ektiğin bitkilerin hasat edildikten sonra ne kadar hızlı yeniden büyüyeceğini artırır. TP esas olarak bitki ekerek, onlarla ilgilenerek ve hasat ederek kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_construction",
+      "source_hash": "0x673273DE",
+      "source": "Each level increases how fast you construct with screwdrivers and how likely you are to keep furniture intact when packaging it. XP is primarily gained by constructing and deconstructing furniture.",
+      "target": "Her seviye, tornavidayla inşa etme hızını ve mobilyaları paketlerken sağlam kalma olasılığını artırır. TP esas olarak mobilya inşa ederek ve sökerek kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_sneaking",
+      "source_hash": "0x07D5A486",
+      "source": "Each level increases how long it takes enemies to detect your presence. XP is primarily gained by sneaking around dangerous, active enemies.",
+      "target": "Her seviye, düşmanların varlığını fark etme süresini uzatır. TP esas olarak tehlikeli ve aktif düşmanların etrafında gizlice dolaşarak kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_firstaid",
+      "source_hash": "0xC0095B80",
+      "source": "Each level increases how much extra health is regained when using medical items. XP is primarily gained by using and crafting medical items.",
+      "target": "Her seviye, tıbbi eşyalar kullanıldığında ne kadar fazladan sağlık kazanıldığını artırır. TP esas olarak tıbbi eşyalar kullanarak ve üreterek kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_fishing",
+      "source_hash": "0x919EAB5A",
+      "source": "Each level increases your ability to pull against a catch without breaking your fishing line as quickly. XP is primarily earned from catching fish and other junk.",
+      "target": "Her seviye, oltanı hemen koparmadan avı çekme becerini artırır. TP esas olarak balık ve diğer ıvır zıvırları yakalayarak kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_crafting",
+      "source_hash": "0xCD72668A",
+      "source": "Each level increases your crafting speed and gives you access to Bench Upgrades. XP is primarily gained by crafting and repairing items.",
+      "target": "Her seviye üretim hızını artırır ve Tezgâh Yükseltmeleri'ne erişim sağlar. TP esas olarak eşya üreterek ve onararak kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_bluntmelee",
+      "source_hash": "0x0473EC67",
+      "source": "Each level increases your damage with blunt weaponry. XP is primarily gained by bashing enemies with blunt weaponry.",
+      "target": "Her seviye ezici silahlarla verdiğin hasarı artırır. TP esas olarak ezici silahlarla düşmanlara vurarak kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_sharpmelee",
+      "source_hash": "0x7D229C3D",
+      "source": "Each level increases your damage with sharp weapons. XP is primarily gained by slicing enemies with sharp weaponry.",
+      "target": "Her seviye kesici silahlarla verdiğin hasarı artırır. TP esas olarak kesici silahlarla düşmanları doğrayarak kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_accuracy",
+      "source_hash": "0xC0F7B619",
+      "source": "Each level increases your overall accuracy, reduces recoil, and ranged weapon sway. XP is primarily gained by firing ranged weaponry.",
+      "target": "Her seviye genel isabetini artırır, geri tepmeyi ve menzilli silah salınımını azaltır. TP esas olarak menzilli silahlarla ateş ederek kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_fortitude",
+      "source_hash": "0x54359DA6",
+      "source": "Each level increases your overall health points, particularly that of your head, as well as reduces the damage you take. XP is primarily gained by taking damage from enemies, unfortunately.",
+      "target": "Her seviye toplam sağlık puanını — özellikle kafa sağlığını — artırır ve aldığın hasarı azaltır. TP maalesef esas olarak düşmanlardan hasar alarak kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_reloading",
+      "source_hash": "0x9F66757C",
+      "source": "Each level increases your reload speed by a decent percentage and will eventually reduce how clumsy you are at reloading in general. XP is primarily gained by reloading weapons of all kinds.",
+      "target": "Her seviye şarjör değiştirme hızını hatırı sayılır oranda artırır ve zamanla genel olarak şarjör değiştirirkenki sakarlığını azaltır. TP esas olarak her tür silahın şarjörünü değiştirerek kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_strength",
+      "source_hash": "0x7988869C",
+      "source": "Each level increases your total carrying capacity and eventually unlocks proper access to heavy weapons. XP is primarily gained by traveling with a heavy inventory.",
+      "target": "Her seviye toplam taşıma kapasiteni artırır ve sonunda ağır silahlara düzgün erişimin kilidini açar. TP esas olarak ağır bir envanterle dolaşarak kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_sprinting",
+      "source_hash": "0x699E8344",
+      "source": "Each level increases your total stamina by a small amount. XP is primarily gained by sprinting over long distances.",
+      "target": "Her seviye toplam kondisyonunu az miktarda artırır. TP esas olarak uzun mesafeler boyunca koşarak kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_engineering",
+      "source_hash": "0x405F441F",
+      "source": "Engineering-DONOTUSE",
+      "target": "Mühendislik-KULLANMA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_cooking",
+      "source_hash": "0xC30DCE2C",
+      "source": "Every 5 levels increases your total competence in cooking and ranking up gives you access to new recipes. XP is primarily gained by cooking food, baking and making soups.",
+      "target": "Her 5 seviye aşçılıktaki genel yetkinliğini artırır ve seviye atlamak yeni tariflerin kilidini açar. TP esas olarak yemek pişirerek, fırınlayarak ve çorba yaparak kazanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_firstaid",
+      "source_hash": "0x373561C4",
+      "source": "First Aid",
+      "target": "İlk Yardım",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_fishing",
+      "source_hash": "0x9FC34C21",
+      "source": "Fishing",
+      "target": "Balıkçılık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_category_fitness",
+      "source_hash": "0x10D92AE5",
+      "source": "Fitness",
+      "target": "Zindelik",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_fortitude",
+      "source_hash": "0x310B1728",
+      "source": "Fortitude",
+      "target": "Dayanıklılık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_reloading",
+      "source_hash": "0x9CD8556D",
+      "source": "Reloading",
+      "target": "Şarjör Değiştirme",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_repair",
+      "source_hash": "0x28ECFA02",
+      "source": "Repair-DONOTUSE",
+      "target": "Onarım-KULLANMA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_resilience",
+      "source_hash": "0xD617A2EC",
+      "source": "Resilience-DONOTUSE",
+      "target": "Direnç-KULLANMA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_sharpmelee",
+      "source_hash": "0x87223D7C",
+      "source": "Sharp Melee",
+      "target": "Kesici Yakın Dövüş",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_sneaking",
+      "source_hash": "0x24413365",
+      "source": "Sneaking",
+      "target": "Gizlilik",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_sprinting",
+      "source_hash": "0xAD68DB08",
+      "source": "Sprinting",
+      "target": "Koşma",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_strength",
+      "source_hash": "0x173460C9",
+      "source": "Strength",
+      "target": "Güç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_category_survival",
+      "source_hash": "0x88938AC5",
+      "source": "Survival",
+      "target": "Hayatta Kalma",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_throwing",
+      "source_hash": "0x8FE6C1C5",
+      "source": "Throwing",
+      "target": "Fırlatma",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Skills",
+      "key": "skill_tooltip_engineering",
+      "source_hash": "0xB2BBC1CC",
+      "source": "UNUSED",
+      "target": "KULLANILMIYOR",
+      "status": "translated"
+    }
+  ]
+}

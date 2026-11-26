@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_Materials",
+  "namespace": "StringTable_Materials",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "StringTable_Materials",
+      "key": "itemmat_adhesive",
+      "source_hash": "0xEBB92D10",
+      "source": "Adhesive",
+      "target": "Yapıştırıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Materials",
+      "key": "itemmat_biological",
+      "source_hash": "0xA1580AC8",
+      "source": "Biological",
+      "target": "Biyolojik",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Materials",
+      "key": "itemmat_cloth",
+      "source_hash": "0x87A99BE1",
+      "source": "Cloth",
+      "target": "Kumaş",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Materials",
+      "key": "itemmat_glass",
+      "source_hash": "0xADA87A21",
+      "source": "Glass",
+      "target": "Cam",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Materials",
+      "key": "itemmat_metal",
+      "source_hash": "0x85993FB2",
+      "source": "Metal",
+      "target": "Metal",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Materials",
+      "key": "itemmat_plastic",
+      "source_hash": "0xE8E7D211",
+      "source": "Plastic",
+      "target": "Plastik",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Materials",
+      "key": "itemmat_tech",
+      "source_hash": "0xE0D4AC1A",
+      "source": "Tech",
+      "target": "Teknoloji",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Materials",
+      "key": "itemmat_wood",
+      "source_hash": "0x3E525A7E",
+      "source": "Wood",
+      "target": "Ahşap",
+      "status": "translated"
+    }
+  ]
+}

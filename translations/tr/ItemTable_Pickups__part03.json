@@ -1,0 +1,920 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Pickups__part03",
+  "namespace": "ItemTable_Pickups",
+  "part": 3,
+  "entries": [
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "feces_skink_ItemFlavorText",
+      "source_hash": "0xC9FBC681",
+      "source": "Probably NOT human.",
+      "target": "Muhtemelen insan DEĞİL.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "feces_ItemFlavorText",
+      "source_hash": "0x8225229E",
+      "source": "Probably human.",
+      "target": "Muhtemelen insan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "projectionmatrix_ItemName",
+      "source_hash": "0x143729E0",
+      "source": "Projection Matrix",
+      "target": "Projeksiyon Matrisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_pumpkin_ItemName",
+      "source_hash": "0x07534B4E",
+      "source": "Pumpkin Seed",
+      "target": "Bal Kabağı Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "quantumglass_ItemName",
+      "source_hash": "0x86E9C7F4",
+      "source": "Quantum Glass",
+      "target": "Kuantum Cam",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "queenbee_ItemName",
+      "source_hash": "0xFA5DC449",
+      "source": "Queen Bee",
+      "target": "Kraliçe Arı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_RGB_ItemName",
+      "source_hash": "0xEA5762F6",
+      "source": "Radiant Antelight Seed",
+      "target": "Parlak Anteışık Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_leather_ItemDescription",
+      "source_hash": "0x84917B90",
+      "source": "Random bits of leather.",
+      "target": "Rastgele deri parçaları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_silver_ItemDescription",
+      "source_hash": "0xF6F88FDA",
+      "source": "Random bits of silver.",
+      "target": "Rastgele gümüş parçaları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "rebar_ItemName",
+      "source_hash": "0x4A238C06",
+      "source": "Rebar",
+      "target": "İnşaat Demiri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_rebarbolt_ItemName",
+      "source_hash": "0xA379E344",
+      "source": "Rebar Bolt",
+      "target": "İnşaat Demiri Oku",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_red_ItemName",
+      "source_hash": "0x36F3B07F",
+      "source": "Red Antelight Seed",
+      "target": "Kırmızı Anteışık Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "refinedcarbon_ItemName",
+      "source_hash": "0xD2C4907A",
+      "source": "Refined Carbon",
+      "target": "Arıtılmış Karbon",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cpu_gold_ItemName",
+      "source_hash": "0x90C8413E",
+      "source": "Reinforced CPU",
+      "target": "Güçlendirilmiş İşlemci",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "hose_reinforced_ItemName",
+      "source_hash": "0xBC439753",
+      "source": "Reinforced Hose",
+      "target": "Güçlendirilmiş Hortum",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "woodplank_reinforced_ItemName",
+      "source_hash": "0xEB5476D8",
+      "source": "Reinforced Wooden Plank",
+      "target": "Güçlendirilmiş Ahşap Kalas",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "growth_ItemName",
+      "source_hash": "0xCDDF6466",
+      "source": "Reservoir Growth",
+      "target": "Rezervuar Büyümesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "oil_robot_ItemName",
+      "source_hash": "0x54D1BBCD",
+      "source": "Robot Oil",
+      "target": "Robot Yağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_ropeplant_ItemName",
+      "source_hash": "0xD4C571B9",
+      "source": "Rope Plant Seed",
+      "target": "Halat Bitkisi Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "rotary_pump_ItemName",
+      "source_hash": "0xF1635D5A",
+      "source": "Rotary Pump",
+      "target": "Döner Pompa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "royal_coin_ItemName",
+      "source_hash": "0xD16C96DE",
+      "source": "Royal Coin",
+      "target": "Kraliyet Sikkesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "royal_crown_ItemName",
+      "source_hash": "0x9E90600A",
+      "source": "Royal Crown",
+      "target": "Kraliyet Tacı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "rubberbands_ItemName",
+      "source_hash": "0x47EA9050",
+      "source": "Rubber Band Ball",
+      "target": "Lastik Bant Topu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "votv_harddrive_ItemName",
+      "source_hash": "0xFE0D815E",
+      "source": "STOLAS Hard Drive",
+      "target": "STOLAS Sabit Diski",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "canteen_ItemFlavorText",
+      "source_hash": "0x86DB8FC6",
+      "source": "Sagittarii training has ancient roots, but their true founding traces to the aftermath of the Albigensian Crusade in the 13th Century.",
+      "target": "Sagittarii eğitiminin kadim kökleri vardır ancak gerçek kuruluşları 13. yüzyıldaki Albigeois Haçlı Seferi'nin sonrasına dayanır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salt_ItemName",
+      "source_hash": "0xDDC4959B",
+      "source": "Salt",
+      "target": "Tuz",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "saltrock_ItemName",
+      "source_hash": "0x41A2C9A7",
+      "source": "Salt Rock",
+      "target": "Kaya Tuzu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_scrapshot_ItemName",
+      "source_hash": "0xC44D1D8D",
+      "source": "Scrapshot Ammo",
+      "target": "Hurda Tüfeği Cephanesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cpu_ItemName",
+      "source_hash": "0xD44D54E6",
+      "source": "Security Bot CPU",
+      "target": "Güvenlik Robotu İşlemcisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "money_ItemDescription",
+      "source_hash": "0xD1653560",
+      "source": "Select to add to wallet.",
+      "target": "Cüzdana eklemek için seç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "money_stack_ItemDescription",
+      "source_hash": "0xD1653560",
+      "source": "Select to add to wallet.",
+      "target": "Cüzdana eklemek için seç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sensor_ItemName",
+      "source_hash": "0x240C34AA",
+      "source": "Sensor",
+      "target": "Sensör",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_shadowberry_ItemName",
+      "source_hash": "0x97889067",
+      "source": "Shadowberry Seed",
+      "target": "Gölge Böğürtleni Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "flashlight_basic_ItemDescription",
+      "source_hash": "0xB65D73CE",
+      "source": "Shed some light on the subject.",
+      "target": "Konuya biraz ışık tut.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_silver_ItemName",
+      "source_hash": "0x82DEA3D4",
+      "source": "Silver Scrap",
+      "target": "Gümüş Hurdası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "grease_ItemDescription",
+      "source_hash": "0xFBEF355F",
+      "source": "Slippery grease for things that need to slip.",
+      "target": "Kayması gereken şeyler için kaygan gres yağı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "slushie_ItemName",
+      "source_hash": "0x686B6AEB",
+      "source": "Slushie",
+      "target": "Buzlu İçecek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "tinygears_ItemDescription",
+      "source_hash": "0x6391180E",
+      "source": "Small gears for itsy bitsy machines.",
+      "target": "Minicik makineler için küçük dişliler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "headlamp_NVG_t2_broken_ItemName",
+      "source_hash": "0xAA9B2666",
+      "source": "Smashed GATE NVGs",
+      "target": "Kırık GATE Gece Görüş Gözlüğü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_vine_ItemName",
+      "source_hash": "0xB69CC310",
+      "source": "Snag Vine Seed",
+      "target": "Sarmaşık Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "soilbag_ItemName",
+      "source_hash": "0xEC88DA29",
+      "source": "Soil Bag",
+      "target": "Toprak Torbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "solder_ItemName",
+      "source_hash": "0x1DF9A94C",
+      "source": "Solder",
+      "target": "Lehim",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "essence_leyak_ItemDescription",
+      "source_hash": "0x7E1F7192",
+      "source": "Some kind of discharge recovered from IS-0091 after it's exposed to high-intensity X-Rays.",
+      "target": "IS-0091 yüksek yoğunluklu X-ışınlarına maruz bırakıldıktan sonra ondan elde edilen bir tür salgı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "growth_ItemDescription",
+      "source_hash": "0x1BEAFDF3",
+      "source": "Some sort of nano-mechanical storage system.",
+      "target": "Bir tür nano-mekanik depolama sistemi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "carapace_ItemDescription",
+      "source_hash": "0x268D3144",
+      "source": "Some tough insectoid shell from an insect in Anteverse II.",
+      "target": "Anteverse II'deki bir böcekten alınan sert böcek kabuğu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "core_fragment_ItemFlavorText",
+      "source_hash": "0xA386BF86",
+      "source": "Something tells you that it yearns to be reunited with its parent.",
+      "target": "İçinden bir ses, kaynağıyla yeniden birleşmeyi arzuladığını söylüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "wax_ItemDescription",
+      "source_hash": "0x67908C5D",
+      "source": "Something that could almost be called wax, from something that could almost be called a bee.",
+      "target": "Neredeyse arı denebilecek bir şeyden çıkan, neredeyse balmumu denebilecek bir şey.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_01_ItemFlavorText",
+      "source_hash": "0x29FC182A",
+      "source": "Soulsday 30 - I have done everything within my power to protect us from the Enemy, establishing our brethren here in Canaan, far from His greatest temptations and taunts. It is a fine and fitting sanctuary to record the teachings of Petrae and share them with the faithful. But until we find a way to exeunt this plane, where every element and essence exudes His evil intention, we can never escape His influence entirely. Again, it all returns to the promise of the Lodestone. My faith in it as a gift from beyond wavers not.",
+      "target": "Ruhgünü 30 - Kardeşlerimizi Canaan'da, O'nun en büyük ayartmalarından ve alaylarından uzakta yerleştirerek bizi Düşman'dan korumak için elimden gelen her şeyi yaptım. Petrae'nin öğretilerini kaydetmek ve sadıklarla paylaşmak için güzel ve uygun bir sığınak burası. Ancak her unsurun ve özün O'nun kötü niyetini yaydığı bu düzlemden çıkış yolu bulana dek O'nun etkisinden tamamen kaçamayız. Yine her şey Mıknatıs Taşı'nın vaadine dönüyor. Öteden gelen bir armağan olarak ona olan inancım hiç sarsılmıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_lettuce_ItemName",
+      "source_hash": "0x0B7A098B",
+      "source": "Space Lettuce Seed",
+      "target": "Uzay Marulu Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "crossbow_broken_ItemName",
+      "source_hash": "0x7A46BCCD",
+      "source": "Splintered Crossbow",
+      "target": "Kırık Arbalet",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "stapler_ItemName",
+      "source_hash": "0xDB899CF0",
+      "source": "Stapler",
+      "target": "Zımba",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "steelcable_ItemName",
+      "source_hash": "0x6F3BDAD0",
+      "source": "Steel Cable",
+      "target": "Çelik Halat",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "rebar_ItemDescription",
+      "source_hash": "0xE49D2351",
+      "source": "Strong steel bars used in crafting and other things.",
+      "target": "Üretimde ve başka şeylerde kullanılan sağlam çelik çubuklar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sugarcrystal_ItemName",
+      "source_hash": "0x9F12EF24",
+      "source": "Sugar Crystal",
+      "target": "Şeker Kristali",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_supertomato_ItemName",
+      "source_hash": "0x5A5EED2F",
+      "source": "Super Tomato Seed",
+      "target": "Süper Domates Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "anomaly_ItemFlavorText",
+      "source_hash": "0x7DFD41E1",
+      "source": "Surely there's something in the GATE Compendium about this...",
+      "target": "Elbette GATE Ansiklopedisi'nde bununla ilgili bir şeyler vardır...",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_order_ItemName",
+      "source_hash": "0x6B77D1D6",
+      "source": "Tactical Scrap",
+      "target": "Taktik Hurda",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ichor_ItemName",
+      "source_hash": "0xE3A971B1",
+      "source": "Tarasque Ichor",
+      "target": "Tarasque Özsuyu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "bandage_t2_ItemName",
+      "source_hash": "0xDCA48A29",
+      "source": "Tech Bandage",
+      "target": "Teknolojik Bandaj",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_tech_ItemName",
+      "source_hash": "0xD4A04906",
+      "source": "Tech Scrap",
+      "target": "Teknoloji Hurdası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "beaker_ItemName",
+      "source_hash": "0xE7AA215B",
+      "source": "Test Tube",
+      "target": "Deney Tüpü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "tablet_wax_02_ItemFlavorText",
+      "source_hash": "0x1BDA910C",
+      "source": "The Corinthian's work is extraordinary, yet he is honest enough to admit his ignorance. The device he has crafted to harness Athena's gift is a masterwork. Whether it will satisfy the gods, that is another matter. If they suspect the slightest hubris, our work here will be for nothing.",
+      "target": "Korintlinin eseri olağanüstü, yine de cehaletini itiraf edecek kadar dürüst. Athena'nın armağanını dizginlemek için yaptığı cihaz bir başyapıt. Tanrıları memnun edip etmeyeceği ise başka bir mesele. En ufak bir kibir sezerlerse buradaki tüm çabamız boşa gider.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_01_ItemName",
+      "source_hash": "0xEE9CE2C7",
+      "source": "The Diary of Niketas - 1",
+      "target": "Niketas'ın Günlüğü - 1",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_02_ItemName",
+      "source_hash": "0xFC294D29",
+      "source": "The Diary of Niketas - 2",
+      "target": "Niketas'ın Günlüğü - 2",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_03_ItemName",
+      "source_hash": "0x44952A4C",
+      "source": "The Diary of Niketas - 3",
+      "target": "Niketas'ın Günlüğü - 3",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_04_ItemName",
+      "source_hash": "0xD94212F5",
+      "source": "The Diary of Niketas - 4",
+      "target": "Niketas'ın Günlüğü - 4",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_05_ItemFlavorText",
+      "source_hash": "0x8CB93954",
+      "source": "The Faithless Tetrad from lands of Kaskade. Chased two, hanged, cleansed. Two missing. The mark of which they are known is the arched path, or the eyeless tunnel. Several crates and curios stolen, made from strange irons.",
+      "target": "Kaskade topraklarından İmansız Dörtlü. İkisi kovalandı, asıldı, arındırıldı. İkisi kayıp. Tanındıkları işaret kemerli yol veya gözsüz tüneldir. Tuhaf demirlerden yapılmış birkaç sandık ve antika eşya çalındı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sydyk_book_01_ItemName",
+      "source_hash": "0xBBDDA12F",
+      "source": "The Journal of Sydyk - 1",
+      "target": "Sydyk'in Günlüğü - 1",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sydyk_book_02_ItemName",
+      "source_hash": "0xA9680EC1",
+      "source": "The Journal of Sydyk - 2",
+      "target": "Sydyk'in Günlüğü - 2",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sydyk_book_03_ItemName",
+      "source_hash": "0x11D469A4",
+      "source": "The Journal of Sydyk - 3",
+      "target": "Sydyk'in Günlüğü - 3",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_supertomato_ItemFlavorText",
+      "source_hash": "0x2538D391",
+      "source": "The fruits of science.",
+      "target": "Bilimin meyveleri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ichor_ItemFlavorText",
+      "source_hash": "0xAC5CCD82",
+      "source": "The internal fluids of a titan.",
+      "target": "Bir devin iç sıvıları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "goo_exor_ItemDescription",
+      "source_hash": "0xC63387E1",
+      "source": "The leaking residue of a biological monolith, stored in a small vessel of alien pottery.",
+      "target": "Biyolojik bir monolitin sızan kalıntısı, uzaylı çömleğinden küçük bir kapta saklanıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "digital_ore_ItemDescription",
+      "source_hash": "0x134A5D49",
+      "source": "The melted-down remnants of something that was mere data, until recently.",
+      "target": "Yakın zamana kadar yalnızca veri olan bir şeyin eritilmiş kalıntıları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_kevlar_ItemFlavorText",
+      "source_hash": "0x3E70B71D",
+      "source": "The mother of all synthetic aramids.",
+      "target": "Tüm sentetik aramidlerin anası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "lodestone_ItemFlavorText",
+      "source_hash": "0x2F2D566E",
+      "source": "The origin of Lodestones is unknown, but held in the hand this artefact has a faint and unexpected inertia, as if flexing almost imperceptibly within.",
+      "target": "Mıknatıs Taşlarının kökeni bilinmiyor ancak elde tutulduğunda bu eser, sanki içinde belli belirsiz esniyormuş gibi hafif ve beklenmedik bir eylemsizliğe sahip.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_04_ItemDescription",
+      "source_hash": "0xA2998058",
+      "source": "The pages of this text are nearly illegible and missing a date, but some of the sharp, aggressive scrawl can be read.",
+      "target": "Bu metnin sayfaları neredeyse okunamaz durumda ve tarihi eksik, ancak keskin, agresif karalamaların bir kısmı okunabiliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sg_book_02_ItemFlavorText",
+      "source_hash": "0x744FAF56",
+      "source": "The researchers 'failure' was an embarrassment, and it took little argument for GATE to convince their masters to let us 'capture' the facility, and fix it in place with an aura lock.",
+      "target": "Araştırmacıların 'başarısızlığı' bir utançtı ve GATE'in, efendilerini tesisi 'ele geçirmemize' ve bir aura kilidiyle yerine sabitlememize izin vermeye ikna etmesi pek uzun sürmedi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_03_ItemDescription",
+      "source_hash": "0x1C0A2AC6",
+      "source": "The stained parchment of this tattered book is in poor condition, almost as if someone started to destroy it, but then reconsidered.",
+      "target": "Bu yıpranmış kitabın lekeli parşömeni kötü durumda; sanki biri onu yok etmeye başlamış ama sonra vazgeçmiş gibi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "tablet_wax_03_ItemFlavorText",
+      "source_hash": "0x24F68725",
+      "source": "The temple is finished, the device complete. We await the first day of Panathenaea to begin, which the Hiereia believe is most propitious. I am hopeful - a conduit to Olympians! And nervous - the Corinthian has lately expressed doubts as to the gift's provenance. Yet who else but the gods could have created such a thing? And who but Athena would bestow it?",
+      "target": "Tapınak bitti, cihaz tamamlandı. Başlamak için Panathenaia'nın ilk gününü bekliyoruz; Hiereia bunun en uğurlu zaman olduğuna inanıyor. Umutluyum — Olimposlulara açılan bir kanal! Ve gerginim — Korintli son zamanlarda armağanın kökenine dair şüphelerini dile getirdi. Oysa tanrılardan başka kim böyle bir şey yaratabilir? Ve Athena'dan başka kim onu bahşedebilir?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "tablet_wax_01_ItemFlavorText",
+      "source_hash": "0xA71091C9",
+      "source": "The temple nears completion, and the Hiereia are fretful. Their Oracle has fallen quiet. Our opponents would celebrate such silence, if they knew, but this location was given to us with an unusual clarity by the Oracle - a place of power, where we might petition the gods directly.",
+      "target": "Tapınak tamamlanmak üzere ve Hiereia huzursuz. Kâhinleri sessizliğe gömüldü. Rakiplerimiz bilse bu sessizliği kutlardı, ancak bu konum bize Kâhin tarafından olağanüstü bir netlikle verildi — tanrılara doğrudan yakarabileceğimiz bir güç yeri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sg_book_01_ItemFlavorText",
+      "source_hash": "0x3A223E97",
+      "source": "Their control of the forces was naïve, however, and displaced not the rift, but the facility itself. For the next several years, the structure was adrift, appearing at different locations throughout this region. Confirmed sightings of the 'Kadonnut Talo' amount currently to three.",
+      "target": "Ancak kuvvetler üzerindeki kontrolleri naifti ve yarığı değil, tesisin kendisini yerinden oynattı. Sonraki birkaç yıl boyunca yapı başıboş sürüklendi ve bu bölgenin farklı yerlerinde ortaya çıktı. 'Kadonnut Talo'ya dair doğrulanmış gözlemler şu anda üçe ulaştı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "neutrinomapper_ItemFlavorText",
+      "source_hash": "0x4618B160",
+      "source": "Theoretically, this is a device containing all of the neutrinos in the known universe, past, present, and future, but that would be impossible, so it's probably not that.",
+      "target": "Teorik olarak bu, bilinen evrendeki geçmiş, şimdiki ve gelecekteki tüm nötrinoları içeren bir cihaz; ama bu imkânsız olurdu, yani muhtemelen o değildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "thermocell_ItemName",
+      "source_hash": "0x9940A224",
+      "source": "Thermocell",
+      "target": "Termohücre",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "hexwood_ItemDescription",
+      "source_hash": "0x44828D08",
+      "source": "This plausibly evil wood pulses with malice, but also conveys a sort of pliable and sturdy nature that would be perfect for construction.",
+      "target": "Muhtemelen kötücül olan bu odun kötülükle titreşiyor ama aynı zamanda inşaat için mükemmel olacak esnek ve sağlam bir doğa da taşıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ITEM_MISSING_ItemDescription",
+      "source_hash": "0xAE350CC9",
+      "source": "This recipe's item is not set up yet. If you see this, something is missing.",
+      "target": "Bu tarifin eşyası henüz ayarlanmamış. Bunu görüyorsan bir şey eksiktir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "tinygears_ItemName",
+      "source_hash": "0x83432814",
+      "source": "Tiny Gears",
+      "target": "Minik Dişliler",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_tomato_ItemName",
+      "source_hash": "0xEAA66AA1",
+      "source": "Tomato Seed",
+      "target": "Domates Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "transformer_round_ItemName",
+      "source_hash": "0x494F6C5E",
+      "source": "Toroidal Power Transformer",
+      "target": "Toroidal Güç Trafosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "transcendium_ItemName",
+      "source_hash": "0x8B5D0F80",
+      "source": "Transcendium",
+      "target": "Transcendium",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "transformer_bushing_ItemName",
+      "source_hash": "0x785A981E",
+      "source": "Transformer Bushing",
+      "target": "Trafo İzolatörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sg_book_01_ItemName",
+      "source_hash": "0xDC18D888",
+      "source": "Triskelion's Notebook - 1",
+      "target": "Triskelion'un Not Defteri - 1",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sg_book_02_ItemName",
+      "source_hash": "0xCEAD7766",
+      "source": "Triskelion's Notebook - 2",
+      "target": "Triskelion'un Not Defteri - 2",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sg_book_03_ItemName",
+      "source_hash": "0x76111003",
+      "source": "Triskelion's Notebook - 3",
+      "target": "Triskelion'un Not Defteri - 3",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "rotary_pump_ItemDescription",
+      "source_hash": "0xAC19E86A",
+      "source": "Useable in crafting a range of devices.",
+      "target": "Çeşitli cihazların üretiminde kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "transformer_bushing_ItemDescription",
+      "source_hash": "0xE3ECC353",
+      "source": "Useable in crafting.",
+      "target": "Üretimde kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "fryingpan_ItemDescription",
+      "source_hash": "0xCD7B98B2",
+      "source": "Used for frying up food, mostly.",
+      "target": "Çoğunlukla yemek kızartmak için kullanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ducttape_ItemDescription",
+      "source_hash": "0x94384795",
+      "source": "Used in crafting recipes and can repair items in a pinch.",
+      "target": "Üretim tariflerinde kullanılır ve sıkışık anda eşyaları onarabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "transformer_round_ItemDescription",
+      "source_hash": "0xF4514B23",
+      "source": "Useful for crafting electrical and other equipment.",
+      "target": "Elektrikli ve diğer ekipmanların üretiminde kullanışlıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_cloth_ItemDescription",
+      "source_hash": "0xD7DFCA1F",
+      "source": "Various cloth bits from clothing and the like.",
+      "target": "Giysilerden ve benzerlerinden kalan çeşitli kumaş parçaları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "waterbottle_ItemName",
+      "source_hash": "0x058781F2",
+      "source": "Water Bottle",
+      "target": "Su Şişesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "tablet_wax_01_ItemName",
+      "source_hash": "0xFCE85BB6",
+      "source": "Wax Tablet - 1",
+      "target": "Balmumu Tablet - 1",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "tablet_wax_02_ItemName",
+      "source_hash": "0xEE5DF458",
+      "source": "Wax Tablet - 2",
+      "target": "Balmumu Tablet - 2",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "tablet_wax_03_ItemName",
+      "source_hash": "0x56E1933D",
+      "source": "Wax Tablet - 3",
+      "target": "Balmumu Tablet - 3",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "feces_donotspawn_ItemFlavorText",
+      "source_hash": "0x54AB24AB",
+      "source": "We don't talk about that dimension.",
+      "target": "O boyut hakkında konuşmuyoruz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cpu_red_ItemFlavorText",
+      "source_hash": "0xED6B19D6",
+      "source": "We have identified a panoply of malformed mega-entities across myriad Anteverses. Whether these are abominations in their own realms, or simply repulsive to humanity, is a subject of much interest. Either way, with the increase in contact with lower lifeforms, as we unravel the hierarchical structures at play, undeniable similarities are emerging ... I fear we may find the answer to many of our questions before we want to. - Dr. Derek Manse",
+      "target": "Sayısız Anteverse boyunca biçimsiz mega-varlıklardan oluşan bir dizi tespit ettik. Bunların kendi diyarlarında birer ucube mi olduğu, yoksa yalnızca insanlığa mı itici geldiği büyük bir merak konusu. Her iki durumda da, alt yaşam formlarıyla temas arttıkça ve işleyen hiyerarşik yapıları çözdükçe inkâr edilemez benzerlikler ortaya çıkıyor... Korkarım sorularımızın çoğunun yanıtını istediğimizden önce bulabiliriz. - Dr. Derek Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_gunk_ItemFlavorText",
+      "source_hash": "0x27C64EED",
+      "source": "With no immediately discernible purpose, this gunk appears to be completely foreign to IS-0083.",
+      "target": "İlk bakışta anlaşılabilir hiçbir amacı olmayan bu yapışkan madde, IS-0083'e tamamen yabancı görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "woodplank_ItemName",
+      "source_hash": "0xE23702E7",
+      "source": "Wood Plank",
+      "target": "Ahşap Kalas",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "bucket_wooden_ItemName",
+      "source_hash": "0xD6D2CECB",
+      "source": "Wooden Bucket",
+      "target": "Ahşap Kova",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_rice_ItemName",
+      "source_hash": "0xDE539996",
+      "source": "Xanterium Rice Seed",
+      "target": "Xanterium Pirinç Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "yetifur_ItemName",
+      "source_hash": "0xCB623A5D",
+      "source": "Yeti Fur",
+      "target": "Yeti Kürkü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ducttape_ItemFlavorText",
+      "source_hash": "0xDD3336EF",
+      "source": "You know exactly what this is.",
+      "target": "Bunun tam olarak ne olduğunu biliyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "coal_ItemFlavorText",
+      "source_hash": "0xF3475F98",
+      "source": "You'd think this would come in handy, but it's actually quite useless compared to everything else you have available.",
+      "target": "Bunun işe yarayacağını sanırdın ama elindeki diğer her şeye kıyasla aslında oldukça işe yaramaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "solder_ItemDescription",
+      "source_hash": "0x36884EAD",
+      "source": "Your basic solder material, created from melting silver and metal in a cooking pot.",
+      "target": "Bir tencerede gümüş ve metal eritilerek oluşturulan temel lehim malzemesi.",
+      "status": "translated"
+    }
+  ]
+}

@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Deployables_Small",
+  "namespace": "ItemTable_Deployables_Small",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "clock_votv_ItemFlavorText",
+      "source_hash": "0x9F22CBE2",
+      "source": "24-hour mode included!",
+      "target": "24 saatlik mod dahil!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_witch_ItemDescription",
+      "source_hash": "0x83CD2033",
+      "source": "A Wiccan warrior in bobblehead form.",
+      "target": "Sallanan kafa figürü formunda bir Wiccan savaşçısı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "clock_votv_ItemDescription",
+      "source_hash": "0x318702AB",
+      "source": "A basic clock indicating normal time.",
+      "target": "Normal zamanı gösteren temel bir saat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_jotun_ItemDescription",
+      "source_hash": "0x6385700D",
+      "source": "A bobblehead as silent as the real thing.",
+      "target": "Gerçeği kadar sessiz bir sallanan kafa figürü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_leyak_ItemDescription",
+      "source_hash": "0xF29DF921",
+      "source": "A bobblehead that may or may not disappear on you any minute.",
+      "target": "Her an gözünün önünden kaybolabilecek (ya da kaybolmayabilecek) bir sallanan kafa figürü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_leyak_b_ItemDescription",
+      "source_hash": "0xFC47987D",
+      "source": "A chilling bobblehead to stare at as long as you wish.",
+      "target": "Dilediğin kadar uzun süre bakabileceğin ürpertici bir sallanan kafa figürü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Poster_ItemDescription",
+      "source_hash": "0x8D44C58F",
+      "source": "A classic of its kind.",
+      "target": "Türünün bir klasiği.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "windchime_exor_ItemDescription",
+      "source_hash": "0x7B7B6338",
+      "source": "A collection of dangling bones, colorful feathers and other totems not made by human hands.",
+      "target": "İnsan eliyle yapılmamış sallanan kemikler, renkli tüyler ve başka totemlerden oluşan bir koleksiyon.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_flathill_ItemDescription",
+      "source_hash": "0x244BD892",
+      "source": "A colorful playmat with roads, a town hall, and an arcade! Wow!",
+      "target": "Üzerinde yollar, bir belediye binası ve bir atari salonu olan renkli bir oyun halısı! Vay canına!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Sign_ItemDescription",
+      "source_hash": "0x3AB949DC",
+      "source": "A customizable sign, placeable almost anywhere.",
+      "target": "Neredeyse her yere yerleştirilebilen özelleştirilebilir bir tabela.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_lamogi_ItemDescription",
+      "source_hash": "0x61D7912A",
+      "source": "A digital creature crafted by an unknown artisan.",
+      "target": "Bilinmeyen bir zanaatkâr tarafından yapılmış dijital bir yaratık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_oval_01_ItemDescription",
+      "source_hash": "0x51B9F60C",
+      "source": "A fancy rug with an oblong shape.",
+      "target": "Elips şeklinde şık bir halı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_abe_ItemDescription",
+      "source_hash": "0xC1864763",
+      "source": "A fitting figuration of Dr. Abraham Stern.",
+      "target": "Dr. Abraham Stern'in tam oturmuş bir figürü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "holly_01_ItemDescription",
+      "source_hash": "0x3B762F91",
+      "source": "A garland of holly, for the festive physicist.",
+      "target": "Bayram neşesi arayan fizikçiler için bir çobanpüskülü çelengi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_exor_ItemDescription",
+      "source_hash": "0x8B747C06",
+      "source": "A hand-crafted figurine of IS-0184, complete with luminescent paint!",
+      "target": "IS-0184'ün el yapımı bir figürü; fosforlu boyası bile var!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_smith_ItemDescription",
+      "source_hash": "0x26378528",
+      "source": "A hardworking foundry worker.",
+      "target": "Çalışkan bir dökümhane işçisi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Toolbox_Plant_ItemDescription",
+      "source_hash": "0xBD76352C",
+      "source": "A hardy toolbox used by the best and brightest, in the deepest and darkest places of the GATE Cascade Research Facility.",
+      "target": "GATE Cascade Araştırma Tesisi'nin en derin ve en karanlık yerlerinde, en iyi ve en parlak zihinler tarafından kullanılan sağlam bir alet çantası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "device_garden_ItemDescription",
+      "source_hash": "0x91FD1480",
+      "source": "A highly intricate device of ambiguous origins.",
+      "target": "Kökeni belirsiz, son derece karmaşık bir cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_peccary_ItemDescription",
+      "source_hash": "0x6E132628",
+      "source": "A homemade peccary trophy.",
+      "target": "El yapımı bir Pekari av ganimeti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_train_ItemDescription",
+      "source_hash": "0x349C51F2",
+      "source": "A lifelike physical diagram of IS-0138!",
+      "target": "IS-0138'in gerçeğe yakın fiziksel bir diyagramı!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_sec_ItemDescription",
+      "source_hash": "0xB465C59C",
+      "source": "A member of the GATE Defense Team.",
+      "target": "GATE Savunma Ekibi'nin bir üyesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_electropest_ItemDescription",
+      "source_hash": "0xC4F74ED5",
+      "source": "A mounted Electro-Pest.",
+      "target": "Doldurulmuş bir Elektro-Haşere.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_pest_ItemDescription",
+      "source_hash": "0x51A1954B",
+      "source": "A mounted specimen of Anterverse II's hoppiest export.",
+      "target": "Anteverse II'nin en zıpır ihraç ürününün doldurulmuş bir örneği.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_exor_ItemFlavorText",
+      "source_hash": "0xC558E52C",
+      "source": "A permanent reminder of your primal side.",
+      "target": "İlkel yanının kalıcı bir hatırlatıcısı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_garden_bird_02_ItemDescription",
+      "source_hash": "0xE895E67A",
+      "source": "A petrified bird from noble lands.",
+      "target": "Soylu topraklardan taşlaşmış bir kuş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_votv_grayalien_ItemDescription",
+      "source_hash": "0x4FEB9221",
+      "source": "A pint-sized representation of an imposing intruder.",
+      "target": "Heybetli bir davetsiz misafirin ufak tefek bir temsili.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "stocking_ItemDescription",
+      "source_hash": "0x5AD7A942",
+      "source": "A place for storing festive surprises, bits, bobs, and all manner of whatnot, almost anywhere.",
+      "target": "Neredeyse her yere asılabilen, bayram sürprizlerini, ıvır zıvırları ve her türlü eşyayı saklayabileceğin bir yer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_hastaboot_ItemDescription",
+      "source_hash": "0x1668CC7C",
+      "source": "A realistic reliquary for an almost-ally.",
+      "target": "Neredeyse müttefik sayılacak biri için gerçekçi bir kutsal emanet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_rectangle_01_ItemDescription",
+      "source_hash": "0x3CDEC675",
+      "source": "A rug with one side a bit longer than the other side. Peculiar.",
+      "target": "Bir kenarı diğerinden biraz daha uzun bir halı. Tuhaf.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_arcade_ItemDescription",
+      "source_hash": "0xFBB6A965",
+      "source": "A rug with some real pizzazz.",
+      "target": "Gerçekten havalı bir halı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_larvabig_ItemDescription",
+      "source_hash": "0x336ECB33",
+      "source": "A sculpture of a big chunky larva.",
+      "target": "İri kıyım bir larvanın heykeli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "glowtulip_ItemDescription",
+      "source_hash": "0xFC742FF1",
+      "source": "A shimmering flower that illuminates the surrounding area.",
+      "target": "Çevresini aydınlatan parıldayan bir çiçek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_torii_ItemDescription",
+      "source_hash": "0x9088082C",
+      "source": "A simplistic and elegant woven floor covering.",
+      "target": "Sade ve zarif dokuma bir yer örtüsü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_larvaorange_ItemDescription",
+      "source_hash": "0xCF9C10E2",
+      "source": "A slightly cupric grub figurine.",
+      "target": "Hafif bakır renginde bir kurtçuk figürü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Sign_Small_ItemDescription",
+      "source_hash": "0x59D6E251",
+      "source": "A small customizable sign with a rustic vibe.",
+      "target": "Rustik bir havaya sahip küçük, özelleştirilebilir bir tabela.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "arrivalbell_ItemDescription",
+      "source_hash": "0x47B08F9D",
+      "source": "A small deployable bell that will toll at the arrival of a visitor.",
+      "target": "Bir ziyaretçi geldiğinde çalan, yerleştirilebilir küçük bir zil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_lamogi_ItemFlavorText",
+      "source_hash": "0x7C41C3B2",
+      "source": "A small monument to intersecting forces of the arcane - or the arcade.",
+      "target": "Gizemli güçlerin — ya da atari salonunun — kesişimine adanmış küçük bir anıt.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_mat_01_ItemDescription",
+      "source_hash": "0x8CF779EE",
+      "source": "A small rug. Some might even call it a welcome mat.",
+      "target": "Küçük bir halı. Bazıları buna paspas bile diyebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_electropest_ItemFlavorText",
+      "source_hash": "0x9A92B383",
+      "source": "A small shrine to your prowess, and the cybernetic work of Abe Stern.",
+      "target": "Maharetine ve Abe Stern'in sibernetik çalışmasına adanmış küçük bir sunak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_torii_jizo_ItemDescription",
+      "source_hash": "0xA733EC9A",
+      "source": "A small statue offering protection to the weary traveler.",
+      "target": "Yorgun gezgine koruma sunan küçük bir heykel.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_darkwaterbeast_ItemDescription",
+      "source_hash": "0xBACD745B",
+      "source": "A small statuette that manages to capture the insatiable essence of this Darkwater beast.",
+      "target": "Bu Karanlıksu canavarının doymak bilmez özünü yakalamayı başaran küçük bir heykelcik.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_snowman_ItemDescription",
+      "source_hash": "0x179AAF72",
+      "source": "A smaller, lifeless version of something that shouldn't be possible. And yet, IS-0127 seemed very much alive.",
+      "target": "Olası olmaması gereken bir şeyin daha küçük, cansız bir versiyonu. Yine de IS-0127 pekâlâ canlı görünüyordu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bed_votv_sleepingbag_ItemDescription",
+      "source_hash": "0x9BE92391",
+      "source": "A snug-fitting sleeping bag, perfect for any alpine explorer.",
+      "target": "Her dağ kâşifi için ideal, vücudu saran bir uyku tulumu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "lantern_torii_ItemDescription",
+      "source_hash": "0x3FA6FE5E",
+      "source": "A source of gentle illumination.",
+      "target": "Yumuşak bir aydınlatma kaynağı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Deployable_Toolbox_ItemDescription",
+      "source_hash": "0xE926F6D2",
+      "source": "A standard toolbox.",
+      "target": "Standart bir alet çantası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_votv_owl_ItemDescription",
+      "source_hash": "0xBC92EA1C",
+      "source": "A stone figurine of an owl, perhaps a deity of some kind.",
+      "target": "Bir baykuşun, belki de bir tür tanrının taş figürü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_garden_bird_01_ItemDescription",
+      "source_hash": "0x32812327",
+      "source": "A stone waterfowl.",
+      "target": "Taştan bir su kuşu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_yskeplush_ItemFlavorText",
+      "source_hash": "0x54FB0602",
+      "source": "A strange mechanical device. It appears deceptively soft although you can swear it rattles when you shake it, and whispers when you're not looking.",
+      "target": "Tuhaf bir mekanik cihaz. Aldatıcı derecede yumuşak görünüyor ama salladığında tıkırdadığına ve bakmadığında fısıldadığına yemin edebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_manse_ItemDescription",
+      "source_hash": "0x811D78B8",
+      "source": "A striking likeness of the GATE Cascade Research Facility's erstwhile Research Director.",
+      "target": "GATE Cascade Araştırma Tesisi'nin eski Araştırma Direktörü'ne çarpıcı biçimde benzeyen bir figür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "christmaslights_01_ItemDescription",
+      "source_hash": "0x2AB1ED5F",
+      "source": "A string of jolly Christmas lights to deck the halls and the laboratories.",
+      "target": "Koridorları ve laboratuvarları süslemek için neşeli yılbaşı ışıkları dizisi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_pestplush_ItemDescription",
+      "source_hash": "0x983734F6",
+      "source": "A stuffed imitation of IS-0173-A, hailing from origins unknown.",
+      "target": "Kökeni belirsiz, IS-0173-A'nın doldurulmuş bir taklidi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_comp_ItemDescription",
+      "source_hash": "0xC73C9F99",
+      "source": "A stunning 1:16 scale replica of IS-0064!",
+      "target": "IS-0064'ün 1:16 ölçekli göz kamaştırıcı bir kopyası!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_volatilepest_ItemDescription",
+      "source_hash": "0x57B671F4",
+      "source": "A tastefully mounted pest of the volatile variety.",
+      "target": "Patlayıcı türden, zevkle doldurulmuş bir Haşere.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "PlantRope_ItemDescription",
+      "source_hash": "0xFEFC522C",
+      "source": "A tenacious plant from an Anteverse. Can be placed on ledges to create a ladder of sorts.",
+      "target": "Anteverse'den dayanıklı bir bitki. Bir tür merdiven oluşturmak için çıkıntılara yerleştirilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_tarasque_ItemDescription",
+      "source_hash": "0x97817CAB",
+      "source": "A titanic trophy.",
+      "target": "Devasa bir av ganimeti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "cookbook_ItemDescription",
+      "source_hash": "0xE58F2C1F",
+      "source": "A tome containing generations of cooking experience which aids nearby chefs in learning.",
+      "target": "Nesiller boyu biriken aşçılık deneyimini içeren ve yakındaki şeflerin öğrenmesine yardımcı olan bir cilt.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_square_01_ItemDescription",
+      "source_hash": "0x72DD6EDA",
+      "source": "A very square rug for someone with a very square personality.",
+      "target": "Çok köşeli bir kişiliğe sahip biri için çok kare bir halı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "windchime_exor_ItemFlavorText",
+      "source_hash": "0xA399F4F5",
+      "source": "A vessel for meaning, but the exact significance evades you.",
+      "target": "Anlam taşıyan bir kap, ancak tam önemi senden kaçıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Sconce_XMAS_ItemDescription",
+      "source_hash": "0x62E83851",
+      "source": "A wall-mounted lamp with a festive bent. ",
+      "target": "Bayram havasına sahip duvara monte bir lamba. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_pest_furry_ItemDescription",
+      "source_hash": "0x9B93CE44",
+      "source": "A well-furred Pest, dynamically mounted. ",
+      "target": "Dinamik bir pozda doldurulmuş, bol tüylü bir Haşere. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "desklamp_elegant_ItemDescription",
+      "source_hash": "0xC239A0FC",
+      "source": "A well-meaning desk lamp. Can be turned on and off.",
+      "target": "İyi niyetli bir masa lambası. Açılıp kapatılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_larvabigorange_ItemDescription",
+      "source_hash": "0x2CD3FABF",
+      "source": "A work of orange-hued larval art.",
+      "target": "Turuncu tonlarında bir larva sanatı eseri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_larva_ItemDescription",
+      "source_hash": "0xB3E41ECF",
+      "source": "A wormish figure of unknown provenance.",
+      "target": "Kökeni belirsiz solucanımsı bir figür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_abe_ItemName",
+      "source_hash": "0x2D156C15",
+      "source": "Abe Bobblehead",
+      "target": "Abe Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_votv_owl_ItemFlavorText",
+      "source_hash": "0xAEF8FEDC",
+      "source": "Ad Caelum, Ad Infernum",
+      "target": "Ad Caelum, Ad Infernum (Göğe, Cehenneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "clock_votv_ItemName",
+      "source_hash": "0x48DC5B28",
+      "source": "Alarm Clock",
+      "target": "Çalar Saat",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_sniper_ItemDescription",
+      "source_hash": "0x4067946E",
+      "source": "An evocation of an Order Sagittari.",
+      "target": "Bir Düzen Sagittari'sinin tasviri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bed_order_ItemDescription",
+      "source_hash": "0x0CD8D9EF",
+      "source": "An exquisitely Spartan bedroll, rolled with discipline.",
+      "target": "Disiplinle sarılmış, son derece sade bir uyku rulosu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_forklift_ItemDescription",
+      "source_hash": "0x4B4B9C42",
+      "source": "An exquisitely-detailed GATE Cascade Research Facility forklift!",
+      "target": "Son derece detaylı bir GATE Cascade Araştırma Tesisi Forklift maketi!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_janet_ItemDescription",
+      "source_hash": "0xA13B72DF",
+      "source": "An imitative image of Dr. Janet Ross.",
+      "target": "Dr. Janet Ross'un taklit bir tasviri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "figurine_watercooler_ItemDescription",
+      "source_hash": "0xAA684590",
+      "source": "An incredible replication of a GATE Cascade Research Facility watercooler.",
+      "target": "Bir GATE Cascade Araştırma Tesisi su sebilinin inanılmaz bir kopyası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_reaper_ItemDescription",
+      "source_hash": "0x83C26301",
+      "source": "An occult entity in miniature.",
+      "target": "Minyatür hâlinde okült bir varlık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Sconce_ItemDescription",
+      "source_hash": "0x0B1DE2EE",
+      "source": "An old lamp that can be mounted on walls.",
+      "target": "Duvarlara monte edilebilen eski bir lamba.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_order_ItemDescription",
+      "source_hash": "0x270BAE1F",
+      "source": "An ornate dark rug with inlaced gold.",
+      "target": "Altın işlemeli süslü, koyu renkli bir halı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_sci_ItemFlavorText",
+      "source_hash": "0xBCA73D39",
+      "source": "And biggest minds, too!",
+      "target": "Üstelik en büyük zihinler de!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_exor_armored_ItemDescription",
+      "source_hash": "0xE3371F19",
+      "source": "Anteverse II's apex predator, but rather tame in this form.",
+      "target": "Anteverse II'nin en üst yırtıcısı, ama bu formunda oldukça uysal.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_exormonk_ItemDescription",
+      "source_hash": "0xDCA8FCF6",
+      "source": "Anteverse II's most evasive entity, locked in place forever.",
+      "target": "Anteverse II'nin en ele geçmez varlığı, sonsuza dek yerine sabitlenmiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_arcade_ItemName",
+      "source_hash": "0xF51204B6",
+      "source": "Arcade Rug",
+      "target": "Atari Halısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "device_garden_ItemName",
+      "source_hash": "0x53D31AE1",
+      "source": "Arcane Mechanism",
+      "target": "Gizemli Mekanizma",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_exor_armored_ItemName",
+      "source_hash": "0xAAE8000F",
+      "source": "Armored Exor Figurine",
+      "target": "Zırhlı Exor Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "arrivalbell_ItemName",
+      "source_hash": "0xC9C3445E",
+      "source": "Arrival Bell",
+      "target": "Karşılama Zili",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_larvabigorange_ItemName",
+      "source_hash": "0xD207E5F5",
+      "source": "Big Hive Larva Figurine",
+      "target": "Büyük Kovan Larvası Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_larvabig_ItemName",
+      "source_hash": "0x506E430E",
+      "source": "Big Larva Figurine",
+      "target": "Büyük Larva Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_order_ItemFlavorText",
+      "source_hash": "0x637CB98B",
+      "source": "Big head, bigger target?",
+      "target": "Büyük kafa, daha büyük hedef mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_smith_ItemName",
+      "source_hash": "0x47FD8704",
+      "source": "Blacksmith Bobblehead",
+      "target": "Demirci Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "cookbook_ItemName",
+      "source_hash": "0x15B00A2F",
+      "source": "Carson Family Cookbook",
+      "target": "Carson Ailesi Yemek Kitabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_train_xmas_carriage_ItemName",
+      "source_hash": "0xC56BBB99",
+      "source": "Christmas Carriage",
+      "target": "Yılbaşı Vagonu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_train_xmas_engine_ItemName",
+      "source_hash": "0xB7664EFC",
+      "source": "Christmas Express",
+      "target": "Yılbaşı Ekspresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "christmaslights_01_ItemName",
+      "source_hash": "0x4DC2F56E",
+      "source": "Christmas Lights",
+      "target": "Yılbaşı Işıkları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "stocking_ItemName",
+      "source_hash": "0x3001A56C",
+      "source": "Christmas Stocking",
+      "target": "Yılbaşı Çorabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_comp_ItemName",
+      "source_hash": "0x5A598E6C",
+      "source": "Composer Figurine",
+      "target": "Besteci Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Deployable_ConstructionLights_01_ItemName",
+      "source_hash": "0x9ACC6AFF",
+      "source": "Construction Lights",
+      "target": "İnşaat Işıkları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Deployable_DeskLamp_01_ItemName",
+      "source_hash": "0xBE58F5A0",
+      "source": "Desk Lamp",
+      "target": "Masa Lambası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_votv_hudson_ItemName",
+      "source_hash": "0xC81B3300",
+      "source": "Dr. Hud Bobblehead",
+      "target": "Dr. Hud Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_manse_ItemName",
+      "source_hash": "0x8172FD74",
+      "source": "Dr. Manse Bobblehead",
+      "target": "Dr. Manse Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "desklamp_elegant_ItemName",
+      "source_hash": "0x9E091CF0",
+      "source": "Elegant Desk Lamp",
+      "target": "Zarif Masa Lambası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_exor_ItemName",
+      "source_hash": "0x720C6601",
+      "source": "Exor Figurine",
+      "target": "Exor Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "windchime_exor_ItemName",
+      "source_hash": "0xC1351D28",
+      "source": "Exor Windchime",
+      "target": "Exor Rüzgâr Çanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_order_ItemFlavorText",
+      "source_hash": "0xCE8A9708",
+      "source": "For trampling on, no doubt.",
+      "target": "Hiç şüphesiz üzerinde tepinmek için.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_forklift_ItemName",
+      "source_hash": "0x73D264A0",
+      "source": "Forklift Replica",
+      "target": "Forklift Maketi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_sec_ItemName",
+      "source_hash": "0xC9EDA1D7",
+      "source": "GATE Defense Team Bobblehead",
+      "target": "GATE Savunma Ekibi Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_sci_ItemName",
+      "source_hash": "0x5F0EE59A",
+      "source": "GATE Scientist Bobblehead",
+      "target": "GATE Bilim İnsanı Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_security_bot_ItemDescription",
+      "source_hash": "0x14FDAC43",
+      "source": "GATE's finest mobile security force in harmless miniature.",
+      "target": "GATE'in en seçkin mobil güvenlik gücü, zararsız minyatür hâlinde.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_garden_bird_02_ItemName",
+      "source_hash": "0x993132C6",
+      "source": "Garden Bird",
+      "target": "Bahçe Kuşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_garden_bird_01_ItemName",
+      "source_hash": "0x2BC0DABC",
+      "source": "Garden Duck",
+      "target": "Bahçe Ördeği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "glowtulip_ItemName",
+      "source_hash": "0x0D72AF60",
+      "source": "Glow Tulip",
+      "target": "Parlayan Lale",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Deployable_Glowstick_ItemName",
+      "source_hash": "0x70338737",
+      "source": "Glowstick",
+      "target": "Işık Çubuğu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_votv_grayalien_ItemName",
+      "source_hash": "0xCA074268",
+      "source": "Gray Figurine",
+      "target": "Gri Uzaylı Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_hastaboot_ItemName",
+      "source_hash": "0x300F4B7F",
+      "source": "Hasta Tria's Left Boot",
+      "target": "Hasta Tria'nın Sol Çizmesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_larvaorange_ItemName",
+      "source_hash": "0x42F2B0B0",
+      "source": "Hive Larva Figurine",
+      "target": "Kovan Larvası Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Sconce_XMAS_ItemName",
+      "source_hash": "0x074DAB97",
+      "source": "Holiday Sconce",
+      "target": "Bayram Apliği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "holly_01_ItemName",
+      "source_hash": "0xAC767CFF",
+      "source": "Holly",
+      "target": "Çobanpüskülü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Bell_ItemFlavorText",
+      "source_hash": "0x5346E11D",
+      "source": "IS-0012, potentially.",
+      "target": "Muhtemelen IS-0012.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_darkwaterbeast_ItemName",
+      "source_hash": "0x9D187CCD",
+      "source": "IS-0023 Figurine",
+      "target": "IS-0023 Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_reaper_ItemName",
+      "source_hash": "0xB44B76D3",
+      "source": "IS-0059 Figurine",
+      "target": "IS-0059 Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "ReaperSigil_ItemName",
+      "source_hash": "0xC483B1FE",
+      "source": "IS-0059 Sigil",
+      "target": "IS-0059 Mührü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_tarasque_ItemFlavorText",
+      "source_hash": "0xD7A384E5",
+      "source": "If you know, you know.",
+      "target": "Bilen bilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_peccary_ItemFlavorText",
+      "source_hash": "0x63CB0569",
+      "source": "Immortalized in death.",
+      "target": "Ölümde ölümsüzleştirildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_volatilepest_ItemFlavorText",
+      "source_hash": "0x1F6F38FA",
+      "source": "Irradiated in life, resplendent in death.",
+      "target": "Yaşamda ışınlanmış, ölümde görkemli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "glowtulip_ItemFlavorText",
+      "source_hash": "0x07029AC5",
+      "source": "It appears to have absorbed some sort of ancient energy.",
+      "target": "Bir tür kadim enerji emmiş gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_leyak_ItemFlavorText",
+      "source_hash": "0xA36F3D98",
+      "source": "It has 1 / 3 imprinted on the bottom of the base.",
+      "target": "Tabanının altında 1 / 3 yazılı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_leyak_b_ItemFlavorText",
+      "source_hash": "0x0A7F5EB0",
+      "source": "It has 2 / 3 imprinted on the bottom of the base.",
+      "target": "Tabanının altında 2 / 3 yazılı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bed_order_ItemFlavorText",
+      "source_hash": "0x1F71F38B",
+      "source": "It was this or something ultra-opulent, but given how grumpy these guys are, it's really no surprise at all.",
+      "target": "Ya buydu ya da aşırı gösterişli bir şey; ama bu tiplerin ne kadar huysuz olduğu düşünülürse hiç şaşırtıcı değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_snowman_ItemFlavorText",
+      "source_hash": "0xAC3F7051",
+      "source": "It's a bit colder to the touch than you anticipated. Perhaps it's nothing.",
+      "target": "Dokunduğunda beklediğinden biraz daha soğuk. Belki de bir şey değildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Wall_Clock_ItemDescription",
+      "source_hash": "0x9F1E7B95",
+      "source": "It's time.",
+      "target": "Vakit geldi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_janet_ItemName",
+      "source_hash": "0x46AA768E",
+      "source": "Janet Bobblehead",
+      "target": "Janet Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "lantern_torii_ItemName",
+      "source_hash": "0xFEA7C98D",
+      "source": "Japanese Lantern",
+      "target": "Japon Feneri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_torii_jizo_ItemName",
+      "source_hash": "0xE5358764",
+      "source": "Jizo Statue",
+      "target": "Jizo Heykeli",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Deployable_DeskLamp_01_ItemDescription",
+      "source_hash": "0x3EB019C4",
+      "source": "Just a basic desk lamp. Can be turned on and off.",
+      "target": "Sıradan bir masa lambası. Açılıp kapatılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_leyak_b_ItemName",
+      "source_hash": "0x14D80FB6",
+      "source": "Krasue Bobblehead",
+      "target": "Krasue Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_lamogi_ItemName",
+      "source_hash": "0xE5EB97E9",
+      "source": "Lamogi Figurine",
+      "target": "Lamogi Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Deployable_ConstructionLights_01_ItemDescription",
+      "source_hash": "0x5D696B49",
+      "source": "Large, bright construction lights.",
+      "target": "Büyük, parlak inşaat ışıkları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_larva_ItemName",
+      "source_hash": "0x2BEAC338",
+      "source": "Larva Figurine",
+      "target": "Larva Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_leyak_ItemName",
+      "source_hash": "0x8AC4305A",
+      "source": "Leyak Bobblehead",
+      "target": "Leyak Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_votv_grayalien_ItemFlavorText",
+      "source_hash": "0x0E6F3A2B",
+      "source": "May or may not ward off space goblins.",
+      "target": "Uzay goblinlerini uzak tutabilir de tutmayabilir de.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Sign_ItemName",
+      "source_hash": "0x8CFD7224",
+      "source": "Medium Sign",
+      "target": "Orta Tabela",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_flathill_ItemName",
+      "source_hash": "0x30C78256",
+      "source": "Musical Town Playrug",
+      "target": "Müzikli Kasaba Oyun Halısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_pest_ItemFlavorText",
+      "source_hash": "0xB1686165",
+      "source": "Not so bouncy now.",
+      "target": "Artık o kadar da zıpır değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_hastaboot_ItemFlavorText",
+      "source_hash": "0x7FF88908",
+      "source": "Omnia mutantur, nihil interit.",
+      "target": "Omnia mutantur, nihil interit. (Her şey değişir, hiçbir şey yok olmaz.)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_sci_ItemDescription",
+      "source_hash": "0x4725A2A2",
+      "source": "One of GATE's brightest minds.",
+      "target": "GATE'in en parlak zihinlerinden biri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_order_ItemDescription",
+      "source_hash": "0x32BAB877",
+      "source": "One of the devout Order infantry.",
+      "target": "Sadık Düzen piyadelerinden biri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bed_order_ItemName",
+      "source_hash": "0x7EF5722E",
+      "source": "Order Bedroll",
+      "target": "Düzen Uyku Rulosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_order_ItemName",
+      "source_hash": "0xF2068DDD",
+      "source": "Order Rug",
+      "target": "Düzen Halısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_sniper_ItemName",
+      "source_hash": "0xE6F86A6C",
+      "source": "Order Sniper Bobblehead",
+      "target": "Düzen Keskin Nişancısı Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_order_ItemName",
+      "source_hash": "0xAF38413A",
+      "source": "Order Triarii Bobblehead",
+      "target": "Düzen Triarii Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_votv_owl_ItemName",
+      "source_hash": "0x1B17DA4B",
+      "source": "Owl Deity Figurine",
+      "target": "Baykuş Tanrı Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_pestplush_ItemName",
+      "source_hash": "0x1466837B",
+      "source": "Pest Plushie",
+      "target": "Haşere Peluşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "PlantRope_ItemName",
+      "source_hash": "0x9643CF64",
+      "source": "Plant Rope",
+      "target": "Bitki Halatı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Toolbox_Plant_ItemName",
+      "source_hash": "0x8965DDDE",
+      "source": "Plant Toolbox",
+      "target": "Bitki Alet Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Poster_ItemName",
+      "source_hash": "0x2132B43C",
+      "source": "Poster",
+      "target": "Poster",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_sec_ItemFlavorText",
+      "source_hash": "0x9A9EB0FE",
+      "source": "Ready for action!",
+      "target": "Harekete hazır!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "figurine_watercooler_ItemFlavorText",
+      "source_hash": "0xE2C61086",
+      "source": "Real water not included.",
+      "target": "Gerçek su dahil değildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_pest_furry_ItemFlavorText",
+      "source_hash": "0x5BB5A1E5",
+      "source": "Reasonably lifelike.",
+      "target": "Makul ölçüde gerçeğe yakın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_mat_01_ItemName",
+      "source_hash": "0xDC856965",
+      "source": "Rug (Mat)",
+      "target": "Halı (Paspas)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_oval_01_ItemName",
+      "source_hash": "0x5AC7DCC5",
+      "source": "Rug (Oval)",
+      "target": "Halı (Elips)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_rectangle_01_ItemName",
+      "source_hash": "0x031C7134",
+      "source": "Rug (Rectangular)",
+      "target": "Halı (Dikdörtgen)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_square_01_ItemName",
+      "source_hash": "0xCBCF4E1A",
+      "source": "Rug (Square)",
+      "target": "Halı (Kare)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_pestplush_ItemFlavorText",
+      "source_hash": "0xB2AA7190",
+      "source": "Safer, quieter and 50% squishier than the real thing.",
+      "target": "Gerçeğinden daha güvenli, daha sessiz ve %50 daha yumuşak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Sconce_ItemName",
+      "source_hash": "0x4FA8E391",
+      "source": "Sconce Lamp",
+      "target": "Aplik Lamba",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_security_bot_ItemName",
+      "source_hash": "0x8B5408BD",
+      "source": "Security Bot Figurine",
+      "target": "Güvenlik Robotu Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bed_votv_sleepingbag_ItemName",
+      "source_hash": "0xF78DA054",
+      "source": "Sleeping Bag",
+      "target": "Uyku Tulumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Sign_Small_ItemName",
+      "source_hash": "0x67A89982",
+      "source": "Small Sign",
+      "target": "Küçük Tabela",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_snowman_ItemName",
+      "source_hash": "0xF1961E26",
+      "source": "Snowman Figurine",
+      "target": "Kardan Adam Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_train_xmas_engine_ItemDescription",
+      "source_hash": "0x3EF5FFC6",
+      "source": "Steam and joy power this engine.",
+      "target": "Bu lokomotife buhar ve neşe güç veriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "rug_torii_ItemName",
+      "source_hash": "0x1A926251",
+      "source": "Tatami Mat",
+      "target": "Tatami Hasırı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_electropest_ItemName",
+      "source_hash": "0x7BDEF40D",
+      "source": "Taxidermized Electro-Pest",
+      "target": "Doldurulmuş Elektro-Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_pest_ItemName",
+      "source_hash": "0x4D9198C7",
+      "source": "Taxidermized Pest",
+      "target": "Doldurulmuş Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_pest_furry_ItemName",
+      "source_hash": "0xB20CE8DB",
+      "source": "Taxidermized Snow Pest",
+      "target": "Doldurulmuş Kar Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "taxidermy_volatilepest_ItemName",
+      "source_hash": "0xC2F18BDF",
+      "source": "Taxidermized Volatile Pest",
+      "target": "Doldurulmuş Patlayıcı Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_votv_hudson_ItemDescription",
+      "source_hash": "0xD5410611",
+      "source": "The ASO's sole astronomer in wobbly miniature.",
+      "target": "ASO'nun tek gökbilimcisi sallanan minyatür hâlinde.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_sniper_ItemFlavorText",
+      "source_hash": "0x46833F01",
+      "source": "The Order's secretive sharpshooters would feel highly conflicted by this manifestation of the flesh, given the legendary intensity of their gnostic beliefs.",
+      "target": "Düzen'in gizemli keskin nişancıları, gnostik inançlarının efsanevi yoğunluğu düşünüldüğünde etten kemikten bu tezahür karşısında epey çelişki yaşardı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_exor_ItemDescription",
+      "source_hash": "0x967A6BD7",
+      "source": "The head of an Exor attached to a robust wall mount.",
+      "target": "Sağlam bir duvar kaidesine sabitlenmiş bir Exor kafası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_yskeplush_ItemDescription",
+      "source_hash": "0x3EF9EF63",
+      "source": "The limited edition plushie version of a famous online moderator.",
+      "target": "Ünlü bir çevrimiçi moderatörün sınırlı üretim peluş versiyonu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_peccary_furry_ItemDescription",
+      "source_hash": "0xC0C63099",
+      "source": "The mounted visage of a familiar furred opponent.",
+      "target": "Tanıdık, kürklü bir rakibin duvara asılı çehresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_darkwaterbeast_ItemFlavorText",
+      "source_hash": "0x72889AA1",
+      "source": "The real creature was once this size, if only for a brief time.",
+      "target": "Gerçek yaratık bir zamanlar, kısa bir süreliğine de olsa bu boyuttaydı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "ReaperSigil_ItemDescription",
+      "source_hash": "0x5020A397",
+      "source": "There's something not quite right with the hewn stone and aged metal the sigil is carved from, if it is indeed carved at all.",
+      "target": "Mührün oyulduğu yontulmuş taş ve eskimiş metalde pek doğru hissettirmeyen bir şey var; tabii gerçekten oyulmuşsa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Bell_ItemDescription",
+      "source_hash": "0x5B287D27",
+      "source": "This might be a little common dingy bell. This could also be a shapeshifter.",
+      "target": "Bu sıradan, köhne küçük bir zil olabilir. Bir şekil değiştirici de olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "figurine_watercooler_ItemName",
+      "source_hash": "0xEAA3751F",
+      "source": "Tiny Watercooler",
+      "target": "Minik Su Sebili",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Deployable_Toolbox_ItemName",
+      "source_hash": "0x65490C8B",
+      "source": "Toolbox",
+      "target": "Alet Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "christmaslights_01_ItemFlavorText",
+      "source_hash": "0x37636F70",
+      "source": "Totems of an ancient, kitsch observance.",
+      "target": "Kadim, rüküş bir geleneğin totemleri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_train_xmas_carriage_ItemDescription",
+      "source_hash": "0x548E3C4A",
+      "source": "Tracks of spirit.",
+      "target": "Ruhun rayları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_train_ItemName",
+      "source_hash": "0x2032E361",
+      "source": "Train Replica",
+      "target": "Tren Maketi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Bell_ItemName",
+      "source_hash": "0xC600C863",
+      "source": "Unassuming Bell",
+      "target": "Gösterişsiz Zil",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_jotun_ItemName",
+      "source_hash": "0xB22E1387",
+      "source": "Unlost Jotun Bobblehead",
+      "target": "Kaybolmayan Jotun Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_witch_ItemName",
+      "source_hash": "0xBC9B6FDA",
+      "source": "Unlost Sister Bobblehead",
+      "target": "Kaybolmayan Kız Kardeş Sallanan Kafa Figürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Wall_Clock_ItemName",
+      "source_hash": "0xA2BC8442",
+      "source": "Wall Clock",
+      "target": "Duvar Saati",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_exor_ItemName",
+      "source_hash": "0x655D6040",
+      "source": "Wall-Mounted Exor",
+      "target": "Duvara Asılı Exor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_exormonk_ItemName",
+      "source_hash": "0xFF272CEC",
+      "source": "Wall-Mounted Exor Monk",
+      "target": "Duvara Asılı Exor Keşişi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_peccary_ItemName",
+      "source_hash": "0xC8C8858E",
+      "source": "Wall-Mounted Peccary",
+      "target": "Duvara Asılı Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_peccary_furry_ItemName",
+      "source_hash": "0xB4C9BB4D",
+      "source": "Wall-Mounted Snow Peccary",
+      "target": "Duvara Asılı Kar Pekarisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_tarasque_ItemName",
+      "source_hash": "0x53338900",
+      "source": "Wall-Mounted Tarasque",
+      "target": "Duvara Asılı Tarasque",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Deployable_WarningSign_ItemName",
+      "source_hash": "0xBB08F8AE",
+      "source": "Warning Sign",
+      "target": "Uyarı Tabelası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Deployable_WarningSign_ItemDescription",
+      "source_hash": "0xD54A2D8D",
+      "source": "Warning sign with a built-in light.",
+      "target": "Dahili ışıklı uyarı tabelası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "cookbook_ItemFlavorText",
+      "source_hash": "0xC57BD5B3",
+      "source": "Well, at least ONE generation.",
+      "target": "Eh, en azından BİR nesil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "Sign_WetFloor_ItemName",
+      "source_hash": "0x2DCBB9B8",
+      "source": "Wet Floor Sign",
+      "target": "Islak Zemin Tabelası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "wallmount_exormonk_ItemFlavorText",
+      "source_hash": "0x283A9D1F",
+      "source": "Whatever you had to go through to get this trophy, it was probably worth it.",
+      "target": "Bu av ganimetini elde etmek için ne çektiysen muhtemelen değmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_reaper_ItemFlavorText",
+      "source_hash": "0xCEFCF7EA",
+      "source": "Whether IS-0059 is the source of the Night Realm or merely an emanation, a hint of its threat persists even on this scale.",
+      "target": "IS-0059 ister Gece Diyarı'nın kaynağı ister yalnızca bir yansıması olsun, tehdidinin izi bu ölçekte bile sürüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "device_garden_ItemFlavorText",
+      "source_hash": "0x851A2217",
+      "source": "While the precise purpose of this device remains lost in the mists of time, elements of its construction bear strangely familiar hallmarks.",
+      "target": "Bu cihazın kesin amacı zamanın sisleri arasında kaybolmuş olsa da, yapısındaki unsurlar tuhaf biçimde tanıdık izler taşıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "bobblehead_smith_ItemFlavorText",
+      "source_hash": "0xF6B03827",
+      "source": "Worth more than molten gold!",
+      "target": "Erimiş altından bile daha değerli!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_Small",
+      "key": "fig_yskeplush_ItemName",
+      "source_hash": "0xD66C2661",
+      "source": "Yske Plushie",
+      "target": "Yske Peluşu",
+      "status": "translated"
+    }
+  ]
+}

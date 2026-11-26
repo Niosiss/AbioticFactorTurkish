@@ -1,0 +1,1088 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Craftables__part03",
+  "namespace": "ItemTable_Craftables",
+  "part": 3,
+  "entries": [
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_orange_ItemName",
+      "source_hash": "0xA446B870",
+      "source": "Orange Paint",
+      "target": "Turuncu Boya",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_panic_ItemName",
+      "source_hash": "0x0503AB07",
+      "source": "Panic Flask",
+      "target": "Panik Şişesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_rocket_penetrator_ItemName",
+      "source_hash": "0xD5C4B665",
+      "source": "Penetrator Rocket",
+      "target": "Delici Roket",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "syringe_acid_ItemName",
+      "source_hash": "0xB677498D",
+      "source": "Pentetic Acid Syringe",
+      "target": "Pentetik Asit Şırıngası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "bait_umbra_ItemName",
+      "source_hash": "0xE715442D",
+      "source": "Penumbra Bait",
+      "target": "Penumbra Yemi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PersonalTeleporter_ItemName",
+      "source_hash": "0x71A16459",
+      "source": "Personal Teleporter",
+      "target": "Kişisel Işınlayıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "pestdummy_ItemName",
+      "source_hash": "0xE940DBF8",
+      "source": "Pest Dummy",
+      "target": "Haşere Mankeni",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "inhibitor_pest_ItemName",
+      "source_hash": "0x00A6F0B9",
+      "source": "Pest Scarecrow",
+      "target": "Haşere Korkuluğu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PestTeleporter_ItemName",
+      "source_hash": "0x85141552",
+      "source": "Pest Teleporter",
+      "target": "Haşere Işınlayıcısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PestTrap_ItemName",
+      "source_hash": "0x422A300D",
+      "source": "Pest Trap",
+      "target": "Haşere Tuzağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PestWheel_ItemName",
+      "source_hash": "0xFB6C8B36",
+      "source": "Pest Wheel",
+      "target": "Haşere Çarkı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "petbed_ItemName",
+      "source_hash": "0xA07E3236",
+      "source": "Pet Bed",
+      "target": "Evcil Hayvan Yatağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "petpointer_ItemName",
+      "source_hash": "0xDA1225AC",
+      "source": "Pet Pointer",
+      "target": "Evcil Hayvan İşaretçisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_phasing_ItemName",
+      "source_hash": "0xA9886ED9",
+      "source": "Phasing Tincture",
+      "target": "Faz Geçişi Tentürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_pheromone_ItemName",
+      "source_hash": "0x0886779E",
+      "source": "Pheromone Flask",
+      "target": "Feromon Şişesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_pink_ItemName",
+      "source_hash": "0x2E8A6B33",
+      "source": "Pink Paint",
+      "target": "Pembe Boya",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ClothRope_ItemDescription",
+      "source_hash": "0x5F759D00",
+      "source": "Place on ledges to create a downward slide.",
+      "target": "Aşağı doğru kayma yolu oluşturmak için çıkıntılara yerleştirin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_disc_plasma_ItemName",
+      "source_hash": "0x49749050",
+      "source": "Plasma Disc",
+      "target": "Plazma Diski",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cart_ItemName",
+      "source_hash": "0x5C40C961",
+      "source": "Platform Cart",
+      "target": "Platform Arabası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cart_t2_ItemName",
+      "source_hash": "0xC4FE49FB",
+      "source": "Platform Cart (Headlights)",
+      "target": "Platform Arabası (Farlı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "plugboard_ItemName",
+      "source_hash": "0xC80B87A8",
+      "source": "Plug Board",
+      "target": "Çoklu Priz Panosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "plugstrips_ItemName",
+      "source_hash": "0x747AD051",
+      "source": "Plug Strip",
+      "target": "Uzatma Prizi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "TeslaCoil_ItemFlavorText",
+      "source_hash": "0xA2E7EE19",
+      "source": "Plug in. Back away.",
+      "target": "Fişe tak. Geri çekil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "bait_portal_ItemName",
+      "source_hash": "0x532B6340",
+      "source": "Portal Fish Bait",
+      "target": "Portal Balığı Yemi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_portal_ItemName",
+      "source_hash": "0xF7E1A31E",
+      "source": "Portal Flask",
+      "target": "Portal Şişesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "toilet_portal_ItemName",
+      "source_hash": "0xDBB18F58",
+      "source": "Portal Toilet",
+      "target": "Portal Tuvaleti",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PowerTimer_ItemName",
+      "source_hash": "0x6472233B",
+      "source": "Power Timer",
+      "target": "Güç Zamanlayıcısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_expanding_ItemDescription",
+      "source_hash": "0xD478E1F7",
+      "source": "Pressurized drippings from Anteverse 42. Thrumming with power.",
+      "target": "Anteverse 42'den gelen basınçlı damlalar. Güçle titreşiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cloakscrambler_ItemDescription",
+      "source_hash": "0x15FB0A67",
+      "source": "Projects a combination of phased UV light and radio frequencies for scrambling a range of optical camoflauge systems.",
+      "target": "Çeşitli optik kamuflaj sistemlerini bozmak için fazlı UV ışığı ve radyo frekanslarının birleşimini yayar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "gardencartridge_lamogi_ItemFlavorText",
+      "source_hash": "0x8E1FF1D9",
+      "source": "Proof that understanding a phenomena is no barrier to exploiting it.",
+      "target": "Bir olguyu anlamanın, ondan yararlanmaya engel olmadığının kanıtı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_purple_ItemName",
+      "source_hash": "0x35F89DBA",
+      "source": "Purple Paint",
+      "target": "Mor Boya",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "grimoire_ItemName",
+      "source_hash": "0xFA3FA9BC",
+      "source": "Purported Grimoire",
+      "target": "Sözde Büyü Kitabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_quantum_ItemName",
+      "source_hash": "0x3EDBB623",
+      "source": "Quantum Coating",
+      "target": "Kuantum Kaplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "decon_shower_ItemName",
+      "source_hash": "0x2E947B4B",
+      "source": "R.A.I.N. Shower",
+      "target": "R.A.I.N. Duşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "bait_radfish_ItemName",
+      "source_hash": "0x37AA3362",
+      "source": "Radfish Bait",
+      "target": "Radyobalık Yemi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "inhibitor_order_ItemName",
+      "source_hash": "0xC976196F",
+      "source": "Radio Scrambler",
+      "target": "Radyo Karıştırıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Ramp_ItemName",
+      "source_hash": "0x63449F39",
+      "source": "Ramp (Large)",
+      "target": "Rampa (Büyük)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Ramp_Small_ItemName",
+      "source_hash": "0x8D3EE36F",
+      "source": "Ramp (Small)",
+      "target": "Rampa (Küçük)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "laser_converter_ItemDescription",
+      "source_hash": "0x88317C63",
+      "source": "Receives laser input and outputs power. Can be used for long-distance power transmission.",
+      "target": "Lazer girişini alır ve güç çıkışı verir. Uzun mesafeli güç aktarımı için kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "laser_collector_ItemDescription",
+      "source_hash": "0xD7766D63",
+      "source": "Recharges laser devices when powered by a laser input.",
+      "target": "Bir lazer girişinden güç aldığında lazer cihazlarını şarj eder.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_red_ItemName",
+      "source_hash": "0xF316A9F6",
+      "source": "Red Paint",
+      "target": "Kırmızı Boya",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "laser_reflector_ItemDescription",
+      "source_hash": "0x27612BED",
+      "source": "Redirects a laser in another direction, but diminishes its power in the process.",
+      "target": "Lazeri başka bir yöne yönlendirir, ancak bu sırada gücünü azaltır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "syringe_acid_ItemDescription",
+      "source_hash": "0x18C01A5A",
+      "source": "Reduces radiation someone receives, as well as reduce radiation they currently have.",
+      "target": "Kişinin aldığı radyasyonu azaltır ve mevcut radyasyonunu düşürür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_reforging_ItemName",
+      "source_hash": "0xBE17072F",
+      "source": "Reforge Coating",
+      "target": "Yeniden Dövme Kaplaması",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ItemStand_Fancy_ItemName",
+      "source_hash": "0xBAADFD8D",
+      "source": "Reinforced Item Stand",
+      "target": "Güçlendirilmiş Eşya Standı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_reinforcing_ItemName",
+      "source_hash": "0x6C1A8C20",
+      "source": "Reinforcing Tincture",
+      "target": "Güçlendirici Tentür",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_restorative_ItemDescription",
+      "source_hash": "0xC762240B",
+      "source": "Releases a cloud of healing spores wherever it explodes.",
+      "target": "Patladığı yerde iyileştirici sporlardan oluşan bir bulut yayar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_restorative_ItemName",
+      "source_hash": "0x5CEBC35B",
+      "source": "Restorative Flask",
+      "target": "İyileştirici Şişe",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_restorative_ItemName",
+      "source_hash": "0x4297C21D",
+      "source": "Restorative Tincture",
+      "target": "İyileştirici Tentür",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_berserker_ItemFlavorText",
+      "source_hash": "0xFFEF614B",
+      "source": "Reverse-engineered and enhanced from a combat stimulant favored among Gatekeepers.",
+      "target": "Geçit Bekçilerinin gözde savaş uyarıcısından tersine mühendislikle geliştirilip güçlendirilmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_rocket_ItemName",
+      "source_hash": "0x45C96BFC",
+      "source": "Rocket",
+      "target": "Roket",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "gardencartridge_pepper_ItemName",
+      "source_hash": "0x8DB45563",
+      "source": "Royal Pepper Cartridge",
+      "target": "Kraliyet Biberi Kartuşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cart_aquarium_ItemFlavorText",
+      "source_hash": "0x74E20C05",
+      "source": "Science asks questions. In this case, the question was: 'Why not?'",
+      "target": "Bilim sorular sorar. Bu seferki soru şuydu: 'Neden olmasın?'",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "SeeSaw_ItemName",
+      "source_hash": "0x765AF26A",
+      "source": "See Saw",
+      "target": "Tahterevalli",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_quill_ItemName",
+      "source_hash": "0xCA805E37",
+      "source": "Seeker Quill",
+      "target": "Arayıcı Diken",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "ammo_bolt_shock_ItemName",
+      "source_hash": "0x9DD1BB65",
+      "source": "Shock Bolt",
+      "target": "Şok Oku",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "trap_shock_ItemName",
+      "source_hash": "0xAEB7828B",
+      "source": "Shock Trap",
+      "target": "Şok Tuzağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "petpointer_ItemFlavorText",
+      "source_hash": "0x7C4C6187",
+      "source": "Sic 'em!",
+      "target": "Tut şunu!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "bait_silk_ItemName",
+      "source_hash": "0xCB90E1EF",
+      "source": "Silky Bait",
+      "target": "İpeksi Yem",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "petbed_small_ItemName",
+      "source_hash": "0xDFAFFA15",
+      "source": "Small Pet Bed",
+      "target": "Küçük Evcil Hayvan Yatağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "shelf_s_ItemName",
+      "source_hash": "0x3FE54065",
+      "source": "Small Shelf",
+      "target": "Küçük Raf",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "snowman_crafted_ItemName",
+      "source_hash": "0x4EF50ADC",
+      "source": "Snowman",
+      "target": "Kardan Adam",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "benchpress_ItemFlavorText",
+      "source_hash": "0x04AB6652",
+      "source": "Some pain, some gains, some mains power.",
+      "target": "Biraz acı, biraz kas, biraz da şebeke elektriği.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_somnivorous_ItemName",
+      "source_hash": "0xC281D07A",
+      "source": "Somnivorous Coating",
+      "target": "Uyku Getiren Kaplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "soupbowl_ItemName",
+      "source_hash": "0x16BB8940",
+      "source": "Soup Bowl",
+      "target": "Çorba Kâsesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tincture_speedy_ItemName",
+      "source_hash": "0x44BC58A4",
+      "source": "Speedy Tincture",
+      "target": "Hız Tentürü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "splint_ItemName",
+      "source_hash": "0x670E302C",
+      "source": "Splint",
+      "target": "Atel",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "laser_prism_ItemDescription",
+      "source_hash": "0x8D70793D",
+      "source": "Splits a laser into 3 weaker lasers.",
+      "target": "Bir lazeri 3 daha zayıf lazere böler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_holy_ItemDescription",
+      "source_hash": "0x1FD95C57",
+      "source": "Spreads a strange combustible substance that rapidly melts living flesh.",
+      "target": "Canlı dokuyu hızla eriten tuhaf, yanıcı bir madde yayar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "SeeSaw_ItemFlavorText",
+      "source_hash": "0x328ED718",
+      "source": "Sproing!",
+      "target": "Zıp!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_boiling_ItemDescription",
+      "source_hash": "0xBEDD4884",
+      "source": "Stays hot and vibrating no matter how long it's left in the bottle. Feels like it could explode at any moment.",
+      "target": "Şişede ne kadar kalırsa kalsın sıcak ve titreşimli kalır. Her an patlayacakmış gibi hissettirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storagecrate_makeshift_t3_ItemName",
+      "source_hash": "0x15FB496E",
+      "source": "Storage Crate (Large)",
+      "target": "Depolama Sandığı (Büyük)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storagecrate_makeshift_t2_ItemName",
+      "source_hash": "0x4F4257B8",
+      "source": "Storage Crate (Medium)",
+      "target": "Depolama Sandığı (Orta)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storagecrate_makeshift_ItemName",
+      "source_hash": "0xFB813538",
+      "source": "Storage Crate (Small)",
+      "target": "Depolama Sandığı (Küçük)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PestTeleporter_ItemFlavorText",
+      "source_hash": "0x0069CDF0",
+      "source": "Straight from Anteverse II!",
+      "target": "Doğrudan Anteverse II'den!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "stove_4spots_ItemName",
+      "source_hash": "0xD6D6D4D6",
+      "source": "Super Stove 4000",
+      "target": "Süper Ocak 4000",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "scarecrow_symph_ItemName",
+      "source_hash": "0x0A2F2EA7",
+      "source": "Symphonist Scarecrow",
+      "target": "Senfonist Korkuluğu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tacklebox_ItemName",
+      "source_hash": "0xE949493A",
+      "source": "Tacklebox",
+      "target": "Balıkçı Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "teleporter_pad_ItemName",
+      "source_hash": "0x42D37E21",
+      "source": "Teleporter Pad",
+      "target": "Işınlayıcı Platformu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "TeslaCoil_ItemName",
+      "source_hash": "0x441E3E06",
+      "source": "Tesla Coil",
+      "target": "Tesla Bobini",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "testdummy_ItemName",
+      "source_hash": "0x39C19827",
+      "source": "Test Dummy",
+      "target": "Test Mankeni",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "testtarget_ItemName",
+      "source_hash": "0xFEB652FF",
+      "source": "Test Target",
+      "target": "Test Hedefi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "thecure_ItemName",
+      "source_hash": "0x25D41C4E",
+      "source": "The Cure",
+      "target": "Tedavi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "decon_shower_ItemFlavorText",
+      "source_hash": "0x3980B1C4",
+      "source": "The Radiation and Impurity Neutralization Shower",
+      "target": "Radyasyon ve Safsızlık Nötralizasyon Duşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "238_ItemFlavorText",
+      "source_hash": "0x40AA407C",
+      "source": "The alloy warmly hums in your palm, which you should probably not experience too often due to its highly radioactive nature.",
+      "target": "Alaşım avucunun içinde sıcak bir şekilde uğulduyor; yüksek radyoaktif doğası nedeniyle bunu çok sık yaşamaman muhtemelen daha iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "heater_ItemFlavorText",
+      "source_hash": "0x9BF0FED2",
+      "source": "The campfire of science.",
+      "target": "Bilimin kamp ateşi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tutorialheater_ItemFlavorText",
+      "source_hash": "0x9BF0FED2",
+      "source": "The campfire of science.",
+      "target": "Bilimin kamp ateşi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "sync_ItemFlavorText",
+      "source_hash": "0x68B8AD35",
+      "source": "The ethics are something left to be debated by better minds than ours, and hopefully not ones found in jars.",
+      "target": "Etik boyutu bizden daha iyi zihinlerin tartışacağı bir konu; umarız o zihinler kavanozların içinde değildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cart_t2_ItemFlavorText",
+      "source_hash": "0x48AB3437",
+      "source": "The list of things you can push around with this cart now includes: Darkness.",
+      "target": "Bu arabayla itebileceğin şeyler listesine artık şu da eklendi: Karanlık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "toilet_portal_ItemDescription",
+      "source_hash": "0x3DDB51DD",
+      "source": "The most technologically advanced solution to an everyday problem. Requires lasers to function.",
+      "target": "Günlük bir soruna yönelik teknolojik olarak en gelişmiş çözüm. Çalışması için lazer gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "parchment_ItemFlavorText",
+      "source_hash": "0xE63215BE",
+      "source": "The paper seems to have accepted the basic ink, and the words or runes inscribed are simply your best guess. And yet...",
+      "target": "Kâğıt temel mürekkebi kabul etmiş görünüyor; üzerine yazılan sözcükler veya rünler ise sadece senin en iyi tahminin. Ve yine de...",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "cauldron_ItemFlavorText",
+      "source_hash": "0xBC01F43F",
+      "source": "The properties of this inky liquid are still largely uncertain, and drinking it is simply out of the question. I made that clear to Dr. Stern. In the meantime, we'll focus on its immense affinity when exposed to various dyes. That little lightshow ought to keep him out of trouble, if only for a bit. - Dr. Derek Manse",
+      "target": "Bu mürekkep kıvamındaki sıvının özellikleri hâlâ büyük ölçüde belirsiz ve içilmesi kesinlikle söz konusu bile değil. Bunu Dr. Stern'e açıkça belirttim. Şimdilik çeşitli boyalara maruz kaldığında gösterdiği muazzam ilgiye odaklanacağız. O küçük ışık gösterisi onu bir süreliğine de olsa beladan uzak tutacaktır. - Dr. Derek Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_thermal_ItemName",
+      "source_hash": "0xE374F692",
+      "source": "Thermal Coating",
+      "target": "Termal Kaplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "thermite_molotov_ItemName",
+      "source_hash": "0xEB491467",
+      "source": "Thermite Molotov",
+      "target": "Termit Molotofu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "keypad_hacker_t2_ItemFlavorText",
+      "source_hash": "0xCDC32E5D",
+      "source": "This device sits on the same spectrum of essential functionality as a battering ram or breaching charges, but makes considerably less mess and noise.",
+      "target": "Bu cihaz işlevsellik açısından koçbaşı veya patlayıcılarla aynı spektrumda yer alır, ancak çok daha az dağınıklık ve gürültü çıkarır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "teleporter_pad_ItemFlavorText",
+      "source_hash": "0x464996A7",
+      "source": "This lodegate is achieved through a combination of hard science and a different, perhaps spongier science.",
+      "target": "Bu mıknatıs geçidi, sert bilim ile farklı, belki de biraz daha süngerimsi bir bilimin birleşimiyle elde edildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "gastromeds_ItemDescription",
+      "source_hash": "0xCAAD67C6",
+      "source": "This makeshift medicine is sure to cure (most) upset stomachs.",
+      "target": "Bu derme çatma ilaç, (çoğu) mide rahatsızlığını kesinlikle iyileştirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "AlienThermite_ItemFlavorText",
+      "source_hash": "0x5C6EC415",
+      "source": "This will burn through just about anything.",
+      "target": "Neredeyse her şeyi yakıp geçer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "thermite_molotov_ItemFlavorText",
+      "source_hash": "0x5C6EC415",
+      "source": "This will burn through just about anything.",
+      "target": "Neredeyse her şeyi yakıp geçer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "net_ItemName",
+      "source_hash": "0xC8D5E4EE",
+      "source": "Throw Net",
+      "target": "Fırlatma Ağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "grimoire_ItemFlavorText",
+      "source_hash": "0x34B4FFBC",
+      "source": "To be quite frank, this object has no place in your scientific arsenal, but it feels heavier than it should, and you shouldn't get rid of it until you get to the bottom of this strange phenomenon.",
+      "target": "Açıkçası bu nesnenin bilimsel cephaneliğinde yeri yok, ancak olması gerekenden daha ağır hissettiriyor ve bu tuhaf olgunun aslını çözene kadar ondan kurtulmamalısın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tramkey_ItemName",
+      "source_hash": "0x2DC9A249",
+      "source": "Tram Station Key",
+      "target": "Tramvay İstasyonu Anahtarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "tmog_ItemName",
+      "source_hash": "0x825E8020",
+      "source": "Transmogrifier",
+      "target": "Görünüm Dönüştürücü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "238_ItemName",
+      "source_hash": "0xA4274549",
+      "source": "Transuranic Superalloy",
+      "target": "Transuranik Süper Alaşım",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "standing_lamp_ItemName",
+      "source_hash": "0x7EBD4E93",
+      "source": "Tri-Lamp",
+      "target": "Üçlü Lamba",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Tripmine_ItemName",
+      "source_hash": "0xA6597B32",
+      "source": "Tripwire Mine",
+      "target": "Tuzak Mayını",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "megalight_t2_ItemDescription",
+      "source_hash": "0x197C9622",
+      "source": "Ultra-high energy portable EM device, designed to repel or disperse the most powerful x-ray sensitive entities.",
+      "target": "X-ışınına duyarlı en güçlü varlıkları bile püskürtmek veya dağıtmak için tasarlanmış ultra yüksek enerjili taşınabilir EM cihazı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "megalight_turret_t2_ItemDescription",
+      "source_hash": "0xAACEA449",
+      "source": "Ultra-powerful, stationary tower designed to repel or disperse the most hardened x-ray sensitive entities.",
+      "target": "X-ışınına duyarlı en dirençli varlıkları bile püskürtmek veya dağıtmak için tasarlanmış ultra güçlü sabit kule.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_unnerving_ItemName",
+      "source_hash": "0x77B906F4",
+      "source": "Unnerving Distillation",
+      "target": "Ürkütücü Damıtık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_unstable_ItemName",
+      "source_hash": "0xC4F4DAF1",
+      "source": "Unstable Distillation",
+      "target": "Kararsız Damıtık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_unstable_ItemName",
+      "source_hash": "0x2277B344",
+      "source": "Unstable Flask",
+      "target": "Kararsız Şişe",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_updraft_ItemName",
+      "source_hash": "0x92E87E02",
+      "source": "Updraft Flask",
+      "target": "Hava Akımı Şişesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "fryingpan_makeshift_ItemDescription",
+      "source_hash": "0xCD7B98B2",
+      "source": "Used for frying up food, mostly.",
+      "target": "Çoğunlukla yemek kızartmak için kullanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "mop_ItemDescription",
+      "source_hash": "0x9C381075",
+      "source": "Used to clean all manner of stains and spatters.",
+      "target": "Her türlü leke ve sıçrantıyı temizlemek için kullanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "megalight_ItemDescription",
+      "source_hash": "0xEB57C019",
+      "source": "Very powerful hand-held device, capable of turning away or suppressing x-ray sensitive entities.",
+      "target": "X-ışınına duyarlı varlıkları uzaklaştırabilen veya bastırabilen çok güçlü el cihazı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_vigorous_ItemName",
+      "source_hash": "0x52A3DB6C",
+      "source": "Vigorous Distillation",
+      "target": "Canlı Damıtık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_fleshy_ItemDescription",
+      "source_hash": "0xE7D1846D",
+      "source": "Viscous fluid from Anteverse 33.",
+      "target": "Anteverse 33'ten gelen kıvamlı sıvı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "storagecrate_void_ItemName",
+      "source_hash": "0x73A075BB",
+      "source": "Void Chest",
+      "target": "Boşluk Sandığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "distillation_void_ItemName",
+      "source_hash": "0x804FCA73",
+      "source": "Void Distillation",
+      "target": "Boşluk Damıtığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "walkietalkie_ItemName",
+      "source_hash": "0xAB15E5E1",
+      "source": "Walkie-Talkie",
+      "target": "Telsiz",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "wall_light_ItemName",
+      "source_hash": "0x0AF47EFA",
+      "source": "Wall Torch",
+      "target": "Duvar Meşalesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "toilet_portal_ItemFlavorText",
+      "source_hash": "0x6B862983",
+      "source": "We don't talk about where it goes.",
+      "target": "Nereye gittiği hakkında konuşmuyoruz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "coating_holy_ItemDescription",
+      "source_hash": "0x04D49DF2",
+      "source": "Weapons coated with this oily, foul-smelling substance ignite targets with an interdimensional golden flame.",
+      "target": "Bu yağlı, kötü kokulu maddeyle kaplanan silahlar hedefleri boyutlararası altın bir alevle tutuşturur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "flask_unstable_ItemFlavorText",
+      "source_hash": "0xFD64306F",
+      "source": "What could possibly go wrong?",
+      "target": "En fazla ne ters gidebilir ki?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_red_ItemFlavorText",
+      "source_hash": "0x9B7C5FC5",
+      "source": "What's red and smells like blue paint?",
+      "target": "Kırmızı olan ve mavi boya gibi kokan şey nedir?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "detcord_ItemFlavorText",
+      "source_hash": "0xAE082ACE",
+      "source": "When 'bang' is the word of the day.",
+      "target": "Günün kelimesi 'güm' olduğunda.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "PersonalTeleporter_ItemDescription",
+      "source_hash": "0xDA4CAC55",
+      "source": "When synced with a Crafting Bench, this device can teleport the user there once per charge.",
+      "target": "Bir Üretim Tezgâhı ile senkronize edildiğinde kullanıcıyı şarj başına bir kez oraya ışınlayabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "paint_white_ItemName",
+      "source_hash": "0xA59A18EF",
+      "source": "White Paint",
+      "target": "Beyaz Boya",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "armorstand_wood_F_ItemName",
+      "source_hash": "0xE56FE6AD",
+      "source": "Wooden Mannequin (F)",
+      "target": "Ahşap Manken (K)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "armorstand_wood_M_ItemName",
+      "source_hash": "0xB805FAFB",
+      "source": "Wooden Mannequin (M)",
+      "target": "Ahşap Manken (E)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "megalight_ItemName",
+      "source_hash": "0x3836E079",
+      "source": "X-Ray Lamp",
+      "target": "X-Işını Lambası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "megalight_turret_ItemName",
+      "source_hash": "0x715210B8",
+      "source": "X-Ray Tower",
+      "target": "X-Işını Kulesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "xmastree_ItemFlavorText",
+      "source_hash": "0x9DB50A0A",
+      "source": "You can choose to keep it up after January 1st, but no one around here is going to defend that decision.",
+      "target": "1 Ocak'tan sonra da kurulu bırakmayı seçebilirsin ama buralarda kimse bu kararını savunmayacaktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "exercisebike_ItemFlavorText",
+      "source_hash": "0x39B2F13F",
+      "source": "You can keep your fancy hamster wheel. - Dr. Thule",
+      "target": "Süslü hamster çarkın senin olsun. - Dr. Thule",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Craftables",
+      "key": "Lantern_ItemFlavorText",
+      "source_hash": "0xE1ABF031",
+      "source": "You could be burning the midnight oil with this, but it was designed to run on electricity instead.",
+      "target": "Bununla sabahlara kadar çalışabilirdin ama elektrikle çalışacak şekilde tasarlanmış.",
+      "status": "translated"
+    }
+  ]
+}

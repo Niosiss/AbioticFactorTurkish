@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_Notices",
+  "namespace": "StringTable_Notices",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "StringTable_Notices",
+      "key": "autosavecorruption_title",
+      "source_hash": "0x5FBCB6AD",
+      "source": "AUTO-SAVE FAILED",
+      "target": "OTOMATİK KAYIT BAŞARISIZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "menu_characterreset_title",
+      "source_hash": "0xA72AC24D",
+      "source": "Amnesia Threshold",
+      "target": "Amnezi Eşiği",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "container_deleteitems_note",
+      "source_hash": "0x3418579C",
+      "source": "Are you sure you want to destroy the items in this container?",
+      "target": "Bu kaptaki eşyaları yok etmek istediğinizden emin misiniz?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "newgame_charactersaves_title",
+      "source_hash": "0x589C384A",
+      "source": "CHARACTER SAVES",
+      "target": "KARAKTER KAYITLARI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "newgame_positivenegativetraits_note",
+      "source_hash": "0xDEBD95D8",
+      "source": "Character Traits are what make you special and set you apart from your colleagues.\r\n\r\nYou can select POSITIVE and NEGATIVE traits. If you select NEGATIVE traits, you have more points to select on POSITIVE ones.\r\n\r\nYou have a limited number of points, so choose wisely!",
+      "target": "Karakter Özellikleri sizi özel kılar ve meslektaşlarınızdan ayırır.\r\n\r\nOLUMLU ve OLUMSUZ özellikler seçebilirsiniz. OLUMSUZ özellikler seçerseniz OLUMLU özellikler için daha fazla puanınız olur.\r\n\r\nSınırlı sayıda puanınız var, bu yüzden akıllıca seçim yapın!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "newgame_finaltraitselect_title",
+      "source_hash": "0xBE33440E",
+      "source": "DECISION TIME",
+      "target": "KARAR ZAMANI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "container_deleteitems_title",
+      "source_hash": "0xAE1F2C47",
+      "source": "DELETE ITEMS",
+      "target": "EŞYALARI SİL",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "autosavecorruption_note",
+      "source_hash": "0x2717F459",
+      "source": "ERROR: We have detected that the world auto-save has failed to save properly. To avoid losing more world data, please exit now to the Main Menu and load this world save again to restore from your most recent backup save. Press LEAVE GAME to exit to main menu now.",
+      "target": "HATA: Dünya otomatik kaydının düzgün kaydedilemediği tespit edildi. Daha fazla dünya verisi kaybetmemek için lütfen şimdi Ana Menüye çıkın ve en son yedek kaydınızdan geri yüklemek için bu dünya kaydını yeniden yükleyin. Şimdi ana menüye çıkmak için OYUNDAN AYRIL düğmesine basın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "menu_characterreset_note",
+      "source_hash": "0xF4488D14",
+      "source": "IS-0017 is capable of causing individuals passing through it to selectively lose their memory. This will allow you to reset your Job, reset Skills to a lower rank, and redo all your Traits.  Your recipes, journal entries, and other Compendium data will remain intact. If you do not wish to reset your Skills, Job and Traits, exit the doorway now.",
+      "target": "IS-0017, içinden geçen bireylerde seçici hafıza kaybına yol açabilir. Bu sayede Mesleğinizi sıfırlayabilir, Yeteneklerinizi daha düşük bir seviyeye çekebilir ve tüm Özelliklerinizi yeniden belirleyebilirsiniz. Tarifleriniz, günlük kayıtlarınız ve diğer Ansiklopedi verileriniz korunacaktır. Yeteneklerinizi, Mesleğinizi ve Özelliklerinizi sıfırlamak istemiyorsanız şimdi geçitten çıkın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "newgame_charactersaves_note",
+      "source_hash": "0xABD97419",
+      "source": "In Abiotic Factor, your character is saved on a per-world basis. This means your character’s Traits, Skills, Items, Equipment and progress are tied to a given server.\r\n\r\nVisual customization is stored locally and carried between servers.\r\n\r\nYou need to select a Job and starting Traits for your character with each new world, which you’ll do now.",
+      "target": "Abiotic Factor'da karakteriniz her dünya için ayrı kaydedilir. Yani karakterinizin Özellikleri, Yetenekleri, Eşyaları, Ekipmanları ve ilerlemesi belirli bir sunucuya bağlıdır.\r\n\r\nGörsel özelleştirmeler yerel olarak saklanır ve sunucular arasında taşınır.\r\n\r\nHer yeni dünyada karakteriniz için bir Meslek ve başlangıç Özellikleri seçmeniz gerekir; şimdi bunu yapacaksınız.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "itemmangager_error_noitems",
+      "source_hash": "0xD934C187",
+      "source": "No items found in nearby containers.",
+      "target": "Yakındaki kaplarda eşya bulunamadı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "itemmanager_error_allitemsfiltered",
+      "source_hash": "0xACCDFDA1",
+      "source": "No items were displayed due to Filter settings.",
+      "target": "Filtre ayarları nedeniyle hiçbir eşya görüntülenmedi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "multiplayerbanned_title",
+      "source_hash": "0x0FC01311",
+      "source": "ONLINE BAN",
+      "target": "ÇEVRİMİÇİ YASAKLAMA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "newgame_positivenegativetraits_title",
+      "source_hash": "0xD6C444CE",
+      "source": "POSITIVE AND NEGATIVE",
+      "target": "OLUMLU VE OLUMSUZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "trait_characterreset_title",
+      "source_hash": "0x2ADAC02C",
+      "source": "Reset Character",
+      "target": "Karakteri Sıfırla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "trait_characterreset_note",
+      "source_hash": "0xADEDFC3B",
+      "source": "This is effectively a character wipe. You are about to reset your Skills to Level 3 and change your Job and Traits. Your recipes, journal entries, and other Compendium data will remain intact. Are you sure you want to reset your Skills, Job and Traits? This action cannot be undone.",
+      "target": "Bu işlem aslında bir karakter sıfırlamasıdır. Yeteneklerinizi Seviye 3'e sıfırlamak, Mesleğinizi ve Özelliklerinizi değiştirmek üzeresiniz. Tarifleriniz, günlük kayıtlarınız ve diğer Ansiklopedi verileriniz korunacaktır. Yeteneklerinizi, Mesleğinizi ve Özelliklerinizi sıfırlamak istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "multiplayerbannedtime_desc",
+      "source_hash": "0x302218BF",
+      "source": "You are currently banned from Abiotic Factor multiplayer.\r\n\r\nYour ban will expire on: {TimeDate}",
+      "target": "Şu anda Abiotic Factor çok oyunculu modundan yasaklanmış durumdasınız.\r\n\r\nYasağınızın sona ereceği tarih: {TimeDate}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "multiplayerbannedperm_desc",
+      "source_hash": "0x02CFD614",
+      "source": "You have been permanently banned from Abiotic Factor multiplayer.",
+      "target": "Abiotic Factor çok oyunculu modundan kalıcı olarak yasaklandınız.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "newgame_finaltraitselect_note",
+      "source_hash": "0x9CE0264D",
+      "source": "You’ll learn skills as you progress, but your Job and Traits cannot be changed once you start.\r\n\r\nHave you finished selecting your Job and Traits?\r\n\r\nCurrent Points Leftover: {0}",
+      "target": "İlerledikçe yetenekler öğreneceksiniz, ancak başladıktan sonra Mesleğiniz ve Özellikleriniz değiştirilemez.\r\n\r\nMeslek ve Özellik seçiminizi tamamladınız mı?\r\n\r\nKalan Mevcut Puan: {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Notices",
+      "key": "chat_deathmessage_blackhole",
+      "source_hash": "0x2199CF22",
+      "source": "gazed a bit too hard into the abyss.",
+      "target": "hiçliğe biraz fazla uzun baktı.",
+      "status": "translated"
+    }
+  ]
+}

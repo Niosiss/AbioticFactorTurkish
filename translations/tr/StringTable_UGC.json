@@ -1,0 +1,1296 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_UGC",
+  "namespace": "StringTable_UGC",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Agree",
+      "source_hash": "0xC770C3AA",
+      "source": "Agree",
+      "target": "Kabul Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Sort_AllMods",
+      "source_hash": "0xE4290313",
+      "source": "All Mods",
+      "target": "Tüm Modlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "EmailAuth_Title",
+      "source_hash": "0x04F09454",
+      "source": "Authentication",
+      "target": "Kimlik Doğrulama",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "EmailAuth_TitleFailed",
+      "source_hash": "0x16B12725",
+      "source": "Authentication Failed",
+      "target": "Kimlik Doğrulama Başarısız",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Back",
+      "source_hash": "0x44D16FF1",
+      "source": "Back",
+      "target": "Geri",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "MenuBack",
+      "source_hash": "0x44D16FF1",
+      "source": "Back",
+      "target": "Geri",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "BrowseMods",
+      "source_hash": "0xAF58BE24",
+      "source": "Browse Mods",
+      "target": "Modlara Göz At",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "TermsConsentText",
+      "source_hash": "0x0844921B",
+      "source": "By continuing you agree to the Terms of Use and Privacy Policy and must be 13 years of age or older.",
+      "target": "Devam ederek Kullanım Koşullarını ve Gizlilik Politikasını kabul etmiş olursun; ayrıca 13 yaş veya üzerinde olman gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Cancel",
+      "source_hash": "0x38947156",
+      "source": "Cancel",
+      "target": "İptal",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_NoEngineVersion_Header",
+      "source_hash": "0x729C6E17",
+      "source": "Cannot Be Loaded",
+      "target": "Yüklenemedi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_UnparsableEngineVersion_Header",
+      "source_hash": "0x729C6E17",
+      "source": "Cannot Be Loaded",
+      "target": "Yüklenemedi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ClearAll",
+      "source_hash": "0xAA34D8A9",
+      "source": "Clear All",
+      "target": "Tümünü Temizle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "FilterClearAll",
+      "source_hash": "0x690AEB5B",
+      "source": "Clear All Filters",
+      "target": "Tüm Filtreleri Temizle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "SearchClear",
+      "source_hash": "0x04A51068",
+      "source": "Clear Search",
+      "target": "Aramayı Temizle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "TagsClear",
+      "source_hash": "0x39A5A558",
+      "source": "Clear Tags",
+      "target": "Etiketleri Temizle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "CollapseDescriptionAction",
+      "source_hash": "0xFE715383",
+      "source": "Collapse Description",
+      "target": "Açıklamayı Daralt",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "CollectionContributors",
+      "source_hash": "0x835B9821",
+      "source": "Collection Contributors",
+      "target": "Koleksiyon Katkıcıları",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "CollectionDescription",
+      "source_hash": "0x0B35FC2B",
+      "source": "Collection Description",
+      "target": "Koleksiyon Açıklaması",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "CollectionOptions",
+      "source_hash": "0x273BEF0F",
+      "source": "Collection Options",
+      "target": "Koleksiyon Seçenekleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "CollectionUnfollowed",
+      "source_hash": "0x172AE52A",
+      "source": "Collection Unfollowed",
+      "target": "Koleksiyon Takibi Bırakıldı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Page_Collections",
+      "source_hash": "0x4050BAB5",
+      "source": "Collections",
+      "target": "Koleksiyonlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Confirm",
+      "source_hash": "0x1A20883B",
+      "source": "Confirm",
+      "target": "Onayla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "LoadOrder_Title_DownloadedMods",
+      "source_hash": "0x1243BCDD",
+      "source": "DOWNLOADED MODS",
+      "target": "İNDİRİLEN MODLAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "DateLive",
+      "source_hash": "0xE9F18E19",
+      "source": "Date Live",
+      "target": "Yayın Tarihi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModDependenciesAction",
+      "source_hash": "0xFB1AEFFA",
+      "source": "Dependencies",
+      "target": "Bağımlılıklar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "DisableModAction",
+      "source_hash": "0x09321346",
+      "source": "Disable Mod",
+      "target": "Modu Devre Dışı Bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Disabled",
+      "source_hash": "0x40D55B51",
+      "source": "Disabled",
+      "target": "Devre Dışı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "DependencyConfirmText",
+      "source_hash": "0x65768397",
+      "source": "Do you want to Subscribe and Download these mods?",
+      "target": "Bu modlara abone olup indirmek istiyor musun?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "CollectionSubscribeText",
+      "source_hash": "0x232027E9",
+      "source": "Do you wish to subscribe to all mods in this collection after following?",
+      "target": "Takip ettikten sonra bu koleksiyondaki tüm modlara abone olmak ister misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Error",
+      "source_hash": "0xEC26D0F4",
+      "source": "Download Failed",
+      "target": "İndirme Başarısız",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_Unreadable_Header",
+      "source_hash": "0x798D472D",
+      "source": "Download Incomplete",
+      "target": "İndirme Tamamlanamadı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Downloading",
+      "source_hash": "0x1E1D5D5D",
+      "source": "Downloading",
+      "target": "İndiriliyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Downloads",
+      "source_hash": "0x5EBE255A",
+      "source": "Downloads",
+      "target": "İndirmeler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "LoadOrder_Title_EnabledMods",
+      "source_hash": "0x683D20AC",
+      "source": "ENABLED MODS",
+      "target": "ETKİN MODLAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ReportContent_EmailAddress",
+      "source_hash": "0x0A889042",
+      "source": "Email Address",
+      "target": "E-posta Adresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "EnableModAction",
+      "source_hash": "0xE5760A80",
+      "source": "Enable Mod",
+      "target": "Modu Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Enabled",
+      "source_hash": "0xA5C2DF5C",
+      "source": "Enabled",
+      "target": "Etkin",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "EmailAuth_CodePrompt",
+      "source_hash": "0x7E0AEE41",
+      "source": "Enter Code",
+      "target": "Kodu Gir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ReportContent_DetailPrompt",
+      "source_hash": "0xC54690CD",
+      "source": "Enter Report Details...",
+      "target": "Rapor Ayrıntılarını Gir...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ErrorHeader",
+      "source_hash": "0x49EDB895",
+      "source": "Error",
+      "target": "Hata",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ExpandDescriptionAction",
+      "source_hash": "0x48D5D6DF",
+      "source": "Expand Description",
+      "target": "Açıklamayı Genişlet",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Extracting",
+      "source_hash": "0x2CECAE9E",
+      "source": "Extracting",
+      "target": "Çıkarılıyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_MountFailed_Header",
+      "source_hash": "0x79C92F2E",
+      "source": "Failed To Load",
+      "target": "Yüklenemedi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Filesize",
+      "source_hash": "0xC5D81B88",
+      "source": "File size",
+      "target": "Dosya boyutu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Filter",
+      "source_hash": "0x028A5D20",
+      "source": "Filter",
+      "target": "Filtrele",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "LoadOrder_FixBeforeSave",
+      "source_hash": "0xEECFFD42",
+      "source": "Fix mod warnings before saving.",
+      "target": "Kaydetmeden önce mod uyarılarını gider.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Follow",
+      "source_hash": "0x2AA3B70D",
+      "source": "Follow",
+      "target": "Takip Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "FollowAndSubscribe",
+      "source_hash": "0xC0592712",
+      "source": "Follow & Subscribe",
+      "target": "Takip Et ve Abone Ol",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "FollowCollection",
+      "source_hash": "0xB90D3F86",
+      "source": "Follow Collection",
+      "target": "Koleksiyonu Takip Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "FollowOnly",
+      "source_hash": "0xB331C96A",
+      "source": "Follow Only",
+      "target": "Yalnızca Takip Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Followed",
+      "source_hash": "0x234321F8",
+      "source": "Followed",
+      "target": "Takip Ediliyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Sort_FollowedCollections",
+      "source_hash": "0x10A78CE4",
+      "source": "Followed Collections",
+      "target": "Takip Edilen Koleksiyonlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Followers",
+      "source_hash": "0xE17497E9",
+      "source": "Followers",
+      "target": "Takipçiler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "EmailAuth_EnterCode",
+      "source_hash": "0x94E4563D",
+      "source": "I Have A Code",
+      "target": "Kodum Var",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "SubscriptionIncomplete",
+      "source_hash": "0x951A2996",
+      "source": "Incomplete Subscription",
+      "target": "Eksik Abonelik",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Initializing",
+      "source_hash": "0x13EDF3A7",
+      "source": "Initializing",
+      "target": "Başlatılıyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModDependenciesInspect",
+      "source_hash": "0x481644A5",
+      "source": "Inspect Dependencies",
+      "target": "Bağımlılıkları İncele",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Installed",
+      "source_hash": "0x003CBA2D",
+      "source": "Installed",
+      "target": "Kuruldu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Sort_InstalledMods",
+      "source_hash": "0x548368D1",
+      "source": "Installed Mods",
+      "target": "Kurulu Modlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_InSystemInstallation",
+      "source_hash": "0x173A151C",
+      "source": "Installed by Others",
+      "target": "Başkaları Tarafından Kuruldu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Installing",
+      "source_hash": "0xFA1D3435",
+      "source": "Installing",
+      "target": "Kuruluyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "InsufficientStorageHeader",
+      "source_hash": "0x42F2544E",
+      "source": "Insufficient storage",
+      "target": "Yetersiz depolama alanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "EmailAuth_CodePromptFailedText",
+      "source_hash": "0xDC4832BD",
+      "source": "Invalid security code. Please check your email for your code and try again.",
+      "target": "Geçersiz güvenlik kodu. Lütfen e-postandaki kodu kontrol edip tekrar dene.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "LoadOrder_Title_LocalOnlyMods",
+      "source_hash": "0xDED8BA47",
+      "source": "LOCAL ONLY MODS",
+      "target": "YALNIZCA YEREL MODLAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "PageLibrary",
+      "source_hash": "0x9BEC3814",
+      "source": "Library",
+      "target": "Kütüphane",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "LogOut",
+      "source_hash": "0x460D8E7E",
+      "source": "Log Out",
+      "target": "Çıkış Yap",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "LogOut_Text",
+      "source_hash": "0x0B3FD5B8",
+      "source": "Logout from mod.io?",
+      "target": "mod.io hesabından çıkış yapılsın mı?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModDependenciesMissing",
+      "source_hash": "0xEAE08E52",
+      "source": "Missing Dependencies",
+      "target": "Eksik Bağımlılıklar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_NameTaken_Header",
+      "source_hash": "0x0089932A",
+      "source": "Mod Conflict",
+      "target": "Mod Çakışması",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_BadDescriptor_Header",
+      "source_hash": "0xB23B84FE",
+      "source": "Mod Damaged",
+      "target": "Mod Hasarlı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModDependenciesHeader",
+      "source_hash": "0x99E74FDB",
+      "source": "Mod Dependencies",
+      "target": "Mod Bağımlılıkları",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModDescription",
+      "source_hash": "0x7D1EBFA1",
+      "source": "Mod Description",
+      "target": "Mod Açıklaması",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModOptions",
+      "source_hash": "0xBEC5AD3B",
+      "source": "Mod Options",
+      "target": "Mod Seçenekleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "LoadOrder_MissingMod",
+      "source_hash": "0x91AB4BD1",
+      "source": "Mod is missing.",
+      "target": "Mod eksik.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "PageMods",
+      "source_hash": "0xBC62ADBC",
+      "source": "Mods",
+      "target": "Modlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "MoreFromCreatorAction",
+      "source_hash": "0x324C3E00",
+      "source": "More From Creator",
+      "target": "Geliştiriciden Daha Fazlası",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "MoreFromCuratorAction",
+      "source_hash": "0x02D604C1",
+      "source": "More From Curator",
+      "target": "Küratörden Daha Fazlası",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "SearchNoResults",
+      "source_hash": "0x48CF4F02",
+      "source": "No Results Found",
+      "target": "Sonuç Bulunamadı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "NotFollowed",
+      "source_hash": "0xE6550209",
+      "source": "Not Followed",
+      "target": "Takip Edilmiyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "OK",
+      "source_hash": "0xD98AD014",
+      "source": "OK",
+      "target": "Tamam",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "EmailAuth_CodePromptText",
+      "source_hash": "0x470E52DD",
+      "source": "Please check your email for your code and enter it below.",
+      "target": "Lütfen e-postandaki kodu kontrol et ve aşağıya gir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ReportContent_ReasonPrompt",
+      "source_hash": "0x6981FAD4",
+      "source": "Please choose one of the following reasons:",
+      "target": "Lütfen aşağıdaki nedenlerden birini seç:",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "EmailAuth_EmailPromptText",
+      "source_hash": "0x7CBB5763",
+      "source": "Please enter your email address.",
+      "target": "Lütfen e-posta adresini gir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "SortPopular",
+      "source_hash": "0x579D32F3",
+      "source": "Popular",
+      "target": "Popüler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "PrioritizeModAction",
+      "source_hash": "0xC3D8838C",
+      "source": "Prioritize Mod",
+      "target": "Moda Öncelik Ver",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "PrivacyPolicyText",
+      "source_hash": "0x34D8D743",
+      "source": "Privacy Policy",
+      "target": "Gizlilik Politikası",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Quit",
+      "source_hash": "0x5CEF7E8F",
+      "source": "QUIT",
+      "target": "ÇIKIŞ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Queued",
+      "source_hash": "0x4CA5C956",
+      "source": "Queued",
+      "target": "Sırada",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Rating",
+      "source_hash": "0xB4129CC8",
+      "source": "Rating",
+      "target": "Puan",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "SortRecent",
+      "source_hash": "0xA687048A",
+      "source": "Recent",
+      "target": "Son Eklenenler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Page_RecentMods",
+      "source_hash": "0xEC226260",
+      "source": "Recent Mods",
+      "target": "Son Modlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Released",
+      "source_hash": "0x9A6C67C9",
+      "source": "Released",
+      "target": "Yayınlandı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ReportContent_Heading",
+      "source_hash": "0xC42FC6DD",
+      "source": "Report A Problem",
+      "target": "Sorun Bildir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ReportContent_Details",
+      "source_hash": "0xF4321538",
+      "source": "Report Details (required)",
+      "target": "Rapor Ayrıntıları (zorunlu)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ReportModAction",
+      "source_hash": "0x81583B8B",
+      "source": "Report Mod",
+      "target": "Modu Raporla",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "SearchResults",
+      "source_hash": "0x1575DB0E",
+      "source": "Results for:",
+      "target": "Arama sonuçları:",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "DownloadRetry",
+      "source_hash": "0x876CA550",
+      "source": "Retry Download",
+      "target": "İndirmeyi Yeniden Dene",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UpdateRetry",
+      "source_hash": "0xFE435FAA",
+      "source": "Retry Update",
+      "target": "Güncellemeyi Yeniden Dene",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Search",
+      "source_hash": "0x5948BD4B",
+      "source": "Search",
+      "target": "Ara",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "SearchCollectionsExample",
+      "source_hash": "0x25DEAE4D",
+      "source": "Search for Collections...",
+      "target": "Koleksiyon ara...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "SearchExample",
+      "source_hash": "0x1DED2B66",
+      "source": "Search for Mods...",
+      "target": "Mod ara...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Select",
+      "source_hash": "0x324D1346",
+      "source": "Select",
+      "target": "Seç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "EmailAuth_RequestCode",
+      "source_hash": "0xEE7D87AF",
+      "source": "Send Code",
+      "target": "Kod Gönder",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ReportSending",
+      "source_hash": "0xC8C85F4D",
+      "source": "Sending Report...",
+      "target": "Rapor Gönderiliyor...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ErrorGeneric",
+      "source_hash": "0x80DBB213",
+      "source": "Something Went Wrong!",
+      "target": "Bir Şeyler Ters Gitti!",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "EmailAuth_SubmitCode",
+      "source_hash": "0x65C524FE",
+      "source": "Submit",
+      "target": "Gönder",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ReportContent_Submit",
+      "source_hash": "0x65C524FE",
+      "source": "Submit",
+      "target": "Gönder",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "SubscribeAction",
+      "source_hash": "0x5A5C2859",
+      "source": "Subscribe",
+      "target": "Abone Ol",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModDependenciesSubscribe",
+      "source_hash": "0x11467177",
+      "source": "Subscribe To Mods",
+      "target": "Modlara Abone Ol",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Subscribed",
+      "source_hash": "0x88EB428A",
+      "source": "Subscribed",
+      "target": "Abone Olundu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Subscribers",
+      "source_hash": "0x4D09C606",
+      "source": "Subscribers",
+      "target": "Aboneler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "SortSubscriptions",
+      "source_hash": "0xA1189A9B",
+      "source": "Subscriptions",
+      "target": "Abonelikler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "TermsConditionsText",
+      "source_hash": "0xC7234D3B",
+      "source": "Terms & Conditions",
+      "target": "Şartlar ve Koşullar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Terms_Header",
+      "source_hash": "0xC7039A4B",
+      "source": "Terms Of Use",
+      "target": "Kullanım Koşulları",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModDependenciesErrorMissing",
+      "source_hash": "0x9C7D2144",
+      "source": "There are Mod Dependencies that are currently unavailable.",
+      "target": "Şu anda kullanılamayan Mod Bağımlılıkları var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModDependenciesErrorDownload",
+      "source_hash": "0xA23B40BB",
+      "source": "There are Mod Dependencies that are not downloaded.",
+      "target": "İndirilmemiş Mod Bağımlılıkları var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "LoadOrder_Desc_LocalOnlyMods",
+      "source_hash": "0x2952F5DA",
+      "source": "These are mods that are cosmetic only and do not need to match when joining a modded session.",
+      "target": "Bunlar yalnızca kozmetik modlardır ve modlu bir oturuma katılırken eşleşmeleri gerekmez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "NetworkErrorText",
+      "source_hash": "0x8975CFCC",
+      "source": "This feature requires you to be online. Please check your internet connection.",
+      "target": "Bu özellik çevrimiçi olmanı gerektirir. Lütfen internet bağlantını kontrol et.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_NameTaken",
+      "source_hash": "0x316555E2",
+      "source": "This mod conflicts with another installed mod. Only one of them can be loaded.",
+      "target": "Bu mod başka bir kurulu modla çakışıyor. Bunlardan yalnızca biri yüklenebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_Unreadable",
+      "source_hash": "0xF489262F",
+      "source": "This mod did not download correctly. Unsubscribe and subscribe again to retry the download.",
+      "target": "Bu mod düzgün indirilmedi. İndirmeyi yeniden denemek için aboneliği iptal edip tekrar abone ol.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_MountFailed",
+      "source_hash": "0x3DBB7572",
+      "source": "This mod failed to load. Unsubscribe and subscribe again to retry the download.",
+      "target": "Bu mod yüklenemedi. İndirmeyi yeniden denemek için aboneliği iptal edip tekrar abone ol.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModDependenciesText",
+      "source_hash": "0xDD3B4A75",
+      "source": "This mod has Mod Dependencies which are required for it to be installed.",
+      "target": "Bu modun kurulabilmesi için gerekli Mod Bağımlılıkları var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_BadDescriptor",
+      "source_hash": "0x07241C9B",
+      "source": "This mod is damaged or incomplete. Unsubscribe and subscribe again to retry the download.",
+      "target": "Bu mod hasarlı veya eksik. İndirmeyi yeniden denemek için aboneliği iptal edip tekrar abone ol.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_IncompatibleEngineVersion",
+      "source_hash": "0x486856A8",
+      "source": "This mod was built for a different version of the game. It needs to be updated by its author before it can be used.",
+      "target": "Bu mod oyunun farklı bir sürümü için yapılmış. Kullanılabilmesi için geliştiricisi tarafından güncellenmesi gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_NoEngineVersion",
+      "source_hash": "0xAD989518",
+      "source": "This mod was not packaged correctly and cannot be loaded. It needs to be updated by its author.",
+      "target": "Bu mod doğru paketlenmemiş ve yüklenemiyor. Geliştiricisi tarafından güncellenmesi gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_UnparsableEngineVersion",
+      "source_hash": "0xAD989518",
+      "source": "This mod was not packaged correctly and cannot be loaded. It needs to be updated by its author.",
+      "target": "Bu mod doğru paketlenmemiş ve yüklenemiyor. Geliştiricisi tarafından güncellenmesi gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ReportContent_ReasonDescription",
+      "source_hash": "0xE23FEBE2",
+      "source": "To help us process your report, please provide as much detail and evidence as possible.",
+      "target": "Raporunu işleme almamıza yardımcı olmak için lütfen mümkün olduğunca fazla ayrıntı ve kanıt sağla.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Timespan_Today",
+      "source_hash": "0x028F891E",
+      "source": "Today",
+      "target": "Bugün",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Total",
+      "source_hash": "0x6950C34F",
+      "source": "Total",
+      "target": "Toplam",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "SortTrending",
+      "source_hash": "0x7E86FBA7",
+      "source": "Trending",
+      "target": "Trend",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Page_TrendingMods",
+      "source_hash": "0x18161570",
+      "source": "Trending Mods",
+      "target": "Trend Modlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Error_PSN_UGC",
+      "source_hash": "0xEFA62217",
+      "source": "Unable to authenticate with mod.io. This Playstation™Network account is not permitted to access User Generated Content. This can be changed in your Playstation™Network privacy settings.",
+      "target": "mod.io ile kimlik doğrulanamadı. Bu Playstation™Network hesabının Kullanıcı Tarafından Oluşturulan İçeriğe erişim izni yok. Bu izin Playstation™Network gizlilik ayarlarından değiştirilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Error_Xbox_UGC",
+      "source_hash": "0x36B7A5A7",
+      "source": "Unable to authenticate with mod.io. This Xbox Live account is not permitted to access User Generated Content. This can be changed in your Xbox privacy settings.",
+      "target": "mod.io ile kimlik doğrulanamadı. Bu Xbox Live hesabının Kullanıcı Tarafından Oluşturulan İçeriğe erişim izni yok. Bu izin Xbox gizlilik ayarlarından değiştirilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Error_PSN_Child",
+      "source_hash": "0x9B81855B",
+      "source": "Unable to authenticate with mod.io. Users under the age of 13 are not permitted to create a mod.io account. See the mod.io Terms of Use for further details.",
+      "target": "mod.io ile kimlik doğrulanamadı. 13 yaşından küçük kullanıcıların mod.io hesabı oluşturmasına izin verilmez. Ayrıntılar için mod.io Kullanım Koşullarına bak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Error_Xbox_Child",
+      "source_hash": "0x9B81855B",
+      "source": "Unable to authenticate with mod.io. Users under the age of 13 are not permitted to create a mod.io account. See the mod.io Terms of Use for further details.",
+      "target": "mod.io ile kimlik doğrulanamadı. 13 yaşından küçük kullanıcıların mod.io hesabı oluşturmasına izin verilmez. Ayrıntılar için mod.io Kullanım Koşullarına bak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Unfollow",
+      "source_hash": "0xD5011E71",
+      "source": "Unfollow",
+      "target": "Takibi Bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UninstallAction",
+      "source_hash": "0x33233314",
+      "source": "Uninstall",
+      "target": "Kaldır",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Uninstalling",
+      "source_hash": "0xA0FE529F",
+      "source": "Uninstalling",
+      "target": "Kaldırılıyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UnsubscribeAction",
+      "source_hash": "0x15CEB646",
+      "source": "Unsubscribe",
+      "target": "Abonelikten Çık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "UGCRejection_IncompatibleEngineVersion_Header",
+      "source_hash": "0x7653F4BD",
+      "source": "Update Required",
+      "target": "Güncelleme Gerekli",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModProp_Updated",
+      "source_hash": "0xAB90E0B0",
+      "source": "Updated",
+      "target": "Güncellendi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Updating",
+      "source_hash": "0x97AA2FAF",
+      "source": "Updating",
+      "target": "Güncelleniyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Uploaded",
+      "source_hash": "0x115109A8",
+      "source": "Uploaded",
+      "target": "Yüklendi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModStatus_Uploading",
+      "source_hash": "0x5D61076D",
+      "source": "Uploading",
+      "target": "Yükleniyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "EmailAuth_ChangeEmail",
+      "source_hash": "0xF5173F06",
+      "source": "Use Another Email",
+      "target": "Başka E-posta Kullan",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Version",
+      "source_hash": "0x57AE5E61",
+      "source": "Version",
+      "target": "Sürüm",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ViewModAction",
+      "source_hash": "0x75707BF6",
+      "source": "View Mod",
+      "target": "Modu Görüntüle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ViewModCollectionAction",
+      "source_hash": "0x486291D8",
+      "source": "View Mod Collection",
+      "target": "Mod Koleksiyonunu Görüntüle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Waiting_Description",
+      "source_hash": "0xA1F2BA1F",
+      "source": "Waiting",
+      "target": "Bekleniyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Waiting_Title",
+      "source_hash": "0xA1F2BA1F",
+      "source": "Waiting",
+      "target": "Bekleniyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "TermsText",
+      "source_hash": "0x4CBAAE06",
+      "source": "We use mod.io to support user-generated content in-game. By clicking “I agree” you agree to mod.io Terms of Use and a mod.io account will be created for you (using your display name, avatar and ID). Please see the mod.io Privacy Policy on how mod.io processes your personal data.",
+      "target": "Oyun içi kullanıcı yapımı içerikleri desteklemek için mod.io kullanıyoruz. “Kabul Et” seçeneğine tıklayarak mod.io Kullanım Koşullarını kabul etmiş olursun ve senin için (görünen adın, avatarın ve ID'n kullanılarak) bir mod.io hesabı oluşturulur. mod.io'nun kişisel verilerini nasıl işlediğini görmek için lütfen mod.io Gizlilik Politikasına göz at.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModDependenciesError",
+      "source_hash": "0xC8AA37C4",
+      "source": "You do not have enough storage available to perform this subscription.",
+      "target": "Bu aboneliği gerçekleştirmek için yeterli depolama alanın yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "InsufficientStorageDescription",
+      "source_hash": "0x7CF64AFF",
+      "source": "You don’t have enough storage space available to download and install this mod. Go to your Library to view installed mods and free up space.",
+      "target": "Bu modu indirip kurmak için yeterli depolama alanın yok. Kurulu modları görmek ve yer açmak için Kütüphanene git.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "CollectionUnfollowedText",
+      "source_hash": "0xB36BCDB9",
+      "source": "You're no longer following this collection. Do you wish to unsubscribe from all mods in this collection?",
+      "target": "Artık bu koleksiyonu takip etmiyorsun. Bu koleksiyondaki tüm modların aboneliğinden çıkmak ister misin?",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ReportSuccess",
+      "source_hash": "0xA5645A52",
+      "source": "Your Report Was Successfully Submitted.",
+      "target": "Raporun Başarıyla Gönderildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "PlatformUsernameFormat",
+      "source_hash": "0x2097AC9D",
+      "source": "by ({0})",
+      "target": "({0}) tarafından",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "ModProp_TimePassedFormat",
+      "source_hash": "0x2A136429",
+      "source": "{0} ago",
+      "target": "{0} önce",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Timespan_Years",
+      "source_hash": "0xFBFD0CBC",
+      "source": "{0}y ago",
+      "target": "{0} yıl önce",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "DownloadsFormatText",
+      "source_hash": "0x274F2072",
+      "source": "{0}{1}",
+      "target": "{0}{1}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Timespan_Months",
+      "source_hash": "0x5463B1DD",
+      "source": "{1}m ago",
+      "target": "{1} ay önce",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_UGC",
+      "key": "Timespan_Days",
+      "source_hash": "0xAE015B0E",
+      "source": "{2}d ago",
+      "target": "{2} gün önce",
+      "status": "translated"
+    }
+  ]
+}

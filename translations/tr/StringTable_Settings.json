@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_Settings",
+  "namespace": "StringTable_Settings",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "StringTable_Settings",
+      "key": "percentage_0",
+      "source_hash": "0x7703D318",
+      "source": "0%",
+      "target": "%0",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "percentage_10",
+      "source_hash": "0xE678B075",
+      "source": "10%",
+      "target": "%10",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "percentage_100",
+      "source_hash": "0xB5C3A552",
+      "source": "100%",
+      "target": "%100",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "percentage_200",
+      "source_hash": "0x9C0B11A0",
+      "source": "200%",
+      "target": "%200",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "percentage_25",
+      "source_hash": "0xD9066CE1",
+      "source": "25%",
+      "target": "%25",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "percentage_300",
+      "source_hash": "0x32638031",
+      "source": "300%",
+      "target": "%300",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "percentage_50",
+      "source_hash": "0xE57E8B0A",
+      "source": "50%",
+      "target": "%50",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "percentage_75",
+      "source_hash": "0x41A51BF1",
+      "source": "75%",
+      "target": "%75",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_accessibility_audio",
+      "source_hash": "0x94FA3830",
+      "source": "Accessibility - Audio",
+      "target": "Erişilebilirlik - Ses",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_accessibility_colorblind",
+      "source_hash": "0x9BC87289",
+      "source": "Accessibility - Colorblind",
+      "target": "Erişilebilirlik - Renk Körü",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_accessibility_controls",
+      "source_hash": "0x56D8F346",
+      "source": "Accessibility - Controls",
+      "target": "Erişilebilirlik - Kontroller",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_accessibility_misophonia",
+      "source_hash": "0xD5BFE5D5",
+      "source": "Accessibility - Misophonia",
+      "target": "Erişilebilirlik - Mizofoni",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_accessibility_other",
+      "source_hash": "0xD3BC354A",
+      "source": "Accessibility - Other",
+      "target": "Erişilebilirlik - Diğer",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_accessibility_subtitles",
+      "source_hash": "0x62F7956A",
+      "source": "Accessibility - Subtitles",
+      "target": "Erişilebilirlik - Altyazılar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_accessibility_text",
+      "source_hash": "0xAD9B48FB",
+      "source": "Accessibility - Text",
+      "target": "Erişilebilirlik - Metin",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_accessibility_visuals",
+      "source_hash": "0x67A2AAA9",
+      "source": "Accessibility - Visuals",
+      "target": "Erişilebilirlik - Görseller",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_actions",
+      "source_hash": "0xEF961DE9",
+      "source": "Actions",
+      "target": "Eylemler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_graphicsadvanced",
+      "source_hash": "0x3F37CEB3",
+      "source": "Advanced Graphics",
+      "target": "Gelişmiş Grafikler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_audio",
+      "source_hash": "0x7DC06560",
+      "source": "Audio",
+      "target": "Ses",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "keybind_cancelbind",
+      "source_hash": "0x4A78F789",
+      "source": "CANCEL BIND",
+      "target": "ATAMAYI İPTAL ET",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "keybind_clearbind",
+      "source_hash": "0xF2C3A4B0",
+      "source": "CLEAR BIND",
+      "target": "ATAMAYI TEMİZLE",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "settinginput_gamepad",
+      "source_hash": "0x63B72E8E",
+      "source": "CONTROLLER",
+      "target": "OYUN KUMANDASI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "graphics_epic",
+      "source_hash": "0x3B9414A0",
+      "source": "EPIC",
+      "target": "EPİK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_enemy",
+      "source_hash": "0xE54CD1CC",
+      "source": "Enemy",
+      "target": "Düşman",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "setting_fast",
+      "source_hash": "0xE4215594",
+      "source": "Fast",
+      "target": "Hızlı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_gameplay",
+      "source_hash": "0x906DDBC9",
+      "source": "Gameplay",
+      "target": "Oynanış",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_graphics",
+      "source_hash": "0xD9A4E53D",
+      "source": "Graphics",
+      "target": "Grafikler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "graphics_high",
+      "source_hash": "0x61E414A7",
+      "source": "HIGH",
+      "target": "YÜKSEK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_hotbar",
+      "source_hash": "0x16C2492C",
+      "source": "Hotbar",
+      "target": "Kısayol Çubuğu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "settinginput_keyboard",
+      "source_hash": "0x6DD35418",
+      "source": "KEYBOARD / MOUSE",
+      "target": "KLAVYE / FARE",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "graphics_low",
+      "source_hash": "0xE8DBDB44",
+      "source": "LOW",
+      "target": "DÜŞÜK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_language",
+      "source_hash": "0x10E005DE",
+      "source": "Language",
+      "target": "Dil",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_lookcontrols",
+      "source_hash": "0x74B5F839",
+      "source": "Look Controls",
+      "target": "Bakış Kontrolleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "graphics_medium",
+      "source_hash": "0x827CCD04",
+      "source": "MEDIUM",
+      "target": "ORTA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_main",
+      "source_hash": "0x6C25E431",
+      "source": "Main",
+      "target": "Ana",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_menus",
+      "source_hash": "0x933D4237",
+      "source": "Menus",
+      "target": "Menüler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_misc",
+      "source_hash": "0x753867F1",
+      "source": "Misc",
+      "target": "Çeşitli",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_movement",
+      "source_hash": "0xEF5962A2",
+      "source": "Movement",
+      "target": "Hareket",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "setting_normal",
+      "source_hash": "0x373CCD45",
+      "source": "Normal",
+      "target": "Normal",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "graphics_off",
+      "source_hash": "0x68AF2265",
+      "source": "OFF",
+      "target": "KAPALI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "setting_off",
+      "source_hash": "0x31EBEF0D",
+      "source": "Off",
+      "target": "Kapalı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "setting_on",
+      "source_hash": "0x4E668F18",
+      "source": "On",
+      "target": "Açık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "setting_onextra",
+      "source_hash": "0x9AA6C222",
+      "source": "On + Extra",
+      "target": "Açık + Ekstra",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "keybind_presstobind",
+      "source_hash": "0x17BBB284",
+      "source": "PRESS ANYTHING TO BIND",
+      "target": "ATAMAK İÇİN BİR TUŞA BAS",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_player",
+      "source_hash": "0x71B3E3E5",
+      "source": "Player",
+      "target": "Oyuncu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "setting_poor",
+      "source_hash": "0xB6D9AA48",
+      "source": "Poor",
+      "target": "Zayıf",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_proximityvoicechat",
+      "source_hash": "0x18D62DB3",
+      "source": "Proximity Voice Chat",
+      "target": "Yakınlık Sesli Sohbeti",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "setting_slow",
+      "source_hash": "0xDF513C78",
+      "source": "Slow",
+      "target": "Yavaş",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_ui",
+      "source_hash": "0x9EF8357C",
+      "source": "UI",
+      "target": "Arayüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_vehicle",
+      "source_hash": "0x4150B94B",
+      "source": "Vehicle",
+      "target": "Araç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "setting_veryfast",
+      "source_hash": "0x1B8C78DA",
+      "source": "Very Fast",
+      "target": "Çok Hızlı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "setting_veryslow",
+      "source_hash": "0x20FC1136",
+      "source": "Very Slow",
+      "target": "Çok Yavaş",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_video",
+      "source_hash": "0x6AE890CF",
+      "source": "Video",
+      "target": "Video",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Settings",
+      "key": "category_world",
+      "source_hash": "0x7775165B",
+      "source": "World",
+      "target": "Dünya",
+      "status": "translated"
+    }
+  ]
+}

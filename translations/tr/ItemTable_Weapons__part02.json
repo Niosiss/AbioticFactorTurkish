@@ -1,0 +1,872 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Weapons__part02",
+  "namespace": "ItemTable_Weapons",
+  "part": 2,
+  "entries": [
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "screwdriver_makeshift_ItemName",
+      "source_hash": "0xEDFFAC7C",
+      "source": "Makeshift Screwdriver",
+      "target": "El Yapımı Tornavida",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_makeshift_ItemName",
+      "source_hash": "0xE7C24982",
+      "source": "Makeshift Spear",
+      "target": "El Yapımı Mızrak",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "screwdriver_makeshift_ItemDescription",
+      "source_hash": "0x9A898E9D",
+      "source": "Makeshift screwdriver for assembling furniture and other deployable structures. Can be used to package like a screwdriver.",
+      "target": "Mobilya ve diğer yerleştirilebilir yapıları kurmak için el yapımı tornavida. Tornavida gibi paketlemek için kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_gk_ItemName",
+      "source_hash": "0x67FC6BD4",
+      "source": "Manomin Magnum",
+      "target": "Manomin Magnum",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "smg_military_ItemName",
+      "source_hash": "0x29117DC2",
+      "source": "Montese SMG",
+      "target": "Montese SMG",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_magbow_U1_ItemFlavorText",
+      "source_hash": "0xFD6625BF",
+      "source": "More railgun than bow, at this point.",
+      "target": "Bu noktada yaydan çok elektromanyetik top.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "offhand_mageglove_ItemName",
+      "source_hash": "0xC189390C",
+      "source": "Mystagogue Glove",
+      "target": "Mistagog Eldiveni",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "nuke_ItemName",
+      "source_hash": "0xA93104A6",
+      "source": "Nano-Nuke",
+      "target": "Nano-Nükleer",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "net_launcher_ItemName",
+      "source_hash": "0xA1A69155",
+      "source": "Net Launcher",
+      "target": "Ağ Fırlatıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "magnum_military_U1_ItemName",
+      "source_hash": "0xD6FD5D49",
+      "source": "Night Magnum",
+      "target": "Gece Magnum'u",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_hardlight_ItemFlavorText",
+      "source_hash": "0xE90E4679",
+      "source": "Not to put too fine a point on it, Dr. Jager frequently stressed these hardlight experiments were dropping well below the nanometer requirements for simple photonic classification. A more fitting name had not been selected before his untimely demise.",
+      "target": "Fazla ince eleyip sık dokumamak adına, Dr. Jager bu sert ışık deneylerinin basit fotonik sınıflandırma için nanometre gereksinimlerinin çok altına düştüğünü sık sık vurgulardı. Zamansız ölümünden önce daha uygun bir isim seçilememişti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crowbar_ItemFlavorText",
+      "source_hash": "0x8D9E4EE1",
+      "source": "Nothing particularly referencey about this.",
+      "target": "Bunda özellikle göndermelik bir şey yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_lode_ItemFlavorText",
+      "source_hash": "0xE6A6CB8E",
+      "source": "Nothing quite like the Lodestone Crossbow has ever existed in any of the near-infinite universes that your colleagues theorize to exist.",
+      "target": "Meslektaşlarının var olduğunu teorileştirdiği neredeyse sonsuz evrenlerin hiçbirinde Mıknatıs Taşı Arbaleti gibisi hiç var olmamıştır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "vacuum_U2_ItemName",
+      "source_hash": "0x2FBF7E60",
+      "source": "Nuke-Vac",
+      "target": "Nükleer Süpürge",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "nullgrenade_ItemName",
+      "source_hash": "0xE392AD65",
+      "source": "Null Grenade",
+      "target": "Sıfırlama Bombası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "oar_ItemName",
+      "source_hash": "0xE45526DC",
+      "source": "Oar",
+      "target": "Kürek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "slushiebomb_ItemDescription",
+      "source_hash": "0xC6D5522B",
+      "source": "Once an ice cold drink, now turned into an ice bomb of sorts. Can really put a chill on any encounter.",
+      "target": "Bir zamanlar buz gibi bir içecekti, şimdi bir tür buz bombasına dönüştü. Her karşılaşmayı gerçekten soğutabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "knife_ornate_dual_ItemName",
+      "source_hash": "0x5B5FFEB4",
+      "source": "Ornate Daggers",
+      "target": "Süslü Hançerler",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "knife_ornate_ItemName",
+      "source_hash": "0xBB4042E1",
+      "source": "Ornate Knife",
+      "target": "Süslü Bıçak",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_science_ItemFlavorText",
+      "source_hash": "0xA582A375",
+      "source": "Part bow, part railgun, just watch where you point it.",
+      "target": "Yarı yay, yarı elektromanyetik top; sadece nereye doğrulttuğuna dikkat et.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_groupe_ItemName",
+      "source_hash": "0x351AE0F1",
+      "source": "Patois Rifle",
+      "target": "Patois Tüfeği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "teethclub_ItemName",
+      "source_hash": "0xC13A1B0C",
+      "source": "Peccary Club",
+      "target": "Pekari Sopası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pickaxe_ItemName",
+      "source_hash": "0x5EFF0AB1",
+      "source": "Pickaxe",
+      "target": "Kazma",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "weapon_pipe_ItemName",
+      "source_hash": "0xD0325B82",
+      "source": "Pipe Club",
+      "target": "Boru Sopa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "weapon_pipe_t2_ItemName",
+      "source_hash": "0xB4C441D6",
+      "source": "Pipe Cudgel",
+      "target": "Boru Gürz",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_pipe_ItemName",
+      "source_hash": "0x51D9E422",
+      "source": "Pipe Pistol",
+      "target": "Boru Tabanca",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pipewrench_ItemName",
+      "source_hash": "0x392133F7",
+      "source": "Pipe Wrench",
+      "target": "Boru Anahtarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pitchfork_ItemName",
+      "source_hash": "0xA3CEB90A",
+      "source": "Pitchfork",
+      "target": "Yaba",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "weapon_flail_plasma_ItemName",
+      "source_hash": "0xE38DA102",
+      "source": "Plasma Flail",
+      "target": "Plazma Gürzü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "heatershield_U2_ItemName",
+      "source_hash": "0xD3652FF2",
+      "source": "Plasmatic Shield",
+      "target": "Plazmatik Kalkan",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_groupe_U1_ItemName",
+      "source_hash": "0x5607B942",
+      "source": "Plasmois Rifle",
+      "target": "Plasmois Tüfeği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "plasticshield_ItemName",
+      "source_hash": "0x8C4ACA51",
+      "source": "Plastic Shield",
+      "target": "Plastik Kalkan",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_doublebarrel_U1_ItemName",
+      "source_hash": "0xF53C4265",
+      "source": "Polished Antique Shotgun",
+      "target": "Cilalı Antika Pompalı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "umbrella_ItemDescription",
+      "source_hash": "0x6980C353",
+      "source": "Portable protection from rain or sun",
+      "target": "Yağmura veya güneşe karşı taşınabilir koruma",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "heatershield_ItemDescription",
+      "source_hash": "0xE18880D4",
+      "source": "Portable protection that brings the heat.",
+      "target": "Sıcaklığı beraberinde getiren taşınabilir koruma.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "powerdrill_ItemName",
+      "source_hash": "0x94C79DC5",
+      "source": "Power Drill",
+      "target": "Elektrikli Matkap",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "quantum_pick_ItemName",
+      "source_hash": "0x741E8DD2",
+      "source": "Quantum Pick",
+      "target": "Kuantum Kazma",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "quillrifle_ItemName",
+      "source_hash": "0x3BA5D447",
+      "source": "Quill Rifle",
+      "target": "Diken Tüfeği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_quill_ItemName",
+      "source_hash": "0x44CB7746",
+      "source": "Quill Spear",
+      "target": "Diken Mızrağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_sniper_U1_ItemName",
+      "source_hash": "0x06875821",
+      "source": "Rail Rifle",
+      "target": "Raylı Tüfek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "sceptre_tech_U1_ItemName",
+      "source_hash": "0x2CDB4A0A",
+      "source": "Ramrod",
+      "target": "Şahmerdan",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "ratscanner_ItemName",
+      "source_hash": "0x9CE2605E",
+      "source": "Rat Scanner",
+      "target": "Fare Tarayıcısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "riotshield_ItemName",
+      "source_hash": "0xD73097FD",
+      "source": "Riot Shield",
+      "target": "Çevik Kuvvet Kalkanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rocketlauncher_ItemName",
+      "source_hash": "0x8901473A",
+      "source": "Rocket Launcher",
+      "target": "Roketatar",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_military_ItemName",
+      "source_hash": "0x9BDE6836",
+      "source": "Romag Shotgun",
+      "target": "Romag Pompalı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "baton_U1_ItemFlavorText",
+      "source_hash": "0x5544498C",
+      "source": "Safety suggestion: Hold the boring end.",
+      "target": "Güvenlik önerisi: Sıkıcı ucundan tut.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "scrapshot_ItemName",
+      "source_hash": "0xBA472D57",
+      "source": "Scrapshot",
+      "target": "Hurda Tüfeği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "scrapshot_flashlight_ItemName",
+      "source_hash": "0xF91316F1",
+      "source": "Scrapshot FL",
+      "target": "Hurda Tüfeği (Fenerli)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "screwdriver_ItemName",
+      "source_hash": "0xB635CC10",
+      "source": "Screwdriver",
+      "target": "Tornavida",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_security_ItemName",
+      "source_hash": "0xB26A6515",
+      "source": "Security Pistol",
+      "target": "Güvenlik Tabancası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_security_flashlight_ItemName",
+      "source_hash": "0x48BBED4C",
+      "source": "Security Pistol FL",
+      "target": "Güvenlik Tabancası (Fenerli)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "baton_ItemDescription",
+      "source_hash": "0xF705678A",
+      "source": "Security nightstick, built for bashing.",
+      "target": "Vurmak için üretilmiş güvenlik copu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "baton_starter_ItemDescription",
+      "source_hash": "0xF705678A",
+      "source": "Security nightstick, built for bashing.",
+      "target": "Vurmak için üretilmiş güvenlik copu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "snowball_ItemFlavorText",
+      "source_hash": "0xC5364E8F",
+      "source": "Send it flying through the air with a hefty throw!",
+      "target": "Sıkı bir atışla havada süzülmesini sağla!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shiv_ItemName",
+      "source_hash": "0xA28469E5",
+      "source": "Shiv",
+      "target": "El Yapımı Bıçak",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "scrapshot_U1_ItemName",
+      "source_hash": "0x5761CF9F",
+      "source": "Shredshot",
+      "target": "Parçalayıcı Tüfek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "sledgehammer_ItemName",
+      "source_hash": "0x564B82D9",
+      "source": "Sledgehammer",
+      "target": "Balyoz",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "slushiebomb_ItemName",
+      "source_hash": "0xD307682B",
+      "source": "Slushie Bomb",
+      "target": "Buzlu Bomba",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "snowball_ItemName",
+      "source_hash": "0x05C10D78",
+      "source": "Snowball",
+      "target": "Kartopu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_military_U2_ItemName",
+      "source_hash": "0x425F04D8",
+      "source": "Snowfall Shotgun",
+      "target": "Kar Yağışı Pompalısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "sceptre_tech_U1_ItemFlavorText",
+      "source_hash": "0x2F4AF089",
+      "source": "Some credit for this weapon's enhanced destruction must go to Lionel Simmon's and Varsha Patel's experimental work on supercapacitors derived from IS-0121's body fluids.",
+      "target": "Bu silahın artırılmış yıkım gücünün bir kısmı, Lionel Simmons ve Varsha Patel'in IS-0121'in vücut sıvılarından türetilen süper kapasitörler üzerindeki deneysel çalışmalarına borçludur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "laserkatana_ItemFlavorText",
+      "source_hash": "0xECBC1B84",
+      "source": "Sometimes the only answer is: 'Why not?'",
+      "target": "Bazen tek cevap şudur: 'Neden olmasın?'",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "baton_U1_ItemName",
+      "source_hash": "0x4376597E",
+      "source": "Stun Baton",
+      "target": "Şok Copu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "vacuum_ItemDescription",
+      "source_hash": "0x799F18ED",
+      "source": "Super powerful makeshift vacuum. Good for sucking up items and maybe even small critters.",
+      "target": "Süper güçlü el yapımı vakum süpürge. Eşyaları ve belki küçük yaratıkları bile çekmek için birebir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "sword_ItemName",
+      "source_hash": "0x572A93D8",
+      "source": "Sword",
+      "target": "Kılıç",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "magnum_military_ItemName",
+      "source_hash": "0xCF63BD69",
+      "source": "Talagi Magnum",
+      "target": "Talagi Magnum",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "sceptre_tech_ItemName",
+      "source_hash": "0xBFF12629",
+      "source": "Tech Sceptre",
+      "target": "Teknolojik Asa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_fire_U1_ItemFlavorText",
+      "source_hash": "0x66F347FA",
+      "source": "The Lodestone's ability to receive and transmit a wide spectra of energy was only recently discovered by GATE researchers.",
+      "target": "Mıknatıs Taşı'nın geniş bir enerji spektrumunu alıp iletme yeteneği GATE araştırmacıları tarafından ancak yakın zamanda keşfedildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_security_U2_ItemFlavorText",
+      "source_hash": "0x8A1C832C",
+      "source": "The Z-17's design is intimately informed by ballistic lessons learned in the GATE Kinetics Division, and honors Dr. Halen Zizek, a projectile expert and Division founder whose lucky number was 17.",
+      "target": "Z-17'nin tasarımı, GATE Kinetik Bölümü'nde öğrenilen balistik derslerinden derinden beslenir ve şanslı sayısı 17 olan mermi uzmanı ve Bölüm kurucusu Dr. Halen Zizek'i onurlandırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "heatershield_U1_ItemFlavorText",
+      "source_hash": "0x514041D3",
+      "source": "The emanations from the shield's surface feels as though you are naked, as if no cloth nor armor prevents it from reaching your flesh.",
+      "target": "Kalkanın yüzeyinden yayılanlar, sanki çıplakmışsın, hiçbir kumaş ya da zırh etine ulaşmasını engellemiyormuş gibi hissettirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hardlightsaber_ItemFlavorText",
+      "source_hash": "0x402D4059",
+      "source": "The first Hardlight prototypes emerged inadvertently from Dr. Rosalia Orozco's experiments with ultra-low temperature vacuum fields.",
+      "target": "İlk Sert Işık prototipleri, Dr. Rosalia Orozco'nun ultra düşük sıcaklıklı vakum alanlarıyla yaptığı deneylerden kazara ortaya çıktı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pitchfork_ItemFlavorText",
+      "source_hash": "0xDEB158AB",
+      "source": "The rust appears slightly damp, even after a hardy polishing.",
+      "target": "Pas, sıkı bir cilalamadan sonra bile hafif nemli görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shield_hexwood_ItemDescription",
+      "source_hash": "0xDFE51AA4",
+      "source": "The wood of this shield seems to spread and grow with a will of its own, or maybe with the will of the wielder. It is difficult to tell.",
+      "target": "Bu kalkanın odunu kendi iradesiyle —ya da belki kullananın iradesiyle— yayılıp büyüyor gibi görünüyor. Ayırt etmesi zor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "woodaxe_ItemFlavorText",
+      "source_hash": "0xEFCF55FC",
+      "source": "There's a small hint of blood residue or perhaps it's simply sap. It's become difficult to tell.",
+      "target": "Hafif bir kan kalıntısı var ya da belki sadece ağaç özsuyudur. Artık ayırt etmesi zorlaştı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "club_fire_ItemName",
+      "source_hash": "0x1D0328D7",
+      "source": "Thermal Mallet",
+      "target": "Termal Tokmak",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pickaxe_carbon_ItemFlavorText",
+      "source_hash": "0x83FA52E1",
+      "source": "These facts are largely irrelevant for the creature on the receiving end.",
+      "target": "Bu gerçekler, darbenin hedefindeki yaratık için pek de bir anlam ifade etmiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "vacuum_U2_ItemDescription",
+      "source_hash": "0x12927805",
+      "source": "This fission-augmented vortex pump cleans up, while providing extra power to catch-and-return small foes and heavy - even metaphysical - projectiles.",
+      "target": "Bu fisyon destekli girdap pompası ortalığı temizlerken, küçük düşmanları ve ağır —hatta metafizik— mermileri yakalayıp geri fırlatmak için ekstra güç sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "vacuum_U2_ItemFlavorText",
+      "source_hash": "0x0BE3249E",
+      "source": "This sucker's nuclear.",
+      "target": "Bu alet nükleer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "vacuum_ItemFlavorText",
+      "source_hash": "0x4D4AB92B",
+      "source": "This thing sucks.",
+      "target": "Bu şey berbat çekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "disc_launcher_U1_ItemName",
+      "source_hash": "0xADCADAE8",
+      "source": "Thresher",
+      "target": "Biçer",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "throwing_crystal_ItemName",
+      "source_hash": "0x495F7772",
+      "source": "Throwing Crystal",
+      "target": "Fırlatma Kristali",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "throwing_dart_ItemName",
+      "source_hash": "0x18131ED6",
+      "source": "Throwing Dart",
+      "target": "Fırlatma Oku",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "throwing_quill_ItemName",
+      "source_hash": "0x1C3E4C13",
+      "source": "Throwing Quill",
+      "target": "Fırlatma Dikeni",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "throwing_shard_ItemName",
+      "source_hash": "0x93143B50",
+      "source": "Throwing Shard",
+      "target": "Fırlatma Parçası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_military_U1_ItemName",
+      "source_hash": "0xEB46E5D0",
+      "source": "Thumper Shotgun",
+      "target": "Gümbürtü Pompalısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "smg_military_U1_ItemName",
+      "source_hash": "0x06A280D6",
+      "source": "Toaster SMG",
+      "target": "Tostçu SMG",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "votv_plunger_ItemName",
+      "source_hash": "0x310A1B41",
+      "source": "Toilet Plunger",
+      "target": "Tuvalet Pompası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_voltstaff_ItemFlavorText",
+      "source_hash": "0xAA95D64D",
+      "source": "Transmutes life energy into an electrical death force.",
+      "target": "Yaşam enerjisini elektriksel bir ölüm gücüne dönüştürür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "quantum_pick_ItemFlavorText",
+      "source_hash": "0xF9BBE6F0",
+      "source": "Two words: Weaponized entanglement.",
+      "target": "İki kelime: Silahlandırılmış dolanıklık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "umbrella_ItemName",
+      "source_hash": "0xCEC82BFF",
+      "source": "Umbrella",
+      "target": "Şemsiye",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shield_tech_U1_ItemFlavorText",
+      "source_hash": "0xE8D0992B",
+      "source": "Underpinned by the same vacuum field manipulation that brought you Hardlight technology.",
+      "target": "Sana Sert Işık teknolojisini getiren aynı vakum alanı manipülasyonuna dayanır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "vacuum_ItemName",
+      "source_hash": "0x81B4A918",
+      "source": "Vacuum",
+      "target": "Vakum Süpürge",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "smg_military_U2_ItemName",
+      "source_hash": "0xC0D43EE0",
+      "source": "Verenkov's SMG",
+      "target": "Verenkov'un SMG'si",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_voltstaff_ItemName",
+      "source_hash": "0x842166BC",
+      "source": "Volt Staff",
+      "target": "Volt Asası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_fire_ItemName",
+      "source_hash": "0xDCA06F94",
+      "source": "Welding Spear",
+      "target": "Kaynak Mızrağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_sniper_ItemName",
+      "source_hash": "0xE3CC3E6E",
+      "source": "Wessex Rifle",
+      "target": "Wessex Tüfeği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "blackholegrenade_ItemDescription",
+      "source_hash": "0xCDAA56F5",
+      "source": "Whatever information was available on this device, it's long gone now.",
+      "target": "Bu cihazda hangi bilgi vardıysa artık çoktan yok oldu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "offhand_mageglove_ItemFlavorText",
+      "source_hash": "0x11690CA9",
+      "source": "When technology merges with knowledge retrieved from a dozen half-charted anteverses, the results resemble magic.",
+      "target": "Teknoloji, yarım yamalak haritalanmış bir düzine Anteverse'ten getirilen bilgilerle birleştiğinde sonuçlar büyüye benzer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "blackholegrenade_ItemFlavorText",
+      "source_hash": "0xAD9EE7B9",
+      "source": "When you absolutely need to delete all traces of information.",
+      "target": "Tüm bilgi izlerini kesinlikle silmen gerektiğinde.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_harpoon_ItemFlavorText",
+      "source_hash": "0x71AA449E",
+      "source": "While it may lack inherent efficiency, it more than makes up for it in brutal pragmatism.",
+      "target": "Doğal verimlilikten yoksun olabilir ama bunu acımasız pragmatizmiyle fazlasıyla telafi eder.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_pipe_U1_ItemFlavorText",
+      "source_hash": "0xE153B6E7",
+      "source": "While not fully understood, the Lodestone's ability to store and release a broad spectrum of energy frequencies has myriad practical applications.",
+      "target": "Tam olarak anlaşılmasa da Mıknatıs Taşı'nın geniş bir enerji frekansı yelpazesini depolama ve salma yeteneğinin sayısız pratik uygulaması vardır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "fishingrod_t1_ItemFlavorText",
+      "source_hash": "0x3FD6DDC1",
+      "source": "Who's on the line?",
+      "target": "Oltada kim var?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "woodaxe_ItemName",
+      "source_hash": "0xEF0E0813",
+      "source": "Woodsman's Axe",
+      "target": "Oduncu Baltası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_security_flashlight_ItemDescription",
+      "source_hash": "0x98409551",
+      "source": "Your standard-issue firearm for facility security, with a flashlight duct taped to it.",
+      "target": "Tesis güvenliği için standart ateşli silahın, üzerine tamir bandıyla el feneri tutturulmuş hali.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_security_ItemDescription",
+      "source_hash": "0x0B228E0D",
+      "source": "Your standard-issue firearm for facility security.",
+      "target": "Tesis güvenliği için standart ateşli silahın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "snowball_ItemDescription",
+      "source_hash": "0x16C1A9F1",
+      "source": "Your typical ball of packed ice and snow.",
+      "target": "Sıkıştırılmış buz ve kardan oluşan tipik bir top.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_security_U2_ItemName",
+      "source_hash": "0x725470F0",
+      "source": "Z-17",
+      "target": "Z-17",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "blackholegrenade_ItemName",
+      "source_hash": "0x8509A7CB",
+      "source": "[REDACTION] Grenade",
+      "target": "[SANSÜR] Bombası",
+      "status": "translated"
+    }
+  ]
+}

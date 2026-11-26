@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_BuffsDebuffs__part04",
+  "namespace": "DT_BuffsDebuffs",
+  "part": 4,
+  "entries": [
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Thirsty_DisplayDescription",
+      "source_hash": "0xD09CDF41",
+      "source": "You're nearing dehydration. Drink water soon!",
+      "target": "Susuz kalmak üzeresin. Yakında su iç!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Flask_Restorative_DisplayDescription",
+      "source_hash": "0x66813F25",
+      "source": "You're rapidly recovering a bit of health.",
+      "target": "Bir miktar sağlığı hızla yeniliyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RapidHealthRegen_DisplayDescription",
+      "source_hash": "0x66813F25",
+      "source": "You're rapidly recovering a bit of health.",
+      "target": "Bir miktar sağlığı hızla yeniliyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Mushroom_BurstHeal_DisplayDescription",
+      "source_hash": "0x7A767B62",
+      "source": "You're rapidly recovering health.",
+      "target": "Sağlığını hızla yeniliyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RapidHealthRegen_T2_DisplayDescription",
+      "source_hash": "0x7A767B62",
+      "source": "You're rapidly recovering health.",
+      "target": "Sağlığını hızla yeniliyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SkinkBioballHeal_Half_DisplayDescription",
+      "source_hash": "0x7A767B62",
+      "source": "You're rapidly recovering health.",
+      "target": "Sağlığını hızla yeniliyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SkinkBioballHeal_Max_DisplayDescription",
+      "source_hash": "0x7A767B62",
+      "source": "You're rapidly recovering health.",
+      "target": "Sağlığını hızla yeniliyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SkinkBioballHeal_Min_DisplayDescription",
+      "source_hash": "0x7A767B62",
+      "source": "You're rapidly recovering health.",
+      "target": "Sağlığını hızla yeniliyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ShadyBusiness_DisplayDescription",
+      "source_hash": "0x5CE83CA4",
+      "source": "You're sneakier, for a time.",
+      "target": "Bir süreliğine daha gizlisin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Exhausted_DisplayDescription",
+      "source_hash": "0x97B2F967",
+      "source": "You're totally worn out. You'll die if you don't rest soon.",
+      "target": "Tamamen tükenmiş durumdasın. Yakında dinlenmezsen öleceksin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Chilly_DisplayDescription",
+      "source_hash": "0xAF72B6BE",
+      "source": "You're uncomfortably chilly.",
+      "target": "Rahatsız edici derecede üşüyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Warm_DisplayDescription",
+      "source_hash": "0x4409186F",
+      "source": "You're uncomfortably warm.",
+      "target": "Rahatsız edici derecede sıcakladın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Cold_DisplayDescription",
+      "source_hash": "0xBE428C9F",
+      "source": "You're very cold.",
+      "target": "Çok üşüyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_HeavyArmorWorn_DisplayDescription",
+      "source_hash": "0x700FA112",
+      "source": "You're wearing very heavy armor, which will make you strong, but also slow.",
+      "target": "Seni güçlü kılan ama aynı zamanda yavaşlatan çok ağır bir zırh giyiyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Copacetic_DisplayDescription",
+      "source_hash": "0x1DFB3871",
+      "source": "You're well fed, hydrated and in your element. You lose 10% less stamina and you heal faster.",
+      "target": "İyi beslenmiş, susuzluğunu gidermiş ve formundasın. %10 daha az kondisyon kaybedersin ve daha hızlı iyileşirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Phasing_DisplayDescription",
+      "source_hash": "0xAD358EF5",
+      "source": "You've become partially incorporeal. Some incoming attacks will harmlessly phase through your body.",
+      "target": "Kısmen cisimsiz hale geldin. Gelen bazı saldırılar vücudundan zararsızca geçip gidecek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_RadiationSickness_DisplayDescription",
+      "source_hash": "0x4DFF3FB1",
+      "source": "You've been exposed to a lot of radiation.",
+      "target": "Çok fazla radyasyona maruz kaldın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Irradiated_DisplayDescription",
+      "source_hash": "0xCDCBE36C",
+      "source": "You've been exposed to extreme amounts of radiation.",
+      "target": "Aşırı miktarda radyasyona maruz kaldın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_RadiationTingle_DisplayDescription",
+      "source_hash": "0x676F96B8",
+      "source": "You've been exposed to radiation and feel a bit nauseous.",
+      "target": "Radyasyona maruz kaldın ve miden biraz bulanıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_3rdTimesCharm_DisplayDescription",
+      "source_hash": "0xBC1946C3",
+      "source": "You've been given an extra chance by a skilled medic.",
+      "target": "Yetenekli bir sıhhiyeci tarafından sana ekstra bir şans verildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Shrinkray_DisplayDescription",
+      "source_hash": "0x37A042FB",
+      "source": "You've been minimized!",
+      "target": "Küçültüldün!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_BeeSting_DisplayDescription",
+      "source_hash": "0x572BCFCA",
+      "source": "You've been stung by an insect.",
+      "target": "Bir böcek tarafından sokuldun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_LegBroken_DisplayDescription",
+      "source_hash": "0xC018B50A",
+      "source": "You've broken your leg.",
+      "target": "Bacağını kırdın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FogCaller_DisplayDescription",
+      "source_hash": "0x4977972F",
+      "source": "You've called in the fog. It may arrive, if the conditions are right...",
+      "target": "Sisi çağırdın. Koşullar uygunsa gelebilir...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_ArmFracture_DisplayDescription",
+      "source_hash": "0xE5252701",
+      "source": "You've fractured a bone in your arm.",
+      "target": "Kolundaki bir kemiği çatlattın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_LegFracture_DisplayDescription",
+      "source_hash": "0x052F7DE3",
+      "source": "You've fractured a bone in your leg.",
+      "target": "Bacağındaki bir kemiği çatlattın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Berserker_DisplayDescription",
+      "source_hash": "0xDD83AE52",
+      "source": "You've gone berserk! Most things cannot kill you, and speed and damage are increased.",
+      "target": "Vahşet moduna geçtin! Çoğu şey seni öldüremez; hızın ve hasarın arttı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_LegSprain_DisplayDescription",
+      "source_hash": "0x86C75369",
+      "source": "You've hurt your leg, but not too badly.",
+      "target": "Bacağını incittin ama çok kötü değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_MakeshiftSet_DisplayDescription",
+      "source_hash": "0x7B552AC5",
+      "source": "You've often carried the weight of your team. Increased weight capacity by 30.",
+      "target": "Ekibinin yükünü sık sık sırtladın. Ağırlık kapasitesi 30 arttı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Spores_DisplayDescription",
+      "source_hash": "0x0798EA13",
+      "source": "You've picked up a nasty lung infection...",
+      "target": "Kötü bir akciğer enfeksiyonu kaptın...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LivingOffLand_DisplayDescription",
+      "source_hash": "0x4DD5464C",
+      "source": "You've recently had a soup full of healthy stuff! Your Agriculture XP gain is increased for awhile.",
+      "target": "Yakın zamanda sağlıklı şeylerle dolu bir çorba içtin! Tarım DP kazanımın bir süreliğine arttı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_HeightenedSenses_DisplayDescription",
+      "source_hash": "0xFA92CACA",
+      "source": "You've recently had a soup that has honed your reflexes! Your Blunt and Sharp Melee XP will increase at a faster rate for awhile.",
+      "target": "Yakın zamanda reflekslerini keskinleştiren bir çorba içtin! Ezici ve Kesici Yakın Dövüş DP'n bir süreliğine daha hızlı artacak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SouperSatisfied_DisplayDescription",
+      "source_hash": "0x3CC6C3BF",
+      "source": "You've recently had some delicious soup! Your thirst and hunger have been slowed, for a time.",
+      "target": "Yakın zamanda lezzetli bir çorba içtin! Susuzluğun ve açlığın bir süreliğine yavaşladı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LightFooted_DisplayDescription",
+      "source_hash": "0x1FED6C17",
+      "source": "You've recently had some soup that put a spring in your step! Sprinting and Sneaking XP gain increased for awhile.",
+      "target": "Yakın zamanda adımlarına çeviklik katan bir çorba içtin! Koşma ve Gizlilik DP kazanımı bir süreliğine arttı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_ArmSprain_DisplayDescription",
+      "source_hash": "0xF71DE0AA",
+      "source": "You've sprained your wrist.",
+      "target": "Bileğini burktun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FishermanSnack_DisplayDescription",
+      "source_hash": "0xFE252593",
+      "source": "Your Fishing XP is increased for awhile.",
+      "target": "Balıkçılık DP'n bir süreliğine arttı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_PrimalPower_DisplayDescription",
+      "source_hash": "0x8C118AAF",
+      "source": "Your Sharp, Blunt and Throwing skills are slightly higher, temporarily.",
+      "target": "Kesici, Ezici ve Fırlatma yeteneklerin geçici olarak biraz daha yüksek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_ArmBroken_DisplayDescription",
+      "source_hash": "0xEB6A8EC4",
+      "source": "Your arm is broken.",
+      "target": "Kolun kırık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_CrystalCurrent_DisplayDescription",
+      "source_hash": "0x9784D1E6",
+      "source": "Your batteries are charging, slowly.",
+      "target": "Pillerin yavaşça şarj oluyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_WellFed_DisplayDescription",
+      "source_hash": "0x873F9EC7",
+      "source": "Your belly is full of food.",
+      "target": "Karnın yemekle dolu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Hygroscopic_DisplayDescription",
+      "source_hash": "0xA272D4CA",
+      "source": "Your body is absorbing moisture from the air, slowing your thirst for a while.",
+      "target": "Vücudun havadaki nemi emiyor ve bir süreliğine susuzluğunu yavaşlatıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SunDisk_DisplayDescription",
+      "source_hash": "0x16608A48",
+      "source": "Your core is fueled by a warmth unlike any other.",
+      "target": "Özün eşi benzeri olmayan bir sıcaklıkla besleniyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_NoJetpack_DisplayDescription",
+      "source_hash": "0x475DD8CC",
+      "source": "Your equipment refuses to calibrate in this environment.",
+      "target": "Ekipmanın bu ortamda kalibre olmayı reddediyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Brainpower_DisplayDescription",
+      "source_hash": "0xEE24504D",
+      "source": "Your experience gain is increased.",
+      "target": "Deneyim kazanımın arttı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Reinforcing_DisplayDescription",
+      "source_hash": "0xC2520382",
+      "source": "Your flesh has hardened. Your body has additional armor for a time.",
+      "target": "Etin sertleşti. Vücudun bir süreliğine ek zırha sahip.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_GourdSkin_DisplayDescription",
+      "source_hash": "0xF6828649",
+      "source": "Your flesh is infused with gourd power. Incoming damage is slightly reduced.",
+      "target": "Etin kabak gücüyle doldu. Gelen hasar hafifçe azalır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_GravityCube_DisplayDescription",
+      "source_hash": "0xCE5DB6C9",
+      "source": "Your gravity has... shifted.",
+      "target": "Yerçekimin... değişti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Healing_DisplayDescription",
+      "source_hash": "0xF3E9ADF5",
+      "source": "Your health is regenerating thanks to experimental chemistry.",
+      "target": "Deneysel kimya sayesinde sağlığın yenileniyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RiseAbove_DisplayDescription",
+      "source_hash": "0xC6B34A39",
+      "source": "Your jump height has increased for a while.",
+      "target": "Zıplama yüksekliğin bir süreliğine arttı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SplintedLeg_DisplayDescription",
+      "source_hash": "0x14DE31FC",
+      "source": "Your limb is supported and healing, but it will take some time.",
+      "target": "Uzvun destekleniyor ve iyileşiyor ama biraz zaman alacak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_DryMouth_DisplayDescription",
+      "source_hash": "0xD455B933",
+      "source": "Your mouth is quite dry.",
+      "target": "Ağzın epey kurumuş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Speedy_DisplayDescription",
+      "source_hash": "0x14A5FC97",
+      "source": "Your movement speed is greatly increased",
+      "target": "Hareket hızın büyük ölçüde arttı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Mushroom_PassiveHeal_DisplayDescription",
+      "source_hash": "0xE3205B37",
+      "source": "Your mushroom pet is producing healing spores.",
+      "target": "Evcil mantarın iyileştirici sporlar üretiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Trinket_Core_TooltipText_Apply",
+      "source_hash": "0x9318DDF6",
+      "source": "Your pets become greatly enhanced.",
+      "target": "Evcil hayvanların büyük ölçüde güçlenir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_BleedCure_DisplayDescription",
+      "source_hash": "0x6123034B",
+      "source": "Your recent wounds have stopped bleeding.",
+      "target": "Yakın zamandaki yaralarının kanaması durdu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ScintillatingSkin_DisplayDescription",
+      "source_hash": "0x0719F673",
+      "source": "Your skin glistens.",
+      "target": "Cildin ışıldıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_IslandFog_DisplayDescription",
+      "source_hash": "0xB8384FCF",
+      "source": "Your stamina drains at a slower rate in this place.",
+      "target": "Bu yerde kondisyonun daha yavaş tükenir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FogBrain_DisplayDescription",
+      "source_hash": "0x1F1E756C",
+      "source": "Your stamina drains at a slower rate, for a time.",
+      "target": "Kondisyonun bir süreliğine daha yavaş tükenir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "buff_foglantern_DisplayDescription",
+      "source_hash": "0xA2015D12",
+      "source": "Your stamina drains much slower while in or surrounded by fog.",
+      "target": "Sis içindeyken veya sisle çevriliyken kondisyonun çok daha yavaş tükenir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RapidStaminaRegen_DisplayDescription",
+      "source_hash": "0xD6F5B845",
+      "source": "Your stamina is quickly recovering.",
+      "target": "Kondisyonun hızla yenileniyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_GurglyTummy_DisplayDescription",
+      "source_hash": "0xBC0C01CE",
+      "source": "Your stomach should feel better soon, if you don't trigger this again.",
+      "target": "Bunu tekrar tetiklemezsen miden yakında daha iyi hissedecektir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FishOutOfWater_DisplayDescription",
+      "source_hash": "0xA197DC3B",
+      "source": "Your swimming feels more competent.",
+      "target": "Yüzmen daha becerikli hissettiriyor.",
+      "status": "translated"
+    }
+  ]
+}

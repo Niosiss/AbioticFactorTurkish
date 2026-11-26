@@ -1,0 +1,728 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_KeybindSettings",
+  "namespace": "DT_KeybindSettings",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Pager_DisplayName",
+      "source_hash": "0x4D9517ED",
+      "source": "Activate Pager",
+      "target": "Çağrı Cihazını Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "AltFire_DisplayName",
+      "source_hash": "0x330FFE22",
+      "source": "Alt Fire",
+      "target": "İkincil Ateş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "AutoMove_DisplayName",
+      "source_hash": "0x6261B218",
+      "source": "Auto Move",
+      "target": "Otomatik Hareket",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Back_DisplayName",
+      "source_hash": "0x44D16FF1",
+      "source": "Back",
+      "target": "Geri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "BetaFeedback_DisplayName",
+      "source_hash": "0x0D7FB23C",
+      "source": "Beta Feedback",
+      "target": "Beta Geri Bildirimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "ClearKeybind_DisplayName",
+      "source_hash": "0x023BD4B6",
+      "source": "Clear Keybind",
+      "target": "Tuş Atamasını Temizle",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "CloseContainer_DisplayName",
+      "source_hash": "0xB2582D39",
+      "source": "Close Container",
+      "target": "Kabı Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "ContextMenu_DisplayName",
+      "source_hash": "0x98670AB2",
+      "source": "Context Menu",
+      "target": "Bağlam Menüsü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "LookDownRate_DisplayName",
+      "source_hash": "0x3B935D9E",
+      "source": "Controller Look Down",
+      "target": "Kontrolcü Aşağı Bak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "LookLeftRate_DisplayName",
+      "source_hash": "0x2D02ACFE",
+      "source": "Controller Look Left",
+      "target": "Kontrolcü Sola Bak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "LookRightRate_DisplayName",
+      "source_hash": "0xEA864831",
+      "source": "Controller Look Right",
+      "target": "Kontrolcü Sağa Bak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "LookUpRate_DisplayName",
+      "source_hash": "0x03C7AD9C",
+      "source": "Controller Look Up",
+      "target": "Kontrolcü Yukarı Bak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "MoveBackRate_DisplayName",
+      "source_hash": "0xAE1956D9",
+      "source": "Controller Move Back",
+      "target": "Kontrolcü Geri Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "MoveForwardRate_DisplayName",
+      "source_hash": "0x94931C58",
+      "source": "Controller Move Forward",
+      "target": "Kontrolcü İleri Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "MoveLeftRate_DisplayName",
+      "source_hash": "0xCD07D2A0",
+      "source": "Controller Move Left",
+      "target": "Kontrolcü Sola Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "MoveRightRate_DisplayName",
+      "source_hash": "0x424663C7",
+      "source": "Controller Move Right",
+      "target": "Kontrolcü Sağa Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Crouch_DisplayName",
+      "source_hash": "0x73BBD0E4",
+      "source": "Crouch",
+      "target": "Çömel",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "DebugDecreaseCameraShake_DisplayName",
+      "source_hash": "0x0D734D5C",
+      "source": "Debug Decrease Camera Shake",
+      "target": "Hata Ayıklama: Kamera Sarsıntısını Azalt",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "DebugIncreaseCameraShake_DisplayName",
+      "source_hash": "0x9CD50CC2",
+      "source": "Debug Increase Camera Shake",
+      "target": "Hata Ayıklama: Kamera Sarsıntısını Artır",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "DebugCameraShake_DisplayName",
+      "source_hash": "0x9355F4D6",
+      "source": "Debug Toggle Camera Shake",
+      "target": "Hata Ayıklama: Kamera Sarsıntısı Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "DropItem_DisplayName",
+      "source_hash": "0x61BF7D36",
+      "source": "Drop Item",
+      "target": "Eşyayı Bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Emotes_DisplayName",
+      "source_hash": "0x850DCCC6",
+      "source": "Emotes",
+      "target": "İfadeler",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "EscapeMenu_DisplayName",
+      "source_hash": "0x9660B970",
+      "source": "Escape Menu",
+      "target": "Duraklatma Menüsü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "FavouriteSlot_DisplayName",
+      "source_hash": "0x3022C193",
+      "source": "Favourite Slot",
+      "target": "Favori Yuvası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Fire_DisplayName",
+      "source_hash": "0xC622130E",
+      "source": "Fire",
+      "target": "Ateş Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "GameCommandMenu_DisplayName",
+      "source_hash": "0x255B3E1D",
+      "source": "Game Command Menu",
+      "target": "Oyun Komut Menüsü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Handbrake_DisplayName",
+      "source_hash": "0xFAA1F653",
+      "source": "Handbrake",
+      "target": "El Freni",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HolsterItem_DisplayName",
+      "source_hash": "0xF764D9A1",
+      "source": "Holster Item",
+      "target": "Eşyayı Kılıfa Koy",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Horn_DisplayName",
+      "source_hash": "0xDE9CC744",
+      "source": "Horn",
+      "target": "Korna",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HotbarRadial_DisplayName",
+      "source_hash": "0xCAE95FF3",
+      "source": "Hotbar Radial",
+      "target": "Radyal Kısayol Çubuğu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HotbarSlot1_DisplayName",
+      "source_hash": "0xE9A1EEDA",
+      "source": "Hotbar Slot 1",
+      "target": "Kısayol Çubuğu Yuvası 1",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HotbarSlot10_DisplayName",
+      "source_hash": "0x5530549E",
+      "source": "Hotbar Slot 10",
+      "target": "Kısayol Çubuğu Yuvası 10",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HotbarSlot2_DisplayName",
+      "source_hash": "0xFB144134",
+      "source": "Hotbar Slot 2",
+      "target": "Kısayol Çubuğu Yuvası 2",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HotbarSlot3_DisplayName",
+      "source_hash": "0x43A82651",
+      "source": "Hotbar Slot 3",
+      "target": "Kısayol Çubuğu Yuvası 3",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HotbarSlot4_DisplayName",
+      "source_hash": "0xDE7F1EE8",
+      "source": "Hotbar Slot 4",
+      "target": "Kısayol Çubuğu Yuvası 4",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HotbarSlot5_DisplayName",
+      "source_hash": "0x66C3798D",
+      "source": "Hotbar Slot 5",
+      "target": "Kısayol Çubuğu Yuvası 5",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HotbarSlot6_DisplayName",
+      "source_hash": "0x7476D663",
+      "source": "Hotbar Slot 6",
+      "target": "Kısayol Çubuğu Yuvası 6",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HotbarSlot7_DisplayName",
+      "source_hash": "0xCCCAB106",
+      "source": "Hotbar Slot 7",
+      "target": "Kısayol Çubuğu Yuvası 7",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HotbarSlot8_DisplayName",
+      "source_hash": "0x94A9A150",
+      "source": "Hotbar Slot 8",
+      "target": "Kısayol Çubuğu Yuvası 8",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HotbarSlot9_DisplayName",
+      "source_hash": "0x2C15C635",
+      "source": "Hotbar Slot 9",
+      "target": "Kısayol Çubuğu Yuvası 9",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "CtrlModifier_DisplayName",
+      "source_hash": "0x4BE06B29",
+      "source": "Inventory Modifier Key",
+      "target": "Envanter Değiştirici Tuşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "ShiftModifier_DisplayName",
+      "source_hash": "0x4BE06B29",
+      "source": "Inventory Modifier Key",
+      "target": "Envanter Değiştirici Tuşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Jump_DisplayName",
+      "source_hash": "0xAA4EE491",
+      "source": "Jump",
+      "target": "Zıpla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "LookRight_DisplayName",
+      "source_hash": "0xDE066BE1",
+      "source": "Look Right",
+      "target": "Sağa Bak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "LookUp_DisplayName",
+      "source_hash": "0x83A183F3",
+      "source": "Look Up",
+      "target": "Yukarı Bak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "DebugCameraShake_SubCategory",
+      "source_hash": "0x6C25E431",
+      "source": "Main",
+      "target": "Genel",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "DebugDecreaseCameraShake_SubCategory",
+      "source_hash": "0x6C25E431",
+      "source": "Main",
+      "target": "Genel",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "DebugIncreaseCameraShake_SubCategory",
+      "source_hash": "0x6C25E431",
+      "source": "Main",
+      "target": "Genel",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "DefaultPawn_MoveForward_SubCategory",
+      "source_hash": "0x6C25E431",
+      "source": "Main",
+      "target": "Genel",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "MoveBack_DisplayName",
+      "source_hash": "0x571BFADA",
+      "source": "Move Back",
+      "target": "Geri Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "MoveForward_DisplayName",
+      "source_hash": "0x26CA43DB",
+      "source": "Move Forward",
+      "target": "İleri Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "MoveLeft_DisplayName",
+      "source_hash": "0x34057EA3",
+      "source": "Move Left",
+      "target": "Sola Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "MoveRight_DisplayName",
+      "source_hash": "0x76C64017",
+      "source": "Move Right",
+      "target": "Sağa Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "DefaultPawn_MoveForward_DisplayName",
+      "source_hash": "0x5BA83772",
+      "source": "MoveDebug",
+      "target": "HareketHataAyıkla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "NextCraftingCategory_DisplayName",
+      "source_hash": "0xFB717757",
+      "source": "Next Crafting Category",
+      "target": "Sonraki Üretim Kategorisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "NextHotbarItem_DisplayName",
+      "source_hash": "0x20878DFB",
+      "source": "Next Hotbar Item",
+      "target": "Sonraki Kısayol Çubuğu Öğesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "NextMenuTab_DisplayName",
+      "source_hash": "0x1FCABD78",
+      "source": "Next Menu Tab",
+      "target": "Sonraki Menü Sekmesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "CraftingPanel_DisplayName",
+      "source_hash": "0x3A1E535A",
+      "source": "Open Crafting Panel",
+      "target": "Üretim Panelini Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "HealthPanel_DisplayName",
+      "source_hash": "0xB9A65513",
+      "source": "Open Health Panel",
+      "target": "Sağlık Panelini Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Inventory_DisplayName",
+      "source_hash": "0x9E73B648",
+      "source": "Open Inventory",
+      "target": "Envanteri Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Journal_DisplayName",
+      "source_hash": "0xD13BE516",
+      "source": "Open Journal",
+      "target": "Günlüğü Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "SkillsPanel_DisplayName",
+      "source_hash": "0x42A670D4",
+      "source": "Open Skills Panel",
+      "target": "Yetenek Panelini Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "PlayerList_DisplayName",
+      "source_hash": "0x06A26785",
+      "source": "Player List",
+      "target": "Oyuncu Listesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "PreviousCraftingCategory_DisplayName",
+      "source_hash": "0x1BEFC081",
+      "source": "Previous Crafting Category",
+      "target": "Önceki Üretim Kategorisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "PreviousHotbarItem_DisplayName",
+      "source_hash": "0x7F250BB6",
+      "source": "Previous Hotbar Item",
+      "target": "Önceki Kısayol Çubuğu Öğesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "PreviousMenuTab_DisplayName",
+      "source_hash": "0xCE2F2FDF",
+      "source": "Previous Menu Tab",
+      "target": "Önceki Menü Sekmesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "InteractA_DisplayName",
+      "source_hash": "0x031A5CBD",
+      "source": "Primary Interact",
+      "target": "Birincil Etkileşim",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "PushToTalk_DisplayName",
+      "source_hash": "0x0DEAC2C3",
+      "source": "Push To Talk",
+      "target": "Bas-Konuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "ReloadWeapon_DisplayName",
+      "source_hash": "0x60378D6F",
+      "source": "Reload Weapon",
+      "target": "Şarjör Değiştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Reverse_DisplayName",
+      "source_hash": "0x2BBDFCA1",
+      "source": "Reverse",
+      "target": "Geri Vites",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "RotateDeployable_DisplayName",
+      "source_hash": "0xEDFD03C6",
+      "source": "Rotate Deployable",
+      "target": "Yerleştirileni Döndür",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "InteractB_DisplayName",
+      "source_hash": "0xC0D6A64B",
+      "source": "Secondary Interact",
+      "target": "İkincil Etkileşim",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "SleepMinigameJump_DisplayName",
+      "source_hash": "0x8B959770",
+      "source": "Sleep Minigame: Jump",
+      "target": "Uyku Mini Oyunu: Zıpla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Sprint_DisplayName",
+      "source_hash": "0xA1ABF819",
+      "source": "Sprint",
+      "target": "Koş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "SteerLeft_DisplayName",
+      "source_hash": "0x9D3B2329",
+      "source": "Steer Left",
+      "target": "Sola Dön",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "SteerRight_DisplayName",
+      "source_hash": "0x7E89AB9A",
+      "source": "Steer Right",
+      "target": "Sağa Dön",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "StoreAllOfType_DisplayName",
+      "source_hash": "0xC08F5D8F",
+      "source": "Store All of Type",
+      "target": "Aynı Türdekilerin Tümünü Depola",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "MoveDown_DisplayName",
+      "source_hash": "0x440C0725",
+      "source": "Swim Down",
+      "target": "Aşağı Yüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "MoveUp_DisplayName",
+      "source_hash": "0xEB8CFE2A",
+      "source": "Swim Up",
+      "target": "Yukarı Yüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "TakeAllFromContainer_DisplayName",
+      "source_hash": "0xF7B39CAF",
+      "source": "Take All From Container",
+      "target": "Kaptaki Her Şeyi Al",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "TextChat_DisplayName",
+      "source_hash": "0x0798D374",
+      "source": "Text Chat",
+      "target": "Metin Sohbeti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Throttle_DisplayName",
+      "source_hash": "0xDCB556D3",
+      "source": "Throttle",
+      "target": "Gaz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Flashlight_DisplayName",
+      "source_hash": "0x8BFF3763",
+      "source": "Toggle Flashlight",
+      "target": "El Fenerini Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "ToggleGridSnap_DisplayName",
+      "source_hash": "0xCCDCFA39",
+      "source": "Toggle Grid Snap",
+      "target": "Izgara Hizalamasını Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "ToggleHUD_DisplayName",
+      "source_hash": "0x4914C661",
+      "source": "Toggle HUD",
+      "target": "HUD'ı Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "Wristwatch_DisplayName",
+      "source_hash": "0x328D0FB3",
+      "source": "Toggle Wristwatch",
+      "target": "Kol Saatini Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "ContinenceMinigame_DisplayName",
+      "source_hash": "0xEE6C8A16",
+      "source": "Toilet Minigame: Ease",
+      "target": "Tuvalet Mini Oyunu: Rahatla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "NextCraftingCategory_SubCategory",
+      "source_hash": "0x9EF8357C",
+      "source": "UI",
+      "target": "Arayüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "PreviousCraftingCategory_SubCategory",
+      "source_hash": "0x9EF8357C",
+      "source": "UI",
+      "target": "Arayüz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_KeybindSettings",
+      "key": "UseItem_DisplayName",
+      "source_hash": "0x1CFCC165",
+      "source": "Use Item",
+      "target": "Eşyayı Kullan",
+      "status": "translated"
+    }
+  ]
+}

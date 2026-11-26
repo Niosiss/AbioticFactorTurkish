@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_Waypoints",
+  "namespace": "DT_Waypoints",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_Waypoints",
+      "key": "assault_TextToShow",
+      "source_hash": "0xE91D6D3A",
+      "source": "UNDER ATTACK",
+      "target": "SALDIRI ALTINDA",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Waypoints",
+      "key": "pet_dbno_TextToShow",
+      "source_hash": "0x71B08D10",
+      "source": "{charactername}",
+      "target": "{charactername}",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Waypoints",
+      "key": "dbno_TextToShow",
+      "source_hash": "0x6E5A26CD",
+      "source": "{playername}",
+      "target": "{playername}",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Waypoints",
+      "key": "pager_TextToShow",
+      "source_hash": "0x6E5A26CD",
+      "source": "{playername}",
+      "target": "{playername}",
+      "status": "translated"
+    }
+  ]
+}

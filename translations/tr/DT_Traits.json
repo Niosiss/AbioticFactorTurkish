@@ -1,0 +1,576 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_Traits",
+  "namespace": "DT_Traits",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Agoraphobic_TraitName",
+      "source_hash": "0x3821FFD1",
+      "source": "Agoraphobic",
+      "target": "Agorafobik",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Asthmatic_TraitName",
+      "source_hash": "0xD4F8A9F7",
+      "source": "Asthmatic",
+      "target": "Astımlı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_SteelBladder_TraitName",
+      "source_hash": "0xBC21DD20",
+      "source": "Bladder of Steel",
+      "target": "Çelik Mesane",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Strong_TraitName",
+      "source_hash": "0x96CA56F1",
+      "source": "Buff Brainiac",
+      "target": "Kaslı Dâhi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Claustrophobic_TraitName",
+      "source_hash": "0x4E752E2E",
+      "source": "Claustrophobic",
+      "target": "Klostrofobik",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Clumsy_TraitName",
+      "source_hash": "0x061B2EC7",
+      "source": "Clumsy",
+      "target": "Sakar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Decathlon_TraitName",
+      "source_hash": "0x967FB6E4",
+      "source": "Decathlon Competitor",
+      "target": "Dekatlon Yarışmacısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Dry_TraitName",
+      "source_hash": "0x1CA8C679",
+      "source": "Dry Skin",
+      "target": "Kuru Cilt",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Dyslexia_TraitName",
+      "source_hash": "0x7F4D47A7",
+      "source": "Dyslexia",
+      "target": "Disleksi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_EasilyStartled_TraitName",
+      "source_hash": "0xCC387BB6",
+      "source": "Easily Startled",
+      "target": "Kolay Ürken",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_FannyPack_TraitName",
+      "source_hash": "0xF788C627",
+      "source": "Fanny Pack",
+      "target": "Bel Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_FearOfViolence_TraitName",
+      "source_hash": "0xDF2BBE73",
+      "source": "Fear of Violence",
+      "target": "Şiddet Korkusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Feeble_TraitName",
+      "source_hash": "0x3D635204",
+      "source": "Feeble",
+      "target": "Çelimsiz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_FirstAidCert_TraitName",
+      "source_hash": "0x4D1275CF",
+      "source": "First Aid Certification",
+      "target": "İlk Yardım Sertifikası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Cannibal_TraitName",
+      "source_hash": "0x0E97E71F",
+      "source": "Forbidden Diet",
+      "target": "Yasak Diyet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Fumbler_TraitName",
+      "source_hash": "0xF4200778",
+      "source": "Fumbler",
+      "target": "Eli Ayağına Dolaşan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Gardener_TraitName",
+      "source_hash": "0x4A7A6097",
+      "source": "Gardener",
+      "target": "Bahçıvan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_HeartyAppetite_TraitName",
+      "source_hash": "0xE0A0BCB8",
+      "source": "Hearty Appetite",
+      "target": "İştahlı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Hemophilia_TraitName",
+      "source_hash": "0x9FC212BF",
+      "source": "Hemophilia",
+      "target": "Hemofili",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Hemophobic_TraitName",
+      "source_hash": "0x8F6B60CE",
+      "source": "Hemophobic",
+      "target": "Kan Korkusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Chef_TraitName",
+      "source_hash": "0xAFA44418",
+      "source": "Hobbyist Chef",
+      "target": "Hobi Şefi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Inconspicuous_TraitName",
+      "source_hash": "0xBF992B5F",
+      "source": "Inconspicuous",
+      "target": "Göze Batmayan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_LeadBelly_TraitName",
+      "source_hash": "0xBC9D47B0",
+      "source": "Lead Belly",
+      "target": "Kurşun Mide",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_LightEater_TraitName",
+      "source_hash": "0x3C317596",
+      "source": "Light Eater",
+      "target": "Az Yiyen",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Narcoleptic_TraitName",
+      "source_hash": "0x1038EAE2",
+      "source": "Narcoleptic",
+      "target": "Narkoleptik",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Moist_TraitName",
+      "source_hash": "0x16FC3EF8",
+      "source": "Naturally Moist",
+      "target": "Doğal Nemli",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_NightOwl_TraitName",
+      "source_hash": "0xEB643A10",
+      "source": "Night Owl",
+      "target": "Gece Kuşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Conspicuous_TraitName",
+      "source_hash": "0x3DE7C188",
+      "source": "Painfully Obvious",
+      "target": "Fazlasıyla Göze Batan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_RestlessSleeper_TraitName",
+      "source_hash": "0xBFA2ACAF",
+      "source": "Restless Sleeper",
+      "target": "Huzursuz Uyuyan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_SelfDefense_TraitName",
+      "source_hash": "0x80F34FD5",
+      "source": "Self Defense",
+      "target": "Öz Savunma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_SlowHealer_TraitName",
+      "source_hash": "0x8C6C2C08",
+      "source": "Slow Healer",
+      "target": "Yavaş İyileşen",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_SlowLearner_TraitName",
+      "source_hash": "0xFE496BBD",
+      "source": "Slow Learner",
+      "target": "Yavaş Öğrenen",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Smoker_TraitName",
+      "source_hash": "0x8C6BF443",
+      "source": "Smoker",
+      "target": "Sigara İçicisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_SunDisk_TraitName",
+      "source_hash": "0x13B5B1E4",
+      "source": "Sun-Touched",
+      "target": "Güneş Dokunuşlu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_ThickSkinned_TraitName",
+      "source_hash": "0xA1BE9122",
+      "source": "Thick Skinned",
+      "target": "Kalın Derili",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_FormerGuard_TraitName",
+      "source_hash": "0xA2AE819A",
+      "source": "Tough as Nails",
+      "target": "Çivisi Sağlam",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Unlucky_TraitName",
+      "source_hash": "0xD67FCCCB",
+      "source": "Unlucky",
+      "target": "Şanssız",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_WeakBladder_TraitName",
+      "source_hash": "0x2A974ED0",
+      "source": "Weak Bladder",
+      "target": "Zayıf Mesane",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Outdoorsman_TraitName",
+      "source_hash": "0xAACC546A",
+      "source": "Weathered",
+      "target": "Hava Şartlarına Alışkın",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Outdoorsman_TraitDescription",
+      "source_hash": "0xF592E959",
+      "source": "When not deep underground, you like to be out in the wild. You’re affected less by temperature changes. ",
+      "target": "Yerin çok altında değilken doğada olmayı seversin. Sıcaklık değişimlerinden daha az etkilenirsin. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_WrinklyBrainmeat_TraitName",
+      "source_hash": "0x2E42089E",
+      "source": "Wrinkly Brainmeat",
+      "target": "Kıvrımlı Beyin",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Feeble_TraitDescription",
+      "source_hash": "0xFC2794E5",
+      "source": "You are an exceptionally frail individual. You have 25% lower maximum health and break your bones more frequently from falls and blunt trauma.",
+      "target": "Olağanüstü derecede kırılgan bir bireysin. Maksimum sağlığın %25 daha düşüktür ve düşmeler ile ezici darbelerden kemiklerin daha sık kırılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Inconspicuous_TraitDescription",
+      "source_hash": "0x10871933",
+      "source": "You are meek and quiet. You attract enemy attention twice as slow as others.",
+      "target": "Uysal ve sessizsin. Düşmanların dikkatini diğerlerinden iki kat daha yavaş çekersin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Dry_TraitDescription",
+      "source_hash": "0x67CF6326",
+      "source": "You are naturally dry, getting thirsty 20% faster than others.",
+      "target": "Doğal olarak kurusun; diğerlerinden %20 daha hızlı susarsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Moist_TraitDescription",
+      "source_hash": "0xFDCDDF47",
+      "source": "You are naturally moist and get thirsty 20% slower than others.",
+      "target": "Doğal olarak nemlisin; diğerlerinden %20 daha yavaş susarsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Hemophilia_TraitDescription",
+      "source_hash": "0xC010AE9F",
+      "source": "You are twice as likely to bleed from a wound, and potentially quite severely.",
+      "target": "Bir yaradan kanama yaşama olasılığın iki kat daha fazladır ve bu kanama oldukça şiddetli olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Strong_TraitDescription",
+      "source_hash": "0x7928CDAF",
+      "source": "You can carry 15% more weight than other scientists.",
+      "target": "Diğer bilim insanlarından %15 daha fazla ağırlık taşıyabilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_LeadBelly_TraitDescription",
+      "source_hash": "0x54CCDADD",
+      "source": "You can drink tainted water without getting sick. Gross.",
+      "target": "Hastalanmadan kirli su içebilirsin. İğrenç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_SteelBladder_TraitDescription",
+      "source_hash": "0xFB788EB9",
+      "source": "You can hold it for quite some time. Your toilet needs are reduced by 20%.",
+      "target": "Oldukça uzun süre tutabilirsin. Tuvalet ihtiyacın %20 azalır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_WeakBladder_TraitDescription",
+      "source_hash": "0x598D0B07",
+      "source": "You can't hold it very long. Your toilet needs are increased by 15%, and you have to sit on the toilet for a longer duration than others.",
+      "target": "Çok uzun süre tutamazsın. Tuvalet ihtiyacın %15 artar ve tuvalette diğerlerinden daha uzun süre oturman gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Cannibal_TraitDescription",
+      "source_hash": "0x470E09BB",
+      "source": "You crave human flesh. It's the only thing keeping you sane.",
+      "target": "İnsan eti aşeriyorsun. Seni akıl sağlığı yerinde tutan tek şey bu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_NightOwl_TraitDescription",
+      "source_hash": "0x24462354",
+      "source": "You frequently work late into the night, becoming fatigued 50% slower than the average scientist.",
+      "target": "Sık sık gece geç saatlere kadar çalışırsın; ortalama bir bilim insanından %50 daha yavaş yorulursun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Gardener_TraitDescription",
+      "source_hash": "0xD924598E",
+      "source": "You gain Agriculture-related experience twice as fast and receive recipes for basic garden plots right from the outset.",
+      "target": "Tarım ile ilgili deneyimi iki kat hızlı kazanırsın ve temel bahçe tarhlarının tariflerini en baştan alırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Narcoleptic_TraitDescription",
+      "source_hash": "0x3A0C7ECB",
+      "source": "You grow fatigued 75% faster than others and never feel truly rested. This affliction is a constant part of your life.",
+      "target": "Diğerlerinden %75 daha hızlı yorulursun ve kendini asla tam dinlenmiş hissetmezsin. Bu rahatsızlık hayatının değişmez bir parçası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_ThickSkinned_TraitDescription",
+      "source_hash": "0xC0641890",
+      "source": "You have a 50% lower chance of receiving bleeding injuries.",
+      "target": "Kanamalı yara alma olasılığın %50 daha düşüktür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Chef_TraitDescription",
+      "source_hash": "0xAD824414",
+      "source": "You have a love of cooking. You gain Cooking skill twice as fast.",
+      "target": "Aşçılığa tutkun var. Aşçılık yeteneğini iki kat hızlı kazanırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_HeartyAppetite_TraitDescription",
+      "source_hash": "0x9AE93AA6",
+      "source": "You have a wild metabolism. You get hungry 60% faster than others.",
+      "target": "Çılgın bir metabolizman var. Diğerlerinden %60 daha hızlı acıkırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_WrinklyBrainmeat_TraitDescription",
+      "source_hash": "0xBE59A64D",
+      "source": "You have more pliable neurological pathways. You gain 20% more XP than normal.",
+      "target": "Daha esnek nörolojik yolaklara sahipsin. Normalden %20 daha fazla TP kazanırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_SlowLearner_TraitDescription",
+      "source_hash": "0xC76B860F",
+      "source": "You have very stiff neurological pathways. You learn skills 20% slower than normal and can't learn recipes via sharing nor by picking up things others have crafted.",
+      "target": "Çok katı nörolojik yolaklara sahipsin. Yetenekleri normalden %20 daha yavaş öğrenirsin; ayrıca paylaşım yoluyla veya başkalarının ürettiği şeyleri alarak tarif öğrenemezsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_EasilyStartled_TraitDescription",
+      "source_hash": "0x97C4575A",
+      "source": "You lose sanity 20% faster than normal.",
+      "target": "Akıl Sağlığını normalden %20 daha hızlı kaybedersin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Asthmatic_TraitDescription",
+      "source_hash": "0xE302646B",
+      "source": "You lose stamina 40% faster than others.",
+      "target": "Kondisyonunu diğerlerinden %40 daha hızlı kaybedersin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_FannyPack_TraitDescription",
+      "source_hash": "0x71F9CCB1",
+      "source": "You never leave home without it. You permanently gain 2 extra Hotbar Slots.",
+      "target": "Onsuz asla evden çıkmazsın. Kalıcı olarak 2 fazladan Kısayol Çubuğu yuvası kazanırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_FearOfViolence_TraitDescription",
+      "source_hash": "0x0174B681",
+      "source": "You refuse to engage with most combat-related skill past Level 5. (Accuracy, Reloading, Blunt Melee, Sharp Melee, Throwing)",
+      "target": "Savaşla ilgili çoğu yeteneği Seviye 5'in ötesine geliştirmeyi reddedersin. (İsabet, Şarjör Değiştirme, Ezici Yakın Dövüş, Kesici Yakın Dövüş, Fırlatma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_LightEater_TraitDescription",
+      "source_hash": "0x9B84ADBB",
+      "source": "You require 20% less food than others do.",
+      "target": "Diğerlerinden %20 daha az yiyeceğe ihtiyaç duyarsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Conspicuous_TraitDescription",
+      "source_hash": "0x020E6A23",
+      "source": "You stand out, to your detriment. You attract enemy attention 45% faster than others.",
+      "target": "Zararına olacak şekilde göze batıyorsun. Düşmanların dikkatini diğerlerinden %45 daha hızlı çekersin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_FirstAidCert_TraitDescription",
+      "source_hash": "0xB92105F5",
+      "source": "You took the GATE-provided First Aid Certification course. You start with 5 bandages.",
+      "target": "GATE tarafından verilen İlk Yardım Sertifikası kursunu aldın. 5 bandaj ile başlarsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_SelfDefense_TraitDescription",
+      "source_hash": "0x3DDBBC4F",
+      "source": "You took the GATE-provided self-defense course. You deal +3 damage with all melee weapons.",
+      "target": "GATE tarafından verilen öz savunma kursunu aldın. Tüm yakın dövüş silahlarıyla +3 hasar verirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_Decathlon_TraitDescription",
+      "source_hash": "0xE9685E6D",
+      "source": "You trained for and participated in the GATE Foundation Decathlon. You gain all fitness-related skills at a faster rate. (Sprinting, Strength, Throwing)",
+      "target": "GATE Vakfı Dekatlonu için antrenman yaptın ve katıldın. Kondisyon ve güçle ilgili tüm yetenekleri daha hızlı kazanırsın. (Koşma, Güç, Fırlatma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_FormerGuard_TraitDescription",
+      "source_hash": "0xE8C3A5FD",
+      "source": "You're a bit more stalwart than most. You lose sanity at a 50% slower rate.",
+      "target": "Çoğu kişiden biraz daha dirayetlisin. Akıl Sağlığını %50 daha yavaş kaybedersin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_SunDisk_TraitDescription",
+      "source_hash": "0x16608A48",
+      "source": "Your core is fueled by a warmth unlike any other.",
+      "target": "Özün, eşi benzeri olmayan bir sıcaklıkla besleniyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Traits",
+      "key": "Trait_SlowHealer_TraitDescription",
+      "source_hash": "0x9E8D13ED",
+      "source": "Your healing interval is 1.5 seconds slower than everyone else.",
+      "target": "İyileşme aralığın herkesten 1.5 saniye daha yavaştır.",
+      "status": "translated"
+    }
+  ]
+}

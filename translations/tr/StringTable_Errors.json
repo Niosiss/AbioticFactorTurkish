@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_Errors",
+  "namespace": "StringTable_Errors",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_banned",
+      "source_hash": "0xBEDD18BD",
+      "source": "Banned from Server",
+      "target": "Sunucudan Yasaklandı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_connectionfailed_desc",
+      "source_hash": "0x1DD4437F",
+      "source": "Connection to the server was lost.",
+      "target": "Sunucuyla bağlantı kesildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "connection_lost_desc",
+      "source_hash": "0x1DD4437F",
+      "source": "Connection to the server was lost.",
+      "target": "Sunucuyla bağlantı kesildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "host_failure",
+      "source_hash": "0xF5C0A1C0",
+      "source": "Failed to Host",
+      "target": "Oyun Kurulamadı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "connection_failure",
+      "source_hash": "0xA0BF1EBB",
+      "source": "Failed to Join",
+      "target": "Katılım Başarısız",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "error_rememberthecode",
+      "source_hash": "0x872F262B",
+      "source": "If you are reporting this error as an issue or bug, please include this error code in your report: {code}",
+      "target": "Bu hatayı bir sorun veya hata olarak bildiriyorsanız lütfen raporunuza şu hata kodunu ekleyin: {code}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_outdatedunkown",
+      "source_hash": "0xE9DE5914",
+      "source": "Incorrect Version",
+      "target": "Yanlış Sürüm",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_invalidpassword",
+      "source_hash": "0xFBE0F519",
+      "source": "Invalid Password",
+      "target": "Geçersiz Parola",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_kicked",
+      "source_hash": "0xD45759C1",
+      "source": "Kicked from Server",
+      "target": "Sunucudan Atıldı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "connection_lost",
+      "source_hash": "0x8239E57D",
+      "source": "Lost Connection",
+      "target": "Bağlantı Kesildi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "join_mismatched",
+      "source_hash": "0xE954CF1B",
+      "source": "Mismatched Version",
+      "target": "Uyumsuz Sürüm",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "timezoneissue",
+      "source_hash": "0xB78018DC",
+      "source": "Operating System Clock Issue",
+      "target": "İşletim Sistemi Saati Sorunu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_outdated",
+      "source_hash": "0xF008EB18",
+      "source": "Outdated Client",
+      "target": "Eski İstemci",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "host_outdated",
+      "source_hash": "0xC8A41074",
+      "source": "Outdated Server",
+      "target": "Eski Sunucu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "server_hostleft",
+      "source_hash": "0x42CA5529",
+      "source": "Server Shutdown",
+      "target": "Sunucu Kapatıldı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "server_hostleft_desc",
+      "source_hash": "0xA8B56EB1",
+      "source": "The host has shut down the server.",
+      "target": "Sunucu sahibi sunucuyu kapattı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_outdatedunknown",
+      "source_hash": "0x7CD78B1F",
+      "source": "The server or lobby you tried to join is running a different version of the game. Ensure your game and the server or lobby you'd like to join are both updated to the latest version, then try again. ",
+      "target": "Katılmaya çalıştığınız sunucu veya lobi oyunun farklı bir sürümünü çalıştırıyor. Hem oyununuzun hem de katılmak istediğiniz sunucu veya lobinin en son sürüme güncellendiğinden emin olup tekrar deneyin. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_outdated_desc",
+      "source_hash": "0xB327995F",
+      "source": "The server you tried to join is running a newer version of the game. You may need to close your game and update in order to play on this server.",
+      "target": "Katılmaya çalıştığınız sunucu oyunun daha yeni bir sürümünü çalıştırıyor. Bu sunucuda oynamak için oyununuzu kapatıp güncellemeniz gerekebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "host_outdated_desc",
+      "source_hash": "0x37F6FBC9",
+      "source": "The server you tried to join is running an older version of the game. The server owner needs to update their game.",
+      "target": "Katılmaya çalıştığınız sunucu oyunun daha eski bir sürümünü çalıştırıyor. Sunucu sahibinin oyununu güncellemesi gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "host_failure_desc",
+      "source_hash": "0x27563289",
+      "source": "There was an error while attempting to host.",
+      "target": "Oyun kurulmaya çalışılırken bir hata oluştu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_kicked_crossplay",
+      "source_hash": "0x1EE79B77",
+      "source": "This server does not allow crossplay with your platform.",
+      "target": "Bu sunucu platformunuzla çapraz platform oyununa izin vermiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_kicked_fullserver",
+      "source_hash": "0x40829958",
+      "source": "This server is full.",
+      "target": "Bu sunucu dolu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "connection_failure_desc",
+      "source_hash": "0x99472989",
+      "source": "Unable to connect to the server.",
+      "target": "Sunucuya bağlanılamıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_unknowndisconnect",
+      "source_hash": "0xE4B1A134",
+      "source": "Unknown Network Error",
+      "target": "Bilinmeyen Ağ Hatası",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "timezoneissue_desc",
+      "source_hash": "0x1A0BC78A",
+      "source": "We detected that your operating system time or timezone is not set to Automatic.\r\n\r\nOther scientists have reported receiving Einstein or Faraday error codes when trying to join a game if they have manually changed their clock time for their operation system.\r\n\r\nWe recommend setting your operating system clock time to Automatic if you are experiencing this issue as it may help avoid this issue.",
+      "target": "İşletim sistemi saatinizin veya saat diliminizin Otomatik olarak ayarlanmadığını tespit ettik.\r\n\r\nDiğer bilim insanları, işletim sistemlerinin saatini manuel olarak değiştirdiklerinde bir oyuna katılmaya çalışırken Einstein veya Faraday hata kodları aldıklarını bildirmiştir.\r\n\r\nBu sorunu yaşıyorsanız işletim sistemi saatinizi Otomatik olarak ayarlamanızı öneririz; bu durum sorunun önlenmesine yardımcı olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_invalidpassword_desc",
+      "source_hash": "0x6737B568",
+      "source": "You did not enter the correct password. Passwords are case-sensitive.",
+      "target": "Doğru parolayı girmediniz. Parolalar büyük/küçük harfe duyarlıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_banned_desc",
+      "source_hash": "0x20FAA6B7",
+      "source": "You have been banned from the server.",
+      "target": "Sunucudan yasaklandınız.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_kicked_desc",
+      "source_hash": "0x5BC3074D",
+      "source": "You have been kicked from the server.",
+      "target": "Sunucudan atıldınız.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Errors",
+      "key": "client_unknowndisconnect_desc",
+      "source_hash": "0x9AB86F83",
+      "source": "Your connection to the Host has ended due to an unknown reason",
+      "target": "Sunucu sahibiyle olan bağlantınız bilinmeyen bir nedenle sonlandı",
+      "status": "translated"
+    }
+  ]
+}

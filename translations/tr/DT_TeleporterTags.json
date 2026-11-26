@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_TeleporterTags",
+  "namespace": "DT_TeleporterTags",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Alpha_Text",
+      "source_hash": "0x65F7F40E",
+      "source": "Alpha",
+      "target": "Alfa",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Bravo_Text",
+      "source_hash": "0x12A88448",
+      "source": "Bravo",
+      "target": "Bravo",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Charlie_Text",
+      "source_hash": "0x1977CFF6",
+      "source": "Charlie",
+      "target": "Charlie",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Delta_Text",
+      "source_hash": "0xB100AED6",
+      "source": "Delta",
+      "target": "Delta",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Echo_Text",
+      "source_hash": "0x871B821A",
+      "source": "Echo",
+      "target": "Echo",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Foxtrot_Text",
+      "source_hash": "0xAF05D942",
+      "source": "Foxtrot",
+      "target": "Foxtrot",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Golf_Text",
+      "source_hash": "0xFCF3AB88",
+      "source": "Golf",
+      "target": "Golf",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Hotel_Text",
+      "source_hash": "0xDEEA5B7B",
+      "source": "Hotel",
+      "target": "Hotel",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "India_Text",
+      "source_hash": "0xBC38D1C2",
+      "source": "India",
+      "target": "India",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Juliett_Text",
+      "source_hash": "0xC8375FE7",
+      "source": "Juliett",
+      "target": "Juliett",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "KIZZ_Text",
+      "source_hash": "0x55821BBB",
+      "source": "KIZZ",
+      "target": "KIZZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Kilo_Text",
+      "source_hash": "0xC9E4922A",
+      "source": "Kilo",
+      "target": "Kilo",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Lima_Text",
+      "source_hash": "0x18681DF2",
+      "source": "Lima",
+      "target": "Lima",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Mike_Text",
+      "source_hash": "0xFF0D12B3",
+      "source": "Mike",
+      "target": "Mike",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "November_Text",
+      "source_hash": "0x2ADFC018",
+      "source": "November",
+      "target": "November",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Oscar_Text",
+      "source_hash": "0x32A73A9B",
+      "source": "Oscar",
+      "target": "Oscar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Papa_Text",
+      "source_hash": "0xB8DFA2A0",
+      "source": "Papa",
+      "target": "Papa",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Quebec_Text",
+      "source_hash": "0xA9F2F59C",
+      "source": "Quebec",
+      "target": "Quebec",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Romeo_Text",
+      "source_hash": "0xEA3D28E3",
+      "source": "Romeo",
+      "target": "Romeo",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Sierra_Text",
+      "source_hash": "0x9356B218",
+      "source": "Sierra",
+      "target": "Sierra",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Tango_Text",
+      "source_hash": "0x7B279610",
+      "source": "Tango",
+      "target": "Tango",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Uniform_Text",
+      "source_hash": "0x8B9F31F1",
+      "source": "Uniform",
+      "target": "Uniform",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Victor_Text",
+      "source_hash": "0x62CB59EF",
+      "source": "Victor",
+      "target": "Victor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Whiskey_Text",
+      "source_hash": "0x0EB4B996",
+      "source": "Whiskey",
+      "target": "Whiskey",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "X-ray_Text",
+      "source_hash": "0x9B422F70",
+      "source": "X-ray",
+      "target": "X-ray",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Yankee_Text",
+      "source_hash": "0x37CDC7AE",
+      "source": "Yankee",
+      "target": "Yankee",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TeleporterTags",
+      "key": "Zulu_Text",
+      "source_hash": "0xB71D2AA3",
+      "source": "Zulu",
+      "target": "Zulu",
+      "status": "translated"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Gear__part04",
+  "namespace": "ItemTable_Gear",
+  "part": 4,
+  "entries": [
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_shieldgenerator_U1_ItemName",
+      "source_hash": "0xF8B65064",
+      "source": "Zip Shield",
+      "target": "Zip Kalkanı",
+      "status": "translated"
+    }
+  ]
+}

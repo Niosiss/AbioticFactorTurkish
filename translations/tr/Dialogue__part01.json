@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "Dialogue__part01",
+  "namespace": "Dialogue",
+  "part": 1,
+  "entries": [
+    {
+      "namespace": "Dialogue",
+      "key": "084F38A1480B8AE9BCD6A88E8B296AA2_58FA765C00000000",
+      "source_hash": "0x6B03BA39",
+      "source": "(Annoyed Grunt).",
+      "target": "(Sıkkın Homurtu).",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9E49489B457DFC77E90F3C9FB32F0CB0_0A72555000000000",
+      "source_hash": "0x169D6BAC",
+      "source": "(Beep.)",
+      "target": "(Bip.)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6C2C77B14D4F8C7D5777429F2F7E0C13_86CB0D7F00000000",
+      "source_hash": "0xDC0C5F5F",
+      "source": "(Coughing)",
+      "target": "(Öksürük)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "30FAA1114130BFEDC9DBBA99CFDF0F28_58FA765C00000000",
+      "source_hash": "0x58278FB9",
+      "source": "(Disappointed Sigh).",
+      "target": "(Hayal Kırıklığıyla İç Çekiş).",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "276DA1F84C63031023EEF3BC83347A1F_EF8738C000000000",
+      "source_hash": "0x5454C03F",
+      "source": "(Eating noises)",
+      "target": "(Yeme sesleri)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4BBDFC5D4A47E3CF0401B79D8B38B6D6_F2E10BE100000000",
+      "source_hash": "0x5454C03F",
+      "source": "(Eating noises)",
+      "target": "(Yeme sesleri)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "530C12B4426A8D911543908E30379B67_F2E10BE100000000",
+      "source_hash": "0x5454C03F",
+      "source": "(Eating noises)",
+      "target": "(Yeme sesleri)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "61C0C985402AD4ECB7ED8E8CFE4F4C84_EF8738C000000000",
+      "source_hash": "0x5454C03F",
+      "source": "(Eating noises)",
+      "target": "(Yeme sesleri)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6A2A7D194C594C3B59495E88E4CAAC3C_F2E10BE100000000",
+      "source_hash": "0x5454C03F",
+      "source": "(Eating noises)",
+      "target": "(Yeme sesleri)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "734D767A4B4F3CB94DFA6C9AEE38F7CB_EF8738C000000000",
+      "source_hash": "0x5454C03F",
+      "source": "(Eating noises)",
+      "target": "(Yeme sesleri)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "952AE24E4D199AF1E9DB0EBCBC8E2AA0_EF8738C000000000",
+      "source_hash": "0x5454C03F",
+      "source": "(Eating noises)",
+      "target": "(Yeme sesleri)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B0CF70734F263D0C141041A7EB6E5426_EF8738C000000000",
+      "source_hash": "0x5454C03F",
+      "source": "(Eating noises)",
+      "target": "(Yeme sesleri)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D54DD2A24C78F10EB4A41197E77F1FB2_F2E10BE100000000",
+      "source_hash": "0x5454C03F",
+      "source": "(Eating noises)",
+      "target": "(Yeme sesleri)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5FAA11314A20B34EE61BD7A0261F1A4D_2BD33F3700000000",
+      "source_hash": "0xBC7745EC",
+      "source": "(Faint radio voice)",
+      "target": "(Cılız telsiz sesi)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6AB2FE76422DD3B93E521F9A68CCE2C3_2BD33F3700000000",
+      "source_hash": "0xBC7745EC",
+      "source": "(Faint radio voice)",
+      "target": "(Cılız telsiz sesi)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "002D44BA4544E7E9E5E0CF8EA3B186E4_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "03BB12ED45C046A792A592A94CBA0005_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "079EDE5644AA204BA1DEB8BFA0F704C9_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "07C2D4B045FABE783CBCE992FFCA6105_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "09B478394803722F8C83AE80CC1AFDDB_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0A0B4455477DC10D812454B053B4C7C3_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0D65DD464052910F2EBC9DBFEED72D11_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "1A6A6E80482BE8CDCB5C099F8EC0A2B4_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "1E10D87647634124DC73C9A1378531F6_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2165F5A44716B72F1D6F4F894D6FE234_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3762B7164E50601B96E7AAB4759DA966_B19337C300000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "390F541442FFCB5C47A4AE8DA238B5B3_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3C84B9654EDB1169F5776DB831B66143_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3E2D44454C02204333805EA10956D597_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "48F05CC641B3817B83984EBD9A18CC2E_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4A900EE5482B5C6F6CD237BF4B2B059A_B19337C300000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "510726404601299542DB4093D1A8DCAC_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "55C8E95747FA7E1CB81C87A2C9B09D26_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "58659FAA4CE6CC2021C6418FA2C61AA7_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "588D64C4464AF523942528804D599034_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "60C5DD6A40AF8E37D9C77AA768AA92CC_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7059488349492D2D610341BA9FB8293C_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "749B1B7342BA2B04395DB181C196FF46_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "968CD8B3455DDDD4714EB892969D37E2_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9AC6E119476EBE842B58D98FC138C817_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A3A35958429FD098FCB09DA04C8A9648_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A3F7A55E4D158FAADAA33AB33D52A6C4_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A5978A53432B71081F81A9A38CA13EAA_B19337C300000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A88F203548C319F3E4416994EA159CB5_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B2BBC900480679B984C3149AF1A147A5_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "BECB5ACA4CFC6B3879A81F87AA5625C6_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "C6B2154A47C59BD238FCA89F6E15B92F_EF8738C000000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DCB771374BE6CC0371649C8833B5C351_F2E10BE100000000",
+      "source_hash": "0xB5AF4430",
+      "source": "(Groan)",
+      "target": "(İnilti)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "13F5650A41DF636054B642AE4F1B602B_EF8738C000000000",
+      "source_hash": "0x38D47210",
+      "source": "(Grunt)",
+      "target": "(Homurtu)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "35EF543E4D4764EB5273BAB67E17E57C_98DBDC4800000000",
+      "source_hash": "0x38D47210",
+      "source": "(Grunt)",
+      "target": "(Homurtu)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3CFCDCFA47B6D0E698997784CA64ACDD_EF8738C000000000",
+      "source_hash": "0x38D47210",
+      "source": "(Grunt)",
+      "target": "(Homurtu)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3F8D28B544520FA207E30195348F4204_98DBDC4800000000",
+      "source_hash": "0x38D47210",
+      "source": "(Grunt)",
+      "target": "(Homurtu)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "694D1A82428A12F077CF489F0C2E3D51_98DBDC4800000000",
+      "source_hash": "0x38D47210",
+      "source": "(Grunt)",
+      "target": "(Homurtu)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "CD641FD74DAD0BFDF60780B7E320F3DF_EF8738C000000000",
+      "source_hash": "0x38D47210",
+      "source": "(Grunt)",
+      "target": "(Homurtu)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D5131C104FCF3098DEE150B398099928_EF8738C000000000",
+      "source_hash": "0x38D47210",
+      "source": "(Grunt)",
+      "target": "(Homurtu)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DE1E60BB4C565E52D16FCABD3A2EFEC8_EF8738C000000000",
+      "source_hash": "0x38D47210",
+      "source": "(Grunt)",
+      "target": "(Homurtu)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E11108F74B24841D76DF08AB9D63194F_98DBDC4800000000",
+      "source_hash": "0x38D47210",
+      "source": "(Grunt)",
+      "target": "(Homurtu)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F80DD07948C3EF02A5D4CBA15581537E_EF8738C000000000",
+      "source_hash": "0x38D47210",
+      "source": "(Grunt)",
+      "target": "(Homurtu)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "26C513EF444270BE49E7E8A13F0F7234_EF8738C000000000",
+      "source_hash": "0xFBEC5262",
+      "source": "(Heavy breathing)",
+      "target": "(Ağır nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "68444A4842D7BF0B0119DE9C1BEEA64C_EF8738C000000000",
+      "source_hash": "0xFBEC5262",
+      "source": "(Heavy breathing)",
+      "target": "(Ağır nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9E0336CB4E628B994D6C3CBE66BCF491_EF8738C000000000",
+      "source_hash": "0xFBEC5262",
+      "source": "(Heavy breathing)",
+      "target": "(Ağır nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "ED5AA00746EF5D10313FADA1E19B4831_EF8738C000000000",
+      "source_hash": "0xFBEC5262",
+      "source": "(Heavy breathing)",
+      "target": "(Ağır nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "46B8459543128214A6C5999D621B21BE_AD7A481D00000000",
+      "source_hash": "0x627DC7F6",
+      "source": "(Humming ...) [10.0]The ear, the cry ... [15.0]Your sight begone ... [20.6]The deep, the night ...  [25.7]Unhear the song ...[30.0](Humming ...) [39.0]Bestill the dance ... [44.0]Embrace or flight ... [49.0]The water low ... [54.5]The spirit lies ... [58.8](Humming ...)",
+      "target": "(Mırıldanma ...) [10.0]Kulak, feryat ... [15.0]Görüşün silinsin ... [20.6]Derinlik, gece ...  [25.7]Şarkıyı işitme ...[30.0](Mırıldanma ...) [39.0]Dansı dindir ... [44.0]Kucakla ya da kaç ... [49.0]Sular alçalır ... [54.5]Ruh uzanır ... [58.8](Mırıldanma ...)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A84F5286480F3CA51C9E8B94FCD52530_AD7A481D00000000",
+      "source_hash": "0x338B8817",
+      "source": "(Humming ...) [10]The core, the deep, [14.6]the wires that weep ...[20]the heart, the eye, [25]unbring the sky ... [30]the hearth in flight, [35]the shackled sight ...[40]you keep the lock [44.8]and leave the light ...[54](Humming ...)",
+      "target": "(Mırıldanma ...) [10]Öz, derinlik, [14.6]ağlayan teller ...[20]kalp, göz, [25]göğü geri al ... [30]kaçan ocak, [35]prangalı bakış ...[40]kilidi tutarsın [44.8]ve ışığı bırakırsın ...[54](Mırıldanma ...)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A9CDAB524EEF8620873A5188B6D4AF42_09B430A600000000",
+      "source_hash": "0x8B55324B",
+      "source": "(Humming)",
+      "target": "(Mırıldanma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DC2635574BAF2E3FDA307D80C264743F_09B430A600000000",
+      "source_hash": "0x8B55324B",
+      "source": "(Humming)",
+      "target": "(Mırıldanma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E38201274E62A3CBECBD33B861C2F74E_28A5EA9400000000",
+      "source_hash": "0x8B55324B",
+      "source": "(Humming)",
+      "target": "(Mırıldanma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "C7C3327F46BA9D3712F85697C9402031_AD7A481D00000000",
+      "source_hash": "0x8D4FD353",
+      "source": "(Humming) [10]The vril shall cease, abeyant hope ... [20.0]The deep, the dark ...[24.4]The fence, the moat ... [30]The vril shall cease, abeyant hope ... [39.0]The deep, the dark ... [42.4]The fence, the moat ...",
+      "target": "(Mırıldanma) [10]Vril dinecek, bekleyen umut ... [20.0]Derinlik, karanlık ...[24.4]Çit, hendek ... [30]Vril dinecek, bekleyen umut ... [39.0]Derinlik, karanlık ... [42.4]Çit, hendek ...",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E431CD904515AE34ACD8EC85B9B70FA5_AD7A481D00000000",
+      "source_hash": "0xA2E75B65",
+      "source": "(Humming.) [10.5] What now is done ... [15.0]Must first begin ... [19.5]To leave, we come ... [24.0]And cease, again ... [28.0] For songs to end ... [32.5]They will be sung ... [36.9]The tune that dies ... [40.8]Shall be begun ... [46.0](Humming.)",
+      "target": "(Mırıldanma.) [10.5] Şimdi biten neyse ... [15.0]Önce başlamalı ... [19.5]Ayrılmak için geliriz ... [24.0]Ve yine dineriz ... [28.0] Şarkıların bitmesi için ... [32.5]Söylenecekler ... [36.9]Ölen ezgi ... [40.8]Başlatılacak ... [46.0](Mırıldanma.)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0C53530B442A5B413AABE8AB67A364A3_EF8738C000000000",
+      "source_hash": "0x1AFCD999",
+      "source": "(Light breathing)",
+      "target": "(Hafif nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "31B9B916452C44292E5604AAAA8A6267_EF8738C000000000",
+      "source_hash": "0x1AFCD999",
+      "source": "(Light breathing)",
+      "target": "(Hafif nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3260B23F41443570801134BADE554CF8_EF8738C000000000",
+      "source_hash": "0x1AFCD999",
+      "source": "(Light breathing)",
+      "target": "(Hafif nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6AC1591B41D562FD332393AB018B22DC_EF8738C000000000",
+      "source_hash": "0x1AFCD999",
+      "source": "(Light breathing)",
+      "target": "(Hafif nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8462544548C4658BC35734801C77A715_EF8738C000000000",
+      "source_hash": "0x1AFCD999",
+      "source": "(Light breathing)",
+      "target": "(Hafif nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "91AD280744E103EC8A0A7C8D6CAA4785_EF8738C000000000",
+      "source_hash": "0x1AFCD999",
+      "source": "(Light breathing)",
+      "target": "(Hafif nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D0E2AED94E672E5B5AE436B3F52A5E3B_EF8738C000000000",
+      "source_hash": "0x1AFCD999",
+      "source": "(Light breathing)",
+      "target": "(Hafif nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D3CCBD0D42A962E7F93143937E9E2440_EF8738C000000000",
+      "source_hash": "0x1AFCD999",
+      "source": "(Light breathing)",
+      "target": "(Hafif nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5C4ABC0D4E75FFF7E42C3BBBA14AE4A0_EF8738C000000000",
+      "source_hash": "0x0BB7E814",
+      "source": "(Medium breathing)",
+      "target": "(Orta düzey nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "73C39FDC4F88F483EB9BA5A6F1DB28AB_EF8738C000000000",
+      "source_hash": "0x0BB7E814",
+      "source": "(Medium breathing)",
+      "target": "(Orta düzey nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "BDD54ACE46C2DA7C17B65FBBDFC003F5_EF8738C000000000",
+      "source_hash": "0x0BB7E814",
+      "source": "(Medium breathing)",
+      "target": "(Orta düzey nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DB7B292C4A950CFC946E8DABB6AEEC7B_EF8738C000000000",
+      "source_hash": "0x0BB7E814",
+      "source": "(Medium breathing)",
+      "target": "(Orta düzey nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E24F4C4F4D5264C76ECF52BCA8E3DDED_EF8738C000000000",
+      "source_hash": "0x0BB7E814",
+      "source": "(Medium breathing)",
+      "target": "(Orta düzey nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "ED67589B413C63716D26F4A157562922_EF8738C000000000",
+      "source_hash": "0x0BB7E814",
+      "source": "(Medium breathing)",
+      "target": "(Orta düzey nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F7EC12A54C98ED311583C3B9A10AA343_EF8738C000000000",
+      "source_hash": "0x0BB7E814",
+      "source": "(Medium breathing)",
+      "target": "(Orta düzey nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4C6AC8F744775C38D0CD2EA9076E837D_58FA765C00000000",
+      "source_hash": "0xC7E2172B",
+      "source": "(Murmur of agreement)",
+      "target": "(Onaylayan mırıltı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0A3D302B4329D57CDA9F049E2DBDED26_08CBFFCB00000000",
+      "source_hash": "0x5EF02A75",
+      "source": "(Nervous laugh) Yes, very good.",
+      "target": "(Gergin gülüş) Evet, çok iyi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "1F7810FF447DEF59A0485DAF13D3EBD5_F2E10BE100000000",
+      "source_hash": "0x60AD1B65",
+      "source": "(Pain)",
+      "target": "(Acı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2CB0BC3F4A79D3761D4544BC0CF3630B_F2E10BE100000000",
+      "source_hash": "0x60AD1B65",
+      "source": "(Pain)",
+      "target": "(Acı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3FB12CD044472253830CFA98AD71CCF2_F2E10BE100000000",
+      "source_hash": "0x60AD1B65",
+      "source": "(Pain)",
+      "target": "(Acı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "47A6A19B4D467052FD8FF999AACE22E5_F2E10BE100000000",
+      "source_hash": "0x60AD1B65",
+      "source": "(Pain)",
+      "target": "(Acı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "591E1E42480F988F6FA9908B1A2E5EB4_F2E10BE100000000",
+      "source_hash": "0x60AD1B65",
+      "source": "(Pain)",
+      "target": "(Acı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5B0302C24ACF3074B664A1AF634BC269_F2E10BE100000000",
+      "source_hash": "0x60AD1B65",
+      "source": "(Pain)",
+      "target": "(Acı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "655D220E450E0D68BF363BAA4B9B3E6F_F2E10BE100000000",
+      "source_hash": "0x60AD1B65",
+      "source": "(Pain)",
+      "target": "(Acı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A130F7284D9B20DA7B254689BA34508D_F2E10BE100000000",
+      "source_hash": "0x60AD1B65",
+      "source": "(Pain)",
+      "target": "(Acı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "1404796A4DE7F8DE0A9F0C8A3C6BBE4D_5FC0510D00000000",
+      "source_hash": "0x3FBE66C5",
+      "source": "(Panicked breathing)",
+      "target": "(Panikle nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2A7C9F24455D8212EBFC769468E8D903_5FC0510D00000000",
+      "source_hash": "0x3FBE66C5",
+      "source": "(Panicked breathing)",
+      "target": "(Panikle nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "ADCAE0E9478AC2130C0AB2BE8CF33529_5FC0510D00000000",
+      "source_hash": "0x3FBE66C5",
+      "source": "(Panicked breathing)",
+      "target": "(Panikle nefes alma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "094BE90845101369E55ECF99B76AA827_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2CA99F5A4CC4E6E7AEC6EB992961E9AA_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2D1FAAA14B304A7E8BF3AEB408C407A9_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "455C569745631788DB5123BDD8CCA6C1_F2E10BE100000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "498109D944AE81F8E8450987874F08DD_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "673F8B0C41732B851144D5A2BD7821D8_D73DE1F100000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "699863464C5A0AD4E7F0519357FB4500_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "790A91E748D93D783683AAAE795ADCCE_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "79E2996C45FD48A212048DAE3540AED1_F2E10BE100000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9A44B91C42658D4E65995FA7D8F216E8_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9A8F3AE548BEF421826728B90C0634FA_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9D7B98B749A02587044027A36B2E6F5F_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9FACAF714845B29FB8CB7E88064131EF_F2E10BE100000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A0A9CD7C4BDB99AEBEA311840852F246_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A0FA6C1F4199568702BAD288BDD9BD3A_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A58879844E98840CC970178A4EC7FEF5_F2E10BE100000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B3F55FF1426BAFB187ECF2A9D8964C5F_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B706B08E48164346C2C5378F239F2747_F2E10BE100000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "BE17226D4E2E7B6B1810BFA6FAB508CB_D73DE1F100000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "CB3823394A2DE1B60D01CA888388A4D5_D73DE1F100000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "CEB5BFF34D7B0742C446359888DA155A_F2E10BE100000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DA2309164D630600968E069811A0F8A4_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E24C38A74A19D6DD0E8FC1889DB148B5_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F5186D5B48F8EFF28B7D06801533D409_D73DE1F100000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "FC8968654DE5E7526D9255AFAEA8AF54_EF8738C000000000",
+      "source_hash": "0x577188E7",
+      "source": "(Scream)",
+      "target": "(Çığlık)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "04A40CA2435CC5680E8B208A662D0D6A_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "08398C70483799832AA275AA284959A7_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0848FE3D46DAA091810D75BEC2320979_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "0E1411C148FC2706FAE05DA7C3A793F8_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "158DEEE34937BC989B7066B32B5E62C6_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2540BB8F41540F12E4E4C88E0A1894C9_F2E10BE100000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "271B124145E4C9E554591093D4BD4121_F2E10BE100000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "29B43F8C4A332E2CEC736B96C3573000_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2C15D0C440C084AB20E194884253BF73_F2E10BE100000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2F2A623C4351B044E9B0689C879D13F6_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "36A5D74A448BE08B15732998871D37A3_F2E10BE100000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3AED67244AEAA687BC42C6A2B03A1ED6_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "48EBD8614BEB275292EB46B3AC9D9E1C_F2E10BE100000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4E1DE3064A94B5B8FB3111B75BC4BC79_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5880A10043DB5713F4A9D3AE24408216_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6A9276DC4071F08A975EA58A089D72E6_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6EC5352B4BBE0B768180848DB1C4E22D_52045D4F00000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6FEE20C345EDCE2EC6AA93B3E1CAE3B4_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "75964A9C4B600AE47284FE90040BE6A5_F2E10BE100000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "88B492A54125BB1213085690375DE2A2_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8CB978E249C7362478B57998DA98F64D_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "90A1CEEC4F9E46C784F52395EF0EB29B_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "92CAF3724518350732F9839B62000B36_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9D1CD78B4F94F5A33C2CF38023B047EE_F2E10BE100000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9FABEB51406F5721A2F792B581E0B8F3_32D32A1D00000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "ADF4304D44C8D7F7F1028BA56FEEDC57_F2E10BE100000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B4FE0F5640D426CC97F1929663E899FC_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B70368204ED48DA68A512497029DCC13_F2E10BE100000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "DB0CE82C4867B765FDB86BAA1D2D3E9B_32D32A1D00000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F7DCF2BB413CD7C80EAD4985523FD4E7_EF8738C000000000",
+      "source_hash": "0x93491379",
+      "source": "(Sigh)",
+      "target": "(İç çekiş)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "A7FB2F5849A521EB3B454E94C4A4D743_EF8738C000000000",
+      "source_hash": "0x50C233A5",
+      "source": "(Sigh) Better than nothing, I suppose",
+      "target": "(İç çekiş) Hiç yoktan iyidir herhâlde",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4C73B38143C768B28301489578D1D74B_EF8738C000000000",
+      "source_hash": "0xAD8AA6F3",
+      "source": "(Sigh) I'm exhausted.",
+      "target": "(İç çekiş) Tükendim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D65B3EB2468C9B30736C5C80113A9AEF_84DFBE1600000000",
+      "source_hash": "0x34F84985",
+      "source": "(Sigh) Well, what is it?",
+      "target": "(İç çekiş) Pekâlâ, ne var?",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4158166D4624A289CE9A4C832D70FA48_B10FECBF00000000",
+      "source_hash": "0xB651F23C",
+      "source": "(Sigh.)",
+      "target": "(İç çekiş.)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "12B034AE43B26BDF07FD95BAC903CBE1_B19337C300000000",
+      "source_hash": "0xD3D1D693",
+      "source": "(Sighs) I ... Thank you. I mean it.[6.19]Just ... need a moment ... and I'll be good, yeah.",
+      "target": "(İç çeker) Ben ... Teşekkür ederim. Ciddiyim.[6.19]Sadece ... biraz zamana ihtiyacım var ... sonra toparlarım, evet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "EBC51E4B4C2AEB63D83829878D006EE9_0A72555000000000",
+      "source_hash": "0x8DAC7827",
+      "source": "(Silence.)",
+      "target": "(Sessizlik.)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "02B4AA9F4F3A2459F05DE7858129B9F1_EF8738C000000000",
+      "source_hash": "0xD57633DE",
+      "source": "(Stop)",
+      "target": "(Dur)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4725753D4D3199E76AE4009933775F9B_EF8738C000000000",
+      "source_hash": "0xD57633DE",
+      "source": "(Stop)",
+      "target": "(Dur)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "198DBB144159833CE20D1892E2DD41F2_BDAE2EB800000000",
+      "source_hash": "0x5D0E8A11",
+      "source": "(Unintelligible)",
+      "target": "(Anlaşılmıyor)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "06841C10486602B1D835EA9267FB98B3_EF8738C000000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "078E895443ADE041805EA38C3F3EEF05_F2E10BE100000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "09AC73884D7169C52371BB874FD9C72F_EF8738C000000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2A8E59774DDFCDE82DFBDC9DC36F55EB_F2E10BE100000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "36380E6D4F511507690697BE97FCEC2F_F2E10BE100000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "38FE15D4427254635A87A38D6A12D620_F2E10BE100000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "43954F3C4575BDCE2F832FBE6888010D_F2E10BE100000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "74D69A9D40F51E76B0628191D086AF57_F2E10BE100000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "92D4F2CF4562A1D1EED0DC9FBD4448A7_EF8738C000000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "978E074C40A5E5659E022488046554B2_EF8738C000000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "B17DE8C54DFACD7A38BC0FBDCA6B457E_EF8738C000000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "CAE1A414415A383F429FF1804208023E_EF8738C000000000",
+      "source_hash": "0x71A18DDC",
+      "source": "(Vomit)",
+      "target": "(Kusma)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "8C218BF84A55FE3F5F2BF298DF9825C4_4A06EE5400000000",
+      "source_hash": "0x5679A463",
+      "source": "(Wild laughter) Good MORNING children! [10.0]What a beautiful day in the depths of creation! [14.0]Your fate is our concern, so, please, have an extraordinary 24 hours.[22.0]Whether you live to see another day ... or not!",
+      "target": "(Çılgınca kahkaha) GÜNAYDIN çocuklar! [10.0]Yaratılışın derinliklerinde ne güzel bir gün! [14.0]Kaderiniz bizim meselemiz, o yüzden lütfen olağanüstü bir 24 saat geçirin.[22.0]Ertesi günü görecek kadar yaşasanız da ... yaşamasanız da!",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "139D957947B3B9FAB170E2A8536AAC8F_EF8738C000000000",
+      "source_hash": "0x7D38C873",
+      "source": "(Yawn)",
+      "target": "(Esneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "382BFDBE4A89F89A18FFAF9F12DAB07F_EF8738C000000000",
+      "source_hash": "0x7D38C873",
+      "source": "(Yawn)",
+      "target": "(Esneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3DA94B464FFF6B5FDD29E9B6F4C3CDD9_EF8738C000000000",
+      "source_hash": "0x7D38C873",
+      "source": "(Yawn)",
+      "target": "(Esneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "541F3D3D44E6E8CD52DAB0B4C72EB98C_F2E10BE100000000",
+      "source_hash": "0x7D38C873",
+      "source": "(Yawn)",
+      "target": "(Esneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5BAF6ACB4289EEE7718439838D6705FB_F2E10BE100000000",
+      "source_hash": "0x7D38C873",
+      "source": "(Yawn)",
+      "target": "(Esneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "9C894C3746625A71A3F4C29D75CD023F_EF8738C000000000",
+      "source_hash": "0x7D38C873",
+      "source": "(Yawn)",
+      "target": "(Esneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "D808DB754A6A9816947A79976EBA48E5_EF8738C000000000",
+      "source_hash": "0x7D38C873",
+      "source": "(Yawn)",
+      "target": "(Esneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E2ADE6844F80125F5A52EA91B07A54EE_EF8738C000000000",
+      "source_hash": "0x7D38C873",
+      "source": "(Yawn)",
+      "target": "(Esneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "E63EDEB34CFD1E71BDABFDBA386F3BF4_EF8738C000000000",
+      "source_hash": "0x7D38C873",
+      "source": "(Yawn)",
+      "target": "(Esneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "EF76D1BA4C61E0D5B67130BF7A61FE2A_F2E10BE100000000",
+      "source_hash": "0x7D38C873",
+      "source": "(Yawn)",
+      "target": "(Esneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "F8B560FA4C623984B6C387ADD248E02B_EF8738C000000000",
+      "source_hash": "0x7D38C873",
+      "source": "(Yawn)",
+      "target": "(Esneme)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "121B7DAF4020E24972BD1DBB2A273930_EF8738C000000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "2457FD5E40D60F83C6BABCABE92BCF15_F2E10BE100000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "26C61E5C43134ED21132A190342DEF98_F2E10BE100000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "3702D8AB4BEAAD3AB76804B68DEE7EF5_F2E10BE100000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "421089284FB1C1E8A891088664528DBD_F2E10BE100000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "4392DF9C47204A57705CDEA9C4024B16_F2E10BE100000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "476A0DD048318971F894A099EEC9814F_EF8738C000000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "48E468B244A15F88E5E6F788CFA7D4F7_F2E10BE100000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "59AB388147BBC9A8158DEAB4711BDFDF_F2E10BE100000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "5DC625AB47D6080F9C8BED90F2248019_EF8738C000000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "6B3B60D94DC8B9CE5123DF9F789813D6_F2E10BE100000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7AA095534FEFE54F08B6328A531DA081_EF8738C000000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "7AA8B455483C286C8F471BB02C170228_F2E10BE100000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "909FB0E34B38F2944894829F0472CD93_EF8738C000000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "Dialogue",
+      "key": "94C7DD404A868E0A40F0E691D16DF4E0_F2E10BE100000000",
+      "source_hash": "0x96A6CA7B",
+      "source": "(Yell)",
+      "target": "(Bağırış)",
+      "status": "translated"
+    }
+  ]
+}

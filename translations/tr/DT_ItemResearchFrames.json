@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_ItemResearchFrames",
+  "namespace": "DT_ItemResearchFrames",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_ItemResearchFrames",
+      "key": "adhesive_MaterialName",
+      "source_hash": "0xEBB92D10",
+      "source": "Adhesive",
+      "target": "Yapıştırıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemResearchFrames",
+      "key": "anomalous_MaterialName",
+      "source_hash": "0x8A136C16",
+      "source": "Anomalous",
+      "target": "Anomalili",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemResearchFrames",
+      "key": "biological_MaterialName",
+      "source_hash": "0xA1580AC8",
+      "source": "Biological",
+      "target": "Biyolojik",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemResearchFrames",
+      "key": "cloth_MaterialName",
+      "source_hash": "0x87A99BE1",
+      "source": "Cloth",
+      "target": "Kumaş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemResearchFrames",
+      "key": "glass_MaterialName",
+      "source_hash": "0xADA87A21",
+      "source": "Glass",
+      "target": "Cam",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemResearchFrames",
+      "key": "metal_MaterialName",
+      "source_hash": "0x85993FB2",
+      "source": "Metal",
+      "target": "Metal",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemResearchFrames",
+      "key": "plastic_MaterialName",
+      "source_hash": "0xE8E7D211",
+      "source": "Plastic",
+      "target": "Plastik",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemResearchFrames",
+      "key": "tech_MaterialName",
+      "source_hash": "0xE0D4AC1A",
+      "source": "Tech",
+      "target": "Teknoloji",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemResearchFrames",
+      "key": "wood_MaterialName",
+      "source_hash": "0x3E525A7E",
+      "source": "Wood",
+      "target": "Ahşap",
+      "status": "translated"
+    }
+  ]
+}

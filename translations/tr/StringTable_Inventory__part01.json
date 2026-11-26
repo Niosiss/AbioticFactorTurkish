@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_Inventory__part01",
+  "namespace": "StringTable_Inventory",
+  "part": 1,
+  "entries": [
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "item_amount_title",
+      "source_hash": "0x93C3DFCC",
+      "source": "#",
+      "target": "#",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "navbar_hotkey_tooltip",
+      "source_hash": "0x3F63C5CF",
+      "source": "( Hotkey: {1} )",
+      "target": "( Kısayol: {1} )",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_share_distance",
+      "source_hash": "0x53D472EC",
+      "source": "(recipients must be nearby)",
+      "target": "(alıcılar yakında olmalı)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "item_usedinsoup",
+      "source_hash": "0x093C7B28",
+      "source": "(used in {0} soup recipes)",
+      "target": "({0} çorba tarifinde kullanılır)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_availablecount",
+      "source_hash": "0x8FBACF33",
+      "source": "({1} available)",
+      "target": "({1} mevcut)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_setbonus_line",
+      "source_hash": "0xCD6C47D3",
+      "source": "({count}) Set: {bonusname} - {bonusdescription}",
+      "target": "({count} Parça) Set: {bonusname} - {bonusdescription}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "repair_instruction_1",
+      "source_hash": "0x4942DB36",
+      "source": "1) Press below on the action you want to perform.",
+      "target": "1) Aşağıda yapmak istediğin eyleme bas.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "repair_instruction_2",
+      "source_hash": "0x22CE912E",
+      "source": "2) Press on the item you want to modify.",
+      "target": "2) Değiştirmek istediğin eşyaya bas.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "os_itemtake_all",
+      "source_hash": "0x7FE30DD7",
+      "source": "ALL",
+      "target": "TÜMÜ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_addtofav",
+      "source_hash": "0x979B0635",
+      "source": "Add to Favorites",
+      "target": "Favorilere Ekle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_icon_popup_allrecipes",
+      "source_hash": "0x62F75F3D",
+      "source": "All Recipes",
+      "target": "Tüm Tarifler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "journal_clearcorpses_notice",
+      "source_hash": "0xE8869D65",
+      "source": "All corpse markers have been cleared.",
+      "target": "Tüm ceset işaretleri temizlendi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_cookprogress_2",
+      "source_hash": "0xC02CBDFF",
+      "source": "Almost cooked",
+      "target": "Neredeyse pişti",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "item_tooltip_upgradeavailable",
+      "source_hash": "0x62A34804",
+      "source": "An upgrade is available for this item. Visit an Enhancement Bench to view it.",
+      "target": "Bu eşya için bir yükseltme mevcut. Görüntülemek için bir Geliştirme Tezgâhı'nı ziyaret et.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_buffapply",
+      "source_hash": "0xA3A7190F",
+      "source": "Applies: {1}",
+      "target": "Uygular: {1}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemmenu_applyweaponcoating",
+      "source_hash": "0xFC8E6CDB",
+      "source": "Apply Coating",
+      "target": "Kaplama Uygula",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_arms",
+      "source_hash": "0x7FE8A7EF",
+      "source": "Arm Armor",
+      "target": "Kol Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_icon_popup_armor",
+      "source_hash": "0x159A80EC",
+      "source": "Armor & Gear",
+      "target": "Zırh ve Ekipman",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_weight_armor",
+      "source_hash": "0xB58D91D4",
+      "source": "Armor Weight: {1} / {2}",
+      "target": "Zırh Ağırlığı: {1} / {2}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_armor",
+      "source_hash": "0xEAEC0D1F",
+      "source": "Armor: {0}",
+      "target": "Zırh: {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_backtoprevious",
+      "source_hash": "0x0DE2282A",
+      "source": "BACK TO PREVIOUS RECIPE",
+      "target": "ÖNCEKİ TARİFE DÖN",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_benchupgrades",
+      "source_hash": "0xE4374FFA",
+      "source": "BENCH UPGRADES",
+      "target": "TEZGÂH YÜKSELTMELERİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "butcher_title",
+      "source_hash": "0x32BF9E97",
+      "source": "BUTCHERING",
+      "target": "PARÇALAMA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "trading_buy",
+      "source_hash": "0x0C4E528A",
+      "source": "BUY",
+      "target": "SATIN AL",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "trading_buycount",
+      "source_hash": "0xACD00CC6",
+      "source": "BUY ({1}x)",
+      "target": "SATIN AL ({1}x)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_backpack",
+      "source_hash": "0x4D6F7847",
+      "source": "Backpack",
+      "target": "Sırt Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_remains_quality_1",
+      "source_hash": "0x0F882F71",
+      "source": "Bad",
+      "target": "Kötü",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_icon_popup_basedefenses",
+      "source_hash": "0xEC9EA29A",
+      "source": "Base Defenses",
+      "target": "Üs Savunmaları",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "journal_waypoint_showboth",
+      "source_hash": "0xC92B2B33",
+      "source": "Both",
+      "target": "İkisi de",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_canbebutchered",
+      "source_hash": "0xFA1C156D",
+      "source": "CAN BE BUTCHERED AT CHEF'S COUNTER",
+      "target": "ŞEF TEZGÂHINDA PARÇALANABİLİR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_canbescrapped",
+      "source_hash": "0x9147C85F",
+      "source": "CAN BE SCRAPPED AT REPAIR BENCH",
+      "target": "ONARIM TEZGÂHINDA HURDAYA AYRILABİLİR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_cancel",
+      "source_hash": "0xA75A28A5",
+      "source": "CANCEL CRAFTING",
+      "target": "ÜRETİMİ İPTAL ET",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "research_microscope_changelens",
+      "source_hash": "0x681E2A0D",
+      "source": "CHANGE LENS",
+      "target": "LENS DEĞİŞTİR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "trading_cost_title",
+      "source_hash": "0x363C4D0C",
+      "source": "COST",
+      "target": "BEDEL",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_craft",
+      "source_hash": "0xDA263356",
+      "source": "CRAFT",
+      "target": "ÜRET",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_craftcount",
+      "source_hash": "0xD0C694A7",
+      "source": "CRAFT {1}x",
+      "target": "{1}x ÜRET",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_header",
+      "source_hash": "0xFEBFFD25",
+      "source": "CRAFTING AND RESEARCH",
+      "target": "ÜRETİM VE ARAŞTIRMA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "icon_popup_crafting",
+      "source_hash": "0xFEBFFD25",
+      "source": "CRAFTING AND RESEARCH",
+      "target": "ÜRETİM VE ARAŞTIRMA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_craftingbenchrequired",
+      "source_hash": "0xD1C5A1FD",
+      "source": "CRAFTING BENCH REQUIRED",
+      "target": "ÜRETİM TEZGÂHI GEREKLİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "benchupgrade_craftinglevelreq",
+      "source_hash": "0x4E32A190",
+      "source": "CRAFTING LEVEL {0}",
+      "target": "ÜRETİM SEVİYESİ {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_canbebaked",
+      "source_hash": "0x8E325918",
+      "source": "Can be baked",
+      "target": "Fırınlanabilir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_canbecooked",
+      "source_hash": "0xEDC79E16",
+      "source": "Can be cooked",
+      "target": "Pişirilebilir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_canbeplanted",
+      "source_hash": "0xE42C8D6A",
+      "source": "Can be planted.",
+      "target": "Ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_canchopremains",
+      "source_hash": "0x43979ABC",
+      "source": "Can chop up remains. ({q} Quality)",
+      "target": "Kalıntıları doğrayabilir. ({q} Kalite)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_capacity",
+      "source_hash": "0xFF8682F1",
+      "source": "Capacity: {0}",
+      "target": "Kapasite: {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_chest",
+      "source_hash": "0x882CDC57",
+      "source": "Chest Armor",
+      "target": "Göğüs Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "journal_clearcorpses",
+      "source_hash": "0xBD16E1EE",
+      "source": "Clear All Corpse Waypoints",
+      "target": "Tüm Ceset İşaretlerini Temizle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "item_coldresist_tooltip",
+      "source_hash": "0x50A3F1D1",
+      "source": "Cold Resistance {0}",
+      "target": "Soğuk Direnci {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_companion",
+      "source_hash": "0xDDA8040F",
+      "source": "Companion Pet",
+      "target": "Yoldaş Hayvan",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemmenu_consume",
+      "source_hash": "0xEF63C0A6",
+      "source": "Consume",
+      "target": "Tüket",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "container_rename_hinttext",
+      "source_hash": "0x591AEAA1",
+      "source": "Container Name... (Leave Blank to Reset)",
+      "target": "Sandık Adı... (Sıfırlamak için boş bırak)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_craftable",
+      "source_hash": "0x047269A4",
+      "source": "Craftable Item",
+      "target": "Üretilebilir Eşya",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_rename_hinttext",
+      "source_hash": "0x3A83DB71",
+      "source": "Crafting bench Name... (Leave Blank to Reset)",
+      "target": "Üretim Tezgâhı Adı... (Sıfırlamak için boş bırak)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_trashcan_delete",
+      "source_hash": "0xAE1F2C47",
+      "source": "DELETE ITEMS",
+      "target": "EŞYALARI SİL",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "unequip_dropitem",
+      "source_hash": "0xD211EBAE",
+      "source": "DROP ITEM",
+      "target": "EŞYAYI BIRAK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_repairlowdmg",
+      "source_hash": "0xB7760AD8",
+      "source": "Damage will be severely reduced until fixed.",
+      "target": "Onarılana kadar hasar büyük ölçüde azalacaktır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_damage",
+      "source_hash": "0x322A8B07",
+      "source": "Damage: {0} {bonus}",
+      "target": "Hasar: {0} {bonus}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_radiationingest_dangerous",
+      "source_hash": "0xFE79E815",
+      "source": "Dangerous",
+      "target": "Tehlikeli",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_decay",
+      "source_hash": "0x62627198",
+      "source": "Decay",
+      "target": "Bozulma",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemmenu_deploy",
+      "source_hash": "0x05574159",
+      "source": "Deploy",
+      "target": "Yerleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "sandbox_recipe_noshare",
+      "source_hash": "0x5283FE3A",
+      "source": "Disabled by Server Settings",
+      "target": "Sunucu Ayarları Tarafından Devre Dışı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemmenu_drop",
+      "source_hash": "0xBC71FCC8",
+      "source": "Drop",
+      "target": "Bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "hotkey_dropitem",
+      "source_hash": "0x61BF7D36",
+      "source": "Drop Item",
+      "target": "Eşyayı Bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_durability",
+      "source_hash": "0xC96465B5",
+      "source": "Durability",
+      "target": "Sağlamlık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "email_archive",
+      "source_hash": "0x702A7E51",
+      "source": "E-MAIL ARCHIVE",
+      "target": "E-POSTA ARŞİVİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "os_shortcut_emails",
+      "source_hash": "0x276A3B23",
+      "source": "E-MAILS",
+      "target": "E-POSTALAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_upgradeitem",
+      "source_hash": "0xB0610BD1",
+      "source": "ENHANCE ITEM",
+      "target": "EŞYAYI GELİŞTİR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_radiation_emit_4",
+      "source_hash": "0x036F3248",
+      "source": "EXTREME",
+      "target": "AŞIRI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_radiation_emit",
+      "source_hash": "0xA0B798E8",
+      "source": "Emitting {0} radiation.",
+      "target": "{0} radyasyon yayıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemmenu_equip",
+      "source_hash": "0x78DB24E4",
+      "source": "Equip",
+      "target": "Kuşan",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "transmog_description",
+      "source_hash": "0xAC1FF0C2",
+      "source": "Equip gear into these slots in order to change your armor's appearance. Empty slots can be interacted with in order to hide a piece of gear as well. Some slots cannot be hidden.",
+      "target": "Zırhının görünümünü değiştirmek için bu yuvalara ekipman kuşan. Ayrıca bir ekipman parçasını gizlemek için boş yuvalarla etkileşime geçebilirsin. Bazı yuvalar gizlenemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "armorstand_exchangeemptyoption",
+      "source_hash": "0x1AC9D211",
+      "source": "Exchange Empty Slots",
+      "target": "Boş Yuvaları Değiştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_remains_quality_3",
+      "source_hash": "0x5A984F40",
+      "source": "Expert",
+      "target": "Uzman",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "fishing_notify_title",
+      "source_hash": "0xAC40EA68",
+      "source": "FISH DISCOVERED",
+      "target": "BALIK KEŞFEDİLDİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "research_microscope_focus",
+      "source_hash": "0xE12E0485",
+      "source": "FOCUS: {1}%",
+      "target": "ODAK: %{1}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "hotbar_fannypackslot",
+      "source_hash": "0xC29BEBEB",
+      "source": "Fanny Pack Slot",
+      "target": "Bel Çantası Yuvası",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_icon_popup_farming",
+      "source_hash": "0x52F096CF",
+      "source": "Farming",
+      "target": "Tarım",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_fatiguefill",
+      "source_hash": "0xD99EC827",
+      "source": "Fatigue Fill: {0}",
+      "target": "Yorgunluk Giderme: {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemmenu_favoriteslot",
+      "source_hash": "0xF24D11ED",
+      "source": "Favorite",
+      "target": "Favori",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_icon_popup_food",
+      "source_hash": "0x6990F357",
+      "source": "Food & Cooking",
+      "target": "Yiyecek ve Aşçılık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "traitslot_freezer",
+      "source_hash": "0x782AFD8E",
+      "source": "Freezer Slot",
+      "target": "Dondurucu Yuvası",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_suit",
+      "source_hash": "0xEF436CEE",
+      "source": "Full Body Suit",
+      "target": "Tam Vücut Tulumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_icon_popup_furniture",
+      "source_hash": "0x1D1EF733",
+      "source": "Furniture & Benches",
+      "target": "Mobilya ve Tezgâhlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_remains_quality_0",
+      "source_hash": "0xD87564E0",
+      "source": "Good",
+      "target": "İyi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "os_itemtake_half",
+      "source_hash": "0xDA5D093C",
+      "source": "HALF",
+      "target": "YARISI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "health_issues",
+      "source_hash": "0xED624C2E",
+      "source": "HEALTH ISSUES",
+      "target": "SAĞLIK SORUNLARI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "health_summary",
+      "source_hash": "0x215C4F5D",
+      "source": "HEALTH SUMMARY",
+      "target": "SAĞLIK ÖZETİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_radiation_emit_3",
+      "source_hash": "0x61E414A7",
+      "source": "HIGH",
+      "target": "YÜKSEK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "journal_waypoint_showonhud",
+      "source_hash": "0x9C6E5350",
+      "source": "HUD Text",
+      "target": "HUD Metni",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_hacker",
+      "source_hash": "0x99985C91",
+      "source": "Hacking Device",
+      "target": "Korsanlık Cihazı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_head",
+      "source_hash": "0x1A4043C3",
+      "source": "Head Armor",
+      "target": "Baş Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_headlamp",
+      "source_hash": "0xE65A26A6",
+      "source": "Headlamp",
+      "target": "Kafa Lambası",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_health",
+      "source_hash": "0x3F675130",
+      "source": "Health",
+      "target": "Sağlık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_icon_popup_health",
+      "source_hash": "0xF79EA2D4",
+      "source": "Health & Medical",
+      "target": "Sağlık ve Tıp",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "health_bar_explanation",
+      "source_hash": "0x5ECA5EAF",
+      "source": "Health regenerates by resting, sleeping, eating well, or getting healed by a syringe or other similar item.",
+      "target": "Sağlık; dinlenerek, uyuyarak, iyi beslenerek veya şırınga ya da benzeri bir eşyayla iyileşerek yenilenir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "item_heatresist_tooltip",
+      "source_hash": "0x6C9751CE",
+      "source": "Heat Resistance {0}",
+      "target": "Isı Direnci {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "weightclass_heavy",
+      "source_hash": "0x87E0FD67",
+      "source": "Heavily impacting your movement speed.",
+      "target": "Hareket hızını ağır biçimde etkiliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "journal_waypoint_noshow",
+      "source_hash": "0x057EA95A",
+      "source": "Hidden",
+      "target": "Gizli",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_hungerfill",
+      "source_hash": "0x3E7041C2",
+      "source": "Hunger Fill: {0}",
+      "target": "Açlık Giderme: {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "journal_nogoal",
+      "source_hash": "0xCDC668C9",
+      "source": "I don't have a specific goal right now...",
+      "target": "Şu an belirli bir hedefim yok...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "icon_popup_inventory",
+      "source_hash": "0x0D45A0C0",
+      "source": "INVENTORY",
+      "target": "ENVANTER",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "warning_inventoryfull",
+      "source_hash": "0xCDBBB548",
+      "source": "INVENTORY FULL",
+      "target": "ENVANTER DOLU",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_upgradebench",
+      "source_hash": "0x0F4C5110",
+      "source": "ITEM ENHANCER",
+      "target": "EŞYA GELİŞTİRİCİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "os_shortcut_itemmanager",
+      "source_hash": "0x9EE439BC",
+      "source": "ITEM MANAGER",
+      "target": "EŞYA YÖNETİCİSİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "item_name_title",
+      "source_hash": "0x724C3A57",
+      "source": "ITEM NAME",
+      "target": "EŞYA ADI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "health_bar_explain_negative",
+      "source_hash": "0xF09CB09F",
+      "source": "If this reaches zero, you die.",
+      "target": "Bu sıfıra ulaşırsa ölürsün.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_weight_75_tooltip",
+      "source_hash": "0xD37BDED3",
+      "source": "If your inventory weight reaches 75%, you will be slowed and become more prone to leg injuries.",
+      "target": "Envanter ağırlığın %75'e ulaşırsa yavaşlarsın ve bacak yaralanmalarına daha yatkın hale gelirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_weight_90_tooltip",
+      "source_hash": "0x7F2B62D5",
+      "source": "If your inventory weight reaches 90%, you will be severely slowed and become far more prone to leg injuries.",
+      "target": "Envanter ağırlığın %90'a ulaşırsa ciddi ölçüde yavaşlarsın ve bacak yaralanmalarına çok daha yatkın hale gelirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "hotkey_itemoptions",
+      "source_hash": "0x98A75F5A",
+      "source": "Item Options",
+      "target": "Eşya Seçenekleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_itemsearch_hinttext",
+      "source_hash": "0xC2A98BA4",
+      "source": "Item Search...",
+      "target": "Eşya Ara...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "hotbar_reducedweight_tooltip",
+      "source_hash": "0xF670A2DE",
+      "source": "Items in your Hotbar weigh 25% less than normal.",
+      "target": "Kısayol Çubuğu'ndaki eşyalar normalden %25 daha hafiftir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "journal_header",
+      "source_hash": "0x7AE8A434",
+      "source": "JOURNAL",
+      "target": "GÜNLÜK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "icon_popup_journal",
+      "source_hash": "0x5F321436",
+      "source": "JOURNAL, MAPS AND E-MAILS",
+      "target": "GÜNLÜK, HARİTALAR VE E-POSTALAR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "splitstack_justone",
+      "source_hash": "0x12426FEE",
+      "source": "Just One",
+      "target": "Sadece Bir Tane",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "skills_unlocked",
+      "source_hash": "0x9BB73CA2",
+      "source": "LEARNED",
+      "target": "ÖĞRENİLDİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_radiation_emit_1",
+      "source_hash": "0xE8DBDB44",
+      "source": "LOW",
+      "target": "DÜŞÜK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_legs",
+      "source_hash": "0x0960F46D",
+      "source": "Leg Armor",
+      "target": "Bacak Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "weightclass_light",
+      "source_hash": "0xE86816BC",
+      "source": "Lightly impacting your movement speed.",
+      "target": "Hareket hızını hafifçe etkiliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_icon_popup_lights",
+      "source_hash": "0x2F4276C5",
+      "source": "Lights & Power",
+      "target": "Işıklar ve Güç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_research_materialslot_tooltip",
+      "source_hash": "0x6DF011A4",
+      "source": "MATERIAL: {1} \r\nPlace items with corresponding material type here.\r\nIf the item is the correct item and material, you will succeed.",
+      "target": "MALZEME: {1} \r\nİlgili malzeme türüne sahip eşyaları buraya koy.\r\nEşya doğru eşya ve malzeme ise başarılı olursun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_max",
+      "source_hash": "0x3E97954F",
+      "source": "MAX",
+      "target": "MAKS",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_min",
+      "source_hash": "0x980086B9",
+      "source": "MIN",
+      "target": "MİN",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_radiation_emit_2",
+      "source_hash": "0xA3C3CE6E",
+      "source": "MODERATE",
+      "target": "ORTA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_moneycount",
+      "source_hash": "0xFBBDC8DB",
+      "source": "MONEY: ${0}",
+      "target": "PARA: ${0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "research_dragingredients",
+      "source_hash": "0x04625CD5",
+      "source": "MOVE THE CORRECT INGREDIENTS FROM ABOVE",
+      "target": "YUKARIDAN DOĞRU MALZEMELERİ TAŞI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "icon_popup_health",
+      "source_hash": "0x188CEBEE",
+      "source": "MY HEALTH",
+      "target": "SAĞLIĞIM",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "icon_popup_stats",
+      "source_hash": "0x4E2ADC37",
+      "source": "MY STATS",
+      "target": "İSTATİSTİKLERİM",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_remains_quality_2",
+      "source_hash": "0x7650E1D3",
+      "source": "Miserable",
+      "target": "Berbat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "weightclass_medium",
+      "source_hash": "0x90F303D6",
+      "source": "Moderately impacting your movement speed.",
+      "target": "Hareket hızını orta düzeyde etkiliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "pockets_money",
+      "source_hash": "0x74882954",
+      "source": "Money",
+      "target": "Para",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "popup_newattire",
+      "source_hash": "0xED089962",
+      "source": "NEW ATTIRE",
+      "target": "YENİ KIYAFET",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "notify_newcompendium",
+      "source_hash": "0xFC536665",
+      "source": "NEW COMPENDIUM DATA",
+      "target": "YENİ ANSİKLOPEDİ VERİSİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_newideanoitem",
+      "source_hash": "0x5CCFE6C5",
+      "source": "NEW IDEA",
+      "target": "YENİ FİKİR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_newidea",
+      "source_hash": "0x147B6AB3",
+      "source": "NEW IDEA: {1}",
+      "target": "YENİ FİKİR: {1}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "notify_newjournalnote",
+      "source_hash": "0x5D73EDA2",
+      "source": "NEW JOURNAL NOTE",
+      "target": "YENİ GÜNLÜK NOTU",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "popup_newmap",
+      "source_hash": "0x3A2D1481",
+      "source": "NEW MAP ADDED",
+      "target": "YENİ HARİTA EKLENDİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "popup_newquest",
+      "source_hash": "0x7A4F521E",
+      "source": "NEW QUEST ADDED",
+      "target": "YENİ GÖREV EKLENDİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_newrecipe",
+      "source_hash": "0x16271E82",
+      "source": "NEW RECIPE",
+      "target": "YENİ TARİF",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "email_noattachments",
+      "source_hash": "0x24BF2A3A",
+      "source": "NO ATTACHMENTS",
+      "target": "EK YOK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "container_rename_maintext",
+      "source_hash": "0x9323E79F",
+      "source": "Name this container:",
+      "target": "Bu kabı adlandır:",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_rename_maintext",
+      "source_hash": "0xF2A8912C",
+      "source": "Name this crafting bench:",
+      "target": "Bu üretim tezgâhını adlandır:",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "journal_waypoint_shownearest",
+      "source_hash": "0x7770A5F4",
+      "source": "Nearest Objective Only",
+      "target": "Yalnızca En Yakın Hedef",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_necklace",
+      "source_hash": "0x78FC3828",
+      "source": "Necklace",
+      "target": "Kolye",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "journal_noobjective",
+      "source_hash": "0xD1F9095B",
+      "source": "No Objective",
+      "target": "Hedef Yok",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_norecipeselected",
+      "source_hash": "0xA496CD3C",
+      "source": "No Recipe Selected",
+      "target": "Tarif Seçilmedi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "weightclass_none",
+      "source_hash": "0xE4F37E55",
+      "source": "No impact on your movement speed.",
+      "target": "Hareket hızına etkisi yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_norecipefound",
+      "source_hash": "0xC88C22C1",
+      "source": "No recipes found with the current filter.",
+      "target": "Mevcut filtreyle tarif bulunamadı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "health_hunger_title_default",
+      "source_hash": "0x1DF57001",
+      "source": "Not Hungry",
+      "target": "Aç Değil",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "health_thirst_title_default",
+      "source_hash": "0xF90B2F0C",
+      "source": "Not Thirsty",
+      "target": "Susamamış",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "health_tired_title_default",
+      "source_hash": "0xD72EBCAF",
+      "source": "Not Tired",
+      "target": "Yorgun Değil",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "health_continence_title_default",
+      "source_hash": "0xE100091F",
+      "source": "Nothing Urgent",
+      "target": "Acil Bir Şey Yok",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "trading_outofstock",
+      "source_hash": "0xF0CC6774",
+      "source": "OUT OF STOCK",
+      "target": "STOKTA YOK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_shield",
+      "source_hash": "0x13E09894",
+      "source": "Off-Hand Armament",
+      "target": "İkinci El Silahı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_coop_only",
+      "source_hash": "0x0066CEB4",
+      "source": "Only useful during co-operative play",
+      "target": "Yalnızca eşli oyunda işe yarar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "popup_openjournal",
+      "source_hash": "0xD13BE516",
+      "source": "Open Journal",
+      "target": "Günlüğü Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "pockets",
+      "source_hash": "0x7D79BD0E",
+      "source": "POCKETS",
+      "target": "CEPLER",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "research_potentialitems",
+      "source_hash": "0xFF110767",
+      "source": "POTENTIAL RECIPE ITEMS",
+      "target": "OLASI TARİF EŞYALARI",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_returntoprevious",
+      "source_hash": "0x98773E54",
+      "source": "PREVIOUS RECIPE",
+      "target": "ÖNCEKİ TARİF",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "equipslot_pager",
+      "source_hash": "0x4835CFE7",
+      "source": "Pager",
+      "target": "Çağrı Cihazı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "tooltip_paintable",
+      "source_hash": "0xB22E41B6",
+      "source": "Paintable",
+      "target": "Boyanabilir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_pinrecipe",
+      "source_hash": "0xFD02D64C",
+      "source": "Pin Recipe to HUD",
+      "target": "Tarifi Ekrana Sabitle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemmenu_place",
+      "source_hash": "0x75F139E1",
+      "source": "Place in Container",
+      "target": "Kaba Koy",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemmenu_place_inventory",
+      "source_hash": "0x448DFE96",
+      "source": "Place in Inventory",
+      "target": "Envantere Koy",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_upgradebench_slottooltip",
+      "source_hash": "0xAFAAF51B",
+      "source": "Place item here",
+      "target": "Eşyayı buraya koy",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_possibleresources",
+      "source_hash": "0x3A9E0B9D",
+      "source": "Possible Resources",
+      "target": "Olası Kaynaklar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemmenu_pouronground",
+      "source_hash": "0xD0827279",
+      "source": "Pour on Ground",
+      "target": "Yere Dök",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "clickslot_craftitem",
+      "source_hash": "0x93BFD869",
+      "source": "Press to craft item.",
+      "target": "Eşyayı üretmek için bas.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "clickslot_destroyitem",
+      "source_hash": "0xD0636E35",
+      "source": "Press to destroy item.",
+      "target": "Eşyayı yok etmek için bas.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "clickslot_dropitem",
+      "source_hash": "0x3B1E0079",
+      "source": "Press to drop item.",
+      "target": "Eşyayı bırakmak için bas.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "clickslot_takeitem",
+      "source_hash": "0x27EFD8B6",
+      "source": "Press to take item.",
+      "target": "Eşyayı almak için bas.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "clickslot_useitem",
+      "source_hash": "0xE56680DB",
+      "source": "Press to use item.",
+      "target": "Eşyayı kullanmak için bas.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_clickrecipe",
+      "source_hash": "0x00322C8E",
+      "source": "Press to view recipe.",
+      "target": "Tarifi görmek için bas.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "hotkey_quicktransfer",
+      "source_hash": "0x95BB0E36",
+      "source": "Quick-Transfer",
+      "target": "Hızlı Aktarım",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "container_rename_title",
+      "source_hash": "0x95467E82",
+      "source": "RENAME CONTAINER",
+      "target": "KABI YENİDEN ADLANDIR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_rename_title",
+      "source_hash": "0x08E3F801",
+      "source": "RENAME CRAFTING BENCH",
+      "target": "ÜRETİM TEZGÂHINI YENİDEN ADLANDIR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "repair_title",
+      "source_hash": "0xEFE4B2CD",
+      "source": "REPAIR & SALVAGE",
+      "target": "ONARIM VE HURDA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_benchrequired",
+      "source_hash": "0x86927491",
+      "source": "REQUIRES POWERED\r\n{BENCH}",
+      "target": "GÜÇ BAĞLI ŞU GEREKLİ:\r\n{BENCH}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemmenu_rechargefieldbattery",
+      "source_hash": "0xDBC87A6D",
+      "source": "Recharge with Field Battery",
+      "target": "Saha Bataryası ile Şarj Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "fishingrod_reelspeed",
+      "source_hash": "0xF845499D",
+      "source": "Reeling Speed: {0}",
+      "target": "Sarma Hızı: {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "traitslot_fridge",
+      "source_hash": "0xC7EA2639",
+      "source": "Refrigerated Slot",
+      "target": "Soğutuculu Yuva",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_removefromfav",
+      "source_hash": "0x31756068",
+      "source": "Remove from Favorites",
+      "target": "Favorilerden Çıkar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_buffremove",
+      "source_hash": "0x1678D86F",
+      "source": "Removes: {1}",
+      "target": "Kaldırır: {1}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemmenu_repairducttape",
+      "source_hash": "0x588B1DBB",
+      "source": "Repair with Duct Tape",
+      "target": "Tamir Bandı ile Onar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "itemtooltip_bakingrequirement",
+      "source_hash": "0x2761B3CC",
+      "source": "Requires baking in an oven.",
+      "target": "Fırında pişirilmeyi gerektirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_icon_popup_resources",
+      "source_hash": "0xD3E8B598",
+      "source": "Resources & Sub-Components",
+      "target": "Kaynaklar ve Alt Bileşenler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_pager_description",
+      "source_hash": "0xD196990A",
+      "source": "Reveal your location to other scientists",
+      "target": "Konumunu diğer bilim insanlarına bildir",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "research_microscope_instructions",
+      "source_hash": "0x988D111A",
+      "source": "Rotate to change focus. Change lens to find the right focus window.",
+      "target": "Odağı değiştirmek için döndür. Doğru odak penceresini bulmak için lensi değiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "scrap_item",
+      "source_hash": "0xBECD1109",
+      "source": "SCRAP ITEM",
+      "target": "EŞYAYI PARÇALA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "armorstand_selectpose",
+      "source_hash": "0xD856DE2B",
+      "source": "SELECT A POSE",
+      "target": "BİR POZ SEÇ",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_showbenchrecipes",
+      "source_hash": "0xCA651B66",
+      "source": "SHOW BENCH RECIPES",
+      "target": "TEZGÂH TARİFLERİNİ GÖSTER",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "crafting_showunavailable",
+      "source_hash": "0x6814616F",
+      "source": "SHOW UNAVAILABLE",
+      "target": "MEVCUT OLMAYANLARI GÖSTER",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_sort",
+      "source_hash": "0x1CB1730C",
+      "source": "SORT",
+      "target": "SIRALA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_sort_name",
+      "source_hash": "0x462F85B4",
+      "source": "SORT: NAME",
+      "target": "SIRALA: AD",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_sort_type",
+      "source_hash": "0xB911BEFE",
+      "source": "SORT: TYPE",
+      "target": "SIRALA: TÜR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_sort_weight",
+      "source_hash": "0x284A8623",
+      "source": "SORT: WEIGHT",
+      "target": "SIRALA: AĞIRLIK",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "splitstack_title",
+      "source_hash": "0xCAABE009",
+      "source": "SPLIT ITEM STACK",
+      "target": "YIĞINI BÖL",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "skills_statistics",
+      "source_hash": "0x8C1C677B",
+      "source": "STATISTICS",
+      "target": "İSTATİSTİKLER",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "health_status",
+      "source_hash": "0x42AE5D1C",
+      "source": "STATUS",
+      "target": "DURUM",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_storeall",
+      "source_hash": "0x2C683452",
+      "source": "STORE ALL",
+      "target": "TÜMÜNÜ DEPOLA",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Inventory",
+      "key": "inventory_storealltype",
+      "source_hash": "0x06141B85",
+      "source": "STORE ALL OF SAME TYPE",
+      "target": "AYNI TÜRDEKİLERİ DEPOLA",
+      "status": "translated"
+    }
+  ]
+}

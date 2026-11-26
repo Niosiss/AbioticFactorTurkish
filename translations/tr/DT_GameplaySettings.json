@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_GameplaySettings",
+  "namespace": "DT_GameplaySettings",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "DebugCamcorderShake_DisplayDescription",
+      "source_hash": "0x131CE84A",
+      "source": "Alter the camcorder cheat shake. 1.0 is default.",
+      "target": "Kamera hilesi sarsıntısını değiştir. Varsayılan değer 1.0'dır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "AnalyticsEnabled_SubCategory",
+      "source_hash": "0xBEE5AE9D",
+      "source": "Analytics",
+      "target": "Analitik",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "NATType_Options_Index0_Label",
+      "source_hash": "0xACAF89BF",
+      "source": "Automatic",
+      "target": "Otomatik",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "NATType_DisplayDescription",
+      "source_hash": "0xB0DA34D2",
+      "source": "Controls whether or not online servers are used to help connect when a host has a strict NAT Type. This is best used if you are experiencing issues joining other scientists.\r\n\r\nOptions:\r\n- Automatic\r\nAutomatically find the best setting for the network\r\n- Force Direct Connection\r\nForces direction connection to players, without any network relay\r\n- Force Server Relay\r\nUse this setting if you have trouble hosting or connecting with friends, e.g. Faraday Error\r\n\r\nAll scientists should set these to the same setting for best results, e.g. Force Server Relay",
+      "target": "Katı NAT Türüne sahip bir sunucuya bağlanırken çevrimiçi sunucuların kullanılıp kullanılmayacağını kontrol eder. Diğer bilim insanlarına katılırken sorun yaşıyorsan bu ayarı kullanman önerilir.\r\n\r\nSeçenekler:\r\n- Otomatik\r\nAğ için en iyi ayarı otomatik olarak bulur\r\n- Doğrudan Bağlantıyı Zorla\r\nHerhangi bir ağ aktarımı olmadan oyunculara doğrudan bağlantı kurmaya zorlar\r\n- Sunucu Aktarımını Zorla\r\nArkadaşlarınla oyun kurarken veya bağlanırken sorun yaşıyorsan (ör. Faraday Hatası) bu ayarı kullan\r\n\r\nEn iyi sonuçlar için tüm bilim insanları aynı ayarı (ör. Sunucu Aktarımını Zorla) seçmelidir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "ShowHomeWaypoints_DisplayName",
+      "source_hash": "0x84300E4A",
+      "source": "Crafting Bench Waypoint",
+      "target": "Üretim Tezgâhı İşareti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "Crossplay_DisplayName",
+      "source_hash": "0x62C0AF83",
+      "source": "Crossplay",
+      "target": "Çapraz Platform",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "DebugCamcorderShake_DisplayName",
+      "source_hash": "0x9626C81F",
+      "source": "Debug Camcorder Shake Amount",
+      "target": "Hata Ayıklama Kamera Sarsıntısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "DisableThirdPersonEmotes_DisplayName",
+      "source_hash": "0x54380197",
+      "source": "Disable 3rd Person Emotes",
+      "target": "3. Şahıs İfadelerini Devre Dışı Bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "EnableBloodSplatters_DisplayName",
+      "source_hash": "0xE7B9E058",
+      "source": "Enable Blood Splatters",
+      "target": "Kan Lekelerini Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "Crossplay_DisplayDescription",
+      "source_hash": "0xCFD72F1B",
+      "source": "Enable or disable crossplay",
+      "target": "Çapraz platform özelliğini etkinleştir veya devre dışı bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "Mods_DisplayDescription",
+      "source_hash": "0x511BD3D9",
+      "source": "Enable or disable mod support",
+      "target": "Mod desteğini etkinleştir veya devre dışı bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "FieldOfView_DisplayName",
+      "source_hash": "0x8EEFB1DD",
+      "source": "Field of View",
+      "target": "Görüş Alanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "NATType_Options_Index1_Label",
+      "source_hash": "0x8411CC8A",
+      "source": "Force Direct Connection",
+      "target": "Doğrudan Bağlantıyı Zorla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "NATType_Options_Index2_Label",
+      "source_hash": "0x44910A06",
+      "source": "Force Server Relay",
+      "target": "Sunucu Aktarımını Zorla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "LowPower_SubCategory",
+      "source_hash": "0x906DDBC9",
+      "source": "Gameplay",
+      "target": "Oynanış",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "VRR_SubCategory",
+      "source_hash": "0x906DDBC9",
+      "source": "Gameplay",
+      "target": "Oynanış",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "ShowHardwareCursor_DisplayName",
+      "source_hash": "0x6885FD8E",
+      "source": "Hardware Cursor",
+      "target": "Donanım İmleci",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "MouseSmoothing_DisplayDescription",
+      "source_hash": "0x1EAE26C2",
+      "source": "If enabled, looking and aiming with the mouse will have some smoothing applied to it.",
+      "target": "Etkinleştirilirse fareyle bakma ve nişan alma hareketlerine yumuşatma uygulanır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "ShowHomeWaypoints_DisplayDescription",
+      "source_hash": "0x6C74BB78",
+      "source": "If true, this option will show the nearest Crafting Bench waypoint. (Quest waypoints can be adjusted in the Player Journal.)",
+      "target": "Etkinleştirilirse en yakın Üretim Tezgâhı işaretini gösterir. (Görev işaretleri Oyuncu Günlüğü'nden ayarlanabilir.)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "InventoryBlur_DisplayName",
+      "source_hash": "0x71DA2941",
+      "source": "Inventory Background Blur",
+      "target": "Envanter Arka Plan Bulanıklığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "LowPower_DisplayName",
+      "source_hash": "0xCDD3B594",
+      "source": "Low Power Mode",
+      "target": "Düşük Güç Modu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "DebugCamcorderShake_SubCategory",
+      "source_hash": "0x6C25E431",
+      "source": "Main",
+      "target": "Genel",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "Mods_SubCategory",
+      "source_hash": "0x6C25E431",
+      "source": "Main",
+      "target": "Genel",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "NPCMergeDelay_SubCategory",
+      "source_hash": "0x6C25E431",
+      "source": "Main",
+      "target": "Genel",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "NPCMeshMerge_SubCategory",
+      "source_hash": "0x6C25E431",
+      "source": "Main",
+      "target": "Genel",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "Mods_DisplayName",
+      "source_hash": "0xBC62ADBC",
+      "source": "Mods",
+      "target": "Modlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "MouseSmoothing_DisplayName",
+      "source_hash": "0xA08A54D9",
+      "source": "Mouse Smoothing",
+      "target": "Fare Yumuşatma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "NATType_DisplayName",
+      "source_hash": "0x5EF70EBC",
+      "source": "NAT Type Compatibility",
+      "target": "NAT Türü Uyumluluğu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "NPCMergeDelay_DisplayName",
+      "source_hash": "0x43E5C8A8",
+      "source": "NPC Merge Delay",
+      "target": "NPC Birleştirme Gecikmesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "NPCMeshMerge_DisplayName",
+      "source_hash": "0x9CCD1A38",
+      "source": "NPC Mesh Merge",
+      "target": "NPC Model Birleştirme",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "AnalyticsEnabled_DisplayDescription",
+      "source_hash": "0x321DD9DC",
+      "source": "Opt-in to send anonymous (non-identifying) gameplay data to the help the developers improve the game.",
+      "target": "Geliştiricilerin oyunu iyileştirmesine yardımcı olmak için anonim (kimlik belirtmeyen) oynanış verileri göndermeyi kabul et.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "AnalyticsEnabled_DisplayName",
+      "source_hash": "0xA90D5122",
+      "source": "Send Data to Developers",
+      "target": "Geliştiricilere Veri Gönder",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "FieldOfView_DisplayDescription",
+      "source_hash": "0x62756AA5",
+      "source": "Set the default horizontal field of view of your camera.",
+      "target": "Kameranın varsayılan yatay görüş alanını ayarla.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "LowPower_DisplayDescription",
+      "source_hash": "0x7C66250F",
+      "source": "Sets a lower quality visual mode that aims to reduce the power consumption of the device.",
+      "target": "Cihazın güç tüketimini azaltmayı amaçlayan daha düşük kaliteli bir görsel mod ayarlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "VRR_DisplayDescription",
+      "source_hash": "0xA535B26F",
+      "source": "Sets a lower resolution visual mode that runs at as high a framerate as possible.  This works best paired with VRR.",
+      "target": "Mümkün olan en yüksek kare hızında çalışan daha düşük çözünürlüklü bir görsel mod ayarlar. En iyi VRR ile birlikte çalışır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "DisableThirdPersonEmotes_DisplayDescription",
+      "source_hash": "0x187E2F66",
+      "source": "Setting this option to true will result in emotes remaining in the first person camera and may make it more difficult to tell when you're performing an emote.",
+      "target": "Bu seçeneği etkinleştirmek ifadelerin birinci şahıs kamerasında kalmasına neden olur ve bir ifade yaptığını anlamayı zorlaştırabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "DurabilityCrosshair_DisplayName",
+      "source_hash": "0x81D09A04",
+      "source": "Show Durability Crosshair",
+      "target": "Sağlamlık Nişangâhını Göster",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "TemperatureCelsius_DisplayDescription",
+      "source_hash": "0x3B9A4814",
+      "source": "Show temperatures in Celsius instead of the default Fahrenheit.",
+      "target": "Sıcaklıkları varsayılan Fahrenheit yerine Santigrat cinsinden göster.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "TemperatureCelsius_DisplayName",
+      "source_hash": "0xB3245E64",
+      "source": "Temperature In Celsius",
+      "target": "Santigrat Sıcaklık Birimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "InventoryBlur_DisplayDescription",
+      "source_hash": "0x5C902FED",
+      "source": "This slider will adjust how blurry the background is for the inventory. Lowering this may increase performance and improve visibility while in your inventory, but may make text more difficult to read.",
+      "target": "Bu kaydırıcı, envanter arka planının ne kadar bulanık olacağını ayarlar. Bunu düşürmek performansı artırabilir ve envanterdeyken görünürlüğü iyileştirebilir ancak metinlerin okunmasını zorlaştırabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "Use24Hour_DisplayName",
+      "source_hash": "0x90502622",
+      "source": "Use 24 Hour Time",
+      "target": "24 Saat Biçimini Kullan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "ShowHardwareCursor_DisplayDescription",
+      "source_hash": "0x37798347",
+      "source": "Use a hardware cursor instead of software cursor. If you are experiencing sluggish cursor movement, this will change it to be more responsive, but may reduce some visual functionality or effects.",
+      "target": "Yazılım imleci yerine donanım imleci kullanır. İmleç hareketinde gecikme yaşıyorsan bu ayar tepki hızını artırır ancak bazı görsel işlevleri veya efektleri azaltabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "VOIPSpeakerOnHUD_DisplayName",
+      "source_hash": "0xF7DD7035",
+      "source": "VOIP Speaker on HUD",
+      "target": "HUD'da VOIP Konuşmacısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "VRR_DisplayName",
+      "source_hash": "0x9917675D",
+      "source": "Variable High Framerate Mode",
+      "target": "Değişken Yüksek Kare Hızı Modu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "Use24Hour_DisplayDescription",
+      "source_hash": "0xD949BEB3",
+      "source": "When available, clocks (such as the player wristwatch) will appear using 24 hour time instead of 12 hour time.",
+      "target": "Mümkün olduğunda saatler (oyuncu kol saati gibi) 12 saatlik biçim yerine 24 saatlik biçimde görünür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "DurabilityCrosshair_DisplayDescription",
+      "source_hash": "0x454311CF",
+      "source": "When low on durability, a bar will temporarily pop up near your crosshair showing your item's low durability state.",
+      "target": "Sağlamlık azaldığında, nişangâhının yanında eşyanın düşük sağlamlık durumunu gösteren geçici bir çubuk belirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "EnableBloodSplatters_DisplayDescription",
+      "source_hash": "0x7313BCC8",
+      "source": "When possible, reduce the number of blood splatter in the environment. This will not always remove every case of blood or blood splatter, and is not retroactive.",
+      "target": "Mümkün olduğunda çevredeki kan lekesi sayısını azaltır. Bu, her kan veya kan lekesi durumunu kaldırmaz ve geriye dönük işlemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_GameplaySettings",
+      "key": "VOIPSpeakerOnHUD_DisplayDescription",
+      "source_hash": "0x464FE4B6",
+      "source": "Whether or not to show the name of other scientists speaking over VOIP. This does not hide the NPC dialog indicator.",
+      "target": "VOIP üzerinden konuşan diğer bilim insanlarının adlarının gösterilip gösterilmeyeceğini belirler. Bu, NPC diyalog göstergesini gizlemez.",
+      "status": "translated"
+    }
+  ]
+}

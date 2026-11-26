@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_ArmorStandPose",
+  "namespace": "DT_ArmorStandPose",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_ArmorStandPose",
+      "key": "pose_crossedarms_Pose_Name",
+      "source_hash": "0x4B259A2B",
+      "source": "Crossed",
+      "target": "Kollar Kavuşuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ArmorStandPose",
+      "key": "pose_fistup_Pose_Name",
+      "source_hash": "0x66650C1B",
+      "source": "Fist Up",
+      "target": "Yumruk Havada",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ArmorStandPose",
+      "key": "pose_chinthink_Pose_Name",
+      "source_hash": "0xC2472507",
+      "source": "Ponder",
+      "target": "Düşünce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ArmorStandPose",
+      "key": "pose_pounce_Pose_Name",
+      "source_hash": "0x9F2DBEE4",
+      "source": "Pounce",
+      "target": "Atılma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ArmorStandPose",
+      "key": "pose_shrug_Pose_Name",
+      "source_hash": "0xB5208099",
+      "source": "Shrug",
+      "target": "Omuz Silkme",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ArmorStandPose",
+      "key": "pose_idle_Pose_Name",
+      "source_hash": "0xAAA97923",
+      "source": "Standing",
+      "target": "Ayakta",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ArmorStandPose",
+      "key": "pose_default_Pose_Name",
+      "source_hash": "0x83652D0E",
+      "source": "T-Pose",
+      "target": "T-Pozu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ArmorStandPose",
+      "key": "pose_wave_Pose_Name",
+      "source_hash": "0x0C2BC405",
+      "source": "Wave",
+      "target": "El Sallama",
+      "status": "translated"
+    }
+  ]
+}

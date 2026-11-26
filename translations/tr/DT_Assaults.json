@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_Assaults",
+  "namespace": "DT_Assaults",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_groupe_AssaultStartedText",
+      "source_hash": "0x24E330BE",
+      "source": "A cold wind blows through…",
+      "target": "İçeriden soğuk bir rüzgâr esiyor…",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_lamogifrenzy_AssaultWarningText",
+      "source_hash": "0xDB6F2EF5",
+      "source": "A digital corruption...",
+      "target": "Dijital bir bozulma...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_pestfrenzy_electro_AssaultStartedText",
+      "source_hash": "0xAE141368",
+      "source": "A frenzy!",
+      "target": "Bir çılgınlık!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_pestfrenzy_volatile_AssaultStartedText",
+      "source_hash": "0xAE141368",
+      "source": "A frenzy!",
+      "target": "Bir çılgınlık!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_witchhunt_AssaultStartedText",
+      "source_hash": "0x544FC26F",
+      "source": "A hex upon your house.",
+      "target": "Evinin üzerine bir büyü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_larva_AssaultWarningText",
+      "source_hash": "0xABB24A6D",
+      "source": "A putrid smell...",
+      "target": "Çürümüş bir koku...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_corruptbot_AssaultStartedText",
+      "source_hash": "0xFCA4005C",
+      "source": "An abnormal presence…",
+      "target": "Anormal bir varlık…",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_mages_AssaultStartedText",
+      "source_hash": "0xE5230DD4",
+      "source": "Something arcane tingles your senses…",
+      "target": "Gizemli bir şey duyularını gıdıklıyor…",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_gkheavy_AssaultStartedText",
+      "source_hash": "0xB35F9B25",
+      "source": "The bones are cast.",
+      "target": "Zarlar atıldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_gksquad_AssaultStartedText",
+      "source_hash": "0xB35F9B25",
+      "source": "The bones are cast.",
+      "target": "Zarlar atıldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_lamogifrenzy_AssaultStartedText",
+      "source_hash": "0x2F7794F1",
+      "source": "The bytes are all wrong.",
+      "target": "Baytların hepsi bozuk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Assaults",
+      "key": "assault_larva_AssaultStartedText",
+      "source_hash": "0xB4126FC7",
+      "source": "The hive is angry!",
+      "target": "Kovan öfkeli!",
+      "status": "translated"
+    }
+  ]
+}

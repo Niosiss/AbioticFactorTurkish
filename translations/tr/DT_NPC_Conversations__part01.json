@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_NPC_Conversations__part01",
+  "namespace": "DT_NPC_Conversations",
+  "part": 1,
+  "entries": [
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Abe_Offices_NPCName",
+      "source_hash": "0x4E259D07",
+      "source": "Abe",
+      "target": "Abe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "DAMS_Abe_NPCName",
+      "source_hash": "0x4E259D07",
+      "source": "Abe",
+      "target": "Abe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "DAMS_Abe_SpillwayOpen_NPCName",
+      "source_hash": "0x4E259D07",
+      "source": "Abe",
+      "target": "Abe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "LABS_Abe_AfterTurrets_NPCName",
+      "source_hash": "0x4E259D07",
+      "source": "Abe",
+      "target": "Abe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "LABS_Abe_NPCName",
+      "source_hash": "0x4E259D07",
+      "source": "Abe",
+      "target": "Abe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Labs_Abe_Pest_NPCName",
+      "source_hash": "0x4E259D07",
+      "source": "Abe",
+      "target": "Abe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_Abe_NPCName",
+      "source_hash": "0x4E259D07",
+      "source": "Abe",
+      "target": "Abe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Residences_Abe_Melted_NPCName",
+      "source_hash": "0x4E259D07",
+      "source": "Abe",
+      "target": "Abe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Residences_Abe_NPCName",
+      "source_hash": "0x4E259D07",
+      "source": "Abe",
+      "target": "Abe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "OFFICE_Alice_NPCName",
+      "source_hash": "0x264EA862",
+      "source": "Alice",
+      "target": "Alice",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Interfector_01_NPCName",
+      "source_hash": "0x9F5135D0",
+      "source": "B'hali",
+      "target": "B'hali",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_ActivateDevice_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_Bandaging_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_CompleteTutorial_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_Crafting_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_MoveToNextRoom_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_Net_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_PlugInDevice_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_Research_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_SmashCrate_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_Stomp_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_Throwing_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_UseScrewdriver_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Guard_3_Welcome_NPCName",
+      "source_hash": "0x46508DE0",
+      "source": "Bruce",
+      "target": "Bruce",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "SEC_CelineAhmed_2_NPCName",
+      "source_hash": "0x3B8C04D1",
+      "source": "Celine",
+      "target": "Celine",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "SEC_CelineAhmed_NPCName",
+      "source_hash": "0x3B8C04D1",
+      "source": "Celine",
+      "target": "Celine",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Chieftain_End_NPCName",
+      "source_hash": "0x83A965F0",
+      "source": "Chieftain of the Unlost",
+      "target": "Kaybolmayanlar Şefi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_ClericusArtem_01_NPCName",
+      "source_hash": "0x708A6482",
+      "source": "Clericus Artem",
+      "target": "Clericus Artem",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_ClericusArtem_02_NPCName",
+      "source_hash": "0x708A6482",
+      "source": "Clericus Artem",
+      "target": "Clericus Artem",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_ClericusArtem_03_NPCName",
+      "source_hash": "0x708A6482",
+      "source": "Clericus Artem",
+      "target": "Clericus Artem",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Winter_Penny_02_NPCName",
+      "source_hash": "0xD7160370",
+      "source": "Commander Fili",
+      "target": "Komutan Fili",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Winter_Penny_NPCName",
+      "source_hash": "0xD7160370",
+      "source": "Commander Fili",
+      "target": "Komutan Fili",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_CKCore_NPCName",
+      "source_hash": "0x53466BF8",
+      "source": "Core",
+      "target": "Core",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_Douglas_01_NPCName",
+      "source_hash": "0xB8A4BBD0",
+      "source": "Douglas",
+      "target": "Douglas",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MF_Douglas_02_NPCName",
+      "source_hash": "0xB8A4BBD0",
+      "source": "Douglas",
+      "target": "Douglas",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_Douglas_NPCName",
+      "source_hash": "0xB8A4BBD0",
+      "source": "Douglas",
+      "target": "Douglas",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "LABS_Cahn_Contained_01_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "LABS_Cahn_Freed_01_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "REACTORS_Cahn_Entry_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "REACTORS_Cahn_Platform1_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Cahn_DarkLens_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Cahn_Res_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Cahn_SouthIsland_Bossfight_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Cahn_SouthIsland_PostBoss_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Cahn_SouthIsland_PreBoss_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "SECURITY_Cahn_1_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "SECURITY_Cahn_2_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "SHADOWGATE_Cahn_02_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "SHADOWGATE_Cahn_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Security_Cahn_03_NPCName",
+      "source_hash": "0xB4BDA2E7",
+      "source": "Dr. Cahn",
+      "target": "Dr. Cahn",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Chef_Trader_NPCName",
+      "source_hash": "0x2D01C5AE",
+      "source": "Dr. Carson",
+      "target": "Dr. Carson",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Alps_Dupont_02_NPCName",
+      "source_hash": "0xCF8E80DE",
+      "source": "Dr. Dupont",
+      "target": "Dr. Dupont",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Alps_Dupont_NPCName",
+      "source_hash": "0xCF8E80DE",
+      "source": "Dr. Dupont",
+      "target": "Dr. Dupont",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Train_Scientist_NPCName",
+      "source_hash": "0xA699141F",
+      "source": "Dr. Hammond",
+      "target": "Dr. Hammond",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "SG_Harkness_01_NPCName",
+      "source_hash": "0x65744F09",
+      "source": "Dr. Harkness",
+      "target": "Dr. Harkness",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "SG_Harkness_02_NPCName",
+      "source_hash": "0x65744F09",
+      "source": "Dr. Harkness",
+      "target": "Dr. Harkness",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_DrHill_01_NPCName",
+      "source_hash": "0xC62939D5",
+      "source": "Dr. Hill",
+      "target": "Dr. Hill",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_DrHill_02_NPCName",
+      "source_hash": "0xC62939D5",
+      "source": "Dr. Hill",
+      "target": "Dr. Hill",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_DrHill_03_NPCName",
+      "source_hash": "0xC62939D5",
+      "source": "Dr. Hill",
+      "target": "Dr. Hill",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_DrHill_04_NPCName",
+      "source_hash": "0xC62939D5",
+      "source": "Dr. Hill",
+      "target": "Dr. Hill",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Reactors_DrHill_05_NPCName",
+      "source_hash": "0xC62939D5",
+      "source": "Dr. Hill",
+      "target": "Dr. Hill",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "DAMS_SwimInstructor_NPCName",
+      "source_hash": "0xD7696099",
+      "source": "Dr. Hoff",
+      "target": "Dr. Hoff",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Houston_NPCName",
+      "source_hash": "0xA18C665B",
+      "source": "Dr. Houston",
+      "target": "Dr. Houston",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Encounter_01_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Encounter_02_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Encounter_03_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Encounter_04.5_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Encounter_04_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Radio_JammerDestroyed_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Radio_RadarDish_01_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Radio_RadarDish_02_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Radio_Substation_01_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Radio_Substation_02_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Radio_UFOAbduction_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "MX_Hud_Radio_UFOAppears_NPCName",
+      "source_hash": "0xE7222D9F",
+      "source": "Dr. Hud",
+      "target": "Dr. Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Jager_DoorOpen_NPCName",
+      "source_hash": "0x3B038E37",
+      "source": "Dr. Jager",
+      "target": "Dr. Jager",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Jager_NPCName",
+      "source_hash": "0x3B038E37",
+      "source": "Dr. Jager",
+      "target": "Dr. Jager",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Jager_Panic_NPCName",
+      "source_hash": "0x3B038E37",
+      "source": "Dr. Jager",
+      "target": "Dr. Jager",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "ANTEVERSE_C_ManseHologram_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Intro_Manse_OrdoContainment_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "LABS_Containment_RT_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "LABS_Pens_RT_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_AG_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_AW_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_AW_03_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_A_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_A_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Ab_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Af_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Art_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_As_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_As_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_As_03_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Ass_04_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Athresh_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Bv_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_C_03_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_C_04_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_CaptiveGod_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Cb_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Cb_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Cb_03_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Cn_05_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Cp_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Cp_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Cp_03_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Cp_04_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_DL_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_DL_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_DL_03_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_DWB_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_DWB_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Dbr_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_EndPortal_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Ex_05_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Ex_2_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Ex_3_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_ExorVillage_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_F_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_F_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_GK2_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_GK3_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_GK_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_GM_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_GM_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_GM_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Gc_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Hat_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Kc_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Ldg_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Lk_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Lk_03_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Lk_04_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Mdr_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_ND_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_ND_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Or_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Or_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Or_03_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Or_04_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Or_05_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Pe_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Pe_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Pr_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Ps_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Ps_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Pw_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Rc_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Ref_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Rp_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Rp_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Rv_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Sg_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Shd_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Ss_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Ss_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_TI_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_TT_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_TT_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_TT_03_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_TT_04_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_T_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_T_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Tbr_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Th_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_ToB_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Tr_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Tr_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Vol_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Vol_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Vol_04_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Vr_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_WRb_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_X_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_X_04_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Xv_2_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Yt_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Yt_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Z_01_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Z_02_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Z_03_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Manse_Z_04_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "PLANT_ManseHologram_NPCName",
+      "source_hash": "0x30F445BF",
+      "source": "Dr. Manse",
+      "target": "Dr. Manse",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Silo_3_Scientist_2_NPCName",
+      "source_hash": "0x4CCA7766",
+      "source": "Dr. Mayfield",
+      "target": "Dr. Mayfield",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Silo_3_Scientist_NPCName",
+      "source_hash": "0x4CCA7766",
+      "source": "Dr. Mayfield",
+      "target": "Dr. Mayfield",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "DAMS_Elwyn_Pumps_NPCName",
+      "source_hash": "0xD33818F7",
+      "source": "Dr. Newman",
+      "target": "Dr. Newman",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Dams_Elwyn_SpillwayOpen_NPCName",
+      "source_hash": "0xD33818F7",
+      "source": "Dr. Newman",
+      "target": "Dr. Newman",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "LABS_Elanor_NPCName",
+      "source_hash": "0xD33818F7",
+      "source": "Dr. Newman",
+      "target": "Dr. Newman",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Labs_Elanor_02_NPCName",
+      "source_hash": "0xD33818F7",
+      "source": "Dr. Newman",
+      "target": "Dr. Newman",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Newman_NPCName",
+      "source_hash": "0xD33818F7",
+      "source": "Dr. Newman",
+      "target": "Dr. Newman",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "LABS_AdjustWing_RT_01_NPCName",
+      "source_hash": "0x0CE347C4",
+      "source": "Dr. Pendleton",
+      "target": "Dr. Pendleton",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Labs_Petra_Tara_NPCName",
+      "source_hash": "0xB1E072A2",
+      "source": "Dr. Peters",
+      "target": "Dr. Peters",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "DAMS_Quercy_NPCName",
+      "source_hash": "0x3F60C60D",
+      "source": "Dr. Quercy",
+      "target": "Dr. Quercy",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Dr_Regal_Offices_NPCName",
+      "source_hash": "0xA6A39171",
+      "source": "Dr. Regal",
+      "target": "Dr. Regal",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Canaan_Witch_NPCName",
+      "source_hash": "0xCF940CF7",
+      "source": "Dr. Riggs",
+      "target": "Dr. Riggs",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Riggs_Endgame_NPCName",
+      "source_hash": "0xCF940CF7",
+      "source": "Dr. Riggs",
+      "target": "Dr. Riggs",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Riggs_Holo_BotanicalWing_NPCName",
+      "source_hash": "0xCF940CF7",
+      "source": "Dr. Riggs",
+      "target": "Dr. Riggs",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Res_Riggs_Mall_NPCName",
+      "source_hash": "0xCF940CF7",
+      "source": "Dr. Riggs",
+      "target": "Dr. Riggs",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Riggs_Holo_Salem_01_NPCName",
+      "source_hash": "0xCF940CF7",
+      "source": "Dr. Riggs",
+      "target": "Dr. Riggs",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPC_Conversations",
+      "key": "Dr_Roberts_NPCName",
+      "source_hash": "0x6CBCF84A",
+      "source": "Dr. Roberts",
+      "target": "Dr. Roberts",
+      "status": "translated"
+    }
+  ]
+}

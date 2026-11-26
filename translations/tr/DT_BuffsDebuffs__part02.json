@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_BuffsDebuffs__part02",
+  "namespace": "DT_BuffsDebuffs",
+  "part": 2,
+  "entries": [
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_HealingSuitcase_DisplayName",
+      "source_hash": "0x76940415",
+      "source": "Healing Suitcase",
+      "target": "İyileştirme Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_MushroomHelmet_TooltipText_Apply",
+      "source_hash": "0x7FDC1A62",
+      "source": "Healing is further increased while sitting.",
+      "target": "Otururken iyileşme daha da artar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SyringeHeal_TooltipText_Apply",
+      "source_hash": "0x121AB713",
+      "source": "Heals slowly over a period of time.",
+      "target": "Zamanla yavaşça iyileştirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Healing_TooltipText_Apply",
+      "source_hash": "0xE506E0EB",
+      "source": "Heals you over time.",
+      "target": "Seni zamanla iyileştirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SyringeHeal_DisplayName",
+      "source_hash": "0xDD4F10D7",
+      "source": "Health Syringe",
+      "target": "Sağlık Şırıngası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RapidHealthRegen_T2_DisplayName",
+      "source_hash": "0x7021FC8B",
+      "source": "Healthy-Ish Bite",
+      "target": "Sağlıklı Gibi Lokma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_HeartyBite_DisplayName",
+      "source_hash": "0xEEA57777",
+      "source": "Hearty Bite",
+      "target": "Doyurucu Lokma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_HeatStroke_Reduced_T1_DisplayName",
+      "source_hash": "0x0638B5E3",
+      "source": "Heat Exhaustion",
+      "target": "Sıcak Bitkinliği",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_HeatStroke_DisplayName",
+      "source_hash": "0x74B96AC1",
+      "source": "Heatstroke",
+      "target": "Sıcak Çarpması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_HeavyLoad1_DisplayName",
+      "source_hash": "0x1FD148C5",
+      "source": "Heavy Load",
+      "target": "Ağır Yük",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_HeightenedSenses_DisplayName",
+      "source_hash": "0x906FCFBE",
+      "source": "Heightened Senses",
+      "target": "Keskinleşmiş Duyular",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_HexMerchant_DisplayName",
+      "source_hash": "0x49C7AB1F",
+      "source": "Hex Merchant",
+      "target": "Efsun Tüccarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_HexSet_Half_DisplayName",
+      "source_hash": "0x9B11E0D4",
+      "source": "Hexed Skin",
+      "target": "Efsunlu Deri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_HexSet_DisplayName",
+      "source_hash": "0x190A3744",
+      "source": "Hexed Soul",
+      "target": "Efsunlu Ruh",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LivingOffLand_TooltipText_Apply",
+      "source_hash": "0xC58774DD",
+      "source": "Higher Agriculture XP gain.",
+      "target": "Daha yüksek Tarım DP kazanımı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Caffeinated_TooltipText_Apply",
+      "source_hash": "0xCEAD7126",
+      "source": "Highly caffeinated.",
+      "target": "Yüksek kafeinli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_HoldLine_DisplayName",
+      "source_hash": "0x4F34D707",
+      "source": "Hold The Line",
+      "target": "Hattı Tut",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_BaseKeeper_T2_DisplayName",
+      "source_hash": "0x23C8D71D",
+      "source": "Home Comfort",
+      "target": "Ev Konforu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Home_DisplayName",
+      "source_hash": "0x3ABC8494",
+      "source": "Home Sweet Home",
+      "target": "Evim Güzel Evim",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_BleedCure_DisplayName",
+      "source_hash": "0x21F5D0DD",
+      "source": "Honey Sealed",
+      "target": "Balla Mühürlü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Hot_DisplayName",
+      "source_hash": "0xA02C82BD",
+      "source": "Hot",
+      "target": "Sıcak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_HuskDollTrinket_DisplayName",
+      "source_hash": "0xC3C73275",
+      "source": "Husk",
+      "target": "Kabuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Hydrated_DisplayName",
+      "source_hash": "0xEBD425AA",
+      "source": "Hydrated",
+      "target": "Suya Doymuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Hygroscopic_DisplayName",
+      "source_hash": "0xB128F748",
+      "source": "Hygroscopic",
+      "target": "Nem Çekici",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Leyak360_TooltipText_Apply",
+      "source_hash": "0xA1A05352",
+      "source": "IS-0091 will act as if the wearer can always see it, even from behind.",
+      "target": "IS-0091, takan kişi onu arkadan bile sürekli görüyormuş gibi davranır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Flask_Panic_DisplayName",
+      "source_hash": "0x5A3A45E6",
+      "source": "Impending Doom",
+      "target": "Yaklaşan Kıyamet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Radpills_DisplayDescription",
+      "source_hash": "0x70BB2F2C",
+      "source": "Incoming radiation is being reduced by half.",
+      "target": "Gelen radyasyon yarı yarıya azaltılıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LootBoot_TooltipText_Apply",
+      "source_hash": "0xFA4E10A8",
+      "source": "Increased resource gain after using portals.",
+      "target": "Portalları kullandıktan sonra artan kaynak kazanımı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SuitPowerC_TooltipText_Apply",
+      "source_hash": "0xDECF917B",
+      "source": "Increased speed, reduced stamina use, steadier aim, general radiation resistance, and double jump capabilities.",
+      "target": "Artan hız, azalan kondisyon kullanımı, daha sabit nişan, genel radyasyon direnci ve çift zıplama yeteneği.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_HeightenedSenses_TooltipText_Apply",
+      "source_hash": "0xDAB088A1",
+      "source": "Increases Blunt and Sharp Melee XP.",
+      "target": "Ezici ve Kesici Yakın Dövüş DP'sini artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FishermanSnack_TooltipText_Apply",
+      "source_hash": "0x3193B6BE",
+      "source": "Increases Fishing XP gain for a time.",
+      "target": "Bir süreliğine Balıkçılık DP kazanımını artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SugarHigh_TooltipText_Apply",
+      "source_hash": "0xDFDDA294",
+      "source": "Increases Stamina with a few minor drawbacks.",
+      "target": "Birkaç küçük sakıncayla birlikte Kondisyonu artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_GlowingGleaner_TooltipText_Apply",
+      "source_hash": "0xE601880E",
+      "source": "Increases chance to get rare items from butchering and salvaging.",
+      "target": "Doğrama ve parçalamadan nadir eşya elde etme şansını artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RoyalRadiance_TooltipText_Apply",
+      "source_hash": "0xB39ECB23",
+      "source": "Increases cold resistance for you and nearby allies.",
+      "target": "Senin ve yakındaki müttefiklerin soğuk direncini artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FasterCorpseGib_TooltipText_Apply",
+      "source_hash": "0xE2A46C44",
+      "source": "Increases corpse cutting speed.",
+      "target": "Ceset kesme hızını artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FasterFatigueReduction_TooltipText_Apply",
+      "source_hash": "0xC99DCE4A",
+      "source": "Increases energy recovery while sleeping or sitting.",
+      "target": "Uyurken veya otururken enerji yenilenmesini artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SliceOfHome_TooltipText_Apply",
+      "source_hash": "0x8A05C359",
+      "source": "Increases healing for a while.",
+      "target": "Bir süreliğine iyileşmeyi artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Aura_RoyalPresence_TooltipText_Apply",
+      "source_hash": "0x1D29B8F9",
+      "source": "Increases how much damage you and nearby allies do.",
+      "target": "Senin ve yakındaki müttefiklerin verdiği hasarı artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LuckyPotato_TooltipText_Apply",
+      "source_hash": "0xE16B9DE3",
+      "source": "Increases item drop rates.",
+      "target": "Eşya düşme oranlarını artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_IncreasedJumpHeight_TooltipText_Apply",
+      "source_hash": "0x77E3442A",
+      "source": "Increases jump height for a time.",
+      "target": "Bir süreliğine zıplama yüksekliğini artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_PackLeader_TooltipText_Apply",
+      "source_hash": "0x06437BD1",
+      "source": "Increases movement speed.",
+      "target": "Hareket hızını artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_AmmoPack_TooltipText_Apply",
+      "source_hash": "0x821B3FC0",
+      "source": "Increases weapon reload speed.",
+      "target": "Silah şarjör değiştirme hızını artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FishOutOfWater_TooltipText_Apply",
+      "source_hash": "0x1B1E0B51",
+      "source": "Increases your aquatic abilities.",
+      "target": "Su içi yeteneklerini artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Brainpower_TooltipText_Apply",
+      "source_hash": "0x9AABB34E",
+      "source": "Increases your experience gain.",
+      "target": "Deneyim kazanımını artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Speedy_TooltipText_Apply",
+      "source_hash": "0xBCFD0625",
+      "source": "Increases your movement speed for a short time.",
+      "target": "Kısa süreliğine hareket hızını artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Fear_TooltipText_Apply",
+      "source_hash": "0xF35C689E",
+      "source": "Inflicts an immense fear of death that causes victims to flee.",
+      "target": "Kurbanların kaçmasına yol açan yoğun bir ölüm korkusu verir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_CarbuncleBalloon_DisplayDescription",
+      "source_hash": "0xDCB2043E",
+      "source": "Inventory weight reduced.",
+      "target": "Envanter ağırlığı azaldı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Irradiated_DisplayName",
+      "source_hash": "0xA9C05457",
+      "source": "Irradiated",
+      "target": "Radyasyona Maruz Kalmış",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_PlutoniumTrinket_TooltipText_Apply",
+      "source_hash": "0x4AB64CCD",
+      "source": "Irradiates the wearer, passively causing radiation buildup.",
+      "target": "Takan kişiye radyasyon yayarak pasif olarak radyasyon birikmesine yol açar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Chilly_Resisted_DisplayDescription",
+      "source_hash": "0xD0FBCBCB",
+      "source": "It's a bit chilly, but you're fine.",
+      "target": "Hava biraz serin ama iyisin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Hypothermia_Resisted_DisplayDescription",
+      "source_hash": "0x790CB0B5",
+      "source": "It's arctic, but you're well-prepared.",
+      "target": "Buz gibi ama hazırlıklısın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Cold_Resisted_DisplayDescription",
+      "source_hash": "0x5A1FA40F",
+      "source": "It's cold out, but you're handling it well.",
+      "target": "Dışarısı soğuk ama iyi idare ediyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Warm_Resisted_DisplayDescription",
+      "source_hash": "0x85E5944E",
+      "source": "It's warm, but you're quite comfy.",
+      "target": "Hava sıcak ama gayet rahatsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ItemRepairsSelf_TooltipText_Apply",
+      "source_hash": "0x47634B73",
+      "source": "Item passively repairs its own durability.",
+      "target": "Eşya kendi sağlamlığını pasif olarak onarır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_CrystalCurrent_TooltipText_Apply",
+      "source_hash": "0xDC64CCB8",
+      "source": "Items in your inventory are passively charged.",
+      "target": "Envanterindeki eşyalar pasif olarak şarj olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Bodacious_DisplayDescription",
+      "source_hash": "0x7733F6C0",
+      "source": "Items in your inventory feel 25% lighter.",
+      "target": "Envanterindeki eşyalar %25 daha hafif hissedilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ResearchPack_DisplayDescription",
+      "source_hash": "0xE4B0AF56",
+      "source": "Items inside your backpack emit less radiation.",
+      "target": "Sırt çantandaki eşyalar daha az radyasyon yayar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FriendFinder_DisplayDescription",
+      "source_hash": "0x674D0CA2",
+      "source": "Keeping your friends close.",
+      "target": "Dostlarını yakınında tut.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_BeekeeperSuit_TooltipText_Apply",
+      "source_hash": "0xC9D067DB",
+      "source": "Keeps the wearer safe from stinging insects.",
+      "target": "Takan kişiyi sokan böceklere karşı korur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_CarbuncleCrown_DisplayName",
+      "source_hash": "0xF13DAA3E",
+      "source": "King of Carbuncles",
+      "target": "Karbünküllerin Kralı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_KrasueFreeze_DisplayName",
+      "source_hash": "0xC5690F74",
+      "source": "Krasue's Gaze",
+      "target": "Krasue'nin Bakışı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Kylie_DisplayName",
+      "source_hash": "0xC7D1C831",
+      "source": "Kylie Muir",
+      "target": "Kylie Muir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LabRatSet_DisplayName",
+      "source_hash": "0x65F1E34C",
+      "source": "Lab Rat",
+      "target": "Lab Faresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_LacticAcid_Arms_DisplayName",
+      "source_hash": "0xB8D7540A",
+      "source": "Lactic Acid (Arms)",
+      "target": "Laktik Asit (Kollar)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_LacticAcid_Legs_DisplayName",
+      "source_hash": "0xFF6F7C2D",
+      "source": "Lactic Acid (Legs)",
+      "target": "Laktik Asit (Bacaklar)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LarvaSuit_DisplayName",
+      "source_hash": "0x833E664B",
+      "source": "Larva Suit",
+      "target": "Larva Tulumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LarvaSuit_TooltipText_Apply",
+      "source_hash": "0x1E8A78E0",
+      "source": "Larva find the wearer... unintrusive.",
+      "target": "Larvalar takan kişiyi... rahatsız edici bulmaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_LastLeg_DisplayName",
+      "source_hash": "0xA37FA209",
+      "source": "Last Legs",
+      "target": "Son Nefes",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LeadVest_DisplayName",
+      "source_hash": "0xC2186F2E",
+      "source": "Lead Vest",
+      "target": "Kurşun Yelek",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_PackLeader_DisplayDescription",
+      "source_hash": "0x9A4C2439",
+      "source": "Leading from the front.",
+      "target": "En önden liderlik ediyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_LegFracture_DisplayName",
+      "source_hash": "0x542B8E0F",
+      "source": "Leg Fracture",
+      "target": "Bacak Çatlağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_StaminaRegen_Tie_DisplayName",
+      "source_hash": "0xBD1C2DD9",
+      "source": "Liberated",
+      "target": "Özgürleşmiş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LightFooted_DisplayName",
+      "source_hash": "0xB2C9D3AE",
+      "source": "Lightfooted",
+      "target": "Hafif Adım",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LivingOffLand_DisplayName",
+      "source_hash": "0x9C911644",
+      "source": "Living Off the Land",
+      "target": "Topraktan Beslenen",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LootRun_DisplayName",
+      "source_hash": "0xEE912061",
+      "source": "Loot Run",
+      "target": "Ganimet Koşusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LuckyFishingHat_DisplayName",
+      "source_hash": "0xD8637707",
+      "source": "Lucky Fishing Hat",
+      "target": "Şanslı Balıkçı Şapkası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LuckyPotato_DisplayName",
+      "source_hash": "0x105E11AA",
+      "source": "Lucky Potato",
+      "target": "Şanslı Patates",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Giganto_TooltipText_Apply",
+      "source_hash": "0x679ABBD1",
+      "source": "Makes you bigger, stronger, and more resilient for a short period.",
+      "target": "Kısa süreliğine seni daha büyük, daha güçlü ve daha dirençli yapar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Berserker_TooltipText_Apply",
+      "source_hash": "0xA943572A",
+      "source": "Makes you immune death by most means for a brief period, and increases your movement speed and damage.",
+      "target": "Kısa süreliğine çoğu ölüm nedenine karşı bağışıklık kazandırır ve hareket hızınla hasarını artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Antiheat_TooltipText_Apply",
+      "source_hash": "0xA646FC31",
+      "source": "Makes you immune to all forms of fire and heat for a while.",
+      "target": "Bir süreliğine her türlü ateş ve ısıya karşı bağışıklık kazandırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_SuddenPoop_TooltipText_Apply",
+      "source_hash": "0xEBE8FB20",
+      "source": "May cause you to void your bowels.",
+      "target": "Bağırsaklarını boşaltmana yol açabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_MediShroom_DisplayName",
+      "source_hash": "0x2BE66E06",
+      "source": "Medi-Shroom",
+      "target": "Şifa Mantarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_MedicHelmet_DisplayName",
+      "source_hash": "0x0207D9AD",
+      "source": "Medic",
+      "target": "Sıhhiyeci",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_MegaAnte_DisplayName",
+      "source_hash": "0x848A1326",
+      "source": "Mega-Ante",
+      "target": "Mega-Ante",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_MushroomHelmet_DisplayDescription",
+      "source_hash": "0x1355418D",
+      "source": "Memories of the Mycofields dance in your head. Healing increased while sitting.",
+      "target": "Miko Tarlaları'nın anıları kafanda dans ediyor. Otururken iyileşme artar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_SelfRevive_Cooldown_DisplayName",
+      "source_hash": "0x40FCB02A",
+      "source": "Mercy Received",
+      "target": "Merhamet Görüldü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_MetabolicField_DisplayName",
+      "source_hash": "0x7D6AFA0C",
+      "source": "Metabolic Temporal Field",
+      "target": "Metabolik Zamansal Alan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Hot_Reduced_DisplayName",
+      "source_hash": "0x37008A27",
+      "source": "Mild Heat",
+      "target": "Hafif Sıcak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Cold_Reduced_DisplayName",
+      "source_hash": "0x0F0E68F5",
+      "source": "Mildly Cold",
+      "target": "Hafif Soğuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Hypothermia_Reduced_T1_DisplayName",
+      "source_hash": "0x834D536E",
+      "source": "Moderate Hypothermia",
+      "target": "Orta Düzey Hipotermi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_BaseKeeper_T2_TooltipText_Apply",
+      "source_hash": "0x4A3D6436",
+      "source": "Moderately increases Agriculture, Construction, Cooking and Crafting XP gain temporarily.",
+      "target": "Tarım, İnşaat, Aşçılık ve Üretim DP kazanımını geçici olarak orta düzeyde artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ThreatDetection_Half_DisplayName",
+      "source_hash": "0xC11761E8",
+      "source": "Motion Sensor",
+      "target": "Hareket Sensörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_StandGround_DisplayName",
+      "source_hash": "0x6D9AC237",
+      "source": "Mountaineer",
+      "target": "Dağcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_MegaAnte_TooltipText_Apply",
+      "source_hash": "0xF8206303",
+      "source": "Move faster, feel stronger.",
+      "target": "Daha hızlı hareket et, daha güçlü hisset.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ExorSet_Half_DisplayDescription",
+      "source_hash": "0x371CD0FD",
+      "source": "Movement speed greatly increased and can't break legs from falling.",
+      "target": "Hareket hızı büyük ölçüde arttı ve düşmekten bacakların kırılmaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ExorSet_DisplayDescription",
+      "source_hash": "0xB44100F8",
+      "source": "Movement speed increased, can't break legs from falling, and when entering combat, the \"spirit\" of an old Exor will join your side.",
+      "target": "Hareket hızı arttı, düşmekten bacakların kırılmaz ve çatışmaya girdiğinde eski bir Exor'un \"ruhu\" yanında savaşır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Muckraker_DisplayName",
+      "source_hash": "0xCFD050E6",
+      "source": "Muckraker",
+      "target": "Çamur Eşici",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Mushroom_PassiveHeal_DisplayName",
+      "source_hash": "0x8FA72115",
+      "source": "Mycobuddy",
+      "target": "Miko-Dost",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_MushroomHelmet_DisplayName",
+      "source_hash": "0x58A81082",
+      "source": "Mycofield Dream",
+      "target": "Miko Tarlası Rüyası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_MageSet_DisplayName",
+      "source_hash": "0xF9B9DADE",
+      "source": "Mystagogue's Gaze",
+      "target": "Mistagog'un Bakışı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_CaptainSet_DisplayDescription",
+      "source_hash": "0xAF6CA525",
+      "source": "Nearby allies (including yourself) receive a speed increase.",
+      "target": "Yakındaki müttefikler (kendin dahil) hız artışı kazanır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_NerdRage_DisplayName",
+      "source_hash": "0xED6A6E61",
+      "source": "Nerd Rage",
+      "target": "İnek Öfkesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Caffeinated_TooltipText_Remove",
+      "source_hash": "0x2148F4E5",
+      "source": "Neutralizes the effects of caffeine.",
+      "target": "Kafeinin etkilerini nötralize eder.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_NeutrinoDampener_DisplayName",
+      "source_hash": "0x0D1A6B7F",
+      "source": "Neutrino Dampener",
+      "target": "Nötrino Sönümleyici",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "buff_nightpass_DisplayName",
+      "source_hash": "0x391140DB",
+      "source": "Night Pass",
+      "target": "Gece Kartı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Nightlord_DisplayName",
+      "source_hash": "0xF75DE251",
+      "source": "Nightlord",
+      "target": "Gece Lordu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FogCloud_DisplayName",
+      "source_hash": "0x519606F0",
+      "source": "Obscured",
+      "target": "Gizlenmiş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_CarbuncleIgnore_DisplayDescription",
+      "source_hash": "0x1D8F556A",
+      "source": "One with the Carbuncles... For now.",
+      "target": "Karbünküllerle bir bütün... Şimdilik.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_HeavyLoad3_DisplayName",
+      "source_hash": "0xED84FAA4",
+      "source": "Overencumbered",
+      "target": "Aşırı Yüklü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_PackLeader_DisplayName",
+      "source_hash": "0x5F9F7546",
+      "source": "Pack Leader",
+      "target": "Sürü Lideri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Parched_DisplayName",
+      "source_hash": "0xB8EB402D",
+      "source": "Parched",
+      "target": "Kavrulmuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Peckish_DisplayName",
+      "source_hash": "0x4CF81A25",
+      "source": "Peckish",
+      "target": "Acıkmış",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_PestIgnore_DisplayDescription",
+      "source_hash": "0x2C9C72CB",
+      "source": "Pests are ignoring your presence.",
+      "target": "Haşereler varlığını görmezden geliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_PetRock_DisplayName",
+      "source_hash": "0x5E7311EB",
+      "source": "Pet Rock",
+      "target": "Evcil Taş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Phasing_DisplayName",
+      "source_hash": "0xADAC0DA5",
+      "source": "Phasing Body",
+      "target": "Faz Geçişli Beden",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_PlutoniumTrinket_DisplayName",
+      "source_hash": "0xA13523F0",
+      "source": "Plutonium Keychain",
+      "target": "Plütonyum Anahtarlık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SplatterReduction_TooltipText_Apply",
+      "source_hash": "0x3A5B809B",
+      "source": "Prevents the buildup of blood and other liquids on the wearer.",
+      "target": "Takan kişinin üzerinde kan ve diğer sıvıların birikmesini önler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Carapace_Half_DisplayName",
+      "source_hash": "0x8788E0FC",
+      "source": "Prickly",
+      "target": "Dikenli",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_PrimalPower_DisplayName",
+      "source_hash": "0xA93DEC8F",
+      "source": "Primal Power",
+      "target": "İlkel Güç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SapperResistance_TooltipText_Apply",
+      "source_hash": "0xBFC19B9C",
+      "source": "Provides substantial resistance to explosives.",
+      "target": "Patlayıcılara karşı önemli ölçüde direnç sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_LightFooted_TooltipText_Apply",
+      "source_hash": "0x41370B0D",
+      "source": "Puts a spring in your step.",
+      "target": "Adımlarına çeviklik katar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_CarbuncleCrest_DisplayName",
+      "source_hash": "0x9B02C7A6",
+      "source": "Queen of Carbuncles",
+      "target": "Karbünküllerin Kraliçesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_QuickReflexes_DisplayName",
+      "source_hash": "0x0DD749A0",
+      "source": "Quick Reflexes",
+      "target": "Hızlı Refleksler",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RapidStaminaRegen_TooltipText_Apply",
+      "source_hash": "0x9B12BEF5",
+      "source": "Quickly recovers stamina in a short burst.",
+      "target": "Kısa bir patlamayla kondisyonu hızla yeniler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Radpills_DisplayName",
+      "source_hash": "0x9F23E9FD",
+      "source": "Rad Resistant",
+      "target": "Radyasyona Dirençli",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_RadiationSickness_DisplayName",
+      "source_hash": "0xB69930AB",
+      "source": "Radiation Sickness",
+      "target": "Radyasyon Hastalığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_RadiationTingle_DisplayName",
+      "source_hash": "0xE0FA32AC",
+      "source": "Radiation Tingle",
+      "target": "Radyasyon Karıncalanması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RadioPack_DisplayName",
+      "source_hash": "0xC3606179",
+      "source": "Radio Pack",
+      "target": "Telsiz Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Flask_Restorative_TooltipText_Apply",
+      "source_hash": "0x0C7D52D7",
+      "source": "Rapidly recovers a bit of health.",
+      "target": "Bir miktar sağlığı hızla yeniler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RapidHealthRegen_TooltipText_Apply",
+      "source_hash": "0x0C7D52D7",
+      "source": "Rapidly recovers a bit of health.",
+      "target": "Bir miktar sağlığı hızla yeniler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Mushroom_BurstHeal_TooltipText_Apply",
+      "source_hash": "0xAD3FF66E",
+      "source": "Rapidly recovers health.",
+      "target": "Sağlığı hızla yeniler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RapidHealthRegen_T2_TooltipText_Apply",
+      "source_hash": "0xAD3FF66E",
+      "source": "Rapidly recovers health.",
+      "target": "Sağlığı hızla yeniler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SkinkBioballHeal_Half_TooltipText_Apply",
+      "source_hash": "0xAD3FF66E",
+      "source": "Rapidly recovers health.",
+      "target": "Sağlığı hızla yeniler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SkinkBioballHeal_Max_TooltipText_Apply",
+      "source_hash": "0xAD3FF66E",
+      "source": "Rapidly recovers health.",
+      "target": "Sağlığı hızla yeniler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SkinkBioballHeal_Min_TooltipText_Apply",
+      "source_hash": "0xAD3FF66E",
+      "source": "Rapidly recovers health.",
+      "target": "Sağlığı hızla yeniler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ElectricalGrounding_TooltipText_Apply",
+      "source_hash": "0xD6652819",
+      "source": "Reduces electricity damage and tesla coils will not target you.",
+      "target": "Elektrik hasarını azaltır ve tesla bobinleri seni hedef almaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Radpills_TooltipText_Apply",
+      "source_hash": "0x442A20D9",
+      "source": "Reduces incoming radiation.",
+      "target": "Gelen radyasyonu azaltır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_CarbuncleBalloon_TooltipText_Apply",
+      "source_hash": "0xF229F418",
+      "source": "Reduces inventory weight.",
+      "target": "Envanter ağırlığını azaltır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ResearchPack_TooltipText_Apply",
+      "source_hash": "0x15252CB4",
+      "source": "Reduces radioactive output of inventory items.",
+      "target": "Envanterdeki eşyaların radyoaktif yayılımını azaltır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Reinforcing_DisplayName",
+      "source_hash": "0x8E70628D",
+      "source": "Reinforced Flesh",
+      "target": "Güçlendirilmiş Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ResearchPack_DisplayName",
+      "source_hash": "0xE3959D69",
+      "source": "Research Pack",
+      "target": "Araştırma Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Resting_DisplayName",
+      "source_hash": "0x78452632",
+      "source": "Resting",
+      "target": "Dinleniyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FloorResting_DisplayName",
+      "source_hash": "0x0A3DCB78",
+      "source": "Resting Poorly",
+      "target": "Kötü Dinleniyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Flask_Restorative_DisplayName",
+      "source_hash": "0x5CEBC35B",
+      "source": "Restorative Flask",
+      "target": "İyileştirici Şişe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RapidHealthRegen_DisplayName",
+      "source_hash": "0x166E7768",
+      "source": "Restoring Bite",
+      "target": "İyileştirici Lokma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Riposte_Damage_DisplayName",
+      "source_hash": "0x7434942F",
+      "source": "Riposte Ready",
+      "target": "Karşı Hamle Hazır",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Riposte_Damage_DisplayDescription",
+      "source_hash": "0xD7C3FED1",
+      "source": "Riposte Ready!",
+      "target": "Karşı Hamle Hazır!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RiseAbove_DisplayName",
+      "source_hash": "0xD9D37172",
+      "source": "Rise Above",
+      "target": "Yükseğe Sıçra",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_CaptainSet_DisplayName",
+      "source_hash": "0x6335A5CE",
+      "source": "Rite of Command",
+      "target": "Komuta Ayini",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RoyalRadiance_Aura_DisplayName",
+      "source_hash": "0x4F39C45A",
+      "source": "Royal Basking",
+      "target": "Kraliyet Sıcaklığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RoyalFlush_DisplayName",
+      "source_hash": "0x34B12C9B",
+      "source": "Royal Flush",
+      "target": "Floş Royal",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RoyalInspiration_DisplayName",
+      "source_hash": "0x2EA55EA6",
+      "source": "Royal Inspiration",
+      "target": "Kraliyet İlhamı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Aura_RoyalPresence_DisplayName",
+      "source_hash": "0x5A73E00F",
+      "source": "Royal Presence",
+      "target": "Kraliyet Heybeti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_RoyalRadiance_DisplayName",
+      "source_hash": "0x99F01956",
+      "source": "Royal Radiance",
+      "target": "Kraliyet Işıltısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_GruntSet_DisplayName",
+      "source_hash": "0x3EA2BB3F",
+      "source": "Sacred Path",
+      "target": "Kutsal Yol",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ScintillatingSkin_DisplayName",
+      "source_hash": "0x0E4F3602",
+      "source": "Scintillating Skin",
+      "target": "Parıldayan Deri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_BaseKeeper_DisplayName",
+      "source_hash": "0xC8C61581",
+      "source": "Sedentary Lifestyle",
+      "target": "Hareketsiz Yaşam",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Leyak360_DisplayName",
+      "source_hash": "0x40F06128",
+      "source": "Sensory Overload",
+      "target": "Duyusal Aşırı Yüklenme",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_SevereBleeding_DisplayName",
+      "source_hash": "0xE3EB321D",
+      "source": "Severe Bleeding",
+      "target": "Şiddetli Kanama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Hypothermia_DisplayName",
+      "source_hash": "0x599AA9F3",
+      "source": "Severe Hypothermia",
+      "target": "Ağır Hipotermi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ShadyBusiness_DisplayName",
+      "source_hash": "0xA8C9ABD7",
+      "source": "Shady Business",
+      "target": "Karanlık İşler",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ShieldGenerator_DisplayName",
+      "source_hash": "0x867F8B1F",
+      "source": "Shield Generator",
+      "target": "Kalkan Jeneratörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ShieldGenerator_Kylie_DisplayName",
+      "source_hash": "0x867F8B1F",
+      "source": "Shield Generator",
+      "target": "Kalkan Jeneratörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ShieldGenerator_U1b_DisplayName",
+      "source_hash": "0x867F8B1F",
+      "source": "Shield Generator",
+      "target": "Kalkan Jeneratörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Shrinkray_DisplayName",
+      "source_hash": "0x0AD65634",
+      "source": "Shrunk!",
+      "target": "Küçüldü!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Sick_DisplayName",
+      "source_hash": "0x0A92B600",
+      "source": "Sick",
+      "target": "Hasta",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Sleeping_DisplayName",
+      "source_hash": "0xD53B3725",
+      "source": "Sleeping",
+      "target": "Uyuyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Sleepy_DisplayName",
+      "source_hash": "0x17D41E79",
+      "source": "Sleepy",
+      "target": "Uykulu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SliceOfHome_DisplayName",
+      "source_hash": "0x4DAE500C",
+      "source": "Slice of Home",
+      "target": "Evden Bir Dilim",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_BaseKeeper_TooltipText_Apply",
+      "source_hash": "0x2B749992",
+      "source": "Slightly increases Agriculture, Construction, Cooking and Crafting XP gain temporarily.",
+      "target": "Tarım, İnşaat, Aşçılık ve Üretim DP kazanımını geçici olarak hafifçe artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_StaminaRegen_Tie_TooltipText_Apply",
+      "source_hash": "0x6BF9720A",
+      "source": "Slightly increases the wearer's stamina regeneration rate.",
+      "target": "Takan kişinin kondisyon yenilenme hızını hafifçe artırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FleshyTemptation_TooltipText_Apply",
+      "source_hash": "0xEC795C7A",
+      "source": "Slightly reduces damage but draws attention from an unwanted guest.",
+      "target": "Hasarı hafifçe azaltır ancak istenmeyen bir misafirin dikkatini çeker.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_GourdSkin_TooltipText_Apply",
+      "source_hash": "0xA6ECCC27",
+      "source": "Slightly reduces incoming damage for a while.",
+      "target": "Bir süreliğine gelen hasarı hafifçe azaltır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SouperSatisfied_TooltipText_Apply",
+      "source_hash": "0x7620EAA1",
+      "source": "Slows hunger for a time.",
+      "target": "Bir süreliğine açlığı yavaşlatır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_FogCloud_TooltipText_Apply",
+      "source_hash": "0x883F9FEE",
+      "source": "Some attacks will phase through you for a brief time.",
+      "target": "Bazı saldırılar kısa süreliğine içinden geçip gider.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Phasing_TooltipText_Apply",
+      "source_hash": "0x883F9FEE",
+      "source": "Some attacks will phase through you for a brief time.",
+      "target": "Bazı saldırılar kısa süreliğine içinden geçip gider.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_PortalSickness_DisplayDescription",
+      "source_hash": "0x6090B8E5",
+      "source": "Some of your equipment isn't yet calibrated to this new portal world.",
+      "target": "Bazı ekipmanların henüz bu yeni portal dünyasına kalibre edilmemiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Flask_Panic_DisplayDescription",
+      "source_hash": "0xBEE1DD63",
+      "source": "Something is chasing you!",
+      "target": "Bir şey seni kovalıyor!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_ColdPresence_DisplayDescription",
+      "source_hash": "0x75AF0109",
+      "source": "Something is near...",
+      "target": "Yakında bir şey var...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_ReaperTeleport_DisplayDescription",
+      "source_hash": "0x2D833E26",
+      "source": "Something traumatic has occurred, leaving you disorientated.",
+      "target": "Travmatik bir şey yaşandı ve yön duygunu kaybettin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_SoreNeck_DisplayName",
+      "source_hash": "0xADC9C297",
+      "source": "Sore Neck",
+      "target": "Boyun Tutulması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SouperSatisfied_DisplayName",
+      "source_hash": "0xE8C1FC33",
+      "source": "Souper Satisfied",
+      "target": "Çorbayla Doymuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_ExorSet_DisplayName",
+      "source_hash": "0x12F99446",
+      "source": "Spirit of the Exor",
+      "target": "Exor'un Ruhu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SplatterReduction_DisplayName",
+      "source_hash": "0xD06BDB2D",
+      "source": "Splatter Guard",
+      "target": "Sıçrama Koruması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SplintedLeg_DisplayName",
+      "source_hash": "0xE1BA32F1",
+      "source": "Splinted Limb",
+      "target": "Atelli Uzuv",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SpoiledPet_DisplayName",
+      "source_hash": "0xE55971CB",
+      "source": "Spoiled",
+      "target": "Şımartılmış",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Spores_DisplayName",
+      "source_hash": "0x5529053D",
+      "source": "Spore Infection",
+      "target": "Spor Enfeksiyonu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_LegSprain_DisplayName",
+      "source_hash": "0x8A6BC4F3",
+      "source": "Sprained Ankle",
+      "target": "Ayak Bileği Burkulması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_ArmSprain_DisplayName",
+      "source_hash": "0x0E8E92B7",
+      "source": "Sprained Wrist",
+      "target": "Bilek Burkulması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_MageSet_Half_DisplayName",
+      "source_hash": "0x881ADDA3",
+      "source": "Stabilization Matrix",
+      "target": "Dengeleme Matrisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_LegBroken_TooltipText_Remove",
+      "source_hash": "0x783C4787",
+      "source": "Stabilizes a broken leg.",
+      "target": "Kırık bir bacağı sabitler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_LegFracture_TooltipText_Remove",
+      "source_hash": "0xCA47E167",
+      "source": "Stabilizes a fractured leg.",
+      "target": "Çatlak bir bacağı sabitler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_LegSprain_TooltipText_Remove",
+      "source_hash": "0x3B18FDB4",
+      "source": "Stabilizes a sprained ankle.",
+      "target": "Ayak bileği burkulmasını sabitler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_BrokenLegs_TooltipText_Remove",
+      "source_hash": "0x931BB10B",
+      "source": "Stabilizes broken legs.",
+      "target": "Kırık bacakları sabitler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SugarHigh_DisplayDescription",
+      "source_hash": "0xB6C17380",
+      "source": "Stamina drains slower, but you get tired more easily and have to use the bathroom more frequently.",
+      "target": "Kondisyon daha yavaş tükenir ama daha kolay yorulursun ve tuvaleti daha sık kullanman gerekir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Nightlord_DisplayDescription",
+      "source_hash": "0xCE9507DB",
+      "source": "Stand tall.",
+      "target": "Dik dur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Debuff_Starving_DisplayName",
+      "source_hash": "0xF8DEF410",
+      "source": "Starving",
+      "target": "Açlıktan Ölüyor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_Tincture_Electrifying_DisplayName",
+      "source_hash": "0xA59597B4",
+      "source": "Static Overcharge",
+      "target": "Statik Aşırı Yük",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_StealthWatch_DisplayName",
+      "source_hash": "0xA1E20D86",
+      "source": "Stealth Watch",
+      "target": "Gizlilik Saati",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BuffsDebuffs",
+      "key": "Buff_SteamPowered_DisplayName",
+      "source_hash": "0x65EB72C3",
+      "source": "Steam Powered",
+      "target": "Buhar Gücü",
+      "status": "translated"
+    }
+  ]
+}

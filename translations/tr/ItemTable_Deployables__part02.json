@@ -1,0 +1,1448 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Deployables__part02",
+  "namespace": "ItemTable_Deployables",
+  "part": 2,
+  "entries": [
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Beanbag_01_ItemName",
+      "source_hash": "0x4C86BFE2",
+      "source": "Comfy Beanbag",
+      "target": "Rahat Armut Koltuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_ConferenceTable_Office_ItemName",
+      "source_hash": "0x834A5316",
+      "source": "Conference Table",
+      "target": "Toplantı Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "constructionsign_ItemName",
+      "source_hash": "0x6BB7573C",
+      "source": "Construction Sign",
+      "target": "İnşaat Tabelası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Leyak_Containment_ItemName",
+      "source_hash": "0x0D3F93F6",
+      "source": "Containment Unit: 91",
+      "target": "Muhafaza Birimi: 91",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Corner_01_ItemName",
+      "source_hash": "0x7467B8C4",
+      "source": "Corner Armchair",
+      "target": "Köşe Koltuğu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "rug_peccary_ItemName",
+      "source_hash": "0x801B4F64",
+      "source": "Creature Rug",
+      "target": "Yaratık Halısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_full_ItemName",
+      "source_hash": "0x3555CFC2",
+      "source": "Cubicle (Full)",
+      "target": "Ofis Bölmesi (Tam)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_full_half_ItemName",
+      "source_hash": "0x02F639F5",
+      "source": "Cubicle (Full-Half)",
+      "target": "Ofis Bölmesi (Tam-Yarım)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_half_ItemName",
+      "source_hash": "0x8F7BEA74",
+      "source": "Cubicle (Half)",
+      "target": "Ofis Bölmesi (Yarım)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_half_half_ItemName",
+      "source_hash": "0xFA29F103",
+      "source": "Cubicle (Half-Half)",
+      "target": "Ofis Bölmesi (Yarım-Yarım)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_half_nowindow_ItemName",
+      "source_hash": "0x7BA4D4DD",
+      "source": "Cubicle (Half-Trimmed)",
+      "target": "Ofis Bölmesi (Yarım-Kırpılmış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_half_window_ItemName",
+      "source_hash": "0x22E83AF2",
+      "source": "Cubicle (Half-Window)",
+      "target": "Ofis Bölmesi (Yarım-Pencereli)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_full_nowindow_ItemName",
+      "source_hash": "0xA1742FC6",
+      "source": "Cubicle (Trimmed)",
+      "target": "Ofis Bölmesi (Kırpılmış)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_full_window_ItemName",
+      "source_hash": "0x91D0AC0C",
+      "source": "Cubicle (Window)",
+      "target": "Ofis Bölmesi (Pencereli)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_gate_ItemName",
+      "source_hash": "0xEAD8E790",
+      "source": "Cubicle Gate (Full)",
+      "target": "Bölme Kapısı (Tam)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "cubicle_gate_half_ItemName",
+      "source_hash": "0x59FA0205",
+      "source": "Cubicle Gate (Full-Half)",
+      "target": "Bölme Kapısı (Tam-Yarım)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_GardenPlot_ItemDescription",
+      "source_hash": "0x61B42EA4",
+      "source": "Deploy in a well-lit, temperature stable location to grow food. Provides 1 grow plot.",
+      "target": "Yiyecek yetiştirmek için iyi aydınlatılmış, sıcaklığı sabit bir yere yerleştirin. 1 ekim alanı sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_GardenPlot_Round_ItemDescription",
+      "source_hash": "0x61B42EA4",
+      "source": "Deploy in a well-lit, temperature stable location to grow food. Provides 1 grow plot.",
+      "target": "Yiyecek yetiştirmek için iyi aydınlatılmış, sıcaklığı sabit bir yere yerleştirin. 1 ekim alanı sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_GardenPlot_Medium_ItemDescription",
+      "source_hash": "0xCC50CD16",
+      "source": "Deploy in a well-lit, temperature stable location to grow food. Provides 4 grow plots, and consumes water at a reduced rate.",
+      "target": "Yiyecek yetiştirmek için iyi aydınlatılmış, sıcaklığı sabit bir yere yerleştirin. 4 ekim alanı sağlar ve suyu daha az tüketir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_GardenPlot_Large_ItemDescription",
+      "source_hash": "0x7E5427E6",
+      "source": "Deploy in a well-lit, temperature stable location to grow food. Provides 8 grow plots, and consumes water much more efficiently.",
+      "target": "Yiyecek yetiştirmek için iyi aydınlatılmış, sıcaklığı sabit bir yere yerleştirin. 8 ekim alanı sağlar ve suyu çok daha verimli kullanır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Desk_02_ItemDescription",
+      "source_hash": "0x85832EB1",
+      "source": "Desk with a hole in the back. Might make a good view port when stacked.",
+      "target": "Arkasında deliği olan masa. Üst üste dizildiğinde güzel bir gözetleme deliği olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_space_ItemName",
+      "source_hash": "0x23B2A6C7",
+      "source": "Digital Space Antelight",
+      "target": "Dijital Uzay Anteışığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Chair_Dirty_ItemName",
+      "source_hash": "0xF5F83D17",
+      "source": "Dirty Armchair",
+      "target": "Kirli Koltuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Couch_Dirty_ItemName",
+      "source_hash": "0xB9A566E2",
+      "source": "Dirty Couch",
+      "target": "Kirli Kanepe",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Mattress_ItemName",
+      "source_hash": "0x17731BC7",
+      "source": "Dirty Mattress",
+      "target": "Kirli Şilte",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_DiscTurret_ItemName",
+      "source_hash": "0x0408BAD0",
+      "source": "Disc Turret",
+      "target": "Disk Tareti",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Chair_Executive_01_ItemName",
+      "source_hash": "0x2E4B2424",
+      "source": "Executive Chair",
+      "target": "Yönetici Sandalyesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Desk_Executive_01_ItemName",
+      "source_hash": "0xCBA27876",
+      "source": "Executive Desk",
+      "target": "Yönetici Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_TrashCan_01_ItemName",
+      "source_hash": "0xF9F0B2FE",
+      "source": "Facility Trash Bin",
+      "target": "Tesis Çöp Kutusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Armchair_Fancy_ItemName",
+      "source_hash": "0x825AC10D",
+      "source": "Fancy Armchair",
+      "target": "Şık Koltuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Cabinet_Fancy_ItemName",
+      "source_hash": "0x1AE04B3A",
+      "source": "Fancy Cabinet",
+      "target": "Şık Dolap",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_CoffeeTable_Fancy_01_ItemName",
+      "source_hash": "0xFA1CC1FB",
+      "source": "Fancy Coffee Table",
+      "target": "Şık Sehpa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Desk_Fancy_01_ItemName",
+      "source_hash": "0xB0EE5FEB",
+      "source": "Fancy Desk",
+      "target": "Şık Masa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Fancy_03_ItemName",
+      "source_hash": "0x8BBA1F60",
+      "source": "Fancy Executive Chair",
+      "target": "Şık Yönetici Sandalyesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Couch_Fancy_L_ItemName",
+      "source_hash": "0x9EDBCED9",
+      "source": "Fancy Mega Couch",
+      "target": "Şık Dev Kanepe",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Fancy_04_ItemName",
+      "source_hash": "0x5B77A811",
+      "source": "Fancy Pillowy Chair",
+      "target": "Şık Puf Koltuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_FilingCabinet_Huge_ItemName",
+      "source_hash": "0x878B3403",
+      "source": "Filing Cabinet (Huge)",
+      "target": "Dosya Dolabı (Devasa)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_FilingCabinet_Large_ItemName",
+      "source_hash": "0xAF58FE9F",
+      "source": "Filing Cabinet (Large)",
+      "target": "Dosya Dolabı (Büyük)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_FilingCabinet_Medium_ItemName",
+      "source_hash": "0x1F177B57",
+      "source": "Filing Cabinet (Medium)",
+      "target": "Dosya Dolabı (Orta)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_FilingCabinet_Small_ItemName",
+      "source_hash": "0x412282C9",
+      "source": "Filing Cabinet (Small)",
+      "target": "Dosya Dolabı (Küçük)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "tapestry_order_ItemDescription",
+      "source_hash": "0xFFA16FD3",
+      "source": "Firm fabric interwoven with gold.",
+      "target": "Altınla dokunmuş sağlam kumaş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "gatekeeper_forcefield_ItemName",
+      "source_hash": "0xEA923F15",
+      "source": "Force Field",
+      "target": "Güç Alanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Freezer_ItemName",
+      "source_hash": "0x463F56D4",
+      "source": "Freezer",
+      "target": "Dondurucu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Crate_HSecurity_ItemName",
+      "source_hash": "0xC37AE0F4",
+      "source": "GATE Security Crate",
+      "target": "GATE Güvenlik Sandığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "bed_garden_ItemName",
+      "source_hash": "0x1F6A9348",
+      "source": "Garden Bed",
+      "target": "Bahçe Yatağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "bench_garden_ItemName",
+      "source_hash": "0x4064D62A",
+      "source": "Garden Bench",
+      "target": "Bahçe Bankı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Chair_Garden_ItemName",
+      "source_hash": "0xF0B99B77",
+      "source": "Garden Chair",
+      "target": "Bahçe Sandalyesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_GardenPlot_Large_ItemName",
+      "source_hash": "0x23DF2D58",
+      "source": "Garden Plot (Large)",
+      "target": "Bahçe Parseli (Büyük)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_GardenPlot_Medium_ItemName",
+      "source_hash": "0xEB8EE706",
+      "source": "Garden Plot (Medium)",
+      "target": "Bahçe Parseli (Orta)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_GardenPlot_Round_ItemName",
+      "source_hash": "0x8B86B596",
+      "source": "Garden Plot (Round)",
+      "target": "Bahçe Parseli (Yuvarlak)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_GardenPlot_ItemName",
+      "source_hash": "0xBF60CC04",
+      "source": "Garden Plot (Square)",
+      "target": "Bahçe Parseli (Kare)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Table_Garden_ItemName",
+      "source_hash": "0xDEF02BAD",
+      "source": "Garden Table",
+      "target": "Bahçe Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_GaseousNest_ItemName",
+      "source_hash": "0x0BCE1055",
+      "source": "Gaseous Nest",
+      "target": "Gazlı Yuva",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Banner_Gatekeeper_ItemName",
+      "source_hash": "0xD6F39DF7",
+      "source": "Gatekeeper Banner",
+      "target": "Geçit Bekçisi Sancağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "IS0018_ItemFlavorText",
+      "source_hash": "0xABD72DA4",
+      "source": "Given that the subject has been responsible for the - apparent - disappearance of a fully equipped TR team and a key member of the research staff, I am officially suspending field research on IS-0018 until its operation and purpose is better understood. ~ T. R. Enderson",
+      "target": "Öznenin, tam teçhizatlı bir TR ekibinin ve araştırma kadrosunun kilit bir üyesinin -görünüşe göre- ortadan kaybolmasından sorumlu olması nedeniyle, işleyişi ve amacı daha iyi anlaşılana kadar IS-0018 üzerindeki saha araştırmalarını resmen askıya alıyorum. ~ T. R. Enderson",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_worldglobe_ItemName",
+      "source_hash": "0x81FA90C9",
+      "source": "Globe",
+      "target": "Yerküre",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Table_Cafeteria_ItemDescription",
+      "source_hash": "0x3FD09D7F",
+      "source": "Great for sitting around and eating lunch with your pals. Well, before all this happened.",
+      "target": "Arkadaşlarınla etrafına oturup öğle yemeği yemek için harika. Yani, tüm bunlar olmadan önce.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_GRN_ItemName",
+      "source_hash": "0xCD07E199",
+      "source": "Green Antelight",
+      "target": "Yeşil Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Rustic_ItemName",
+      "source_hash": "0x4E6533AE",
+      "source": "Handcarved Chair",
+      "target": "El Oyması Sandalye",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Fridge_Hazard_ItemName",
+      "source_hash": "0x89F8D34C",
+      "source": "Hazard Fridge",
+      "target": "Tehlike Buzdolabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Table_Rustic_ItemName",
+      "source_hash": "0x75E42E25",
+      "source": "Hewn Table",
+      "target": "Yontma Masa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_MiniFridge_ItemName",
+      "source_hash": "0x3E46966D",
+      "source": "Horizon Mini Fridge",
+      "target": "Horizon Mini Buzdolabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "xmas_snowglobe_ItemName",
+      "source_hash": "0x70BD3B3C",
+      "source": "IS-0105",
+      "target": "IS-0105",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Crate_HInquisitor_ItemName",
+      "source_hash": "0xBBB6DA31",
+      "source": "Inquisitor Crate",
+      "target": "Engizisyoncu Sandığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Fridge_ItemFlavorText",
+      "source_hash": "0x5565E21D",
+      "source": "Is this thing made of lead?! It's not, obviously, but it sure feels like it. In fact, the heaviest aspect of a refrigerator is the compressor and housing to the fridge itself. The insulation is somewhat heavy as well, but that hardly registers in terms of the sheer back-breaking weight of everything else it's comprised of. Either way, the gravity of this object is sure to weigh on you for quite some time.",
+      "target": "Bu şey kurşundan mı yapılmış?! Elbette değil, ama kesinlikle öyle hissettiriyor. Aslında bir buzdolabının en ağır kısmı kompresörü ve kendi gövdesidir. Yalıtım da biraz ağırdır ama geri kalan her şeyin bel kıran ağırlığının yanında lafı bile olmaz. Her hâlükârda, bu nesnenin ağırlığı uzun süre sırtında yük olacak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Fridge_Hazard_ItemFlavorText",
+      "source_hash": "0x0F014583",
+      "source": "Is this thing made of lead?! Mostly.",
+      "target": "Bu şey kurşundan mı yapılmış?! Çoğunlukla evet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Plant_Floor_Office_01_ItemDescription",
+      "source_hash": "0x3674C502",
+      "source": "It's a plant.",
+      "target": "Bu bir bitki.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_microwave_ItemDescription",
+      "source_hash": "0x3AA5A096",
+      "source": "It's basically an oven, but with more science.",
+      "target": "Temelde bir fırın, ama daha fazla bilim içereni.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_jammer_relay_ItemName",
+      "source_hash": "0x9ACF32BB",
+      "source": "Jammer Relay",
+      "target": "Sinyal Bozucu Rölesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_GRN_ItemFlavorText",
+      "source_hash": "0xCFD4F402",
+      "source": "Jealous?",
+      "target": "Kıskandın mı?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Desk_01_ItemDescription",
+      "source_hash": "0xFB63E881",
+      "source": "Just your average office desk. Might make a good barricade?",
+      "target": "Sıradan bir ofis masası. İyi bir barikat olabilir mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "table_kotatsu_ItemName",
+      "source_hash": "0x96150041",
+      "source": "Kotatsu",
+      "target": "Kotatsu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Cabinet_Lab_01_ItemName",
+      "source_hash": "0xF8092303",
+      "source": "Laboratory Cabinet",
+      "target": "Laboratuvar Dolabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Desk_Lab_01_ItemName",
+      "source_hash": "0x793BC82D",
+      "source": "Laboratory Desk",
+      "target": "Laboratuvar Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Aquarium_Large_ItemName",
+      "source_hash": "0x5C28E917",
+      "source": "Large Aquarium",
+      "target": "Büyük Akvaryum",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_DiningTable_Fancy_02_ItemName",
+      "source_hash": "0x5647C00B",
+      "source": "Large Dining Table",
+      "target": "Büyük Yemek Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Couch_Office_Long_01_ItemName",
+      "source_hash": "0xC96324D1",
+      "source": "Long Office Couch",
+      "target": "Uzun Ofis Kanepesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Container_LootSpillBag_ItemName",
+      "source_hash": "0x74A15F37",
+      "source": "Loot Spill Bag",
+      "target": "Dökülen Ganimet Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Couch_fancy_01_ItemName",
+      "source_hash": "0xE66F10A2",
+      "source": "Lounge Couch",
+      "target": "Dinlenme Kanepesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Magazine_Stand_ItemName",
+      "source_hash": "0x4DC63475",
+      "source": "Magazine Stand",
+      "target": "Dergi Standı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bookshelf_Office_Medium_ItemName",
+      "source_hash": "0x16582419",
+      "source": "Medium Office Bookshelf",
+      "target": "Orta Boy Ofis Kitaplığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Medkit_ItemName",
+      "source_hash": "0x24F4520C",
+      "source": "Medkit",
+      "target": "İlk Yardım Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_microwave_ItemName",
+      "source_hash": "0x5AB87DA8",
+      "source": "Microwave",
+      "target": "Mikrodalga",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Cot_Military_ItemName",
+      "source_hash": "0xB39C21E4",
+      "source": "Military Cot",
+      "target": "Askerî Portatif Yatak",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Armchair_Modern_01_ItemName",
+      "source_hash": "0xF5649E34",
+      "source": "Modern Armchair",
+      "target": "Modern Koltuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Couch_Modern_01_ItemName",
+      "source_hash": "0x064539B1",
+      "source": "Modern Couch",
+      "target": "Modern Kanepe",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_mannequin_ItemName",
+      "source_hash": "0xA520340F",
+      "source": "Mundane Mannequin",
+      "target": "Sıradan Manken",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Couch_Office_Armchair_01_ItemName",
+      "source_hash": "0xECD8A639",
+      "source": "Office Armchair",
+      "target": "Ofis Koltuğu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Chair_Office_01_ItemName",
+      "source_hash": "0xAF47D705",
+      "source": "Office Chair",
+      "target": "Ofis Sandalyesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Desk_01_ItemName",
+      "source_hash": "0x1E94BAAA",
+      "source": "Office Desk",
+      "target": "Ofis Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Desk_02_ItemName",
+      "source_hash": "0x4FBCEEF7",
+      "source": "Office Desk with Drawers",
+      "target": "Çekmeceli Ofis Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_LDesk_01_ItemName",
+      "source_hash": "0xD28B8B96",
+      "source": "Office L-Desk",
+      "target": "L Ofis Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Plant_Floor_Office_01_ItemName",
+      "source_hash": "0x1BB72BA8",
+      "source": "Office Plant",
+      "target": "Ofis Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Stool_Office_01_ItemName",
+      "source_hash": "0x911C6B43",
+      "source": "Office Stool",
+      "target": "Ofis Taburesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_orange_ItemName",
+      "source_hash": "0x822D1FD1",
+      "source": "Orange Antelight",
+      "target": "Turuncu Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Banner_Order_ItemName",
+      "source_hash": "0x24C859EF",
+      "source": "Order Banner",
+      "target": "Düzen Sancağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "bench_order_ItemName",
+      "source_hash": "0xCEE80028",
+      "source": "Order Bench",
+      "target": "Düzen Bankı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "table_order_ItemName",
+      "source_hash": "0x507CFDAF",
+      "source": "Order Table",
+      "target": "Düzen Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "tapestry_order_ItemName",
+      "source_hash": "0x999329C1",
+      "source": "Order Tapestry",
+      "target": "Düzen Duvar Halısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Crate_HOrnate_ItemName",
+      "source_hash": "0x5F0C39AD",
+      "source": "Ornate Crate",
+      "target": "Süslü Sandık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_DiningTable_Fancy_01_ItemName",
+      "source_hash": "0xA2351237",
+      "source": "Oval Dining Table",
+      "target": "Oval Yemek Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Vertical_Fancy_ItemName",
+      "source_hash": "0xED812ADE",
+      "source": "Painting of a Man",
+      "target": "Bir Adam Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Vertical_ItemName",
+      "source_hash": "0xED812ADE",
+      "source": "Painting of a Man",
+      "target": "Bir Adam Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bench_Park_ItemName",
+      "source_hash": "0xDA861FDD",
+      "source": "Park Bench",
+      "target": "Park Bankı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_pink_ItemName",
+      "source_hash": "0x26F2E926",
+      "source": "Pink Antelight",
+      "target": "Pembe Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Couch_VOTV_Plaid_ItemName",
+      "source_hash": "0x34D505C7",
+      "source": "Plaid ASO Couch",
+      "target": "Ekose ASO Kanepesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Chair_Plastic_ItemName",
+      "source_hash": "0x30086E36",
+      "source": "Plastic Chair",
+      "target": "Plastik Sandalye",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_MakeshiftStove_ItemName",
+      "source_hash": "0x02BD8FBC",
+      "source": "Portable Stove",
+      "target": "Taşınabilir Ocak",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_PottedPlant_01_ItemName",
+      "source_hash": "0x559C650F",
+      "source": "Potted Plant",
+      "target": "Saksı Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_PottedPlant_02_ItemName",
+      "source_hash": "0x559C650F",
+      "source": "Potted Plant",
+      "target": "Saksı Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_PottedPlant_03_ItemName",
+      "source_hash": "0x559C650F",
+      "source": "Potted Plant",
+      "target": "Saksı Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_PottedPlant_04_ItemName",
+      "source_hash": "0x559C650F",
+      "source": "Potted Plant",
+      "target": "Saksı Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_PottedPlant_06_ItemName",
+      "source_hash": "0x559C650F",
+      "source": "Potted Plant",
+      "target": "Saksı Bitkisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Power_ItemName",
+      "source_hash": "0x993DE7D2",
+      "source": "Power Chair",
+      "target": "Motorlu Sandalye",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_substation_ItemName",
+      "source_hash": "0x0E3007AA",
+      "source": "Power Substation",
+      "target": "Güç Trafo Merkezi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Square_Fancy_ItemDescription",
+      "source_hash": "0xEEAB6D43",
+      "source": "Probably art.",
+      "target": "Muhtemelen sanat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_RGB_ItemName",
+      "source_hash": "0xCE59F5C2",
+      "source": "Radiant Antelight",
+      "target": "Parlak Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Antelight_red_ItemName",
+      "source_hash": "0x232A25D2",
+      "source": "Red Antelight",
+      "target": "Kırmızı Anteışık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "RockingChair_Rustic_ItemFlavorText",
+      "source_hash": "0xD4930BC6",
+      "source": "Redolent with a lifetime's gentle oscillation.",
+      "target": "Bir ömürlük nazik salınımla dolu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Fridge_ItemName",
+      "source_hash": "0xB2FD560B",
+      "source": "Refrigerator",
+      "target": "Buzdolabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Leyak_Containment_ItemFlavorText",
+      "source_hash": "0x7DADF108",
+      "source": "Research into the exact nature of IS-0091's consciousness has, thus far, been inconclusive. But if it were capable of emotion, then it's at least conceivable the creature would feel flattered at the effort you've expended to contain it. Or it may simply feel vengeful. Either way, containment... is containment.",
+      "target": "IS-0091'in bilincinin tam doğasına dair araştırmalar şu ana kadar sonuçsuz kaldı. Ancak duygu besleyebiliyor olsaydı, onu muhafaza etmek için harcadığın çabadan gurur duyması ihtimal dahilinde olurdu. Ya da sadece kin besliyor olabilir. Her iki durumda da, muhafaza... muhafazadır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "chest_reservoir_ItemName",
+      "source_hash": "0xA9F54AB7",
+      "source": "Reservoir Chest",
+      "target": "Rezervuar Sandığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bed_Res_01_ItemName",
+      "source_hash": "0x61A71341",
+      "source": "Residential Bed",
+      "target": "Konut Yatağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Cone_ItemName",
+      "source_hash": "0x38BA6D08",
+      "source": "Road Cone",
+      "target": "Yol Konisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_RoundTable_Office_01_ItemName",
+      "source_hash": "0x265C6BD2",
+      "source": "Round Table",
+      "target": "Yuvarlak Masa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Crate_HGatekeeper_ItemName",
+      "source_hash": "0x7200FDE2",
+      "source": "Runic Crate",
+      "target": "Rünlü Sandık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "RockingChair_Rustic_ItemName",
+      "source_hash": "0x512AE3CB",
+      "source": "Rustic Rocking Chair",
+      "target": "Rustik Sallanan Sandalye",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_NeonSign_Stolas_ItemName",
+      "source_hash": "0x7C569FC0",
+      "source": "STOLAS Neon Sign",
+      "target": "STOLAS Neon Tabelası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Power_ItemFlavorText",
+      "source_hash": "0xA5646B90",
+      "source": "Safety third.",
+      "target": "Önce güvenlik değil, üçüncü sırada.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_jammer_ItemName",
+      "source_hash": "0xC4E811C0",
+      "source": "Signal Jammer",
+      "target": "Sinyal Bozucu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_TrashCan_Small_ItemName",
+      "source_hash": "0x080F8091",
+      "source": "Small Trash Bin",
+      "target": "Küçük Çöp Kutusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_VinePlant_ItemName",
+      "source_hash": "0x774D5377",
+      "source": "Snag Vine",
+      "target": "Kapan Sarmaşığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Snowtent_ItemName",
+      "source_hash": "0x6A3A92F4",
+      "source": "Snow Tent",
+      "target": "Kar Çadırı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Desk_Executive_01_ItemFlavorText",
+      "source_hash": "0xD43C5735",
+      "source": "Someone important once used this. Well... Not anymore!",
+      "target": "Bir zamanlar önemli biri bunu kullanıyordu. Eh... Artık değil!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Lamp_Standing_Office_01_ItemName",
+      "source_hash": "0xB1A69A18",
+      "source": "Standing Lamp",
+      "target": "Ayaklı Lamba",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "wishingshelf_stocking_ItemName",
+      "source_hash": "0xF022765A",
+      "source": "Stocking",
+      "target": "Yılbaşı Çorabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Painting_Desk_ItemName",
+      "source_hash": "0x724F1F37",
+      "source": "Strange Desk Photo",
+      "target": "Tuhaf Masa Fotoğrafı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Armchair_Tall_Fancy_ItemName",
+      "source_hash": "0x7250650A",
+      "source": "Tall Fancy Armchair",
+      "target": "Uzun Şık Koltuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bookshelf_Office_Tall_ItemName",
+      "source_hash": "0x7763257D",
+      "source": "Tall Office Bookshelf",
+      "target": "Uzun Ofis Kitaplığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Bookshelf_Vintage_ItemName",
+      "source_hash": "0x110C43EE",
+      "source": "Tall Vintage Bookshelf",
+      "target": "Uzun Klasik Kitaplık",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "TV_ItemName",
+      "source_hash": "0xFFA8477C",
+      "source": "Television",
+      "target": "Televizyon",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Chair_Office_01_ItemFlavorText",
+      "source_hash": "0xDBB701CA",
+      "source": "Terrible for your posture.",
+      "target": "Duruşun için berbat.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Banner_Gatekeeper_ItemFlavorText",
+      "source_hash": "0x014CB580",
+      "source": "The Gatekeepers hold that the adjusted GATE rune upon this banner is imbued with protective potency. If this process occured within a GATE facility, it was not documented.",
+      "target": "Geçit Bekçileri, bu sancaktaki uyarlanmış GATE rününün koruyucu bir kudretle donatıldığını savunuyor. Eğer bu işlem bir GATE tesisinde gerçekleştiyse bile belgelenmemiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "NightThrone_ItemName",
+      "source_hash": "0x34A88C52",
+      "source": "The Night Throne",
+      "target": "Gece Tahtı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "IS0018_ItemName",
+      "source_hash": "0xEFAC929F",
+      "source": "The Red Chair",
+      "target": "Kırmızı Sandalye",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Chair_Plastic_ItemDescription",
+      "source_hash": "0x5AA74126",
+      "source": "The cheapest thing for a butt.",
+      "target": "Bir popo için en ucuz şey.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_WaterCooler_ItemFlavorText",
+      "source_hash": "0x92316A2D",
+      "source": "The modern forum.",
+      "target": "Modern forum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_WaterFilter_ItemFlavorText",
+      "source_hash": "0x92316A2D",
+      "source": "The modern forum.",
+      "target": "Modern forum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "xmas_snowglobe_ItemFlavorText",
+      "source_hash": "0x2ACF6833",
+      "source": "The plaque on the base is burnished and hard to read, but the phrase 'eternal peace' is still faintly visible.",
+      "target": "Tabandaki plaket parlatılmış ve okuması zor, ancak 'ebedî barış' ifadesi hâlâ silikçe seçilebiliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "moosehead_ItemDescription",
+      "source_hash": "0xCAB4CAB8",
+      "source": "The preserved and mounted head of a Rocklark.",
+      "target": "Bir Kayatoygarının korunmuş ve monte edilmiş başı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "moosehead_ItemFlavorText",
+      "source_hash": "0xAD5CDC33",
+      "source": "The size of the specimen suggests it was in a protector stage.",
+      "target": "Örneğin boyutu, koruyucu bir aşamada olduğunu gösteriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Banner_Order_ItemFlavorText",
+      "source_hash": "0xF3C23B5B",
+      "source": "There are no special attributes to this banner. It is as plain as it appears; dyed fabric, inlaid with gold or a gold-like material. Spectroscopy may yield results of form, but not of function.",
+      "target": "Bu sancağın özel bir niteliği yok. Göründüğü kadar sıradan; altın veya altın benzeri bir malzemeyle işlenmiş boyalı kumaş. Spektroskopi biçime dair sonuçlar verebilir, ancak işleve dair vermez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_mannequin_ItemFlavorText",
+      "source_hash": "0xFB72E302",
+      "source": "There is no rational explanation to the existance of this mannequin in the location it was found.",
+      "target": "Bu mankenin bulunduğu yerdeki varlığına dair akılcı bir açıklama yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "scarecrow_farming_ItemFlavorText",
+      "source_hash": "0x42FDFB64",
+      "source": "They don't say much, but they're very supportive, and that goes a long way.",
+      "target": "Pek konuşmazlar ama çok destekleyicidirler; bu da çok şey ifade eder.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_GaseousNest_ItemFlavorText",
+      "source_hash": "0x4255616F",
+      "source": "They sleep inside these?!",
+      "target": "Bunların içinde mi uyuyorlar?!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "bench_torii_ItemName",
+      "source_hash": "0xAAD0D764",
+      "source": "Torii Bench",
+      "target": "Torii Bankı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Trampoline_ItemName",
+      "source_hash": "0x6BCAD4CB",
+      "source": "Trampoline",
+      "target": "Trambolin",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "TrashCan_Park_ItemName",
+      "source_hash": "0x22E48C5C",
+      "source": "Trash Bin",
+      "target": "Çöp Kutusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Couch_Office_Medium_01_ItemName",
+      "source_hash": "0xA7A1309F",
+      "source": "Two-Seater Office Couch",
+      "target": "İki Kişilik Ofis Kanepesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Armchair_Vintage_ItemName",
+      "source_hash": "0xED7036D8",
+      "source": "Vintage Armchair",
+      "target": "Klasik Koltuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Cabinet_Vintage_ItemName",
+      "source_hash": "0xA4D00E16",
+      "source": "Vintage Cabinet",
+      "target": "Klasik Dolap",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Chair_Vintage_ItemName",
+      "source_hash": "0x11F663A6",
+      "source": "Vintage Chair",
+      "target": "Klasik Sandalye",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_DiningTable_Vintage_01_ItemName",
+      "source_hash": "0xC20D7369",
+      "source": "Vintage Dining Table",
+      "target": "Klasik Yemek Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_DiningTable_Vintage_02_ItemName",
+      "source_hash": "0xC20D7369",
+      "source": "Vintage Dining Table",
+      "target": "Klasik Yemek Masası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_RockingChair_Vintage_ItemName",
+      "source_hash": "0xB1844A3F",
+      "source": "Vintage Rocking Chair",
+      "target": "Klasik Sallanan Sandalye",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chest_Vintage_ItemName",
+      "source_hash": "0x6CCB2580",
+      "source": "Vintage Storage Chest",
+      "target": "Klasik Depolama Sandığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_NeonSign_Stolas_ItemDescription",
+      "source_hash": "0xDB91AEE7",
+      "source": "Vivid signage sporting the STOLAS name.",
+      "target": "STOLAS adını taşıyan canlı tabela.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "WarmingDrawer_ItemName",
+      "source_hash": "0x7F92ADF1",
+      "source": "Warming Drawer",
+      "target": "Isıtma Çekmecesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_WasteBin_ItemName",
+      "source_hash": "0x0D3F8BC4",
+      "source": "Waste Bin",
+      "target": "Atık Kutusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_WaterCooler_ItemName",
+      "source_hash": "0xE0CB1EF9",
+      "source": "Water Cooler",
+      "target": "Su Sebili",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_WaterFilter_ItemName",
+      "source_hash": "0xAF1757A4",
+      "source": "Water Filter",
+      "target": "Su Filtresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "wishingshelf_ItemName",
+      "source_hash": "0xF4D9EA31",
+      "source": "Wishing Shelf",
+      "target": "Dilek Rafı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_BedsideTable_Brown_ItemName",
+      "source_hash": "0xF740BD84",
+      "source": "Wooden Bedside Table",
+      "target": "Ahşap Komodin",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Dresser_ItemName",
+      "source_hash": "0x7036C9AE",
+      "source": "Wooden Dresser",
+      "target": "Ahşap Şifonyer",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Chair_Office_03_ItemName",
+      "source_hash": "0xDAB52013",
+      "source": "Wooden Office Chair",
+      "target": "Ahşap Ofis Sandalyesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Table_Side_01_ItemName",
+      "source_hash": "0xAF9426D1",
+      "source": "Wooden Side Table",
+      "target": "Ahşap Yan Sehpa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "Deployable_Couch_Office_Long_01_ItemFlavorText",
+      "source_hash": "0x2851F567",
+      "source": "You could probably get a terrible night's sleep on this.",
+      "target": "Bunun üzerinde muhtemelen berbat bir gece uykusu çekebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "constructionsign_ItemFlavorText",
+      "source_hash": "0xF45E3F4F",
+      "source": "You just feel more productive knowing you're on a work site.",
+      "target": "Bir şantiyede olduğunu bilmek insanı daha üretken hissettiriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "votv_Trampoline_ItemFlavorText",
+      "source_hash": "0xEF57E5B7",
+      "source": "You know you want to.",
+      "target": "İstediğini biliyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables",
+      "key": "chair_zabuton_ItemName",
+      "source_hash": "0x1430F271",
+      "source": "Zabuton",
+      "target": "Zabuton",
+      "status": "translated"
+    }
+  ]
+}

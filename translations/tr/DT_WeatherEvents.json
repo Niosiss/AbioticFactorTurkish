@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_WeatherEvents",
+  "namespace": "DT_WeatherEvents",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "ColdSnap_ChatWarningMessage",
+      "source_hash": "0xFB771DB0",
+      "source": "A cold snap has crept in.",
+      "target": "Ani bir soğuk dalgası çöktü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "ColdSnap_WeatherName",
+      "source_hash": "0x8523FDB0",
+      "source": "Cold Snap",
+      "target": "Soğuk Dalgası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "Fog_WeatherName",
+      "source_hash": "0x0BB1A9D2",
+      "source": "Fog",
+      "target": "Sis",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "Fog_ChatWarningMessage",
+      "source_hash": "0x015308DA",
+      "source": "Fog has crept in.",
+      "target": "Sis çöktü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "RadLeak_WeatherName",
+      "source_hash": "0x353616D2",
+      "source": "Radiation Leak",
+      "target": "Radyasyon Sızıntısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "RadLeak_ChatWarningMessage",
+      "source_hash": "0xB8FA6193",
+      "source": "Radiation levels are rising.",
+      "target": "Radyasyon seviyeleri yükseliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "Blackout_WeatherName",
+      "source_hash": "0x2E9F2EC2",
+      "source": "Rolling Blackouts",
+      "target": "Dönüşümlü Elektrik Kesintileri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "Blackout_ChatWarningMessage",
+      "source_hash": "0x11A5311F",
+      "source": "Rolling blackouts have been reported.",
+      "target": "Dönüşümlü elektrik kesintileri bildirildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "Spores_WeatherName",
+      "source_hash": "0xF3F1E9C3",
+      "source": "Spores",
+      "target": "Sporlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "Spores_ChatWarningMessage",
+      "source_hash": "0xDE74C7EA",
+      "source": "Spores have been released.",
+      "target": "Sporlar salındı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "BlackFog_WeatherName",
+      "source_hash": "0x72C8E898",
+      "source": "The Black Fog",
+      "target": "Kara Sis",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_WeatherEvents",
+      "key": "BlackFog_ChatWarningMessage",
+      "source_hash": "0x7589C4F2",
+      "source": "The Black of Night falls upon the Facility...",
+      "target": "Gecenin Karanlığı Tesisin üzerine çöküyor...",
+      "status": "translated"
+    }
+  ]
+}

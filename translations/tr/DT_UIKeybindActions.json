@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_UIKeybindActions",
+  "namespace": "DT_UIKeybindActions",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "BetaFeedback_DisplayName",
+      "source_hash": "0x0D7FB23C",
+      "source": "Beta Feedback",
+      "target": "Beta Geri Bildirimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "CloseContainer_DisplayName",
+      "source_hash": "0xB2582D39",
+      "source": "Close Container",
+      "target": "Kabı Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "CloseInventory_DisplayName",
+      "source_hash": "0x8324EA4E",
+      "source": "Close Inventory",
+      "target": "Envanteri Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "CloseMenu_DisplayName",
+      "source_hash": "0xB64DB071",
+      "source": "Close Menu",
+      "target": "Menüyü Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "DropItem_DisplayName",
+      "source_hash": "0x61BF7D36",
+      "source": "Drop Item",
+      "target": "Eşyayı Bırak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "GameCommandMenu_DisplayName",
+      "source_hash": "0x255B3E1D",
+      "source": "Game Command Menu",
+      "target": "Oyun Komut Menüsü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "InventoryCtrlModifier_DisplayName",
+      "source_hash": "0x4DB335D5",
+      "source": "Inventory Ctrl Modifier",
+      "target": "Envanter Ctrl Değiştiricisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "InventoryShiftModifier_DisplayName",
+      "source_hash": "0x7B5565BE",
+      "source": "Inventory Shift Modifier",
+      "target": "Envanter Shift Değiştiricisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "InventorySlotFavourite_DisplayName",
+      "source_hash": "0xFA7CEED3",
+      "source": "Inventory Slot Favourite",
+      "target": "Envanter Yuvasını Favorile",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "NextCraftingCategory_DisplayName",
+      "source_hash": "0xFB717757",
+      "source": "Next Crafting Category",
+      "target": "Sonraki Üretim Kategorisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "NextMenuTab_DisplayName",
+      "source_hash": "0x1FCABD78",
+      "source": "Next Menu Tab",
+      "target": "Sonraki Menü Sekmesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "PreviousCraftingCategory_DisplayName",
+      "source_hash": "0x1BEFC081",
+      "source": "Previous Crafting Category",
+      "target": "Önceki Üretim Kategorisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "PreviousMenuTab_DisplayName",
+      "source_hash": "0xCE2F2FDF",
+      "source": "Previous Menu Tab",
+      "target": "Önceki Menü Sekmesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "StoreAllOfType_DisplayName",
+      "source_hash": "0xB94D3245",
+      "source": "Store All Of Same Type",
+      "target": "Aynı Türdekilerin Tümünü Depola",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "TakeAllFromContainer_DisplayName",
+      "source_hash": "0xF7B39CAF",
+      "source": "Take All From Container",
+      "target": "Kaptaki Her Şeyi Al",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "ToggleCraftingPanel_DisplayName",
+      "source_hash": "0xDC13FDE8",
+      "source": "Toggle Crafting Panel",
+      "target": "Üretim Panelini Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "ToggleHealthPanel_DisplayName",
+      "source_hash": "0x975669B6",
+      "source": "Toggle Health Panel",
+      "target": "Sağlık Panelini Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "ToggleJournal_DisplayName",
+      "source_hash": "0x7ABBAA15",
+      "source": "Toggle Journal",
+      "target": "Günlüğü Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "ToggleSkillsPanel_DisplayName",
+      "source_hash": "0x6C564C71",
+      "source": "Toggle Skills Panel",
+      "target": "Yetenek Panelini Aç/Kapat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_UIKeybindActions",
+      "key": "UIBack_DisplayName",
+      "source_hash": "0x36503F93",
+      "source": "UI Back",
+      "target": "Arayüz Geri",
+      "status": "translated"
+    }
+  ]
+}

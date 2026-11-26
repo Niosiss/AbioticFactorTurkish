@@ -1,0 +1,1616 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_SkillPerks",
+  "namespace": "DT_SkillPerks",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_aftercare_DisplayName",
+      "source_hash": "0xF8270972",
+      "source": "Aftercare",
+      "target": "Bakım Sonrası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fastprepper_DisplayDescription",
+      "source_hash": "0x022E2F4F",
+      "source": "All cooking-related recipes take half the time to craft.",
+      "target": "Aşçılıkla ilgili tüm tariflerin üretimi yarı yarıya daha kısa sürer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fastfood_DisplayDescription",
+      "source_hash": "0xB3C634F6",
+      "source": "All food you place on a cooktop or in an oven cooks 25% faster.",
+      "target": "Ocak üzerine veya fırına koyduğun tüm yiyecekler %25 daha hızlı pişer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_bonesetter_DisplayDescription",
+      "source_hash": "0x62C2DCCB",
+      "source": "All splints heal bones faster when applied by you.",
+      "target": "Senin uyguladığın tüm ateller kemikleri daha hızlı iyileştirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_lightspeed_DisplayDescription",
+      "source_hash": "0xDED8A5F7",
+      "source": "Along with your passive gains, you sprint 5% faster overall.",
+      "target": "Pasif kazanımlarına ek olarak genel olarak %5 daha hızlı koşarsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_aimdownsights_DisplayDescription",
+      "source_hash": "0x4AA49A9C",
+      "source": "Alternate Fire while aiming with a ranged weapon will zoom your vision.",
+      "target": "Menzilli bir silahla nişan alırken Alternatif Atış görüşünü yakınlaştırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_ammocrafter_DisplayName",
+      "source_hash": "0x450B9EED",
+      "source": "Ammo Crafter",
+      "target": "Cephane Üreticisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_ammoscavenger_DisplayName",
+      "source_hash": "0x5881549A",
+      "source": "Ammo Scavenger",
+      "target": "Cephane Toplayıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_anaerobicrecovery_DisplayName",
+      "source_hash": "0xE4E50CAE",
+      "source": "Anaerobic Recovery",
+      "target": "Anaerobik Toparlanma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_athletic_DisplayName",
+      "source_hash": "0xAFABD607",
+      "source": "Athletic",
+      "target": "Atletik",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_battlecharge_DisplayDescription",
+      "source_hash": "0x0B8FB397",
+      "source": "Attacking with a blunt or heavy weapon during a sprint will result in a driving power attack.",
+      "target": "Koşarken ezici veya ağır bir silahla saldırmak, güçlü bir hücum darbesi indirmeni sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_assassin_DisplayDescription",
+      "source_hash": "0x4440C936",
+      "source": "Attacks on unaware enemies always deal double damage, even when standing.",
+      "target": "Seni fark etmemiş düşmanlara yapılan saldırılar, ayakta olsan bile her zaman iki kat hasar verir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fish_baitswitch_DisplayName",
+      "source_hash": "0x1DE5B8E3",
+      "source": "Bait and Switch",
+      "target": "Yem Kurtarma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_basicgeometry_DisplayName",
+      "source_hash": "0x4C8DA558",
+      "source": "Basic Geometry",
+      "target": "Temel Geometri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_battlecharge_DisplayName",
+      "source_hash": "0x393B47D3",
+      "source": "Battle Charge",
+      "target": "Savaş Hücumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_beautifulblueprints_DisplayName",
+      "source_hash": "0xD18BA4B3",
+      "source": "Beautiful Blueprints",
+      "target": "Kusursuz Taslaklar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_bedsidemanner_DisplayName",
+      "source_hash": "0x8950533B",
+      "source": "Bedside Manner",
+      "target": "Hasta Başı İlgi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_biofusion_DisplayName",
+      "source_hash": "0xA42F1E4A",
+      "source": "Bio-Fusion Imitator Recipe",
+      "target": "Biyo-Füzyon Taklitçisi Tarifi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_armwrapsT2_DisplayName",
+      "source_hash": "0xBB176F30",
+      "source": "Bio-Mimic Armwraps Recipe",
+      "target": "Biyomimetik Kol Sargıları Tarifi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_shadow_DisplayName",
+      "source_hash": "0x65490EDB",
+      "source": "Biotic Shadow",
+      "target": "Biyotik Gölge",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_bonesetter_DisplayName",
+      "source_hash": "0x389710D9",
+      "source": "Bonesetter",
+      "target": "Kırıkçı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_boomstick_DisplayName",
+      "source_hash": "0x60518C06",
+      "source": "Boomstick",
+      "target": "Gürleyen Silah",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_brinkofdeath_DisplayName",
+      "source_hash": "0x16E82FE3",
+      "source": "Brink of Death",
+      "target": "Ölümün Eşiğinde",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_castledoctrine_DisplayName",
+      "source_hash": "0x133D1FB8",
+      "source": "Castle Doctrine",
+      "target": "Kale Doktrini",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_kendotraining_DisplayName",
+      "source_hash": "0x0D6EB17F",
+      "source": "Centrifugal Force",
+      "target": "Merkezkaç Kuvveti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fish_freshwaterfriends_DisplayDescription",
+      "source_hash": "0xEBBD2980",
+      "source": "Certain underwater creatures will no longer feel threatened by your presence.",
+      "target": "Belirli su altı yaratıkları artık varlığından tehdit hissetmeyecek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_chefsense_DisplayName",
+      "source_hash": "0x457C2D78",
+      "source": "Chef Sense",
+      "target": "Şef Hissi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_cleancutter_DisplayName",
+      "source_hash": "0x9E477CF3",
+      "source": "Clean Cutter",
+      "target": "Temiz Kesim",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_combatdoc_DisplayName",
+      "source_hash": "0xB2D29112",
+      "source": "Combat Doctor",
+      "target": "Savaş Doktoru",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_crusher_DisplayName",
+      "source_hash": "0xF40ED081",
+      "source": "Crusher",
+      "target": "Ezici",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_liftwithyourlegs_DisplayDescription",
+      "source_hash": "0xAE8ED968",
+      "source": "Deployable furniture now weighs 40% less in your inventory.",
+      "target": "Yerleştirilebilir mobilyalar artık envanterinde %40 daha az ağırlık kaplar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_superiorgains_DisplayDescription",
+      "source_hash": "0xA743317D",
+      "source": "Due to your extreme strength training, all items in your inventory weigh 25% less.",
+      "target": "Aşırı güç antrenmanın sayesinde envanterindeki tüm eşyalar %25 daha az ağırlık kaplar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_enduringstamina_DisplayName",
+      "source_hash": "0xA7165450",
+      "source": "Enduring Stamina",
+      "target": "Dayanıklı Kondisyon",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_nosurvivors_DisplayDescription",
+      "source_hash": "0xD0D093D1",
+      "source": "Enemies killed by your Sharp melee attacks will outright die when they otherwise might have gone DBNO.",
+      "target": "Kesici yakın dövüş saldırılarınla öldürülen düşmanlar, normalde yere düşecek olsalar bile doğrudan ölür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_reflectivemantle_DisplayDescription",
+      "source_hash": "0xD06012D5",
+      "source": "Enemies who contact you with melee attacks will have a chance to have some of their damage reflected back at them.",
+      "target": "Sana yakın dövüş saldırılarıyla temas eden düşmanların, verdikleri hasarın bir kısmını geri alma şansı vardır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_crusher_DisplayDescription",
+      "source_hash": "0x8C1B5355",
+      "source": "Enemies with resistance to Blunt... don't.",
+      "target": "Ezici hasara dirençli düşmanlar... artık değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_entangled_DisplayName",
+      "source_hash": "0xFFD7ED95",
+      "source": "Entangled Ecosystem",
+      "target": "Dolanık Ekosistem",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_eviscerator_DisplayName",
+      "source_hash": "0x3DA58F18",
+      "source": "Eviscerator",
+      "target": "Deşici",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_experimentalfortification_DisplayName",
+      "source_hash": "0x913FEE10",
+      "source": "Experimental Fortification",
+      "target": "Deneysel Tahkimat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_expertgibbing_DisplayName",
+      "source_hash": "0x88EA3195",
+      "source": "Expert Gibbing",
+      "target": "Uzman Parçalama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_eyefordetail_DisplayName",
+      "source_hash": "0xE8AEA3DA",
+      "source": "Eye For Detail",
+      "target": "Detaycı Göz",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fastfood_DisplayName",
+      "source_hash": "0x22E09A92",
+      "source": "Fast Food",
+      "target": "Hızlı Yemek",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fertilizer_t1_DisplayName",
+      "source_hash": "0xC213048E",
+      "source": "Fertilizer Tier 1",
+      "target": "Gübre Seviye 1",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fertilizer_t2_DisplayName",
+      "source_hash": "0xD0A6AB60",
+      "source": "Fertilizer Tier 2",
+      "target": "Gübre Seviye 2",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fertilizer_t3_DisplayName",
+      "source_hash": "0x681ACC05",
+      "source": "Fertilizer Tier 3",
+      "target": "Gübre Seviye 3",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fertilizer_t4_DisplayName",
+      "source_hash": "0xF5CDF4BC",
+      "source": "Fertilizer Tier 4",
+      "target": "Gübre Seviye 4",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_finedining_DisplayName",
+      "source_hash": "0x4A042B2B",
+      "source": "Fine Dining",
+      "target": "Gurme Yemek",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fish_sense_DisplayName",
+      "source_hash": "0xF3CCB705",
+      "source": "Fish Sense",
+      "target": "Balık Hissi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fish_freshwaterfriends_DisplayName",
+      "source_hash": "0x0BF7206A",
+      "source": "Freshwater Friends",
+      "target": "Tatlı Su Dostları",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_throwcooktimer_DisplayName",
+      "source_hash": "0xB605D0A2",
+      "source": "Grenade Cooking Timer",
+      "target": "El Bombası Pişirme Sayacı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_groupeffort_DisplayName",
+      "source_hash": "0xF082425A",
+      "source": "Group Effort",
+      "target": "Ekip Çalışması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_habit_DisplayName",
+      "source_hash": "0xD25BA29E",
+      "source": "Habituation",
+      "target": "Alışkanlık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_hazyrecollection_DisplayName",
+      "source_hash": "0x89F5FC86",
+      "source": "Hazy Recollection",
+      "target": "Bulanık Hatıra",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_instantkill_DisplayName",
+      "source_hash": "0x80C3B4CB",
+      "source": "Heartseeker",
+      "target": "Kalp Avcısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_hearty_DisplayName",
+      "source_hash": "0xDBC3C2B4",
+      "source": "Hearty & Oven Recipes",
+      "target": "Doyurucu ve Fırın Tarifleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_heavyarmor_DisplayName",
+      "source_hash": "0x3DD8DC49",
+      "source": "Heavy Armor Specialization",
+      "target": "Ağır Zırh Uzmanlığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_heavymeleeweapon_DisplayName",
+      "source_hash": "0xD7D00A27",
+      "source": "Heavy Weapons",
+      "target": "Ağır Silahlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_terminalvelocity_DisplayDescription",
+      "source_hash": "0x013CE2A6",
+      "source": "Hitting enemies with a thrown weapon has a slightly increased chance to stagger large enemies, a high chance to stagger medium-sized enemies and always staggers small enemies.",
+      "target": "Fırlatılan bir silahla düşmanlara vurmak, büyük düşmanları sendeletme şansını biraz artırır, orta boy düşmanları yüksek şansla sendeletir ve küçük düşmanları her zaman sendeletir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_repairaccesscontainers_DisplayName",
+      "source_hash": "0x81CA5D10",
+      "source": "I Know Just The Thing!",
+      "target": "Tam Aradığım Şey!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_interdimensional_DisplayName",
+      "source_hash": "0xA9985469",
+      "source": "Interdimensional",
+      "target": "Boyutlararası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_eyefordetail_DisplayDescription",
+      "source_hash": "0x3238C01D",
+      "source": "Items you craft have temporary, bonus durability.",
+      "target": "Ürettiğin eşyalar geçici, fazladan sağlamlığa sahip olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_justincase_DisplayName",
+      "source_hash": "0x4A17F654",
+      "source": "Just In Case",
+      "target": "Her İhtimale Karşı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_oven_t2_DisplayName",
+      "source_hash": "0x12CB21CA",
+      "source": "Kitchen Technician",
+      "target": "Mutfak Teknisyeni",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_liftwithyourlegs_DisplayName",
+      "source_hash": "0xED2EB733",
+      "source": "Lift With Your Legs",
+      "target": "Bacaklarınla Kaldır",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_lightspeed_DisplayName",
+      "source_hash": "0xA55D3365",
+      "source": "Lightspeed",
+      "target": "Işık Hızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_looserounds_DisplayName",
+      "source_hash": "0xD64962FA",
+      "source": "Loose Rounds",
+      "target": "Fazla Mermi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fish_luckyhat_DisplayName",
+      "source_hash": "0xD8637707",
+      "source": "Lucky Fishing Hat",
+      "target": "Şanslı Balıkçı Şapkası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_craftingbenchupgrade_t2_DisplayName",
+      "source_hash": "0x804A7768",
+      "source": "Mega Bench",
+      "target": "Mega Tezgâh",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_milspec_DisplayName",
+      "source_hash": "0x0B4465B2",
+      "source": "Mil-Spec / Bio-Metric Armwraps",
+      "target": "Askerî Standart / Biyometrik Kol Sargıları",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_craftingbenchupgrade_DisplayName",
+      "source_hash": "0x9AA4EC30",
+      "source": "More Bench",
+      "target": "Gelişmiş Tezgâh",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_motherknowsbest_DisplayName",
+      "source_hash": "0x3077B416",
+      "source": "Mother Knows Best",
+      "target": "Anne Şefkati",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_radremover_DisplayDescription",
+      "source_hash": "0x399B7028",
+      "source": "NEW RECIPE: Pentetic Acid Syringe, a syringe that prevents radiation buildup and removes existing radiation.",
+      "target": "YENİ TARİF: Pentetik Asit Şırıngası; radyasyon birikmesini önleyen ve mevcut radyasyonu temizleyen bir şırınga.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_nerdrage_DisplayName",
+      "source_hash": "0xED6A6E61",
+      "source": "Nerd Rage",
+      "target": "İnek Öfkesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_nightworker_DisplayName",
+      "source_hash": "0xCB447BD8",
+      "source": "Night Worker",
+      "target": "Gece İşçisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_nimble_DisplayName",
+      "source_hash": "0x4F4BCC1E",
+      "source": "Nimble",
+      "target": "Çevik",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_nosurvivors_DisplayName",
+      "source_hash": "0x22B137EB",
+      "source": "No Survivors",
+      "target": "Sağ Kalan Yok",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_assassin_DisplayName",
+      "source_hash": "0x7CE8B21C",
+      "source": "Office Assassin",
+      "target": "Ofis Suikastçısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_outofmyway_DisplayName",
+      "source_hash": "0x66D9CF86",
+      "source": "Out of My Way!",
+      "target": "Çekil Yolumdan!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_packyourdesk_DisplayName",
+      "source_hash": "0x312909BC",
+      "source": "Pack Your Desk",
+      "target": "Masanı Topla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_photosynthetic_DisplayName",
+      "source_hash": "0x863D3063",
+      "source": "Photosynthetic Synergy",
+      "target": "Fotosentetik Sinerji",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_entangled_DisplayDescription",
+      "source_hash": "0xF16DDC4E",
+      "source": "Plants planted by you have this perk attributed to them. The more plants in an area, the less water each individual plant consumes.",
+      "target": "Senin ektiğin bitkiler bu avantaja sahip olur. Bir alandaki bitki sayısı arttıkça her bir bitkinin tükettiği su azalır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_bluntmeleewindup_DisplayName",
+      "source_hash": "0xCE008575",
+      "source": "Power Attack",
+      "target": "Güçlü Saldırı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_powerhungry_DisplayName",
+      "source_hash": "0x4FE76859",
+      "source": "Power Hungry",
+      "target": "Güç Açlığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_precisionengineering_DisplayName",
+      "source_hash": "0xFD9D409B",
+      "source": "Precision Engineering",
+      "target": "Hassas Mühendislik",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fastprepper_DisplayName",
+      "source_hash": "0x9CCAC87F",
+      "source": "Prep Chef",
+      "target": "Hazırlık Şefi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_projectilepickup_DisplayName",
+      "source_hash": "0xE68D1DB1",
+      "source": "Projectile Pickup",
+      "target": "Mühimmat Toplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_throwingarc_DisplayName",
+      "source_hash": "0x697E0B54",
+      "source": "Projectile Predictor",
+      "target": "Atış Yörüngesi Öngörüsü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_straightarrow_DisplayDescription",
+      "source_hash": "0xF423CD60",
+      "source": "Projectiles (like crossbow bolts) have a lower chance to break on impact.",
+      "target": "Atılan mühimmatların (arbalet okları gibi) çarpma anında kırılma olasılığı daha düşüktür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_stoppingpower_DisplayDescription",
+      "source_hash": "0xE5F1A45F",
+      "source": "Projectiles and bullets fired from ranged weapons have a small chance to stun the target.",
+      "target": "Menzilli silahlardan ateşlenen mermilerin hedefi sersemletme şansı düşüktür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_prudentplucking_DisplayName",
+      "source_hash": "0xF97D1B63",
+      "source": "Prudent Plucking",
+      "target": "Özenli Toplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_quantumdisplacement:_DisplayName",
+      "source_hash": "0x77DD778B",
+      "source": "Quantum Displacement",
+      "target": "Kuantum Yer Değişimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_radremover_DisplayName",
+      "source_hash": "0xBB619A37",
+      "source": "Rad Remover",
+      "target": "Radyasyon Giderici",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_razedwithcare_DisplayName",
+      "source_hash": "0x2AD756F5",
+      "source": "Razed With Care",
+      "target": "Özenli Söküm",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_redshift_DisplayName",
+      "source_hash": "0x5221F157",
+      "source": "Red Shift",
+      "target": "Kızıla Kayma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_reflectivemantle_DisplayName",
+      "source_hash": "0x056E37E8",
+      "source": "Reflective Mantle",
+      "target": "Yansıtıcı Örtü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_refreshingtouch_DisplayName",
+      "source_hash": "0xE636EF8F",
+      "source": "Refreshing Touch",
+      "target": "Ferahlatıcı Dokunuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_groupeffort_DisplayDescription",
+      "source_hash": "0x14D92001",
+      "source": "Resting (sitting on chair or floor) within 8 meters of other resting scientists doubles the resting rate.",
+      "target": "Diğer dinlenen bilim insanlarının 8 metre yakınında dinlenmek (sandalyede veya yerde oturarak) dinlenme hızını iki katına çıkarır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_riposte_DisplayName",
+      "source_hash": "0x71463CCF",
+      "source": "Riposte",
+      "target": "Karşı Hamle",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_squint_DisplayDescription",
+      "source_hash": "0xF5EA67B9",
+      "source": "Secondary Fire while aiming with a ranged weapon will zoom your vision some.",
+      "target": "Menzilli bir silahla nişan alırken İkincil Atış görüşünü biraz yakınlaştırır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_servingseconds_DisplayName",
+      "source_hash": "0x07C827F9",
+      "source": "Serving Seconds",
+      "target": "İkinci Porsiyon",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_sharpmeleethrow_DisplayName",
+      "source_hash": "0x080F8D46",
+      "source": "Sharp Throwing",
+      "target": "Kesici Fırlatma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_sliceanddice_DisplayName",
+      "source_hash": "0xB6775699",
+      "source": "Slice n' Dice",
+      "target": "Doğrama Ustası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_eviscerator_DisplayDescription",
+      "source_hash": "0xD5D7082C",
+      "source": "Slice through Sharp-resistant enemies as if they weren't resistant at all.",
+      "target": "Kesici hasara dirençli düşmanları hiç dirençleri yokmuş gibi kesip geç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_boomstick_DisplayDescription",
+      "source_hash": "0xDC7C1523",
+      "source": "Smaller creatures have a chance to run in fear when you fire a loud weapon.",
+      "target": "Gürültülü bir silah ateşlediğinde küçük yaratıkların korkuyla kaçma şansı vardır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_smash_DisplayName",
+      "source_hash": "0x2AF37B52",
+      "source": "Smash",
+      "target": "Ezme",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_surpriseattack_DisplayName",
+      "source_hash": "0xE422AEC2",
+      "source": "Sneak Attack",
+      "target": "Sinsi Saldırı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_looserounds_DisplayDescription",
+      "source_hash": "0x232BE585",
+      "source": "Sometimes you find a few spare rounds when reloading. You are also an expert at reloading, with a bit of flair too.",
+      "target": "Şarjör değiştirirken bazen birkaç yedek mermi bulursun. Ayrıca şarjör değiştirmede biraz da havalı bir uzmansın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_servingseconds_DisplayDescription",
+      "source_hash": "0xA9FBECE2",
+      "source": "Soups, pies and similar foods cooked by you have 2 extra portions in them.",
+      "target": "Senin pişirdiğin çorbalar, turtalar ve benzeri yemekler 2 fazladan porsiyona sahip olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_soupsmith_DisplayName",
+      "source_hash": "0x1B29E6AA",
+      "source": "Soupsmith",
+      "target": "Çorba Ustası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_speedloader_DisplayName",
+      "source_hash": "0xDBB495BE",
+      "source": "Speedloader",
+      "target": "Hızlı Doldurucu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_spongey_DisplayName",
+      "source_hash": "0x6EDB7080",
+      "source": "Spongy Tissue",
+      "target": "Süngerimsi Doku",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_spontaneousfurniture_DisplayName",
+      "source_hash": "0xA2DD4EAE",
+      "source": "Spontaneous Furniture Event",
+      "target": "Kendiliğinden Mobilya Olayı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_outofmyway_DisplayDescription",
+      "source_hash": "0x04A9DC15",
+      "source": "Sprinting speed increases over several seconds. At max speed, you can stagger any medium-sized enemy if collided with.",
+      "target": "Koşma hızın birkaç saniye içinde artar. Maksimum hızda orta boy herhangi bir düşmana çarparsan onu sendeletebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_aimdownsights_DisplayName",
+      "source_hash": "0x39353B2A",
+      "source": "Squint",
+      "target": "Göz Kısma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_squint_DisplayName",
+      "source_hash": "0x39353B2A",
+      "source": "Squint",
+      "target": "Göz Kısma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_stepaside_DisplayName",
+      "source_hash": "0x9B912193",
+      "source": "Step Aside",
+      "target": "Kenara Çekil",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_stoppingpower_DisplayName",
+      "source_hash": "0x268AA529",
+      "source": "Stopping Power",
+      "target": "Durdurma Gücü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_straightarrow_DisplayName",
+      "source_hash": "0xC354FFBE",
+      "source": "Straight as an Arrow",
+      "target": "Ok Gibi Dosdoğru",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_strongecosystem_DisplayName",
+      "source_hash": "0xBA9AA119",
+      "source": "Strong Ecosystem",
+      "target": "Güçlü Ekosistem",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_stunningslam_DisplayName",
+      "source_hash": "0x54982B71",
+      "source": "Stunning Slam",
+      "target": "Sersemletici Darbe",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_craftingbenchupgrade_t3_DisplayName",
+      "source_hash": "0x0044618E",
+      "source": "Super Bench",
+      "target": "Süper Tezgâh",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_superiorgains_DisplayName",
+      "source_hash": "0xA0296ACA",
+      "source": "Superior Gains",
+      "target": "Üstün Kazanımlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fish_tacklebox_DisplayName",
+      "source_hash": "0xE949493A",
+      "source": "Tacklebox",
+      "target": "Olta Takım Kutusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_terminalvelocity_DisplayName",
+      "source_hash": "0x87726C03",
+      "source": "Terminal Velocity",
+      "target": "Son Hız",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_thatllbuffrightout_DisplayName",
+      "source_hash": "0x6C613424",
+      "source": "That’ll Buff Right Out",
+      "target": "Cilayla Geçer",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_castledoctrine_DisplayDescription",
+      "source_hash": "0xEFFF6354",
+      "source": "The cost of building fortifications, like barricades, walls, and ramps, is reduced by half.",
+      "target": "Barikatlar, duvarlar ve rampalar gibi tahkimatları inşa etme maliyeti yarı yarıya azalır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_surpriseattack_DisplayDescription",
+      "source_hash": "0xE81A347B",
+      "source": "The first attack on an idle or unaware enemy has a 25% chance to deal double damage.",
+      "target": "Boşta duran veya seni fark etmemiş bir düşmana yapılan ilk saldırının iki kat hasar verme şansı %25'tir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_repairaccesscontainers_DisplayDescription",
+      "source_hash": "0x95CAAAC3",
+      "source": "The player can access nearby containers when repairing items from the Repair & Salvage Station.",
+      "target": "Oyuncu, Onarım ve Hurda İstasyonu'ndan eşya onarırken yakındaki kaplara erişebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_spontaneousfurniture_DisplayDescription",
+      "source_hash": "0x3861DB89",
+      "source": "The universe is a strange place and your meddling has certainly made it stranger. You have a chance to receive double furniture when successfully packaging an item that wasn't placed by you or a fellow scientist.",
+      "target": "Evren tuhaf bir yer ve senin kurcalamaların onu kesinlikle daha da tuhaflaştırdı. Senin veya bir başka bilim insanının yerleştirmediği bir eşyayı başarıyla paketlediğinde iki kat mobilya alma şansın olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_quantumdisplacement:_DisplayDescription",
+      "source_hash": "0xC221B736",
+      "source": "Thrown items and weapons sometimes split into 2 additional projectiles.",
+      "target": "Fırlatılan eşyalar ve silahlar bazen 2 ek parçaya bölünür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_tinkerer_DisplayName",
+      "source_hash": "0x227EE3A9",
+      "source": "Tinkerer",
+      "target": "Tamirci",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_toss_DisplayName",
+      "source_hash": "0x3392565B",
+      "source": "Underhand Toss",
+      "target": "Alttan Atış",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_hazyrecollection_DisplayDescription",
+      "source_hash": "0xE0F92FA5",
+      "source": "Weapons thrown by you are highlighted to you for 30 seconds.",
+      "target": "Fırlattığın silahlar 30 saniye boyunca senin için vurgulanır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_nerdrage_DisplayDescription",
+      "source_hash": "0x7030E46D",
+      "source": "When bleeding near a hostile enemy, your melee attack damage and speed is enhanced.",
+      "target": "Saldırgan bir düşmanın yakınında kanama geçirirken yakın dövüş saldırı hasarın ve hızın artar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_tinkerer_DisplayDescription",
+      "source_hash": "0x0A15DF7F",
+      "source": "When crafting throwables (such as grenades) you get 1 additional item.",
+      "target": "Fırlatılabilir eşyalar (el bombaları gibi) üretirken 1 fazladan eşya elde edersin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_precisionengineering_DisplayDescription",
+      "source_hash": "0x37E10979",
+      "source": "When crafting, you have a small chance to use 1 less item when a recipe calls for more than 1 of the item.",
+      "target": "Üretim yaparken, bir tarif bir eşyadan 1'den fazla istediğinde 1 adet daha az kullanma şansın olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_razedwithcare_DisplayDescription",
+      "source_hash": "0x32512C5B",
+      "source": "When dismantling furniture with a hammer, you have a 50% chance to receive double resources.",
+      "target": "Bir mobilyayı çekiçle sökerken iki kat kaynak alma şansın %50'dir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_prudentplucking_DisplayDescription",
+      "source_hash": "0x92B4B9A9",
+      "source": "When harvesting wild plants you receive 1 extra harvest.",
+      "target": "Yabani bitkileri hasat ederken 1 fazladan hasat elde edersin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_refreshingtouch_DisplayDescription",
+      "source_hash": "0xAF5E275E",
+      "source": "When healing a teammate with a medical item, they also gain +5 hydration. This effect does not occur when healing yourself.",
+      "target": "Bir takım arkadaşını tıbbi bir eşyayla iyileştirdiğinde +5 susuzluk giderme de kazanır. Bu etki kendini iyileştirirken oluşmaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_brinkofdeath_DisplayDescription",
+      "source_hash": "0x862B5B72",
+      "source": "When reviving a teammate that would otherwise be on \"Last Legs\" instead grant them \"Extra Down\" which gives them one additional chance instead of dying outright.",
+      "target": "Normalde \"Son Nefes\" durumunda olacak bir takım arkadaşını canlandırırken ona doğrudan ölmek yerine bir şans daha veren \"Ekstra Düşüş\" kazandırırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_aftercare_DisplayDescription",
+      "source_hash": "0xA938F5BE",
+      "source": "When reviving teammates they get a short healing buff and if reviving a teammate with a healing item the healing is increased by 20%.",
+      "target": "Takım arkadaşlarını canlandırdığında kısa süreli bir iyileştirme güçlendirmesi alırlar ve bir takım arkadaşını iyileştirici eşyayla canlandırırsan iyileştirme %20 artar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_beautifulblueprints_DisplayDescription",
+      "source_hash": "0xC7C1DB51",
+      "source": "When sharing recipes with others, they don't have to complete the research phase.",
+      "target": "Tarifleri başkalarıyla paylaştığında araştırma aşamasını tamamlamaları gerekmez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_smash_DisplayDescription",
+      "source_hash": "0x8E05C611",
+      "source": "When using a blunt melee weapon, you have a chance to instantly explode enemies that are human-sized and smaller. Chance increases based on Strength level.",
+      "target": "Ezici bir yakın dövüş silahı kullanırken insan boyutunda ve daha küçük düşmanları anında patlatma şansın olur. Şans Güç seviyesine göre artar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_thatllbuffrightout_DisplayDescription",
+      "source_hash": "0x5EE5D5FF",
+      "source": "When you repair an item there is a 50% chance you will repair it for free.",
+      "target": "Bir eşyayı onardığında ücretsiz onarma şansın %50'dir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_ammoscavenger_DisplayDescription",
+      "source_hash": "0x95E8A4A0",
+      "source": "When you search soldiers, you sometimes find more ammo.",
+      "target": "Askerlerin üzerini aradığında bazen daha fazla cephane bulursun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_riposte_DisplayDescription",
+      "source_hash": "0x8565E103",
+      "source": "When you successfully block an attack, your next melee attack within 2 seconds does extra damage.",
+      "target": "Bir saldırıyı başarıyla blokladığında, 2 saniye içindeki bir sonraki yakın dövüş saldırın ek hasar verir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_chefsense_DisplayDescription",
+      "source_hash": "0x3DF56BA1",
+      "source": "When your food has finished cooking, your acute chef senses begin to tingle, even if you are not nearby.",
+      "target": "Yemeğinin pişmesi bittiğinde, yakında olmasan bile keskin şef hislerin karıncalanmaya başlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_redshift_DisplayDescription",
+      "source_hash": "0x334BB68A",
+      "source": "While sprinting, enemies are more likely to miss when targeting you.",
+      "target": "Koşarken düşmanların seni hedef alırken ıskalama olasılığı artar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_photosynthetic_DisplayDescription",
+      "source_hash": "0xCAE13FFC",
+      "source": "While within 15 meters of garden plants, they grow 10% faster. (Does not stack with multiple players.)",
+      "target": "Bahçe bitkilerinin 15 metre yakınındayken %10 daha hızlı büyürler. (Birden fazla oyuncuyla birikmez.)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_combatdoc_DisplayDescription",
+      "source_hash": "0x60A324AA",
+      "source": "You apply all medical items to yourself and to others twice as fast.",
+      "target": "Tüm tıbbi eşyaları kendine ve başkalarına iki kat daha hızlı uygularsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_basicgeometry_DisplayDescription",
+      "source_hash": "0x30ABDF91",
+      "source": "You are less clumsy at reloading all weaponry.",
+      "target": "Tüm silahlarda şarjör değiştirme konusunda daha az sakarsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_heavymeleeweapon_DisplayDescription",
+      "source_hash": "0xD13E7EEF",
+      "source": "You are strong enough to properly wield heavy melee weapons, and you can now smash open Vending Machines, which will permanently break them.",
+      "target": "Ağır yakın dövüş silahlarını düzgün kullanacak kadar güçlüsün ve artık Otomatları kırıp açabilirsin; bu onları kalıcı olarak bozar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_projectilepickup_DisplayDescription",
+      "source_hash": "0xE4A41115",
+      "source": "You automatically pick up projectiles and weapons you've previously thrown, if you have room in your inventory.",
+      "target": "Envanterinde yer varsa daha önce fırlattığın mühimmatları ve silahları otomatik olarak yerden alırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_craftingbenchupgrade_t3_DisplayDescription",
+      "source_hash": "0x11DBCFD3",
+      "source": "You can access the final tier of Crafting Bench upgrades.",
+      "target": "Üretim Tezgâhı yükseltmelerinin son kademesine erişebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_craftingbenchupgrade_DisplayDescription",
+      "source_hash": "0xB020C449",
+      "source": "You can access the first tier of Crafting Bench upgrades.",
+      "target": "Üretim Tezgâhı yükseltmelerinin ilk kademesine erişebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_craftingbenchupgrade_t2_DisplayDescription",
+      "source_hash": "0xABCFE76E",
+      "source": "You can access the second tier of Crafting Bench upgrades.",
+      "target": "Üretim Tezgâhı yükseltmelerinin ikinci kademesine erişebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_soupsmith_DisplayDescription",
+      "source_hash": "0x9200E93A",
+      "source": "You can cook soups by filling a pot with water and adding ingredients.",
+      "target": "Bir tencereyi suyla doldurup malzeme ekleyerek çorba pişirebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_toss_DisplayDescription",
+      "source_hash": "0x471EF6C3",
+      "source": "You can do a gentle, underhand toss with all throwable items.",
+      "target": "Tüm fırlatılabilir eşyalarla nazik, alttan bir atış yapabilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_bluntmeleewindup_DisplayDescription",
+      "source_hash": "0x2B4CF08D",
+      "source": "You can do heavy windup attacks with blunt melee weapons. These attacks can not be performed with a shield.",
+      "target": "Ezici yakın dövüş silahlarıyla ağır kurmalı saldırılar yapabilirsin. Bu saldırılar kalkanla yapılamaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fish_sense_DisplayDescription",
+      "source_hash": "0x748DC9BB",
+      "source": "You can now detect fishing hotspots and craft Fish Traps.",
+      "target": "Artık balık tutma noktalarını tespit edebilir ve Balık Tuzakları üretebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_packyourdesk_DisplayDescription",
+      "source_hash": "0x98304385",
+      "source": "You can package small deployables twice as fast.",
+      "target": "Küçük yerleştirilebilir eşyaları iki kat daha hızlı paketleyebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_justincase_DisplayDescription",
+      "source_hash": "0xD7DDE52F",
+      "source": "You can reload weapons you aren't otherwise qualified to use.",
+      "target": "Normalde kullanmaya yetkin olmadığın silahların da şarjörünü değiştirebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_bedsidemanner_DisplayDescription",
+      "source_hash": "0xF9D24C80",
+      "source": "You can see all negative medical debuffs when up close to another player.",
+      "target": "Başka bir oyuncuya yaklaştığında tüm olumsuz tıbbi etkilerini görebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_throwcooktimer_DisplayDescription",
+      "source_hash": "0xAE239F7C",
+      "source": "You can see exactly how much time you have to cook an explosive before throwing it.",
+      "target": "Bir patlayıcıyı fırlatmadan önce ne kadar süre bekletebileceğini tam olarak görebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_motherknowsbest_DisplayDescription",
+      "source_hash": "0xA00C0370",
+      "source": "You can see other players' hunger and thirst when close by.",
+      "target": "Yakındayken diğer oyuncuların açlık ve susuzluk durumunu görebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_throwingarc_DisplayDescription",
+      "source_hash": "0xD7993FC5",
+      "source": "You can see the predicted path of your throwable items before throwing them.",
+      "target": "Fırlatılabilir eşyalarını atmadan önce öngörülen yörüngelerini görebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_stepaside_DisplayDescription",
+      "source_hash": "0x5DC2343A",
+      "source": "You can shake Vending Machines & stomp Carbuncles in 1 hit.",
+      "target": "Otomatları sallayabilir ve Karbünkülleri tek vuruşta ezebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_speedloader_DisplayDescription",
+      "source_hash": "0xC5E90D2A",
+      "source": "You can sprint and reload at the same time. You also reload weapons with a bit more skill.",
+      "target": "Aynı anda koşup şarjör değiştirebilirsin. Ayrıca silahların şarjörünü biraz daha ustalıkla değiştirirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_stunningslam_DisplayDescription",
+      "source_hash": "0xF4265496",
+      "source": "You can stagger enemies more easily with blunt melee weapons.",
+      "target": "Ezici yakın dövüş silahlarıyla düşmanları daha kolay sendeletebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_sharpmeleethrow_DisplayDescription",
+      "source_hash": "0x42B271AB",
+      "source": "You can throw sharp melee weapons.",
+      "target": "Kesici yakın dövüş silahlarını fırlatabilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_heavyarmor_DisplayDescription",
+      "source_hash": "0x456BC246",
+      "source": "You can wear any weight of armor without dropping into the heaviest weight class.",
+      "target": "En ağır ağırlık sınıfına düşmeden her ağırlıktaki zırhı giyebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_experimentalfortification_DisplayDescription",
+      "source_hash": "0x22E421E0",
+      "source": "You can “over-repair” turrets, traps and furniture to 115% durability.",
+      "target": "Taretleri, tuzakları ve mobilyaları %115 sağlamlığa kadar \"fazladan onarabilirsin\".",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_ammocrafter_DisplayDescription",
+      "source_hash": "0xC07376A4",
+      "source": "You craft ammo twice as fast.",
+      "target": "Cephane üretimini iki kat hızlı yaparsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_nimble_DisplayDescription",
+      "source_hash": "0x505C3C52",
+      "source": "You don't trigger Tripwires, Tripwire Lasers, or Carbuncles, even when not crouching.",
+      "target": "Çömelmemiş olsan bile Tuzak Tellerini, Lazer Tuzak Tellerini veya Karbünkülleri tetiklemezsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fertilizer_t1_DisplayDescription",
+      "source_hash": "0xB3B08954",
+      "source": "You gain a recipe for Anomalous Compost, aiding in the growth of your plants.",
+      "target": "Bitkilerinin büyümesine yardımcı olan Anormal Kompost tarifini kazanırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fertilizer_t2_DisplayDescription",
+      "source_hash": "0x4A368CF1",
+      "source": "You gain a recipe for Anomalous Fertilizer, aiding greatly in the growth of your plants.",
+      "target": "Bitkilerinin büyümesine büyük katkı sağlayan Anormal Gübre tarifini kazanırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fertilizer_t3_DisplayDescription",
+      "source_hash": "0x9B3AA856",
+      "source": "You gain a recipe for Anomalous Plant Food, aiding immensely in the growth of your plants.",
+      "target": "Bitkilerinin büyümesine muazzam katkı sağlayan Anormal Bitki Besini tarifini kazanırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fish_luckyhat_DisplayDescription",
+      "source_hash": "0x67CA97E2",
+      "source": "You gain the Lucky Fishing Hat and Mud Waders recipes.",
+      "target": "Şanslı Balıkçı Şapkası ve Çamur Çizmeleri tariflerini kazanırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fish_tacklebox_DisplayDescription",
+      "source_hash": "0x36E7038C",
+      "source": "You gain the Tacklebox recipe.",
+      "target": "Olta Takım Kutusu tarifini kazanırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_biofusion_DisplayDescription",
+      "source_hash": "0x19263FB4",
+      "source": "You gain the advanced Bio-Fusion Imitator trinket recipe, allowing the use of all advanced and arcane firearms without the need for armwraps.",
+      "target": "Gelişmiş Biyo-Füzyon Taklitçisi aksesuar tarifini kazanırsın; bu sayede kol sargısına gerek duymadan tüm gelişmiş ve gizemli ateşli silahları kullanabilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_armwrapsT2_DisplayDescription",
+      "source_hash": "0x1210C3EC",
+      "source": "You gain the advanced Bio-Mimic Armwraps recipe, allowing the use of specialized firearms.",
+      "target": "Özelleşmiş ateşli silahları kullanmanı sağlayan gelişmiş Biyomimetik Kol Sargıları tarifini kazanırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_milspec_DisplayDescription",
+      "source_hash": "0xABB7A32F",
+      "source": "You gain the confidence to properly handle more advanced firearms. You also learn the Bio-Metric Armwraps recipe.",
+      "target": "Daha gelişmiş ateşli silahları düzgün kullanacak özgüveni kazanırsın. Ayrıca Biyometrik Kol Sargıları tarifini öğrenirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_cleancutter_DisplayDescription",
+      "source_hash": "0x19389B88",
+      "source": "You have a 25% higher chance to not end up with Bio Scrap when cutting up bodies.",
+      "target": "Cesetleri keserken Biyo Hurda ile karşılaşmama şansın %25 daha yüksektir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_athletic_DisplayDescription",
+      "source_hash": "0x3792D04F",
+      "source": "You have a chance to not lose stamina for an action that would normally use stamina.",
+      "target": "Normalde kondisyon harcayacak bir eylem için kondisyon kaybetmeme şansın vardır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_instantkill_DisplayDescription",
+      "source_hash": "0x3ED6E482",
+      "source": "You have a very small chance to instantly kill small and medium-sized enemies.",
+      "target": "Küçük ve orta boy düşmanları anında öldürmek için çok küçük bir şansın vardır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_spongey_DisplayDescription",
+      "source_hash": "0xED88C6AF",
+      "source": "You have slightly reduced fall damage and take less damage from environmental physics, such as vehicles.",
+      "target": "Düşme hasarın biraz azalır ve araçlar gibi çevresel fizik unsurlarından daha az hasar alırsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_oven_t2_DisplayDescription",
+      "source_hash": "0x70F60DC2",
+      "source": "You learn the recipe for the Advanced Oven.",
+      "target": "Gelişmiş Fırın tarifini öğrenirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_shadow_DisplayDescription",
+      "source_hash": "0x7F3768C3",
+      "source": "You move 15% faster when crouching and can perform a roll by sprinting while crouched.",
+      "target": "Çömelirken %15 daha hızlı hareket edersin ve çömelmiş hâldeyken koşarak takla atabilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_fish_baitswitch_DisplayDescription",
+      "source_hash": "0xB9A8586B",
+      "source": "You now have a 33% chance to not lose your bait when fishing up junk.",
+      "target": "Balık tutarken hurda çıktığında yemini kaybetmeme şansın artık %33'tür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_hearty_DisplayDescription",
+      "source_hash": "0x8E708920",
+      "source": "You regain extra health every time your health regenerates. You also learn the recipe for the Oven and Raw Dough.",
+      "target": "Sağlığın her yenilendiğinde fazladan can kazanırsın. Ayrıca Fırın ve Çiğ Hamur tariflerini öğrenirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_strongecosystem_DisplayDescription",
+      "source_hash": "0x67EDE74B",
+      "source": "You regenerate 1 health every second.",
+      "target": "Her saniye 1 sağlık yenilersin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_habit_DisplayDescription",
+      "source_hash": "0x5CA051DD",
+      "source": "You regenerate health a bit more frequently.",
+      "target": "Sağlığını biraz daha sık yenilersin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_enduringstamina_DisplayDescription",
+      "source_hash": "0x491A9A9E",
+      "source": "You still regenerate stamina while blocking.",
+      "target": "Bloklarken bile kondisyon yenilemeye devam edersin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_expertgibbing_DisplayDescription",
+      "source_hash": "0x948FF867",
+      "source": "You unlock an advanced knife recipe. This knife is capable of cutting up corpses with no chance of getting useless scrap.",
+      "target": "Gelişmiş bir bıçak tarifinin kilidini açarsın. Bu bıçak cesetleri hiç işe yaramaz hurda çıkarma şansı olmadan kesebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_finedining_DisplayDescription",
+      "source_hash": "0xB13E1C76",
+      "source": "You're making the best of a bad situation. You unlock the recipe for Dinner Placement, a rather exquisite meal.",
+      "target": "Kötü bir durumdan en iyi şekilde yararlanıyorsun. Oldukça enfes bir yemek olan Akşam Yemeği Servisi tarifinin kilidini açarsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_powerhungry_DisplayDescription",
+      "source_hash": "0x11EE1710",
+      "source": "Your Power Attacks use 50% less stamina per swing.",
+      "target": "Güçlü Saldırıların savurma başına %50 daha az kondisyon harcar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_interdimensional_DisplayDescription",
+      "source_hash": "0x13C3BCA5",
+      "source": "Your extended universe-hopping has enhanced your strong sneaking abilities. Enemy attacks just sometimes... miss?",
+      "target": "Uzun süren evrenler arası sıçramaların güçlü gizlilik yeteneklerini geliştirdi. Düşman saldırıları bazen... ıskalıyor mu?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_nightworker_DisplayDescription",
+      "source_hash": "0x9039E178",
+      "source": "Your footsteps are much quieter and your chance to get a Sneak Attack is increased 50% at night.",
+      "target": "Adım seslerin çok daha sessizdir ve geceleri Sinsi Saldırı yapma şansın %50 artar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_kendotraining_DisplayDescription",
+      "source_hash": "0x1A3C055C",
+      "source": "Your heavy melee weapon swings are noticeably faster.",
+      "target": "Ağır yakın dövüş silahı savuruşların belirgin biçimde daha hızlıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_sliceanddice_DisplayDescription",
+      "source_hash": "0x51F7C4C8",
+      "source": "Your sharp attacks have a higher chance to cause Severe Bleeding to the target.",
+      "target": "Kesici saldırılarının hedefte Şiddetli Kanama başlatma şansı daha yüksektir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_SkillPerks",
+      "key": "skillperk_anaerobicrecovery_DisplayDescription",
+      "source_hash": "0x147C7159",
+      "source": "Your stamina regen kicks in much more quickly after sprinting.",
+      "target": "Koştuktan sonra kondisyon yenilenmen çok daha hızlı devreye girer.",
+      "status": "translated"
+    }
+  ]
+}

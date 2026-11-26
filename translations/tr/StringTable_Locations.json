@@ -1,0 +1,536 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_Locations",
+  "namespace": "StringTable_Locations",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_southisland",
+      "source_hash": "0xC89698EB",
+      "source": "Albatross",
+      "target": "Albatross",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_antejuice",
+      "source_hash": "0x38E5AF3E",
+      "source": "Antejuice Pools",
+      "target": "Antejuice Havuzları",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_blood",
+      "source_hash": "0xD7E93A55",
+      "source": "Blood Pools",
+      "target": "Kan Havuzları",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_salem",
+      "source_hash": "0xFAEC29B8",
+      "source": "Canaan",
+      "target": "Canaan",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_labs",
+      "source_hash": "0x0DBA4885",
+      "source": "Cascade Laboratories",
+      "target": "Cascade Laboratuvarları",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_caves",
+      "source_hash": "0x285BEFFE",
+      "source": "Caves",
+      "target": "Mağaralar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_reactor_cloud",
+      "source_hash": "0x3FE3784E",
+      "source": "Cloud Reactor",
+      "target": "Bulut Reaktörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_darkwater",
+      "source_hash": "0x093FCFC1",
+      "source": "Darkwater",
+      "target": "Karanlıksu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_botanical",
+      "source_hash": "0xD56624A2",
+      "source": "Divarication",
+      "target": "Çatallanma",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_office",
+      "source_hash": "0xD95C5CDF",
+      "source": "DoNotUse",
+      "target": "Kullanma",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_signal",
+      "source_hash": "0xF015431E",
+      "source": "Dunkeltaler Forest",
+      "target": "Dunkeltaler Ormanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_reactor_dusk",
+      "source_hash": "0x97E0962C",
+      "source": "Dusk Reactor",
+      "target": "Alacakaranlık Reaktörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_eelwater",
+      "source_hash": "0x15A1F3BA",
+      "source": "Eel-Infested Waters",
+      "target": "Yılanbalığı Dolu Sular",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_anteverse",
+      "source_hash": "0x57BC8314",
+      "source": "Far Garden",
+      "target": "Uzak Bahçe",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_flathill",
+      "source_hash": "0xA48569DD",
+      "source": "Flathill",
+      "target": "Flathill",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_fog",
+      "source_hash": "0xE3B8AA6B",
+      "source": "Fog Swirls",
+      "target": "Sis Girdapları",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_fountains",
+      "source_hash": "0x66169101",
+      "source": "Fountains",
+      "target": "Çeşmeler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_fracture",
+      "source_hash": "0x0303663B",
+      "source": "Fragments",
+      "target": "Parçalar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_warehouse",
+      "source_hash": "0xAD948FFE",
+      "source": "Furniture Store",
+      "target": "Mobilya Mağazası",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_thewall",
+      "source_hash": "0x71FB2C0B",
+      "source": "GATE Arch Defense Facility (N.S.Z.)",
+      "target": "GATE Kemer Savunma Tesisi (N.S.Z.)",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "gate_cascade",
+      "source_hash": "0xD15D79E9",
+      "source": "GATE Cascade Research Facility",
+      "target": "GATE Cascade Araştırma Tesisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_intro",
+      "source_hash": "0x82E34D61",
+      "source": "GATE Cascade Restricted Zone",
+      "target": "GATE Cascade Yasak Bölgesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_reactor_gale",
+      "source_hash": "0x7B4BF9A7",
+      "source": "Gale Reactor",
+      "target": "Fırtına Reaktörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_dam",
+      "source_hash": "0x5DB8E3DA",
+      "source": "Hydroplant",
+      "target": "Hidro Santral",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_tile",
+      "source_hash": "0xEAF5E7E7",
+      "source": "IS-0031",
+      "target": "IS-0031",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_arcade",
+      "source_hash": "0x1D96333A",
+      "source": "IS-0083",
+      "target": "IS-0083",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_ice",
+      "source_hash": "0x76D43B7D",
+      "source": "Ice Fishing",
+      "target": "Buzda Balıkçılık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_ink",
+      "source_hash": "0xDBC300F9",
+      "source": "Inky Pools",
+      "target": "Mürekkep Havuzları",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_ladderworld",
+      "source_hash": "0x24EAE032",
+      "source": "Ladder World",
+      "target": "Merdiven Dünyası",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_lowlighting",
+      "source_hash": "0x1C3B11FB",
+      "source": "Low-Light Pools",
+      "target": "Az Işıklı Havuzlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_mainstorycomplete",
+      "source_hash": "0x2675D8EA",
+      "source": "Main Story Complete",
+      "target": "Ana Hikâye Tamamlandı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_manufacturing",
+      "source_hash": "0x62A07D84",
+      "source": "Manufacturing West",
+      "target": "Batı İmalat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_reactor_mist",
+      "source_hash": "0xBC7E4270",
+      "source": "Mist Reactor",
+      "target": "Sis Reaktörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_lava",
+      "source_hash": "0x8E316CB3",
+      "source": "Molten Swirls",
+      "target": "Erimiş Girdaplar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_any",
+      "source_hash": "0x710D490B",
+      "source": "Most Water",
+      "target": "Çoğu Su",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_snowglobe",
+      "source_hash": "0x80472E04",
+      "source": "North Pole",
+      "target": "Kuzey Kutbu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_ordo",
+      "source_hash": "0x23422FE9",
+      "source": "Ordo Storage",
+      "target": "Ordo Deposu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_portals",
+      "source_hash": "0x8E2DA6B4",
+      "source": "Portals",
+      "target": "Portallar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_plant",
+      "source_hash": "0x906EAEDA",
+      "source": "Power Services",
+      "target": "Güç Hizmetleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "fishingzone_radwaste",
+      "source_hash": "0x73C3AE0A",
+      "source": "Radioactive Waste",
+      "target": "Radyoaktif Atık",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_residence",
+      "source_hash": "0x4AB69622",
+      "source": "Residence Sector",
+      "target": "Konut Sektörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_rise",
+      "source_hash": "0x389E6189",
+      "source": "Rise",
+      "target": "Rise",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_security",
+      "source_hash": "0x6FA3EFE4",
+      "source": "Security Sector",
+      "target": "Güvenlik Sektörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_shadowgate",
+      "source_hash": "0xAD5337B3",
+      "source": "Shadowgate",
+      "target": "Shadowgate",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_shoppingdistrict",
+      "source_hash": "0x9906D0F2",
+      "source": "Shopping District",
+      "target": "Alışveriş Bölgesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_sleepdimension",
+      "source_hash": "0x5754D7E9",
+      "source": "Sleep Dimension",
+      "target": "Uyku Boyutu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_distantshore",
+      "source_hash": "0x35DE68C0",
+      "source": "Some Distant Shore",
+      "target": "Uzak Bir Kıyı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "staff_processing",
+      "source_hash": "0xC32B6553",
+      "source": "Staff Processing",
+      "target": "Personel Kayıt",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_syn",
+      "source_hash": "0x911E147A",
+      "source": "Synaptic Labs",
+      "target": "Synaptic Labs",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_h_garden",
+      "source_hash": "0xC975301C",
+      "source": "Temple of Stone",
+      "target": "Taş Tapınağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_maggot",
+      "source_hash": "0xA3CE902F",
+      "source": "The Encroachment",
+      "target": "İstila",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_mines",
+      "source_hash": "0xC9867764",
+      "source": "The Mines",
+      "target": "Madenler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_anteverse_b",
+      "source_hash": "0xF5FDC8AC",
+      "source": "The Mycofields",
+      "target": "Miko Tarlaları",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_nightrealm",
+      "source_hash": "0x806B868C",
+      "source": "The Night Realm",
+      "target": "Gece Diyarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_office_label",
+      "source_hash": "0x901517A0",
+      "source": "The Office Sector",
+      "target": "Ofis Sektörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_inquisition",
+      "source_hash": "0x8734C027",
+      "source": "The Praetorium",
+      "target": "Praetorium",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_fusion",
+      "source_hash": "0x62B14A06",
+      "source": "The Reactors",
+      "target": "Reaktörler",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_train",
+      "source_hash": "0xEA4821EA",
+      "source": "The Train",
+      "target": "Tren",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_mirrorworld",
+      "source_hash": "0xEDE8430B",
+      "source": "The World in the Mirror",
+      "target": "Aynadaki Dünya",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_h_torii",
+      "source_hash": "0x62568D28",
+      "source": "Torii",
+      "target": "Torii",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_farm",
+      "source_hash": "0xB2BBC1CC",
+      "source": "UNUSED",
+      "target": "KULLANILMIYOR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_theatre",
+      "source_hash": "0xB2BBC1CC",
+      "source": "UNUSED",
+      "target": "KULLANILMIYOR",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "unknown",
+      "source_hash": "0xB154BCB4",
+      "source": "Unknown Location",
+      "target": "Bilinmeyen Konum",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "sector_parking",
+      "source_hash": "0x9B42F220",
+      "source": "Vehicle Depot",
+      "target": "Araç Deposu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_anteverse_c",
+      "source_hash": "0x0BBA85A2",
+      "source": "Village Den da'ko Yeer",
+      "target": "Den da'ko Yeer Köyü",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Locations",
+      "key": "vignette_voussoir",
+      "source_hash": "0xE7CCD9E9",
+      "source": "Voussoir",
+      "target": "Voussoir",
+      "status": "translated"
+    }
+  ]
+}

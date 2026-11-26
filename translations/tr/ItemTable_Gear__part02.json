@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Gear__part02",
+  "namespace": "ItemTable_Gear",
+  "part": 2,
+  "entries": [
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_beret_ItemName",
+      "source_hash": "0xC40A3342",
+      "source": "Captain's Beret",
+      "target": "Yüzbaşı Beresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_labs_ItemName",
+      "source_hash": "0xB9E43687",
+      "source": "Carapace Gauntlets",
+      "target": "Kabuk Eldivenleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_labs_ItemName",
+      "source_hash": "0x5C6DB6BB",
+      "source": "Carapace Helm",
+      "target": "Kabuk Miğferi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_labs_ItemName",
+      "source_hash": "0x188CD80D",
+      "source": "Carapace Plackart",
+      "target": "Kabuk Göğüslüğü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_labs_ItemName",
+      "source_hash": "0x17919CAF",
+      "source": "Carapace Sabatons ",
+      "target": "Kabuk Çizmeleri ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_forge_U1_ItemDescription",
+      "source_hash": "0x56DB5FC5",
+      "source": "Carbon-reinforced arm protection.",
+      "target": "Karbonla güçlendirilmiş kol koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_carbuncle_ItemName",
+      "source_hash": "0x3AC99F23",
+      "source": "Carbuncle Balloon",
+      "target": "Karbünkül Balonu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_scarbuncle_ItemName",
+      "source_hash": "0x4AA65A61",
+      "source": "Carbuncle Crest",
+      "target": "Karbünkül Arması",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_carbuncle_ItemName",
+      "source_hash": "0x1B7F0B01",
+      "source": "Carbuncle Crown",
+      "target": "Karbünkül Tacı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_crystal_U1_ItemDescription",
+      "source_hash": "0xB0EB6118",
+      "source": "Carefully tempered crystalline arm protection.",
+      "target": "Özenle tavlanmış kristal kol koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_tech_ItemName",
+      "source_hash": "0x77FEAC2B",
+      "source": "Cascade Gauntlets",
+      "target": "Cascade Eldivenleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_tech_ItemName",
+      "source_hash": "0x6FBE244C",
+      "source": "Cascade Hauberk",
+      "target": "Cascade Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_tech_ItemName",
+      "source_hash": "0x90352464",
+      "source": "Cascade Helm",
+      "target": "Cascade Miğferi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_tech_ItemName",
+      "source_hash": "0x44A0E900",
+      "source": "Cascade Legplates",
+      "target": "Cascade Bacak Plakaları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_composer_U2_ItemDescription",
+      "source_hash": "0x4B2F41C2",
+      "source": "Ceramic arm defense of the highest order.",
+      "target": "En üst düzeyde seramik kol savunması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_composer_U2_ItemDescription",
+      "source_hash": "0xB4064C3A",
+      "source": "Ceramic-alloy body armor enhanced in both defense and aesthetics.",
+      "target": "Hem savunması hem de estetiği geliştirilmiş seramik alaşımlı vücut zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_reactor_ItemName",
+      "source_hash": "0xA12AEDC4",
+      "source": "Cerenkov Legplates",
+      "target": "Çerenkov Bacak Plakaları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_apron_ItemName",
+      "source_hash": "0x060D1041",
+      "source": "Chef Apron",
+      "target": "Aşçı Önlüğü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_chefhat_ItemName",
+      "source_hash": "0xB15D555C",
+      "source": "Chef Hat",
+      "target": "Aşçı Şapkası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_composer_ItemDescription",
+      "source_hash": "0x3D35AAF4",
+      "source": "Chest protection made to mimic the inhabitants of Anteverse I, with a few creative liberties.",
+      "target": "Birkaç yaratıcı dokunuşla Anteverse I sakinlerini taklit etmek için yapılmış göğüs koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "backpack_chieftain_ItemName",
+      "source_hash": "0x78612D1E",
+      "source": "Chieftain Pack",
+      "target": "Şef Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_greek_ItemDescription",
+      "source_hash": "0xF218E12B",
+      "source": "Classic, if basic, arm protection for old-world infantry.",
+      "target": "Eski dünya piyadeleri için klasik ama temel kol koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_bionic_ItemDescription",
+      "source_hash": "0x24C0ECC0",
+      "source": "Cobbled together by ingenuity, and a bit of hope, these legs will allow the wearer to move faster and land harder. Does not contribute to armor weight when worn.",
+      "target": "Beceri ve biraz da umutla bir araya getirilmiş bu bacaklar, kullanıcının daha hızlı hareket etmesini ve daha sert inmesini sağlar. Giyildiğinde zırh ağırlığına etki etmez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "backpack_research_U1b_ItemName",
+      "source_hash": "0xDFD34DCB",
+      "source": "Cold Storage Pack",
+      "target": "Soğuk Depolama Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_crystal_U1_ItemDescription",
+      "source_hash": "0x17A77016",
+      "source": "Cold-worked crystal head defense with curious optical properties under certain conditions.",
+      "target": "Belirli koşullar altında ilginç optik özelliklere sahip soğuk işlenmiş kristal baş savunması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_labs_U1_ItemDescription",
+      "source_hash": "0x89E1637A",
+      "source": "Combines the resilience of various extraterrestrial offcuts and several material reinforcements into a formidable body armor. ",
+      "target": "Çeşitli dünya dışı artıkların dayanıklılığını çeşitli malzeme takviyeleriyle birleştirerek müthiş bir vücut zırhına dönüştürür. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_commander_ItemName",
+      "source_hash": "0x8DC028BB",
+      "source": "Commander's Cap",
+      "target": "Komutan Şapkası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "watch_communicator_ItemName",
+      "source_hash": "0x7B36C3B5",
+      "source": "Communicator Watch",
+      "target": "İletişim Saati",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_sniper_ItemDescription",
+      "source_hash": "0xF3A4D2D4",
+      "source": "Composite arm protection emblazoned with ancient Gnostic symbols. ",
+      "target": "Antik Gnostik sembollerle süslenmiş kompozit kol koruması. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_sniper_ItemDescription",
+      "source_hash": "0xC9F8146D",
+      "source": "Composite body armor adorned with sigils of a recondite sect. ",
+      "target": "Gizemli bir tarikatın mühürleriyle süslenmiş kompozit vücut zırhı. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_sniper_ItemDescription",
+      "source_hash": "0x017BC046",
+      "source": "Composite leg armor acquired from an Order Sagittarii.",
+      "target": "Bir Düzen Sagittarii'sinden alınmış kompozit bacak zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "suit_hazmat_casual_ItemName",
+      "source_hash": "0x85E29275",
+      "source": "Compromised Hazardous Materials Suit",
+      "target": "Hasarlı Koruyucu Tulum",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_gloves_purple_ItemName",
+      "source_hash": "0x2A0A3169",
+      "source": "Containment Gloves",
+      "target": "Muhafaza Eldivenleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_core_ItemName",
+      "source_hash": "0x610CD70A",
+      "source": "Core Companion",
+      "target": "Çekirdek Yoldaş",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_cornhuskdoll_ItemName",
+      "source_hash": "0xD9102AD1",
+      "source": "Corn Husk Doll",
+      "target": "Mısır Kabuğu Bebek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_cowboy_ItemName",
+      "source_hash": "0xC7B7CB88",
+      "source": "Cowboy Hat",
+      "target": "Kovboy Şapkası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_light_white_ItemFlavorText",
+      "source_hash": "0x134D6F48",
+      "source": "Created from IS-0010.",
+      "target": "IS-0010'dan üretildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_gravitycube_ItemFlavorText",
+      "source_hash": "0x526E534A",
+      "source": "Created from IS-0052.",
+      "target": "IS-0052'den üretildi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_crystal_U1_ItemDescription",
+      "source_hash": "0xD110CD89",
+      "source": "Crystal-based leg armor, reworked and deformed to increase resilience.",
+      "target": "Dayanıklılığı artırmak için yeniden işlenmiş ve şekillendirilmiş kristal tabanlı bacak zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_crystal_ItemName",
+      "source_hash": "0x832062C5",
+      "source": "Crystalline Casque",
+      "target": "Kristal Miğfer",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_crystal_ItemName",
+      "source_hash": "0x5517DCCF",
+      "source": "Crystalline Couters",
+      "target": "Kristal Dirseklikler",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_crystal_ItemName",
+      "source_hash": "0x8E879788",
+      "source": "Crystalline Cuirass",
+      "target": "Kristal Göğüs Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_crystal_ItemName",
+      "source_hash": "0x7A184DD6",
+      "source": "Crystalline Cuisses",
+      "target": "Kristal Dizlikler",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "backpack_voidpack_U1a_ItemName",
+      "source_hash": "0x0DE394EF",
+      "source": "Crystalline Pack",
+      "target": "Kristal Çanta",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_light_purple_ItemName",
+      "source_hash": "0x878CB431",
+      "source": "Crystalline Vial",
+      "target": "Kristal Şişe",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_crystal_U1_ItemDescription",
+      "source_hash": "0xC1A2E3A1",
+      "source": "Crystalline body armor alloyed and hardened with experimental precipitates.",
+      "target": "Deneysel çökeltilerle alaşımlanmış ve sertleştirilmiş kristal vücut zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_crystal_ItemDescription",
+      "source_hash": "0x9CC4ECF5",
+      "source": "Crystalline, lightweight leg protection.",
+      "target": "Kristal yapılı, hafif bacak koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_cushions_ItemName",
+      "source_hash": "0x974F2942",
+      "source": "Cushion Chestplate",
+      "target": "Minder Göğüs Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_gravitycube_ItemName",
+      "source_hash": "0xF5E54943",
+      "source": "Dangling Gravity Cube",
+      "target": "Sallanan Yerçekimi Küpü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "watch_decoy_ItemName",
+      "source_hash": "0x4538BAB1",
+      "source": "Decoy Watch",
+      "target": "Yem Saati",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "suit_rebreather_ItemName",
+      "source_hash": "0xAAE24B1A",
+      "source": "Diving Suit",
+      "target": "Dalış Giysisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_golfcap_ItemName",
+      "source_hash": "0x57E37502",
+      "source": "Driving Cap",
+      "target": "Sürüş Kasketi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "backpack_votv_small_ItemName",
+      "source_hash": "0xF3C00454",
+      "source": "Dunkeltaler Backpack",
+      "target": "Dunkeltaler Sırt Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_egg_ItemName",
+      "source_hash": "0x05813755",
+      "source": "Egg Head",
+      "target": "Yumurta Kafa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_friendfinder_ItemName",
+      "source_hash": "0x84B30756",
+      "source": "Employee Locator",
+      "target": "Çalışan Bulucu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "watch_employeelocator_ItemName",
+      "source_hash": "0x917AA5B0",
+      "source": "Employee Locator Watch",
+      "target": "Çalışan Bulucu Saat",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_gkheavy_ItemFlavorText",
+      "source_hash": "0x000839A2",
+      "source": "Exactly who suggested the moniker ‘Jotun’ is unclear, although it may have originated in the Gatekeepers' connection to the north.",
+      "target": "'Jotun' lakabını tam olarak kimin önerdiği belirsizdir, ancak Geçit Bekçilerinin kuzeyle olan bağlantısından gelmiş olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "suit_powerC_ItemName",
+      "source_hash": "0xBCFACFA1",
+      "source": "Excursion Suit",
+      "target": "Keşif Tulumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_exor_ItemName",
+      "source_hash": "0xC90FD7CC",
+      "source": "Exor Hood",
+      "target": "Exor Başlığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_exor_ItemName",
+      "source_hash": "0x6AE01E8A",
+      "source": "Exor Shinguards",
+      "target": "Exor Tekmelikleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_exor_ItemName",
+      "source_hash": "0x021A9922",
+      "source": "Exor Spines",
+      "target": "Exor Omurgası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_exor_ItemName",
+      "source_hash": "0xB6C4C766",
+      "source": "Exor Straps",
+      "target": "Exor Kayışları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_medic_ItemName",
+      "source_hash": "0xB716373D",
+      "source": "Exsurgo Armwraps",
+      "target": "Exsurgo Kollukları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_medic_ItemName",
+      "source_hash": "0xD14532D6",
+      "source": "Exsurgo Shinguards",
+      "target": "Exsurgo Tekmelikleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_medic_ItemName",
+      "source_hash": "0x84B273D2",
+      "source": "Exsurgo Tactical Plate",
+      "target": "Exsurgo Taktik Plakası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_makeshift_U2_ItemName",
+      "source_hash": "0x421EE0AE",
+      "source": "Extemp Armwraps",
+      "target": "Extemp Kollukları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_makeshift_U2_ItemName",
+      "source_hash": "0x72B8BEA9",
+      "source": "Extemp Chestplate",
+      "target": "Extemp Göğüs Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_makeshift_U2_ItemName",
+      "source_hash": "0x2B4158A3",
+      "source": "Extemp Helmet",
+      "target": "Extemp Miğferi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_makeshift_U2_ItemName",
+      "source_hash": "0x353A1948",
+      "source": "Extemp Legwraps",
+      "target": "Extemp Tozlukları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_tech_U1_ItemDescription",
+      "source_hash": "0x5BEC4C21",
+      "source": "Extremely advanced and effective body armor with a few experimental tricks under the hood.",
+      "target": "Kaputunun altında birkaç deneysel numara barındıran son derece gelişmiş ve etkili vücut zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_breacher_ItemName",
+      "source_hash": "0xE6BA41F2",
+      "source": "Exulum Bindings",
+      "target": "Exulum Bağları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_breacher_ItemName",
+      "source_hash": "0x1C378BCC",
+      "source": "Exulum Ribcage",
+      "target": "Exulum Göğüs Kafesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_breacher_ItemName",
+      "source_hash": "0x2063C677",
+      "source": "Exulum Shackles",
+      "target": "Exulum Prangaları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_forge_ItemName",
+      "source_hash": "0xC45494A5",
+      "source": "F.O.R.G.E. Chestplate",
+      "target": "F.O.R.G.E. Göğüs Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_forge_ItemName",
+      "source_hash": "0x3BD055B7",
+      "source": "F.O.R.G.E. Greaves",
+      "target": "F.O.R.G.E. Dizlikleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_forge_ItemName",
+      "source_hash": "0xBAFF8111",
+      "source": "F.O.R.G.E. Helmet",
+      "target": "F.O.R.G.E. Miğferi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_forge_ItemName",
+      "source_hash": "0xC0DA64CE",
+      "source": "F.O.R.G.E. Pauldrons",
+      "target": "F.O.R.G.E. Omuzlukları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "backpack_research_U1a_ItemName",
+      "source_hash": "0x7CBAF6CD",
+      "source": "Field Sample Pack",
+      "target": "Saha Örnek Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "suit_fire_ItemName",
+      "source_hash": "0x8C1330E2",
+      "source": "Fire Proximity Suit",
+      "target": "Yangın Yaklaşma Tulumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_holiday_ItemName",
+      "source_hash": "0x8A24CE07",
+      "source": "Flat Cap",
+      "target": "Düz Kasket",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_medic_ItemDescription",
+      "source_hash": "0xA467392E",
+      "source": "Flexible leg defenses once worn by those often required to kneel in the field.",
+      "target": "Bir zamanlar sahada sık sık diz çökmek zorunda kalanların giydiği esnek bacak savunması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_floppy_ItemName",
+      "source_hash": "0xA695644D",
+      "source": "Floppy Hat",
+      "target": "Sarkık Şapka",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_foglantern_ItemName",
+      "source_hash": "0xE9137294",
+      "source": "Fog Lantern",
+      "target": "Sis Feneri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_fastfood_ItemName",
+      "source_hash": "0xFB4F44B1",
+      "source": "Food Prep Hat",
+      "target": "Yemek Hazırlama Şapkası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "suit_hazmat_casual_ItemDescription",
+      "source_hash": "0x408978F5",
+      "source": "For those only casually invested in their own safety.",
+      "target": "Kendi güvenliğine yalnızca öylesine önem verenler için.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_highvisvest_ItemDescription",
+      "source_hash": "0x1521881B",
+      "source": "For those who like being seen.",
+      "target": "Görülmeyi sevenler için.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_core_ItemFlavorText",
+      "source_hash": "0x69F50F00",
+      "source": "Forged from other-worldly remains with a residual connection to their origin, this potent idol channels forces from the recently-discovered Anteverse 299.",
+      "target": "Kökenleriyle hâlâ kalıntı bir bağı bulunan öteki dünya kalıntılarından dövülen bu güçlü put, yakın zamanda keşfedilen Anteverse 299'un güçlerini yönlendiriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "headlamp_NVG_t2_ItemName",
+      "source_hash": "0xA2C2A259",
+      "source": "GATE NVGs",
+      "target": "GATE Gece Görüş Gözlüğü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_yeti_ItemFlavorText",
+      "source_hash": "0x3DD60784",
+      "source": "GATE researchers at the Voussoir Facility had been studying this rare cryptid for almost half a decade. It's even rarer now.",
+      "target": "Voussoir Tesisi'ndeki GATE araştırmacıları bu nadir kriptidi neredeyse beş yıldır inceliyordu. Artık daha da nadir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_gloves_garden_ItemName",
+      "source_hash": "0x3DACA8EF",
+      "source": "Gardening Gloves",
+      "target": "Bahçe Eldivenleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_geigercounter_ItemName",
+      "source_hash": "0x0AFE5BD3",
+      "source": "Geiger Counter Keychain",
+      "target": "Geiger Sayacı Anahtarlığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "watch_geiger_ItemName",
+      "source_hash": "0xC17981B9",
+      "source": "Geiger Watch",
+      "target": "Geiger Saati",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_light_orange_ItemName",
+      "source_hash": "0xCF1235C0",
+      "source": "Gel Tube",
+      "target": "Jel Tüpü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "backpack_heavy_ItemName",
+      "source_hash": "0x17DA85E5",
+      "source": "Giant's Pack",
+      "target": "Dev Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "backpack_voidpack_U1b_ItemName",
+      "source_hash": "0x4EA7B43A",
+      "source": "Glitch Pack",
+      "target": "Hata Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_light_white_ItemName",
+      "source_hash": "0x635E996F",
+      "source": "Glow Shard",
+      "target": "Parlayan Parça",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_pumpkin_ItemFlavorText",
+      "source_hash": "0xD4A0984C",
+      "source": "Greater churl was never known.",
+      "target": "Bundan daha büyük bir hödük hiç görülmemişti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_makeshift_U3_ItemDescription",
+      "source_hash": "0xE4265857",
+      "source": "Greatly improved, if still ad hoc leg protection.",
+      "target": "Hâlâ gelişigüzel olsa da büyük ölçüde geliştirilmiş bacak koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_greek_ItemName",
+      "source_hash": "0x0E031AAA",
+      "source": "Greek Bracers",
+      "target": "Yunan Kolçakları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_greek_ItemName",
+      "source_hash": "0xCDD4DAC7",
+      "source": "Greek Greaves",
+      "target": "Yunan Dizlikleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_greek_ItemName",
+      "source_hash": "0x226B47B9",
+      "source": "Greek Helmet",
+      "target": "Yunan Miğferi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_greek_ItemName",
+      "source_hash": "0x7E69DF9C",
+      "source": "Greek Linothorax",
+      "target": "Yunan Linothoraksı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_hardhat_ItemName",
+      "source_hash": "0x13F14284",
+      "source": "Hard Hat",
+      "target": "Baret",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_labs_U2_ItemDescription",
+      "source_hash": "0x4AEC51B8",
+      "source": "Hardened and reinforced leg defenses forged from defensive insects, amongst other things.",
+      "target": "Diğer şeylerin yanı sıra savunmacı böceklerden dövülmüş, sertleştirilmiş ve güçlendirilmiş bacak savunmaları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_labs_U1_ItemDescription",
+      "source_hash": "0xAB35842D",
+      "source": "Hardened full-face armor that melds alien exoskeletal remains and a handful of more domestic elements.",
+      "target": "Uzaylı dış iskelet kalıntılarını ve bir avuç daha yerel unsuru birleştiren sertleştirilmiş tam yüz zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_breacher_ItemDescription",
+      "source_hash": "0x3836199E",
+      "source": "Hardened leg defenses intended for a disgraced Order Exulum.",
+      "target": "Gözden düşmüş bir Düzen Exulum'u için tasarlanmış sertleştirilmiş bacak savunmaları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_shieldgenerator_ItemName",
+      "source_hash": "0xD0C4B946",
+      "source": "Hardlight Shield Generator",
+      "target": "Sert Işık Kalkanı Jeneratörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_hastaboot_ItemName",
+      "source_hash": "0xB3F45D0E",
+      "source": "Hasta Tria's Right Boot",
+      "target": "Hasta Tria'nın Sağ Çizmesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_makeshift_U2_ItemDescription",
+      "source_hash": "0xBEBAA47A",
+      "source": "Hastily devised arm defense, upgraded to provide decent protection.",
+      "target": "Aceleyle tasarlanmış, makul koruma sağlamak üzere yükseltilmiş kol savunması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "watch_hauling_ItemName",
+      "source_hash": "0xC76AB895",
+      "source": "Hauling Watch",
+      "target": "Taşıma Saati",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "suit_hazmat_ItemName",
+      "source_hash": "0xB0206B8E",
+      "source": "Hazardous Materials Suit",
+      "target": "Koruyucu Tulum",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_petrock_ItemFlavorText",
+      "source_hash": "0x106E7F0B",
+      "source": "He's your best friend.",
+      "target": "O senin en iyi arkadaşın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_mage_ItemDescription",
+      "source_hash": "0x2E44EFCC",
+      "source": "Head armor combining a shroud-like hood over something resembling a flight helmet.",
+      "target": "Bir uçuş kaskını andıran bir şeyin üzerine kefen benzeri bir kapüşonu birleştiren baş zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_tiebandana_ItemFlavorText",
+      "source_hash": "0xA053B957",
+      "source": "Headdress for the discerning, semi-feral scientist in all of us.",
+      "target": "İçimizdeki seçici, yarı vahşi bilim insanı için başlık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_tech_U1_ItemDescription",
+      "source_hash": "0xD96BD5E9",
+      "source": "Heavily armored and augmented leg defenses.",
+      "target": "Ağır zırhlı ve güçlendirilmiş bacak savunmaları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_forge_U2_ItemDescription",
+      "source_hash": "0x1E0478A1",
+      "source": "Heavily reinforced head protection elevated from its industrial origins.",
+      "target": "Endüstriyel kökenlerinden yükseltilmiş, ağır güçlendirilmiş baş koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_labs_U1_ItemDescription",
+      "source_hash": "0x5E2546D5",
+      "source": "Heavily reinforced leg defenses that combine the bone-like remains of several anteverse creatures.",
+      "target": "Çeşitli Anteverse yaratıklarının kemik benzeri kalıntılarını birleştiren ağır güçlendirilmiş bacak savunmaları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_makeshift_U3_ItemDescription",
+      "source_hash": "0x5A485E96",
+      "source": "Heavy duty head armor augmented by myriad found materials.",
+      "target": "Sayısız bulunan malzemeyle güçlendirilmiş ağır hizmet tipi baş zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_cqc_ItemDescription",
+      "source_hash": "0xF69EAF9C",
+      "source": "Heavy duty head protection for combat and coldness.",
+      "target": "Çatışma ve soğuk için ağır hizmet tipi baş koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_rook_ItemDescription",
+      "source_hash": "0xF1D89DC6",
+      "source": "Heavy duty head protection from a highly aggressive attacker.",
+      "target": "Son derece saldırgan bir düşmandan alınan ağır hizmet tipi baş koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_forge_U1_ItemDescription",
+      "source_hash": "0x91AEEA45",
+      "source": "Heavy duty head protection, reinforced with carbon fiber.",
+      "target": "Karbon fiberle güçlendirilmiş ağır hizmet tipi baş koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_breacher_ItemDescription",
+      "source_hash": "0xF693FFFF",
+      "source": "Heavy frontline chest armor emblazoned with Order arcana.",
+      "target": "Düzen gizemciliğiyle süslenmiş ağır cephe göğüs zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_medic_ItemDescription",
+      "source_hash": "0x370D6ED6",
+      "source": "Heavy-duty tactical body armor from an unfortunate Order medic.",
+      "target": "Talihsiz bir Düzen sıhhiyecisinden alınan ağır hizmet tipi taktik vücut zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "suit_highinquisitor_ItemName",
+      "source_hash": "0x395088AE",
+      "source": "High Inquisitor Suit",
+      "target": "Yüce Inquisitor Tulumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_makeshift_U3_ItemDescription",
+      "source_hash": "0xC7796EC8",
+      "source": "High grade body armor from humble origins.",
+      "target": "Mütevazı kökenlerden gelen yüksek kaliteli vücut zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_captain_ItemDescription",
+      "source_hash": "0x4542FC8A",
+      "source": "High quality body armor obtained from an Order officer lost in the field.",
+      "target": "Sahada kaybolan bir Düzen subayından elde edilen yüksek kaliteli vücut zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_highvisvest_ItemName",
+      "source_hash": "0xAF09CF62",
+      "source": "High-Vis Vest",
+      "target": "Yüksek Görünürlüklü Yelek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_interf_ItemDescription",
+      "source_hash": "0xA7755657",
+      "source": "High-grade combat headwear adorned with chainmail coverings.",
+      "target": "Zincir zırh kaplamalarla süslenmiş yüksek kaliteli savaş başlığı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_tech_U1_ItemDescription",
+      "source_hash": "0x2F15F80B",
+      "source": "High-tech head protection that balances extreme defensive capacity against the eternal risk of over-engineering.",
+      "target": "Aşırı savunma kapasitesini bitmek bilmeyen aşırı mühendislik riskiyle dengeleyen yüksek teknolojili baş koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_forge_U2_ItemDescription",
+      "source_hash": "0x686BB977",
+      "source": "Highly advanced arm protection.",
+      "target": "Son derece gelişmiş kol koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_labs_U2_ItemDescription",
+      "source_hash": "0x61413300",
+      "source": "Highly-protective arm defense leveraging the mortal remains of exotic creatures and some other nifty stuff.",
+      "target": "Egzotik yaratıkların ölümlü kalıntılarından ve diğer havalı şeylerden yararlanan son derece koruyucu kol savunması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "backpack_hikingpack_ItemName",
+      "source_hash": "0x0BDF09C3",
+      "source": "Hiking Pack",
+      "target": "Doğa Yürüyüşü Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_santahat_ItemFlavorText",
+      "source_hash": "0xB3146F97",
+      "source": "Ho, ho, ho!",
+      "target": "Ho, ho, ho!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_horned_ItemName",
+      "source_hash": "0xABEF9CB1",
+      "source": "Horned Helmet",
+      "target": "Boynuzlu Miğfer",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_jester_ItemFlavorText",
+      "source_hash": "0x18A3D71C",
+      "source": "How this particular item arrived at the facility is a mystery, although a faint 'Jimbo' is discernable on the lining.",
+      "target": "Bu eşyanın tesise tam olarak nasıl geldiği bir gizem; ancak astarında silik bir 'Jimbo' yazısı seçilebiliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_hydrohat_ItemName",
+      "source_hash": "0x1D7EC43A",
+      "source": "Hydroplant Hat",
+      "target": "Hidro Santral Bareti",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_tech_U1_ItemName",
+      "source_hash": "0x358EE55D",
+      "source": "Hyperion Gauntlets",
+      "target": "Hyperion Eldivenleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_tech_U1_ItemName",
+      "source_hash": "0x2FFF87B0",
+      "source": "Hyperion Hauberk",
+      "target": "Hyperion Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_tech_U1_ItemName",
+      "source_hash": "0x5281DE8B",
+      "source": "Hyperion Helm",
+      "target": "Hyperion Miğferi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_tech_U1_ItemName",
+      "source_hash": "0x06D0A076",
+      "source": "Hyperion Legplates",
+      "target": "Hyperion Bacak Plakaları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "suit_mgt_larva_ItemFlavorText",
+      "source_hash": "0xBB78EF10",
+      "source": "If you put aside aesthetics, disgust and dignity, it's not just fine, it's almost comfy.",
+      "target": "Estetiği, tiksintiyi ve onuru bir kenara bırakırsan sadece idare etmekle kalmıyor, neredeyse rahat bile.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_IS_0003_ItemFlavorText",
+      "source_hash": "0x4591466C",
+      "source": "Immurement Registry: IS-0003",
+      "target": "Tecrit Kaydı: IS-0003",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_makeshift_U3_ItemDescription",
+      "source_hash": "0x05A35A9D",
+      "source": "Impressive upper limb defenses contrived from unusual constituents.",
+      "target": "Sıra dışı bileşenlerden uydurulmuş etkileyici üst uzuv savunmaları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_makeshift_U2_ItemDescription",
+      "source_hash": "0xDD8557A4",
+      "source": "Improvised chest defense enhanced to an impressive degree.",
+      "target": "Etkileyici bir seviyeye yükseltilmiş derme çatma göğüs savunması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_forge_ItemDescription",
+      "source_hash": "0xC83AAF60",
+      "source": "Industrial leg protection.",
+      "target": "Endüstriyel bacak koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_breacher_ItemFlavorText",
+      "source_hash": "0xBD3BEFF2",
+      "source": "Intended to confine and protect.",
+      "target": "Kısıtlamak ve korumak için tasarlandı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_interf_ItemName",
+      "source_hash": "0xC92265EC",
+      "source": "Interfector Breeches",
+      "target": "Interfector Pantolonu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_interf_ItemName",
+      "source_hash": "0xEB692B76",
+      "source": "Interfector Chestwraps",
+      "target": "Interfector Göğüs Sargıları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_interf_ItemName",
+      "source_hash": "0xF7E04B76",
+      "source": "Interfector Helm",
+      "target": "Interfector Miğferi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_interf_ItemName",
+      "source_hash": "0x66E14F76",
+      "source": "Interfector Sleeves",
+      "target": "Interfector Kolları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_interf_ItemFlavorText",
+      "source_hash": "0x39F8BBC7",
+      "source": "Interfectors conceal their faces to symbolize isolation, perfection of spirit, and to honor a hermetic saint whose gnostic relevations continue to inform their sect.",
+      "target": "Interfector'lar izolasyonu, ruhun kusursuzluğunu simgelemek ve Gnostik vahiyleri tarikatlarına yön vermeye devam eden münzevi bir azizi onurlandırmak için yüzlerini gizlerler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_mage_ItemDescription",
+      "source_hash": "0x911ECA27",
+      "source": "Intricate, if heavily worn, arm defense combining aeronautic and hand-woven materials.",
+      "target": "Havacılık ve el dokuması malzemeleri birleştiren, oldukça yıpranmış olsa da karmaşık kol savunması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_reactor_ItemName",
+      "source_hash": "0x34145584",
+      "source": "Ionized Coreplate",
+      "target": "İyonize Çekirdek Plakası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_witch_ItemFlavorText",
+      "source_hash": "0x86728EE1",
+      "source": "It feels almost magical -- if you believe in that sort of thing.",
+      "target": "Neredeyse büyülü hissettiriyor — tabii o tür şeylere inanıyorsan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "backpack_huge_ItemFlavorText",
+      "source_hash": "0x08A09F2E",
+      "source": "It's probably safe to reach in there.",
+      "target": "İçine elini sokmak muhtemelen güvenlidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_security_starter_ItemFlavorText",
+      "source_hash": "0xF24926AC",
+      "source": "It's seen better days.",
+      "target": "Daha iyi günler görmüştü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_greek_ItemFlavorText",
+      "source_hash": "0xF3DFDF04",
+      "source": "It's technically Corinthian, which adds further questions left unanswered by its rigidly silent owner.",
+      "target": "Teknik olarak Korint tarzı; bu da son derece sessiz sahibi tarafından cevapsız bırakılan başka soruları beraberinde getiriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_pumpkin_ItemName",
+      "source_hash": "0xFD6F2DD0",
+      "source": "Jack O' Lantern Mask",
+      "target": "Cadılar Bayramı Kabağı Maskesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_crystal_ItemDescription",
+      "source_hash": "0xA7345A46",
+      "source": "Jagged and reflective armor created from curious dust.",
+      "target": "Tuhaf bir tozdan yaratılmış sivri ve yansıtıcı zırh.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_jester_ItemName",
+      "source_hash": "0x3B6D5B51",
+      "source": "Jester Cap",
+      "target": "Soytarı Şapkası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "backpack_jetpack_ItemName",
+      "source_hash": "0x8C1F2989",
+      "source": "Jetpack",
+      "target": "Sırt Roketi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_hex_ItemName",
+      "source_hash": "0x3A89579C",
+      "source": "Jinxed Shinplates",
+      "target": "Uğursuz Kaval Plakaları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_hat_elf_ItemName",
+      "source_hash": "0xEF4C9F8F",
+      "source": "Jolly Cap",
+      "target": "Neşeli Şapka",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_gkheavy_ItemName",
+      "source_hash": "0x476A009B",
+      "source": "Jotunhelm",
+      "target": "Jotun Miğferi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_makeshift_U1_ItemName",
+      "source_hash": "0xFD77842A",
+      "source": "Jugaar Armwraps",
+      "target": "Jugaar Kollukları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_makeshift_U1_ItemName",
+      "source_hash": "0x675C9C28",
+      "source": "Jugaar Chestplate",
+      "target": "Jugaar Göğüs Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_makeshift_U1_ItemName",
+      "source_hash": "0xF9871A10",
+      "source": "Jugaar Helmet",
+      "target": "Jugaar Miğferi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_makeshift_U1_ItemName",
+      "source_hash": "0x8A537DCC",
+      "source": "Jugaar Legwraps",
+      "target": "Jugaar Tozlukları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_karate_ItemName",
+      "source_hash": "0xAF455304",
+      "source": "Karate Helmet",
+      "target": "Karate Kaskı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_composer_U2_ItemName",
+      "source_hash": "0xB3E3B19F",
+      "source": "Kintsugi Adornments",
+      "target": "Kintsugi Süslemeleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_composer_U2_ItemName",
+      "source_hash": "0x5D9D9E90",
+      "source": "Kintsugi Casque",
+      "target": "Kintsugi Miğferi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_composer_U2_ItemName",
+      "source_hash": "0x17C885D1",
+      "source": "Kintsugi Greaves",
+      "target": "Kintsugi Dizlikleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_composer_U2_ItemName",
+      "source_hash": "0xD843C125",
+      "source": "Kintsugi Vambraces",
+      "target": "Kintsugi Kollukları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_kylie_ItemName",
+      "source_hash": "0xE446800C",
+      "source": "Kylie",
+      "target": "Kylie",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "trinket_kylie_shieldgenerator_ItemName",
+      "source_hash": "0x8700DF84",
+      "source": "Kylie (Shield Generator)",
+      "target": "Kylie (Kalkan Jeneratörü)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_gloves_lab_ItemName",
+      "source_hash": "0xAE02C886",
+      "source": "Lab Gloves",
+      "target": "Laboratuvar Eldivenleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_gasmask_ItemName",
+      "source_hash": "0xE57233F4",
+      "source": "Lab Mask",
+      "target": "Laboratuvar Maskesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_labs_U1_ItemDescription",
+      "source_hash": "0x4B6B024D",
+      "source": "Laminar arm protection that augments a hard-wearing chitin analogue with some stuff that was lying around.",
+      "target": "Dayanıklı bir kitin benzerini etrafta duran bazı şeylerle güçlendiren katmanlı kol koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "suit_mgt_larva_ItemName",
+      "source_hash": "0x833E664B",
+      "source": "Larva Suit",
+      "target": "Larva Tulumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_leadvest_ItemName",
+      "source_hash": "0xC2186F2E",
+      "source": "Lead Vest",
+      "target": "Kurşun Yelek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_tech_ItemDescription",
+      "source_hash": "0x7E382F4A",
+      "source": "Leg armor made from strong metal alloys and a heap of science.",
+      "target": "Güçlü metal alaşımlardan ve bolca bilimden yapılmış bacak zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_makeshift_U1_ItemDescription",
+      "source_hash": "0x3F5F6A23",
+      "source": "Leg defense, hastily contrived, somewhat enhanced.",
+      "target": "Aceleyle uydurulmuş, bir miktar geliştirilmiş bacak savunması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_labs_ItemDescription",
+      "source_hash": "0x0A187E58",
+      "source": "Leg protection built from the backs of many foes with some laboratory scrap holding it all together.",
+      "target": "Birçok düşmanın sırtından yapılmış ve biraz laboratuvar hurdasıyla bir arada tutulan bacak koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_composer_U2_ItemDescription",
+      "source_hash": "0x3BF619D2",
+      "source": "Leg protection that's as effective as it is alluring.",
+      "target": "Çekici olduğu kadar etkili de olan bacak koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_hex_ItemDescription",
+      "source_hash": "0x4F7E6D35",
+      "source": "Leg protection with a touch of the arcane...",
+      "target": "Bir tutam gizemli dokunuşa sahip bacak koruması...",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_makeshift_ItemDescription",
+      "source_hash": "0x5381463A",
+      "source": "Leg protection, of a sort.",
+      "target": "Bir tür bacak koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_captain_ItemName",
+      "source_hash": "0xE819624E",
+      "source": "Legate Bracers",
+      "target": "Legate Kolçakları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_captain_ItemName",
+      "source_hash": "0x9ED2AC03",
+      "source": "Legate Chestplate",
+      "target": "Legate Göğüs Zırhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_captain_ItemName",
+      "source_hash": "0x90D0EB9D",
+      "source": "Legate Legguards",
+      "target": "Legate Bacak Koruyucuları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_apron_ItemFlavorText",
+      "source_hash": "0x858CC6D8",
+      "source": "Let's shed some light on the subject.",
+      "target": "Konuya biraz ışık tutalım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_crystal_ItemDescription",
+      "source_hash": "0xE4AC2E1E",
+      "source": "Light but protective crystalline arm protection.",
+      "target": "Hafif ama koruyucu kristal kol koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_legs_greek_ItemDescription",
+      "source_hash": "0xFDA66C02",
+      "source": "Light leg protection that will not interfere with movement, or enemy weapons either, really.",
+      "target": "Hareketi engellemeyecek hafif bacak koruması; aslında düşman silahlarını da pek engellemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_greek_ItemDescription",
+      "source_hash": "0x50BB4AC8",
+      "source": "Lightweight chest protection in the hoplite tradition.",
+      "target": "Hoplit geleneğinde hafif göğüs koruması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_crystal_ItemDescription",
+      "source_hash": "0xEA3E05B1",
+      "source": "Lightweight head armor crafted from crystalline remains.",
+      "target": "Kristal kalıntılardan üretilmiş hafif baş zırhı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_chest_captain_ItemFlavorText",
+      "source_hash": "0x99F84699",
+      "source": "Like so much about the Order, this armor is ancient in its traditions, yet sacrifices little in modern construction and comfort.",
+      "target": "Düzen hakkındaki pek çok şey gibi, bu zırh da geleneklerinde kadimdir ama modern yapı ve konfordan pek ödün vermez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_crystal_ItemFlavorText",
+      "source_hash": "0x3A11E539",
+      "source": "Little is known about IS-0139, but the crystal remains have some unique optical properties when combined with the right technology to activate it.",
+      "target": "IS-0139 hakkında çok az şey biliniyor ancak kristal kalıntıları, onu etkinleştirecek doğru teknolojiyle birleştirildiğinde eşsiz optik özellikler sergiliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "backpack_longjumppack_ItemName",
+      "source_hash": "0xE0FAD948",
+      "source": "Long Jump Pack",
+      "target": "Uzun Zıplama Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_gloves_purple_ItemDescription",
+      "source_hash": "0xB75DB1F2",
+      "source": "Long purple gloves, typically worn by those handling precious objects.",
+      "target": "Genellikle değerli nesnelerle uğraşanların taktığı uzun mor eldivenler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_helmet_crystal_U1_ItemName",
+      "source_hash": "0x7A1DB597",
+      "source": "Lucent Casque",
+      "target": "Parlak Miğfer",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Gear",
+      "key": "armor_arms_crystal_U1_ItemName",
+      "source_hash": "0x125C3A55",
+      "source": "Lucent Couters",
+      "target": "Parlak Dirseklikler",
+      "status": "translated"
+    }
+  ]
+}

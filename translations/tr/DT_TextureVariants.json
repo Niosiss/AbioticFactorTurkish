@@ -1,0 +1,1480 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_TextureVariants",
+  "namespace": "DT_TextureVariants",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "arcademachine_DETOUR_ItemNameOverride",
+      "source_hash": "0xD4BF6A9D",
+      "source": "\"DETOUR\" Arcade Machine",
+      "target": "\"DETOUR\" Atari Makinesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_Detour_ItemNameOverride",
+      "source_hash": "0xE492533D",
+      "source": "\"DETOUR\" Poster",
+      "target": "\"DETOUR\" Posteri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "arcademachine_TDL_ItemNameOverride",
+      "source_hash": "0x5A2F81FF",
+      "source": "\"The Dead Linger\" Arcade Machine",
+      "target": "\"The Dead Linger\" Atari Makinesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_TDL_ItemNameOverride",
+      "source_hash": "0x1278B529",
+      "source": "\"The Dead Linger\" Poster",
+      "target": "\"The Dead Linger\" Posteri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "arcademachine_USM_ItemNameOverride",
+      "source_hash": "0xA841DBEC",
+      "source": "\"Unfortunate Spacemen\" Arcade Machine",
+      "target": "\"Unfortunate Spacemen\" Atari Makinesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_USM_ItemNameOverride",
+      "source_hash": "0xD083EC0A",
+      "source": "\"Unfortunate Spacemen\" Poster",
+      "target": "\"Unfortunate Spacemen\" Posteri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_kyliesdog_ItemDescriptionOverride",
+      "source_hash": "0xCC8E4D53",
+      "source": "A comfortable dog.",
+      "target": "Rahatına düşkün bir köpek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_kingsley_ItemDescriptionOverride",
+      "source_hash": "0x69AA8312",
+      "source": "A drawn portrait of a man.",
+      "target": "Bir adamın çizilmiş portresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_rowan_ItemDescriptionOverride",
+      "source_hash": "0x69AA8312",
+      "source": "A drawn portrait of a man.",
+      "target": "Bir adamın çizilmiş portresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_alexander_ItemFlavorTextOverride",
+      "source_hash": "0xEDB2394D",
+      "source": "A gentle \"Alexander\" is inscribed on the back.",
+      "target": "Arkasında nazikçe \"Alexander\" yazılı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_umbra_rare1_ItemFlavorTextOverride",
+      "source_hash": "0xC2F8D81C",
+      "source": "A marine creature imbued with a tenebrous essence.",
+      "target": "Karanlık bir özle aşılanmış bir deniz yaratığı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_VOTV_03_ItemDescriptionOverride",
+      "source_hash": "0xCCC7DD9A",
+      "source": "A motivational poster featuring a dangling kitty cat.",
+      "target": "Sallanan bir kedi yavrusu içeren motivasyon posteri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_0091_ItemDescriptionOverride",
+      "source_hash": "0x81BDEAAD",
+      "source": "A notice poster from the GATE Cascade Research Facility.",
+      "target": "GATE Cascade Araştırma Tesisi'nden bir uyarı posteri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_acahn_ItemDescriptionOverride",
+      "source_hash": "0x2BAD938D",
+      "source": "A photo frame of an inventor, a scientist and a friend.",
+      "target": "Bir mucit, bir bilim insanı ve bir dostun fotoğraf çerçevesi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_clock_ItemDescriptionOverride",
+      "source_hash": "0xFEBB3A19",
+      "source": "A photo of a clock, mostly.",
+      "target": "Çoğunlukla bir saatin fotoğrafı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_cozycat_ItemDescriptionOverride",
+      "source_hash": "0xFD8FB8A2",
+      "source": "A photo of a cozy cat, just having a snooze.",
+      "target": "Şekerleme yapan rahat bir kedinin fotoğrafı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_jim_ItemDescriptionOverride",
+      "source_hash": "0x5F7A1C1B",
+      "source": "A photo of a dog with a blue cowboy hat on.",
+      "target": "Mavi kovboy şapkalı bir köpeğin fotoğrafı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_digby_ItemDescriptionOverride",
+      "source_hash": "0xD2B05639",
+      "source": "A photo of a dog with a neckerchief reading \"Digby.\"",
+      "target": "Üzerinde \"Digby\" yazan fularlı bir köpeğin fotoğrafı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_jordog_ItemDescriptionOverride",
+      "source_hash": "0x91F29806",
+      "source": "A photo of a fluffy white dog, sleeping while Dad is hard at work.",
+      "target": "Babası sıkı çalışırken uyuyan tüylü beyaz bir köpeğin fotoğrafı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_hopia_ItemDescriptionOverride",
+      "source_hash": "0xCD14789D",
+      "source": "A photo of a hand holding up some hopia on a beach somewhere.",
+      "target": "Bir yerlerde bir sahilde hopia tutan bir elin fotoğrafı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_jacat_ItemDescriptionOverride",
+      "source_hash": "0x763024B7",
+      "source": "A picture of a comfy cat.",
+      "target": "Rahat bir kedinin resmi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_zig2_ItemDescriptionOverride",
+      "source_hash": "0x199DD412",
+      "source": "A picture of a happy dog.",
+      "target": "Mutlu bir köpeğin resmi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_zig3_ItemDescriptionOverride",
+      "source_hash": "0x199DD412",
+      "source": "A picture of a happy dog.",
+      "target": "Mutlu bir köpeğin resmi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_zig_ItemDescriptionOverride",
+      "source_hash": "0x199DD412",
+      "source": "A picture of a happy dog.",
+      "target": "Mutlu bir köpeğin resmi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_ela_ItemDescriptionOverride",
+      "source_hash": "0x20DD9AA3",
+      "source": "A picture of a happy pest.",
+      "target": "Mutlu bir haşerenin resmi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_alexander_ItemDescriptionOverride",
+      "source_hash": "0xF9601A80",
+      "source": "A picture of a one-eyed cat.",
+      "target": "Tek gözlü bir kedinin resmi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_KM_ItemDescriptionOverride",
+      "source_hash": "0x9ECAFFED",
+      "source": "A picture of two huskies.",
+      "target": "İki Sibirya kurdunun resmi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_02_ItemDescriptionOverride",
+      "source_hash": "0x9B67CA42",
+      "source": "A portrait of an ASO scientist.",
+      "target": "Bir ASO bilim insanının portresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_04_ItemDescriptionOverride",
+      "source_hash": "0x9B67CA42",
+      "source": "A portrait of an ASO scientist.",
+      "target": "Bir ASO bilim insanının portresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_05_ItemDescriptionOverride",
+      "source_hash": "0x9B67CA42",
+      "source": "A portrait of an ASO scientist.",
+      "target": "Bir ASO bilim insanının portresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_01_ItemDescriptionOverride",
+      "source_hash": "0x64431FC1",
+      "source": "A portrait of an important man, probably from the 70s.",
+      "target": "Muhtemelen 70'lerden önemli bir adamın portresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_VOTV_01_ItemDescriptionOverride",
+      "source_hash": "0x079959FE",
+      "source": "A poster enticing the reader towards space.",
+      "target": "Okuyucuyu uzaya doğru çağıran bir poster.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_VOTV_04_ItemDescriptionOverride",
+      "source_hash": "0x328623A3",
+      "source": "A poster featuring a coffee advertisement.",
+      "target": "Kahve reklamı içeren bir poster.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_USM_ItemDescriptionOverride",
+      "source_hash": "0x6EB9EEF8",
+      "source": "A poster featuring a game of deception, comedy, and space corporatocracy.",
+      "target": "Aldatmaca, komedi ve uzay şirketokrasisi üzerine bir oyun posteri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_TDL_ItemDescriptionOverride",
+      "source_hash": "0x33F865FD",
+      "source": "A poster featuring the (metaphorical) corpse of an apocalyptic survival game.",
+      "target": "Kıyamet sonrası bir hayatta kalma oyununun (mecazi) cesedini içeren bir poster.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_Detour_ItemDescriptionOverride",
+      "source_hash": "0xC72552D3",
+      "source": "A poster from an obscure, poorly-written arcade game.",
+      "target": "Bilinmeyen, kötü yazılmış bir atari oyunundan bir poster.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_VOTV_02_ItemDescriptionOverride",
+      "source_hash": "0xFFC551B4",
+      "source": "A poster reminding the reader to wash their hands.",
+      "target": "Okuyucuya ellerini yıkamasını hatırlatan bir poster.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_2_ItemFlavorTextOverride",
+      "source_hash": "0x4EB1EA72",
+      "source": "A small \"H.F.\" is scrawled hastily in the corner.",
+      "target": "Köşeye aceleyle küçük bir \"H.F.\" karalanmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_3_ItemFlavorTextOverride",
+      "source_hash": "0x4EB1EA72",
+      "source": "A small \"H.F.\" is scrawled hastily in the corner.",
+      "target": "Köşeye aceleyle küçük bir \"H.F.\" karalanmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_4_ItemFlavorTextOverride",
+      "source_hash": "0x4EB1EA72",
+      "source": "A small \"H.F.\" is scrawled hastily in the corner.",
+      "target": "Köşeye aceleyle küçük bir \"H.F.\" karalanmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_5_ItemFlavorTextOverride",
+      "source_hash": "0x4EB1EA72",
+      "source": "A small \"H.F.\" is scrawled hastily in the corner.",
+      "target": "Köşeye aceleyle küçük bir \"H.F.\" karalanmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_crab_gem_rare1_ItemFlavorTextOverride",
+      "source_hash": "0x3F7D4E86",
+      "source": "A stunning and iridescent creature.",
+      "target": "Büyüleyici ve yanardöner bir yaratık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_eel_rare1_ItemFlavorTextOverride",
+      "source_hash": "0x2DEA99F6",
+      "source": "A unique sub-species of Gutfish Eel that transmutes its bio-electrical abilities into an arresting iridescence.",
+      "target": "Biyoelektrik yeteneklerini çarpıcı bir yanardönerliğe dönüştüren eşsiz bir Bağırsak Yılanbalığı alt türü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_VOTV_01_ItemNameOverride",
+      "source_hash": "0x0F387005",
+      "source": "ASO Poster",
+      "target": "ASO Posteri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_2_ItemNameOverride",
+      "source_hash": "0xE2E642B9",
+      "source": "Abstract Blue Painting",
+      "target": "Soyut Mavi Tablo",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "squareframe_2_ItemNameOverride",
+      "source_hash": "0x3E647D8F",
+      "source": "Abstract Cliff Painting",
+      "target": "Soyut Uçurum Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_5_ItemNameOverride",
+      "source_hash": "0x580758FA",
+      "source": "Abstract Colors Painting",
+      "target": "Soyut Renkler Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_3_ItemNameOverride",
+      "source_hash": "0x67676FBF",
+      "source": "Abstract Mountains Painting",
+      "target": "Soyut Dağlar Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_4_ItemNameOverride",
+      "source_hash": "0x9D4846D3",
+      "source": "Abstract Triangle Painting",
+      "target": "Soyut Üçgen Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_ice_rare1_ItemNameOverride",
+      "source_hash": "0x36CD695D",
+      "source": "Adiabatic Queenfish",
+      "target": "Adyabatik Kraliçebalığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_is98_rare1_ItemNameOverride",
+      "source_hash": "0xC1E95486",
+      "source": "Amaranthic IS-0098",
+      "target": "Horozibiği IS-0098",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "armor_helmet_wreathcrown_gold_ItemDescriptionOverride",
+      "source_hash": "0xD9A87A25",
+      "source": "An exquisitely crafted wreath of purest gold.",
+      "target": "En saf altından özenle işlenmiş bir çelenk.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_03_ItemDescriptionOverride",
+      "source_hash": "0x2C845204",
+      "source": "An image of a curious owl.",
+      "target": "Meraklı bir baykuşun görüntüsü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_V_medieval_01_ItemFlavorTextOverride",
+      "source_hash": "0x90B18EF3",
+      "source": "An older Italian painting. It looks genuine, but it's probably a reproduction.",
+      "target": "Eski bir İtalyan tablosu. Gerçek gibi görünüyor ama muhtemelen bir reprodüksiyon.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_is0042_ItemDescriptionOverride",
+      "source_hash": "0x89B2C472",
+      "source": "An original painting \"containing\" IS-0042.",
+      "target": "IS-0042'yi \"içeren\" orijinal bir tablo.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_10_ItemNameOverride",
+      "source_hash": "0xFB7FEB18",
+      "source": "Angler Fish Painting",
+      "target": "Fener Balığı Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_silk_rare1_ItemFlavorTextOverride",
+      "source_hash": "0xB86B95BE",
+      "source": "As improbable as it is exquisite.",
+      "target": "İmkânsız olduğu kadar zarif.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_eel_goldentail_ItemNameOverride",
+      "source_hash": "0xB22FB701",
+      "source": "Auric Gutfish Eel",
+      "target": "Altın Bağırsak Yılanbalığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_kyliesdog_ItemNameOverride",
+      "source_hash": "0x590C52CE",
+      "source": "Black Dog Photo Frame",
+      "target": "Siyah Köpek Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_V_kitten_ItemNameOverride",
+      "source_hash": "0x9410CBF8",
+      "source": "Blue Bubba",
+      "target": "Mavi Bubba",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_rad_rare1_ItemNameOverride",
+      "source_hash": "0xB369E4E4",
+      "source": "Caustic Radfish",
+      "target": "Yakıcı Radbalık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_clock_ItemNameOverride",
+      "source_hash": "0x8DC5AC31",
+      "source": "Clock Photo Frame",
+      "target": "Saat Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_VOTV_04_ItemNameOverride",
+      "source_hash": "0x2342AFDA",
+      "source": "Coffee Poster",
+      "target": "Kahve Posteri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_coldmountains_ItemNameOverride",
+      "source_hash": "0x0436D9A6",
+      "source": "Cold Mountains",
+      "target": "Soğuk Dağlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_portal_rare1_ItemNameOverride",
+      "source_hash": "0xB46AB7B7",
+      "source": "Corruscating Portal Fish",
+      "target": "Parıldayan Portal Balığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_jim_ItemNameOverride",
+      "source_hash": "0xD382B8E2",
+      "source": "Cowboy Hat Dog Photo Frame",
+      "target": "Kovboy Şapkalı Köpek Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_cozycat_ItemNameOverride",
+      "source_hash": "0x7F1C46F4",
+      "source": "Cozy Cat Photo Frame",
+      "target": "Rahat Kedi Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_V_jack_ItemNameOverride",
+      "source_hash": "0x4DA28015",
+      "source": "Creepy Pumpkin",
+      "target": "Ürkütücü Bal Kabağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_umbra_rare1_ItemNameOverride",
+      "source_hash": "0x41C7F9EF",
+      "source": "Crepuscular Penumbra",
+      "target": "Alacakaranlık Penumbrası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_desertclouds_ItemNameOverride",
+      "source_hash": "0xB8F4764B",
+      "source": "Desert Clouds",
+      "target": "Çöl Bulutları",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_digby_ItemNameOverride",
+      "source_hash": "0xB729ACF9",
+      "source": "Digby Photo Frame",
+      "target": "Digby Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_zig2_ItemNameOverride",
+      "source_hash": "0x590CFE71",
+      "source": "Dog Photo Frame",
+      "target": "Köpek Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_zig3_ItemNameOverride",
+      "source_hash": "0x590CFE71",
+      "source": "Dog Photo Frame",
+      "target": "Köpek Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_zig_ItemNameOverride",
+      "source_hash": "0x590CFE71",
+      "source": "Dog Photo Frame",
+      "target": "Köpek Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_ante_koi_ItemFlavorTextOverride",
+      "source_hash": "0x492AA509",
+      "source": "Dr. Kale's research into this specimen's alluring but inexplicable gosanke patterning was influential on the early development of viral gene transfer theory.",
+      "target": "Dr. Kale'in bu örneğin çekici ama açıklanamayan gosanke desenleri üzerine araştırması, viral gen aktarımı teorisinin erken gelişiminde etkili oldu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_V_medieval_01_ItemNameOverride",
+      "source_hash": "0x90287BEC",
+      "source": "Dragon Poisoning Painting",
+      "target": "Ejderha Zehirleme Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_ela_ItemNameOverride",
+      "source_hash": "0x8BE2C134",
+      "source": "Electro-Pest Photo Frame",
+      "target": "Elektro-Haşere Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_jimmy_ItemNameOverride",
+      "source_hash": "0xDE5A9B72",
+      "source": "Employee of the Month Photo Frame",
+      "target": "Ayın Çalışanı Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_portal_rare2_ItemNameOverride",
+      "source_hash": "0xEF1C6ABC",
+      "source": "Entropic Portal Fish",
+      "target": "Entropik Portal Balığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_06_ItemNameOverride",
+      "source_hash": "0x94849F0D",
+      "source": "Follow the Stars!",
+      "target": "Yıldızları Takip Et!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_L_JJ_ItemFlavorTextOverride",
+      "source_hash": "0xCACA7938",
+      "source": "For J and J",
+      "target": "J ve J için",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_6_ItemNameOverride",
+      "source_hash": "0x35F339D5",
+      "source": "Forest Painting",
+      "target": "Orman Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "armor_helmet_wreathcrown_gold_ItemNameOverride",
+      "source_hash": "0xE7A42339",
+      "source": "Golden Wreath",
+      "target": "Altın Çelenk",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_silk_rare1_ItemNameOverride",
+      "source_hash": "0xE7B4EDD4",
+      "source": "Gossamer Betta",
+      "target": "Tül Beta",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_jacat_ItemNameOverride",
+      "source_hash": "0x99B8DCB9",
+      "source": "Grey Cat Photo Frame",
+      "target": "Gri Kedi Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_VOTV_03_ItemNameOverride",
+      "source_hash": "0xEAD9B2D3",
+      "source": "Hanging Cat Poster",
+      "target": "Asılı Kedi Posteri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_11_ItemNameOverride",
+      "source_hash": "0x2E28BE50",
+      "source": "Haunted Woods Painting",
+      "target": "Lanetli Orman Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_L_rabbit_ItemNameOverride",
+      "source_hash": "0x65582306",
+      "source": "Hidden Rabbit Painting",
+      "target": "Gizli Tavşan Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_hopia_ItemNameOverride",
+      "source_hash": "0xE99E0CB5",
+      "source": "Hopia Photo Frame",
+      "target": "Hopia Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_hopia_ItemFlavorTextOverride",
+      "source_hash": "0xEC2EEB9E",
+      "source": "How did that hopia get so far from home?",
+      "target": "O hopia evden nasıl o kadar uzağa gitmiş?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_02_ItemNameOverride",
+      "source_hash": "0x1D4EF8C1",
+      "source": "Hud",
+      "target": "Hud",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_KM_ItemNameOverride",
+      "source_hash": "0x88E35141",
+      "source": "Huskies Photo Frame",
+      "target": "Sibirya Kurtları Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "arcade_IS0083_ItemNameOverride",
+      "source_hash": "0x1D96333A",
+      "source": "IS-0083",
+      "target": "IS-0083",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_0091_ItemNameOverride",
+      "source_hash": "0x7F7380BC",
+      "source": "IS-0091 Notice",
+      "target": "IS-0091 Bildirisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_reaper_rare1_ItemFlavorTextOverride",
+      "source_hash": "0x9CBEBAAB",
+      "source": "If the Night Realm is neither a world nor an anteverse, then this precious denizen of the darkness is scarcely more than an idea given form.",
+      "target": "Gece Diyarı ne bir dünya ne de bir Anteverse ise, karanlığın bu değerli sakini biçim kazanmış bir fikirden pek de fazlası değildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_cozycat_ItemFlavorTextOverride",
+      "source_hash": "0x666B14C1",
+      "source": "It has some writing on the back that says \"From, The Mad Doc\"",
+      "target": "Arkasında \"Çılgın Doktor'dan\" yazan bir not var",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_jacat_ItemFlavorTextOverride",
+      "source_hash": "0x04B64F31",
+      "source": "It says \"Bean\" in the corner.",
+      "target": "Köşesinde \"Bean\" yazıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_zig2_ItemFlavorTextOverride",
+      "source_hash": "0x56CC2262",
+      "source": "It says \"Zig\" on the back.",
+      "target": "Arkasında \"Zig\" yazıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_zig3_ItemFlavorTextOverride",
+      "source_hash": "0x56CC2262",
+      "source": "It says \"Zig\" on the back.",
+      "target": "Arkasında \"Zig\" yazıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_zig_ItemFlavorTextOverride",
+      "source_hash": "0x56CC2262",
+      "source": "It says \"Zig\" on the back.",
+      "target": "Arkasında \"Zig\" yazıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_jordog_ItemNameOverride",
+      "source_hash": "0x2A27BEC5",
+      "source": "Khio Photo Frame",
+      "target": "Khio Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_kingsley_ItemNameOverride",
+      "source_hash": "0x5383EFC2",
+      "source": "Kingsley Photo Frame",
+      "target": "Kingsley Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_is98_rare1_ItemFlavorTextOverride",
+      "source_hash": "0x2037118B",
+      "source": "Like the Leyak, IS-0098 is believed to originate in the unspeakable depths of Anteverse XXXIII. Little else is known about this unsettling marine entity.",
+      "target": "Leyak gibi IS-0098'in de Anteverse XXXIII'ün akıl almaz derinliklerinden geldiğine inanılıyor. Bu tedirgin edici deniz varlığı hakkında başka pek az şey biliniyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_L_orb_ItemNameOverride",
+      "source_hash": "0xE243EA20",
+      "source": "Marble",
+      "target": "Mermer",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_moodypines_ItemNameOverride",
+      "source_hash": "0x4D5FD4B8",
+      "source": "Moody Pines",
+      "target": "Kasvetli Çamlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_eel_rare1_ItemNameOverride",
+      "source_hash": "0x305B02F2",
+      "source": "Nacreous Gutfish Eel",
+      "target": "Sedefli Bağırsak Yılanbalığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_05_ItemNameOverride",
+      "source_hash": "0xEEB98977",
+      "source": "Nia",
+      "target": "Nia",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_9_ItemNameOverride",
+      "source_hash": "0x279FF05E",
+      "source": "Octopus Painting",
+      "target": "Ahtapot Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_moon_rare1_ItemFlavorTextOverride",
+      "source_hash": "0xFBDAB36F",
+      "source": "One of the most uncommon aquatic specimens documented by GATE staff, the Pelagic Moon Fish emerges from the depths only on the rarest of occasions, following ancient instincts known only to certain members of its strange species.",
+      "target": "GATE personeli tarafından belgelenen en nadir su canlılarından biri olan Pelajik Ay Balığı, yalnızca en nadir durumlarda, tuhaf türünün yalnızca belirli üyelerinin bildiği kadim içgüdüleri izleyerek derinliklerden çıkar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_alexander_ItemNameOverride",
+      "source_hash": "0x9E925EA3",
+      "source": "One-Eyed Cat Photo Frame",
+      "target": "Tek Gözlü Kedi Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_crab_gem_rare1_ItemNameOverride",
+      "source_hash": "0x46EE80E9",
+      "source": "Opal Crab",
+      "target": "Opal Yengeç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_fog_rare1_ItemNameOverride",
+      "source_hash": "0xE249E6F8",
+      "source": "Osseous Chordfish",
+      "target": "Kemiksi Kordbalık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_ante_rare1_ItemNameOverride",
+      "source_hash": "0xD8A94F00",
+      "source": "Oxidious Antefish",
+      "target": "Oksidiyen Antebalık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_V_Med_Cliffs_ItemNameOverride",
+      "source_hash": "0xF2EC8075",
+      "source": "Painting of Cliffs",
+      "target": "Uçurumlar Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_moon_rare1_ItemNameOverride",
+      "source_hash": "0xD5C1F146",
+      "source": "Pelagic Moon Fish",
+      "target": "Pelajik Ay Balığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_L_pig_ItemNameOverride",
+      "source_hash": "0xAE02D0D4",
+      "source": "Piggy",
+      "target": "Domuzcuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_S_plague_ItemNameOverride",
+      "source_hash": "0x25EF830A",
+      "source": "Plague",
+      "target": "Veba",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_ante_koi_ItemNameOverride",
+      "source_hash": "0xEE44E2B4",
+      "source": "Portal Koi",
+      "target": "Portal Koi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_portal_rare1_ItemFlavorTextOverride",
+      "source_hash": "0x9555CDD1",
+      "source": "Recent research lends more credence to the theory that this entity is directly related to IS-0184-B and its ilk.",
+      "target": "Son araştırmalar, bu varlığın doğrudan IS-0184-B ve benzerleriyle ilişkili olduğu teorisine daha fazla ağırlık kazandırıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_USM_ItemFlavorTextOverride",
+      "source_hash": "0x4D86D790",
+      "source": "Remember: Space doesn't care about your feelings, but The Company does.",
+      "target": "Unutma: Uzay duygularını umursamaz ama Şirket önemser.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_acahn_ItemNameOverride",
+      "source_hash": "0x489AFEE4",
+      "source": "Remembrance Photo Frame",
+      "target": "Anı Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_rad_rare1_ItemFlavorTextOverride",
+      "source_hash": "0x7AD94F82",
+      "source": "Research into this unusual variant of the Radfish is still in progress, but early data suggests it may harness ambient energy and release it via its single eye. When feeding, it focuses this low power 'death ray' on its prey to incapacitate it.",
+      "target": "Radbalığın bu sıra dışı varyantı üzerine araştırmalar hâlâ sürüyor, ancak erken veriler ortam enerjisini toplayıp tek gözüyle serbest bırakabildiğini gösteriyor. Beslenirken avını etkisiz hale getirmek için bu düşük güçlü 'ölüm ışınını' üzerine odaklar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_rowan_ItemNameOverride",
+      "source_hash": "0x92144F58",
+      "source": "Rowan Photo Frame",
+      "target": "Rowan Fotoğraf Çerçevesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_03_ItemNameOverride",
+      "source_hash": "0x38FCACE4",
+      "source": "STOLAS Mascot",
+      "target": "STOLAS Maskotu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_reaper_rare1_ItemNameOverride",
+      "source_hash": "0x617FE992",
+      "source": "Sable Inkfish",
+      "target": "Kara Mürekkepbalığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_darkwater_rare1_ItemNameOverride",
+      "source_hash": "0x20C0E6E1",
+      "source": "Saxe Darkwater Fish",
+      "target": "Saxe Karanlıksu Balığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_0091_ItemFlavorTextOverride",
+      "source_hash": "0x7650A82F",
+      "source": "See it? Report it.",
+      "target": "Gördün mü? Bildir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_V_serpents_ItemNameOverride",
+      "source_hash": "0xDBB38DBF",
+      "source": "Serpents Painting",
+      "target": "Yılanlar Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_L_rabbit_ItemFlavorTextOverride",
+      "source_hash": "0xA874D093",
+      "source": "Shiroikuro",
+      "target": "Shiroikuro",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_V_serpents_ItemFlavorTextOverride",
+      "source_hash": "0xA874D093",
+      "source": "Shiroikuro",
+      "target": "Shiroikuro",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_L_orb_ItemFlavorTextOverride",
+      "source_hash": "0xFABA9065",
+      "source": "Signed JC in the corner.",
+      "target": "Köşesinde JC imzalı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_L_pig_ItemFlavorTextOverride",
+      "source_hash": "0xFABA9065",
+      "source": "Signed JC in the corner.",
+      "target": "Köşesinde JC imzalı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_V_jack_ItemFlavorTextOverride",
+      "source_hash": "0xFABA9065",
+      "source": "Signed JC in the corner.",
+      "target": "Köşesinde JC imzalı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_V_kitten_ItemFlavorTextOverride",
+      "source_hash": "0xFABA9065",
+      "source": "Signed JC in the corner.",
+      "target": "Köşesinde JC imzalı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_12_ItemNameOverride",
+      "source_hash": "0xE23A1ADE",
+      "source": "Snowy Wolf Painting",
+      "target": "Karlı Kurt Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_01_ItemNameOverride",
+      "source_hash": "0x480BB43F",
+      "source": "Sol",
+      "target": "Sol",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_jim_ItemFlavorTextOverride",
+      "source_hash": "0xFF9F665A",
+      "source": "Some text scrawled on the back simply says \"Jim\".",
+      "target": "Arkasında sadece \"Jim\" yazan bir karalama var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_jimmy_ItemDescriptionOverride",
+      "source_hash": "0xC109387B",
+      "source": "Somebody has been working hard!",
+      "target": "Biri çok sıkı çalışmış!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "office_couch_plaid_ItemFlavorTextOverride",
+      "source_hash": "0xC6730D63",
+      "source": "Sourced from the finest fabrics.",
+      "target": "En kaliteli kumaşlardan üretilmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_06_ItemDescriptionOverride",
+      "source_hash": "0xF7849B74",
+      "source": "Space is important to this owl.",
+      "target": "Uzay bu baykuş için önemli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_sunsetswamp_ItemNameOverride",
+      "source_hash": "0x5C05F337",
+      "source": "Sunset Swamp",
+      "target": "Gün Batımı Bataklığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_05_ItemFlavorTextOverride",
+      "source_hash": "0x57935E36",
+      "source": "Sweet dreams.",
+      "target": "Tatlı rüyalar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "tv_tips_wayseeker_ItemNameOverride",
+      "source_hash": "0x3105E2EB",
+      "source": "TV: ???",
+      "target": "TV: ???",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "tv_channel5_ItemNameOverride",
+      "source_hash": "0xA409A8DE",
+      "source": "TV: Channel 5",
+      "target": "TV: Kanal 5",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "tv_tips_vehicles_ItemNameOverride",
+      "source_hash": "0x83C2D4CE",
+      "source": "TV: Forklift Certification",
+      "target": "TV: Forklift Sertifikası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "tv_tips_gk_ItemNameOverride",
+      "source_hash": "0x43EA5546",
+      "source": "TV: Gatekeepers: Allies in Science",
+      "target": "TV: Geçit Bekçileri: Bilimde Müttefikler",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "tv_tips_designations_ItemNameOverride",
+      "source_hash": "0xA7BC5CF9",
+      "source": "TV: Immurement and You",
+      "target": "TV: Tecrit ve Sen",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "tv_tips_exploration_ItemNameOverride",
+      "source_hash": "0xA2AD51C8",
+      "source": "TV: Portal Worlds",
+      "target": "TV: Portal Dünyaları",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "tv_tips_cafeteria_ItemNameOverride",
+      "source_hash": "0x6FF9A50F",
+      "source": "TV: Power Your Science",
+      "target": "TV: Bilimine Güç Kat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "tv_tips_resting_ItemNameOverride",
+      "source_hash": "0x4E1F4182",
+      "source": "TV: Resting is Essential",
+      "target": "TV: Dinlenmek Şarttır",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "tv_standby_ItemNameOverride",
+      "source_hash": "0xAF70ED15",
+      "source": "TV: Standby",
+      "target": "TV: Bekleme Modu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "tv_tips_static_ItemNameOverride",
+      "source_hash": "0xAFC39E43",
+      "source": "TV: Static",
+      "target": "TV: Parazit",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "tv_tips_trams_ItemNameOverride",
+      "source_hash": "0xA9A2A5BF",
+      "source": "TV: Trams, Trams, Trams!",
+      "target": "TV: Tramvaylar, Tramvaylar, Tramvaylar!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "bandage_tech_ItemNameOverride",
+      "source_hash": "0x2D91A1ED",
+      "source": "TechBandage",
+      "target": "TeknoBandaj",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_KM_ItemFlavorTextOverride",
+      "source_hash": "0x0A322796",
+      "source": "The Legendary Kain & Mavi",
+      "target": "Efsanevi Kain ve Mavi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_is0042_ItemNameOverride",
+      "source_hash": "0x31ABB4F5",
+      "source": "The Lost Dog",
+      "target": "Kayıp Köpek",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "armor_helmet_wreathcrown_gold_ItemFlavorTextOverride",
+      "source_hash": "0xFDA38E5E",
+      "source": "The ancients believed perfection offends the gods. Clearly not all the ancients.",
+      "target": "Eskiler kusursuzluğun tanrıları gücendirdiğine inanırdı. Belli ki tüm eskiler değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_10_ItemFlavorTextOverride",
+      "source_hash": "0x57A9CF4B",
+      "source": "The corner simply says \"Jenny\".",
+      "target": "Köşede sadece \"Jenny\" yazıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_11_ItemFlavorTextOverride",
+      "source_hash": "0x57A9CF4B",
+      "source": "The corner simply says \"Jenny\".",
+      "target": "Köşede sadece \"Jenny\" yazıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_12_ItemFlavorTextOverride",
+      "source_hash": "0x57A9CF4B",
+      "source": "The corner simply says \"Jenny\".",
+      "target": "Köşede sadece \"Jenny\" yazıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_6_ItemFlavorTextOverride",
+      "source_hash": "0x57A9CF4B",
+      "source": "The corner simply says \"Jenny\".",
+      "target": "Köşede sadece \"Jenny\" yazıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_7_ItemFlavorTextOverride",
+      "source_hash": "0x57A9CF4B",
+      "source": "The corner simply says \"Jenny\".",
+      "target": "Köşede sadece \"Jenny\" yazıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_8_ItemFlavorTextOverride",
+      "source_hash": "0x57A9CF4B",
+      "source": "The corner simply says \"Jenny\".",
+      "target": "Köşede sadece \"Jenny\" yazıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_9_ItemFlavorTextOverride",
+      "source_hash": "0x57A9CF4B",
+      "source": "The corner simply says \"Jenny\".",
+      "target": "Köşede sadece \"Jenny\" yazıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_portal_rare2_ItemFlavorTextOverride",
+      "source_hash": "0x82E23EE1",
+      "source": "The creature's extraordinary and extremely difficult to document ability to teleport itself to new bodies of water has allowed it to find its way to the most distant of shores, where its new diet has allowed it to develop a dramatic new coloration.",
+      "target": "Yaratığın kendini yeni su kütlelerine ışınlayabilme konusundaki olağanüstü ve belgelenmesi son derece zor yeteneği, en uzak kıyılara ulaşmasını sağlamış ve yeni beslenme düzeni çarpıcı yeni bir renklenme geliştirmesine olanak tanımıştır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_S_plague_ItemFlavorTextOverride",
+      "source_hash": "0x95F0F0DB",
+      "source": "The painting artist's did not ask for credit. In fact, they insisted against it.",
+      "target": "Tablonun sanatçısı adının anılmasını istemedi. Hatta buna özellikle karşı çıktı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_kingsley_ItemFlavorTextOverride",
+      "source_hash": "0x11931D43",
+      "source": "The portrait has V+*!+ scribbled in the corner.",
+      "target": "Portrenin köşesinde V+*!+ karalanmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_rowan_ItemFlavorTextOverride",
+      "source_hash": "0x11931D43",
+      "source": "The portrait has V+*!+ scribbled in the corner.",
+      "target": "Portrenin köşesinde V+*!+ karalanmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_ante_rare1_ItemFlavorTextOverride",
+      "source_hash": "0xEAE118FE",
+      "source": "The vastly higher entropy of our universe compared to Anteverse II has allowed the Antefish to evolve rapidly into a plethora of variants. However, its unexpected aggression have seen the ascension of the Oxidious Antefish at the expense of all other sub-clades.",
+      "target": "Evrenimizin Anteverse II'ye kıyasla çok daha yüksek entropisi, Antebalığın hızla çok sayıda varyanta evrimleşmesine olanak tanıdı. Ancak beklenmedik saldırganlığı, Oksidiyen Antebalığın diğer tüm alt türlerin aleyhine yükselmesine yol açtı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_ice_rare1_ItemFlavorTextOverride",
+      "source_hash": "0x3CEF6C97",
+      "source": "The very existence of this creature raises serious issues with thermodynamics, but that itself is superseded by its inconceivable retrieval from point of origin.",
+      "target": "Bu yaratığın varlığı bile termodinamik açısından ciddi sorunlar yaratıyor, ancak bu durum köken noktasından akıl almaz biçimde getirilmiş olmasıyla gölgeleniyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_kyliesdog_ItemFlavorTextOverride",
+      "source_hash": "0x59FB2C02",
+      "source": "The word \"Banjo\" is etched along the frame.",
+      "target": "Çerçeve boyunca \"Banjo\" kelimesi kazınmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_darkwater_rare1_ItemFlavorTextOverride",
+      "source_hash": "0x46A7BD6D",
+      "source": "Theorized to be an internal parasite of IS-0023, scarcely more than a microbe in its original ecosystem.",
+      "target": "Orijinal ekosisteminde neredeyse bir mikroptan ibaret olan, IS-0023'ün iç paraziti olduğu teorileştiriliyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_eel_translucent_ItemFlavorTextOverride",
+      "source_hash": "0x814C49D8",
+      "source": "This seldom seen Gutfish Eel was long thought to be a myth, and is regarded by the denizens of Canaan as bringing twice-seven years bad luck on any fisherman who reels one in.",
+      "target": "Nadir görülen bu Bağırsak Yılanbalığının uzun süre bir efsane olduğu düşünüldü ve Canaan sakinleri tarafından onu yakalayan her balıkçıya on dört yıl uğursuzluk getirdiğine inanılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_eel_goldentail_ItemFlavorTextOverride",
+      "source_hash": "0x9CD3BDC3",
+      "source": "This variety of Gutfish Eel foregoes the dun coloring that inspired its common name in favor of a golden hue. It is said to come with a secretive blessing, and a serious shock.",
+      "target": "Bağırsak Yılanbalığının bu çeşidi, yaygın adına ilham veren donuk rengi bir kenara bırakıp altın rengini tercih eder. Gizli bir lütuf ve ciddi bir şokla geldiği söylenir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_L_JJ_ItemNameOverride",
+      "source_hash": "0x1259C603",
+      "source": "To the End",
+      "target": "Sonuna Kadar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_8_ItemNameOverride",
+      "source_hash": "0xBC38D75E",
+      "source": "Tree Painting",
+      "target": "Ağaç Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_ela_ItemFlavorTextOverride",
+      "source_hash": "0x635A8DC4",
+      "source": "Wait, is that Ela!? When did he take this?!",
+      "target": "Dur bir dakika, bu Ela mı!? Bunu ne zaman çekti?!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "poster_VOTV_02_ItemNameOverride",
+      "source_hash": "0x5F1D5E99",
+      "source": "Wash Your Hands Poster",
+      "target": "Ellerini Yıka Posteri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_fog_rare1_ItemFlavorTextOverride",
+      "source_hash": "0x2FDF2AF1",
+      "source": "When held in the hand, several personnel have noted a 'sense of yearning or sadness' overcoming them.",
+      "target": "Elde tutulduğunda birçok personel üzerlerine bir 'özlem veya hüzün hissi' çöktüğünü bildirmiştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_clock_ItemFlavorTextOverride",
+      "source_hash": "0x3550D7DE",
+      "source": "When is the next update?",
+      "target": "Bir sonraki güncelleme ne zaman?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "painting_a_7_ItemNameOverride",
+      "source_hash": "0x0C378500",
+      "source": "Windmill Painting",
+      "target": "Yel Değirmeni Tablosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "lockerroombench_brown_ItemNameOverride",
+      "source_hash": "0xAA0910EC",
+      "source": "Wooden Bench",
+      "target": "Ahşap Bank",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "fish_eel_translucent_ItemNameOverride",
+      "source_hash": "0xAB41C3CF",
+      "source": "Wraith Gutfish Eel",
+      "target": "Hayalet Bağırsak Yılanbalığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TextureVariants",
+      "key": "photoframe_votv_04_ItemNameOverride",
+      "source_hash": "0xD2E701A3",
+      "source": "Xiu",
+      "target": "Xiu",
+      "status": "translated"
+    }
+  ]
+}

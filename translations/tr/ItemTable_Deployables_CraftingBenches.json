@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Deployables_CraftingBenches",
+  "namespace": "ItemTable_Deployables_CraftingBenches",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Chemistry_ItemDescription",
+      "source_hash": "0x43075100",
+      "source": "A bench that mixes distillations into strange and powerful concoctions.",
+      "target": "Damıtıkları tuhaf ve güçlü karışımlara dönüştüren bir tezgâh.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Cooking_ItemDescription",
+      "source_hash": "0x457FCC12",
+      "source": "A large two-sided station that allows both the creation of food recipes and the preparing of fish.",
+      "target": "Hem yemek tarifleri yapmaya hem de balık hazırlamaya olanak tanıyan büyük, çift taraflı bir istasyon.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Upgrade_ItemDescription",
+      "source_hash": "0xFA861C8E",
+      "source": "A powerful, multi-purpose tooling and machine station for upgrades and refits.",
+      "target": "Yükseltmeler ve tadilatlar için güçlü, çok amaçlı bir alet ve makine istasyonu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Repair_ItemDescription",
+      "source_hash": "0x89866AEF",
+      "source": "Allows repairing and salvaging of items.",
+      "target": "Eşyaların onarılmasına ve parçalanmasına olanak tanır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Ammo_ItemName",
+      "source_hash": "0x96561E6D",
+      "source": "Ammo Station",
+      "target": "Mühimmat İstasyonu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Cooking_ItemName",
+      "source_hash": "0x3DA08D7C",
+      "source": "Chef's Counter",
+      "target": "Şef Tezgâhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Chemistry_ItemName",
+      "source_hash": "0xBE47A6BB",
+      "source": "Chemistry Bench",
+      "target": "Kimya Tezgâhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Ammo_ItemDescription",
+      "source_hash": "0x43FEDB55",
+      "source": "Conveyer belts and presses, working together seamlessly to create ammunition for firearms.",
+      "target": "Ateşli silahlar için cephane üretmek üzere uyum içinde çalışan taşıma bantları ve presler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Crafting_ItemName",
+      "source_hash": "0x658BCAFA",
+      "source": "Crafting Bench",
+      "target": "Üretim Tezgâhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Distillation_ItemName",
+      "source_hash": "0x118835CD",
+      "source": "Distillation Bench",
+      "target": "Damıtma Tezgâhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Distillation_ItemDescription",
+      "source_hash": "0xBB82CDF4",
+      "source": "Distills a variety of organic and quasi-organic substances into useful chemical reagents.",
+      "target": "Çeşitli organik ve yarı organik maddeleri kullanışlı kimyasal reaktiflere damıtır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Upgrade_ItemName",
+      "source_hash": "0x34A38B8A",
+      "source": "Enhancement Bench",
+      "target": "Geliştirme Tezgâhı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Crafting_ItemDescription",
+      "source_hash": "0xA8F1637F",
+      "source": "Primary crafting apparatus. Allows crafting of more advanced recipes and creates a safer home space.",
+      "target": "Birincil üretim cihazı. Daha gelişmiş tariflerin üretilmesini sağlar ve daha güvenli bir ana üs alanı oluşturur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Repair_ItemName",
+      "source_hash": "0x92CC95F7",
+      "source": "Repair & Salvage Station",
+      "target": "Onarım ve Hurda İstasyonu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Deployables_CraftingBenches",
+      "key": "Deployable_Bench_Cooking_ItemFlavorText",
+      "source_hash": "0x43877BD9",
+      "source": "Waiting on its first Michelin star.",
+      "target": "İlk Michelin yıldızını bekliyor.",
+      "status": "translated"
+    }
+  ]
+}

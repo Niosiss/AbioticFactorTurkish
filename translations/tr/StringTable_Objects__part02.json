@@ -1,0 +1,600 @@
+{
+  "schema_version": 1,
+  "file_id": "StringTable_Objects__part02",
+  "namespace": "StringTable_Objects",
+  "part": 2,
+  "entries": [
+    {
+      "namespace": "StringTable_Objects",
+      "key": "button_weatheroff",
+      "source_hash": "0x656364FB",
+      "source": "Terminate Weather Event: {0}",
+      "target": "Hava Olayını Sonlandır: {0}",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "distillationbench_incompatibleitem",
+      "source_hash": "0x0E458975",
+      "source": "That item cannot be distilled.",
+      "target": "Bu eşya damıtılamaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_plant_alreadyfertilized",
+      "source_hash": "0xBDF7F54E",
+      "source": "That plant is already fertilized.",
+      "target": "Bu bitki zaten gübrelenmiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_movingbox",
+      "source_hash": "0xA170EDAF",
+      "source": "The Moving Box",
+      "target": "Hareketli Kutu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_robotchargingpod_nightonly",
+      "source_hash": "0xD136AD93",
+      "source": "The Security Bot is hibernating. They usually only come out at night.",
+      "target": "Güvenlik Robotu kış uykusunda. Genellikle yalnızca geceleri dışarı çıkarlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_thesundisk",
+      "source_hash": "0xB652E784",
+      "source": "The Sun Disk",
+      "target": "Güneş Diski",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "beehive_neighbors",
+      "source_hash": "0x086CDDB5",
+      "source": "The bees are too busy fighting their neighbors to produce honey.",
+      "target": "Arılar bal üretmek yerine komşularıyla kavga etmekle çok meşgul.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "beehive_neednourishment",
+      "source_hash": "0xFCAF7602",
+      "source": "The bees cannot produce honey without Antejuice nearby.",
+      "target": "Arılar yakında Antejuice olmadan bal üretemez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_chargingstation_full",
+      "source_hash": "0x53508CA1",
+      "source": "The item you're holding is already fully charged.",
+      "target": "Elindeki eşya zaten tamamen şarjlı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_keypad_nowork",
+      "source_hash": "0xCF7092B0",
+      "source": "The keypad doesn't seem to work right now.",
+      "target": "Tuş takımı şu an çalışmıyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_rope_tooweak",
+      "source_hash": "0x8AD3C57D",
+      "source": "The rope material is too weak to be climbed.",
+      "target": "Halat malzemesi tırmanmak için çok zayıf.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "bed_noroom",
+      "source_hash": "0xCA6F9E81",
+      "source": "There isn't enough room to sleep there.",
+      "target": "Orada uyumak için yeterli yer yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "container_preserve_cold_powered",
+      "source_hash": "0xC0FA88D1",
+      "source": "This container is cold, which will preserve food and cool down other items.",
+      "target": "Bu kap soğuktur; yiyecekleri korur ve diğer eşyaları soğutur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "container_preserve_cold_unpowered",
+      "source_hash": "0x64964F78",
+      "source": "This container is currently unpowered, so it will not help to preserve food.",
+      "target": "Bu kapta şu an güç yok, bu yüzden yiyecekleri korumaya yardımcı olmaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "container_preserve_warm_unpowered",
+      "source_hash": "0xF1831DA6",
+      "source": "This container is currently unpowered, so it will not keep things warm.",
+      "target": "Bu kapta şu an güç yok, bu yüzden eşyaları sıcak tutmaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "container_preserve_freezer_powered",
+      "source_hash": "0x37BBDDBE",
+      "source": "This container is freezing, which will preserve food forever and cool down other items.",
+      "target": "Bu kap dondurucudur; yiyecekleri sonsuza dek korur ve diğer eşyaları soğutur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "container_preserve_warm_powered",
+      "source_hash": "0x0509428E",
+      "source": "This container is hot, which will spoil food and warm other items.",
+      "target": "Bu kap sıcaktır; yiyecekleri bozar ve diğer eşyaları ısıtır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "container_radiation_shielding_desc",
+      "source_hash": "0xDE8C876D",
+      "source": "This container prevents items inside of it from leaking as much radiation around the container.",
+      "target": "Bu kap, içindeki eşyalardan çevreye bu kadar fazla radyasyon sızmasını engeller.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "door_unlockedelsewhere",
+      "source_hash": "0x91FFBA72",
+      "source": "This door is unlocked elsewhere.",
+      "target": "Bu kapının kilidi başka bir yerden açılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "door_stuck",
+      "source_hash": "0xBAF10A1A",
+      "source": "This door won't budge.",
+      "target": "Bu kapı yerinden kıpırdamıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_door_openotherway",
+      "source_hash": "0xBEA38288",
+      "source": "This is opened some other way.",
+      "target": "Bu başka bir yolla açılır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "stove_requiresbaking",
+      "source_hash": "0x80A3C472",
+      "source": "This item requires baking in an oven.",
+      "target": "Bu eşya fırında pişirilmeyi gerektirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_throwingknife",
+      "source_hash": "0xFBD90169",
+      "source": "Throwing Knife",
+      "target": "Fırlatma Bıçağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_toilet",
+      "source_hash": "0x75DF6A0F",
+      "source": "Toilet",
+      "target": "Tuvalet",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "bed_comfort_1",
+      "source_hash": "0x29773B60",
+      "source": "Tolerable",
+      "target": "İdare Eder",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "bed_tootired",
+      "source_hash": "0xEDBE8356",
+      "source": "Too tired to wake up yet.",
+      "target": "Uyanmak için hâlâ çok yorgun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_tool",
+      "source_hash": "0xD22EC663",
+      "source": "Tool",
+      "target": "Alet",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_tram_button_request",
+      "source_hash": "0x9D809EAA",
+      "source": "Tram Operation",
+      "target": "Tramvay İşletimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "fixit_tramstation",
+      "source_hash": "0xC64B3418",
+      "source": "Tram Station Override",
+      "target": "Tramvay İstasyonu Geçersiz Kılma",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_tramstorage",
+      "source_hash": "0xB0C7C59D",
+      "source": "Tram Storage",
+      "target": "Tramvay Deposu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "bed_comfort_0",
+      "source_hash": "0xB4F19800",
+      "source": "Uncomfortable",
+      "target": "Rahatsız",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_strangemask",
+      "source_hash": "0x4F7337CB",
+      "source": "Unfamiliar Mask",
+      "target": "Tanıdık Olmayan Maske",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_vending_notice",
+      "source_hash": "0x36D4F1F4",
+      "source": "Vending...",
+      "target": "Veriliyor...",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "liquid_vomit",
+      "source_hash": "0x7467066B",
+      "source": "Vomit",
+      "target": "Kusmuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_vehiclerecall_teleportcart_warning",
+      "source_hash": "0x9423898B",
+      "source": "WARNING! Teleports all Platform Carts to this location",
+      "target": "UYARI! Tüm Platform Arabalarını bu konuma ışınlar",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "liquid_water",
+      "source_hash": "0xD2F75678",
+      "source": "Water",
+      "target": "Su",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_watercooler",
+      "source_hash": "0x3B9D480A",
+      "source": "Water Cooler ({1})",
+      "target": "Su Sebili ({1})",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "waterfilter_liquidtype",
+      "source_hash": "0xB746E510",
+      "source": "Water Filter ({1})",
+      "target": "Su Filtresi ({1})",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "button_watervalve",
+      "source_hash": "0x4CA79282",
+      "source": "Waterway Valve",
+      "target": "Su Yolu Vanası",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_Weapon",
+      "source_hash": "0xAEB1F718",
+      "source": "Weapon",
+      "target": "Silah",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "food_cooked_2",
+      "source_hash": "0xAA3CCAF0",
+      "source": "Well-cooked",
+      "target": "İyi Pişmiş",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_window",
+      "source_hash": "0xD162635F",
+      "source": "Window",
+      "target": "Pencere",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "cauldron_witch",
+      "source_hash": "0x8B428024",
+      "source": "Witch's Cauldron",
+      "target": "Cadı Kazanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_xrayfield",
+      "source_hash": "0x82D5C4FE",
+      "source": "X-Ray Field",
+      "target": "X-Işını Alanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_xrayshield",
+      "source_hash": "0xFF0DD1BB",
+      "source": "X-Ray Shield Emitter",
+      "target": "X-Işını Kalkanı Yayıcısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "bed_enemiesnearby",
+      "source_hash": "0x50456E77",
+      "source": "You can't sleep with enemies nearby.",
+      "target": "Yakında düşmanlar varken uyuyamazsın.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_vending_youhavemoney",
+      "source_hash": "0x921F954A",
+      "source": "You have ${1}",
+      "target": "${1} paran var",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_redchair_rejection",
+      "source_hash": "0x9A340311",
+      "source": "You have been rejected. Try again.",
+      "target": "Reddedildin. Tekrar dene.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "bed_respawnpoint_destroyed",
+      "source_hash": "0xAC8A7BEC",
+      "source": "You no longer have a respawn point.",
+      "target": "Artık bir yeniden doğma noktan yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_soupbowl_alreadyfilled",
+      "source_hash": "0xDE8C22E3",
+      "source": "Your bowl already has soup in it.",
+      "target": "Kâsende zaten çorba var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_anomaly_swipe",
+      "source_hash": "0xAC37EC52",
+      "source": "Your hand swipes through it and it fades away.",
+      "target": "Elin içinden geçip gidiyor ve gözden kayboluyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_zipline",
+      "source_hash": "0x5E7548AB",
+      "source": "Zipline",
+      "target": "Halat Hattı",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "distillationbench_additem",
+      "source_hash": "0x2B7CBD00",
+      "source": "add distillable item to flask",
+      "target": "şişeye damıtılabilir eşya ekle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "chemistrybench_additem",
+      "source_hash": "0x86510A46",
+      "source": "add distillation to flask",
+      "target": "şişeye damıtık ekle",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "vending_buycost_snack",
+      "source_hash": "0x6A7175CF",
+      "source": "buy a snack ( ${cost} )",
+      "target": "atıştırmalık al ( ${cost} )",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "vending_buycost_soda",
+      "source_hash": "0xD263C21F",
+      "source": "buy a soda ( ${cost} )",
+      "target": "gazoz al ( ${cost} )",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_soup_fillbowl",
+      "source_hash": "0x247D5364",
+      "source": "fill soup bowl",
+      "target": "çorba kâsesini doldur",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_plant",
+      "source_hash": "0xCCBF3BDF",
+      "source": "plant",
+      "target": "bitki",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "food_portion_singular",
+      "source_hash": "0x9262FB4B",
+      "source": "portion",
+      "target": "porsiyon",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "food_portion_plural",
+      "source_hash": "0xE480682E",
+      "source": "portions",
+      "target": "porsiyon",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "distillationbench_start",
+      "source_hash": "0x58F41177",
+      "source": "start distilling",
+      "target": "damıtmayı başlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "chemistrybench_start",
+      "source_hash": "0x51799ECF",
+      "source": "start mixing concoction",
+      "target": "karışımı başlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "distillationbench_stop",
+      "source_hash": "0x4F5605C5",
+      "source": "stop distilling",
+      "target": "damıtmayı durdur",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "chemistrybench_stop",
+      "source_hash": "0xC424B00A",
+      "source": "stop mixing concoction",
+      "target": "karışımı durdur",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_keypad_clearance",
+      "source_hash": "0xC2FC2B8B",
+      "source": "{0} - Class {1} Clearance",
+      "target": "{0} - Sınıf {1} Yetki",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "liquid_tank_liquidtype",
+      "source_hash": "0xDD01CEAB",
+      "source": "{0} Tank ({1})",
+      "target": "{0} Tankı ({1})",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_liquid_mililiters",
+      "source_hash": "0x20B8A73D",
+      "source": "{0} mL",
+      "target": "{0} mL",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_liquidcontainer_mililiters",
+      "source_hash": "0x4F32D491",
+      "source": "{ContainerName} | {0} mL",
+      "target": "{ContainerName} | {0} mL",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_cart_cargo",
+      "source_hash": "0x9873E6BB",
+      "source": "{ItemName} Cargo",
+      "target": "{ItemName} Kargosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "91containment_instructions",
+      "source_hash": "0xACF2EBA7",
+      "source": "{item} required to maintain positive containment status.",
+      "target": "Pozitif muhafaza durumunu korumak için {item} gerekli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_gardenplot_displayvalue",
+      "source_hash": "0x06FE21BB",
+      "source": "{item} | {0} mL",
+      "target": "{item} | {0} mL",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "bed_occupied",
+      "source_hash": "0xA7479A92",
+      "source": "{name} is already sleeping there.",
+      "target": "{name} zaten orada uyuyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_bed_fulltitle",
+      "source_hash": "0x212F7837",
+      "source": "{owner}'s\\\n{bedname} ({quality})",
+      "target": "{owner}\\\n{bedname} ({quality})",
+      "status": "translated"
+    },
+    {
+      "namespace": "StringTable_Objects",
+      "key": "object_corpsebag",
+      "source_hash": "0x24D71A6A",
+      "source": "{player}'s Death Bag",
+      "target": "Ölüm Çantası ({player})",
+      "status": "translated"
+    }
+  ]
+}

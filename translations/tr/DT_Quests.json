@@ -1,0 +1,1328 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_Quests",
+  "namespace": "DT_Quests",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_Kylie_FirstMeet_QuestDescription",
+      "source_hash": "0x056FE6EE",
+      "source": "A brain in a jar asked me for help escaping a flooded robotics lab. If I finish Dr. Wakeman's 'neural bridge' and plug it into the console, I should be able to upload Kylie's consciousness to it ... theoretically.",
+      "target": "Kavanozdaki bir beyin, sular altında kalmış bir robotik laboratuvarından kaçmak için benden yardım istedi. Dr. Wakeman'ın 'nöral köprü'sünü tamamlayıp konsola takabilirsem Kylie'nin bilincini ona yükleyebilmeliyim... teorik olarak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_enterMF_QuestText",
+      "source_hash": "0x0B67F554",
+      "source": "Access Manufacturing West",
+      "target": "Batı İmalat'a Eriş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_residences_QuestText",
+      "source_hash": "0x0D2F23C7",
+      "source": "Access Residence Sector",
+      "target": "Konut Sektörüne Eriş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_RES_darklens_QuestText",
+      "source_hash": "0xAB056614",
+      "source": "Access the Dark Lens",
+      "target": "Karanlık Merceğe Eriş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_Intrados_QuestText",
+      "source_hash": "0x2C91E2C5",
+      "source": "Access the Fusion Generator",
+      "target": "Füzyon Jeneratörüne Eriş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_cblock_01_QuestText",
+      "source_hash": "0x1FB5A44C",
+      "source": "Access the Inner Wing",
+      "target": "İç Kanat'a Eriş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_DF_Reactor4_QuestText",
+      "source_hash": "0x8869ECB2",
+      "source": "Activate Cloud Reactor",
+      "target": "Bulut Reaktörünü Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_Reactor1_QuestText",
+      "source_hash": "0xBA61A01C",
+      "source": "Activate Dusk Reactor",
+      "target": "Alacakaranlık Reaktörünü Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_DF_Reactor2_QuestText",
+      "source_hash": "0x56CACF97",
+      "source": "Activate Gale Reactor",
+      "target": "Fırtına Reaktörünü Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_DF_Reactor3_QuestText",
+      "source_hash": "0x91FF7440",
+      "source": "Activate Mist Reactor",
+      "target": "Sis Reaktörünü Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_RES_ActivateHenge_QuestText",
+      "source_hash": "0x0BDF7F69",
+      "source": "Activate the Altar",
+      "target": "Sunağı Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_ActivateReactors_QuestText",
+      "source_hash": "0x94C9FEB2",
+      "source": "Activate the Reactors",
+      "target": "Reaktörleri Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_overload_QuestDescription",
+      "source_hash": "0xC42FBEA8",
+      "source": "Activate the synchrotron to cause an overload that should create an exit into the Labs sector.",
+      "target": "Laboratuvar Sektörüne bir çıkış açacak aşırı yüklenmeyi başlatmak için Senkrotronu etkinleştir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_entersilo3portal_QuestDescription",
+      "source_hash": "0x55B5BC8B",
+      "source": "All signs point towards Power Cells being taken through the Silo 3 portal... I suppose I need to enter the portal to retrieve them.",
+      "target": "Tüm işaretler Güç Hücrelerinin Silo 3 portalından geçirildiğini gösteriyor... Onları geri almak için portala girmem gerekecek sanırım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_flathill_QuestDescription",
+      "source_hash": "0xADAA91CD",
+      "source": "Apparently there's Power Cells somewhere inside Silo 3...",
+      "target": "Görünüşe göre Silo 3'ün içinde bir yerlerde Güç Hücreleri var...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_bandage_QuestText",
+      "source_hash": "0xB3D26302",
+      "source": "Bandage your wound",
+      "target": "Yaranı sar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_dampump4_QuestText",
+      "source_hash": "0x807BFEFA",
+      "source": "Block interference on Transmission Tower",
+      "target": "İletim Kulesindeki paraziti engelle",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DestroyMushroom_QuestText",
+      "source_hash": "0xF5B33F6E",
+      "source": "Clear the Obstruction",
+      "target": "Engeli Temizle",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_SG_Cable1_QuestText",
+      "source_hash": "0xD5B28724",
+      "source": "Destroy Containment Device",
+      "target": "Muhafaza Cihazını Yok Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_SG_Cable2_QuestText",
+      "source_hash": "0xD5B28724",
+      "source": "Destroy Containment Device",
+      "target": "Muhafaza Cihazını Yok Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_SG_Cable3_QuestText",
+      "source_hash": "0xD5B28724",
+      "source": "Destroy Containment Device",
+      "target": "Muhafaza Cihazını Yok Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_SG_Cable4_QuestText",
+      "source_hash": "0xD5B28724",
+      "source": "Destroy Containment Device",
+      "target": "Muhafaza Cihazını Yok Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_SG_Cable5_QuestText",
+      "source_hash": "0xD5B28724",
+      "source": "Destroy Containment Device",
+      "target": "Muhafaza Cihazını Yok Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_EnterSG_QuestText",
+      "source_hash": "0x0A5E4506",
+      "source": "Discover what lies beyond",
+      "target": "Ötesinde ne olduğunu keşfet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_EnterSG_QuestDescription",
+      "source_hash": "0x47BE3D44",
+      "source": "Discover whether the central waygate offers an escape route.",
+      "target": "Merkezî yol geçidinin bir kaçış yolu sunup sunmadığını keşfet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_Reactor1_Complete_QuestDescription",
+      "source_hash": "0xFC5870A3",
+      "source": "Dr. Cahn said to find to him once the Dusk Reactor was back online.",
+      "target": "Dr. Cahn, Alacakaranlık Reaktörü tekrar devreye girdiğinde onu bulmamı söylemişti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_ExploreReactor4_QuestDescription",
+      "source_hash": "0x52AF8408",
+      "source": "Dr. Cahn thinks my next step should be searching Cloud Reactor for any further clues on how to get through this place.",
+      "target": "Dr. Cahn bir sonraki adımımın buradan nasıl geçeceğimize dair başka ipuçları için Bulut Reaktörünü aramak olması gerektiğini düşünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_enterdams_QuestText",
+      "source_hash": "0x52C90DAD",
+      "source": "Enter the Hydroplant",
+      "target": "Hidro Santrale Gir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_entersilo3portal_QuestText",
+      "source_hash": "0x847B29DF",
+      "source": "Enter the Portal to recover Power Cells",
+      "target": "Güç Hücrelerini geri almak için Portala gir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_inquisition_A_QuestText",
+      "source_hash": "0xF253C273",
+      "source": "Enter the Praetorium",
+      "target": "Praetorium'a Gir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_ExitSG_QuestText",
+      "source_hash": "0x13B94906",
+      "source": "Enter the Rift",
+      "target": "Yarığa Gir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_entershack_QuestText",
+      "source_hash": "0xEF1369C8",
+      "source": "Enter the Shack",
+      "target": "Kulübeye Gir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_escapesecuritysector_QuestText",
+      "source_hash": "0x14EEBD0D",
+      "source": "Escape the Security Sector",
+      "target": "Güvenlik Sektöründen Kaç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_evacuateoffices_QuestText",
+      "source_hash": "0xD44CE5C5",
+      "source": "Evacuate Sector via Manufacturing",
+      "target": "Sektörü İmalat Üzerinden Tahliye Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_EndSG_QuestText",
+      "source_hash": "0x62DA594C",
+      "source": "Expel the Entity",
+      "target": "Varlığı Kov",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_security_lodestone_QuestText",
+      "source_hash": "0x6DA1579C",
+      "source": "Explore Canaan to Find Ingredients",
+      "target": "Malzeme Bulmak İçin Canaan'ı Keşfet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_ExploreReactor4_QuestText",
+      "source_hash": "0x41945C7B",
+      "source": "Explore Cloud Reactor",
+      "target": "Bulut Reaktörünü Keşfet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_enterlabs_QuestDescription",
+      "source_hash": "0xB646E849",
+      "source": "Explore Labs Sector, find a way out of here.",
+      "target": "Laboratuvar Sektörünü keşfet, buradan bir çıkış yolu bul.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_ExploreSG_QuestText",
+      "source_hash": "0x895FE163",
+      "source": "Explore Shadowgate",
+      "target": "Shadowgate'i Keşfet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_RES_ExploreSouthIsland_QuestText",
+      "source_hash": "0x54E59CDF",
+      "source": "Explore the Island",
+      "target": "Adayı Keşfet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_EnterFusion_QuestText",
+      "source_hash": "0x34C5C15E",
+      "source": "Explore the Reactors",
+      "target": "Reaktörleri Keşfet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_Intermission_QuestText",
+      "source_hash": "0x46244579",
+      "source": "Explore the Rift Destination",
+      "target": "Yarık Hedefini Keşfet",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_findanotherroute_QuestText",
+      "source_hash": "0x8BF1E69A",
+      "source": "Find Frake",
+      "target": "Frake'i Bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_Kylie_FindBody_QuestText",
+      "source_hash": "0xAFB28E69",
+      "source": "Find a Body for Kylie",
+      "target": "Kylie İçin Bir Beden Bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_mall_QuestText",
+      "source_hash": "0x44F9D5B0",
+      "source": "Find a Way into the Ice Wall",
+      "target": "Buz Duvarına Girmenin Bir Yolunu Bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_enterlabs_QuestText",
+      "source_hash": "0x3A57901A",
+      "source": "Find a way through Labs Sector",
+      "target": "Laboratuvar Sektöründen geçmenin bir yolunu bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_gettothecommandcenter_QuestText",
+      "source_hash": "0xDA44E9D9",
+      "source": "Find a way to the Control Center",
+      "target": "Kontrol Merkezine giden bir yol bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_EnterAnteverseB_QuestDescription",
+      "source_hash": "0xB41A85A3",
+      "source": "Find a way to the Mycofields of Anteverse 2 and retrieve a substance to help open the Vacuum Chamber.",
+      "target": "Anteverse 2'deki Miko Tarlalarına giden bir yol bul ve Vakum Odasını açmaya yardımcı olacak bir madde getir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_officepowercell_QuestText",
+      "source_hash": "0x700B8B7D",
+      "source": "Find someone who knows about Power Cells",
+      "target": "Güç Hücreleri hakkında bilgisi olan birini bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_FindtheBlacksmith_QuestText",
+      "source_hash": "0x35D0CE1C",
+      "source": "Find the Blacksmith",
+      "target": "Demirciyi Bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_EnterAnteverseB_QuestText",
+      "source_hash": "0x57AC8654",
+      "source": "Find the Mycofields",
+      "target": "Miko Tarlalarını Bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_surfaceexit_QuestText",
+      "source_hash": "0x721E538A",
+      "source": "Find the Surface Tunnel",
+      "target": "Yüzey Tünelini Bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_finderwin_QuestText",
+      "source_hash": "0x5609045E",
+      "source": "Find the Survivors",
+      "target": "Hayatta Kalanları Bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_fixthepumps_QuestDescription",
+      "source_hash": "0x13E9F1B6",
+      "source": "Find the materials the Blacksmith needs, then fix the three Electron Pumps; yellow, green, red.",
+      "target": "Demircinin ihtiyaç duyduğu malzemeleri bul, ardından üç Elektron Pompasını onar: sarı, yeşil, kırmızı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_fixthepumps_2_QuestText",
+      "source_hash": "0xDC0DDD3D",
+      "source": "Fix the Green Pump",
+      "target": "Yeşil Pompayı Onar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_fixthepumps_3_QuestText",
+      "source_hash": "0x98CF0EED",
+      "source": "Fix the Red Pump",
+      "target": "Kırmızı Pompayı Onar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_fixthepumps_1_QuestText",
+      "source_hash": "0x91A06876",
+      "source": "Fix the Yellow Pump",
+      "target": "Sarı Pompayı Onar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_fixthepumps_QuestText",
+      "source_hash": "0xC8261EAE",
+      "source": "Fix the three Electron Pumps",
+      "target": "Üç Elektron Pompasını onar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_findblacksmith_QuestText",
+      "source_hash": "0xDF80AE90",
+      "source": "Get the Blacksmith's help",
+      "target": "Demircinin yardımını al",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_gothroughvent_QuestText",
+      "source_hash": "0x0A738FFE",
+      "source": "Go through the vent",
+      "target": "Havalandırmadan geç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_nextroom_QuestText",
+      "source_hash": "0xCD7B3869",
+      "source": "Go to the next room",
+      "target": "Sonraki odaya git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_equiphardhat_QuestText",
+      "source_hash": "0xEF551505",
+      "source": "Grab and equip hard hat",
+      "target": "Bareti al ve kuşan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_side_grayson_QuestDescription",
+      "source_hash": "0x092C5EB7",
+      "source": "Grayson has a serious wound, but if I can stop the bleeding I think he'll pull through.",
+      "target": "Grayson'ın ciddi bir yarası var, ama kanamayı durdurabilirsem toparlanacağını düşünüyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_headin_QuestText",
+      "source_hash": "0x8C7A490E",
+      "source": "Head downstairs",
+      "target": "Alt kata in",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_end_QuestText",
+      "source_hash": "0x7C64171B",
+      "source": "Head to Residences",
+      "target": "Konutlara Git",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_side_grayson_QuestText",
+      "source_hash": "0x37EC052D",
+      "source": "Help Grayson",
+      "target": "Grayson'a Yardım Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_Kylie_FirstMeet_QuestText",
+      "source_hash": "0x678584CE",
+      "source": "Help the Brain",
+      "target": "Beyne Yardım Et",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_activateMFforklift_QuestDescription",
+      "source_hash": "0x8FAA3673",
+      "source": "I can get Power Cells in Flathill now. I need to use them to activate the forklift to enter Manufacturing.",
+      "target": "Artık Flathill'den Güç Hücreleri alabilirim. İmalata girmek için onları kullanarak Forklifti etkinleştirmem gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_talktocahn_QuestDescription",
+      "source_hash": "0xB1A4625A",
+      "source": "I don't know how Dr. Cahn got up to the Control Center so fast, but it seems like he wants to talk.",
+      "target": "Dr. Cahn'ın Kontrol Merkezine nasıl bu kadar hızlı çıktığını bilmiyorum ama konuşmak istiyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_Kylie_UploadToBody_QuestDescription",
+      "source_hash": "0xB0601D87",
+      "source": "I found a dormant defense bot. It could make a suitable body for Kylie, if I can integrate her into it.",
+      "target": "Devre dışı bir savunma robotu buldum. Kylie'yi ona entegre edebilirsem uygun bir beden olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_entershack_QuestDescription",
+      "source_hash": "0x4D40D7F0",
+      "source": "I just arrived as a new transfer from Springer Facility. They said I should 'head to the Shack'.",
+      "target": "Springer Tesisinden yeni bir transfer olarak geldim. 'Kulübeye gitmem' gerektiğini söylediler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_officepowercell_QuestDescription",
+      "source_hash": "0xA56298DB",
+      "source": "I need Power Cells to operate the Forklift supporting the blast door to Manufacturing West. Maybe someone in the Office sector will know where to locate Power Cells.",
+      "target": "Batı İmalat'a açılan patlama kapısını destekleyen Forklifti çalıştırmak için Güç Hücrelerine ihtiyacım var. Belki Ofis Sektöründe Güç Hücrelerinin yerini bilen biri vardır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_cblock_01_QuestDescription",
+      "source_hash": "0x9389D3E3",
+      "source": "I need to access the Inner Wing containment blocks to find something useful towards getting that gunk off the Vacuum Chamber Door.",
+      "target": "Vakum Odası Kapısındaki o pisliği temizlemek için işe yarar bir şey bulmak üzere İç Kanat muhafaza bloklarına erişmem gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_talktoguard_QuestDescription",
+      "source_hash": "0x5B5DF8CF",
+      "source": "I need to check in with the Guard at the front desk.",
+      "target": "Ön masadaki Güvenlik Görevlisine kayıt yaptırmam gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_traptarget_QuestDescription",
+      "source_hash": "0x4664E889",
+      "source": "I need to craft a net and throw it on the dummy.",
+      "target": "Bir Fırlatma Ağı üretip mankenin üzerine atmam gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_bandage_QuestDescription",
+      "source_hash": "0xB16A0623",
+      "source": "I need to craft some bandages to stop this bleeding.",
+      "target": "Bu kanamayı durdurmak için biraz bandaj üretmem gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_ExploreSG_QuestDescription",
+      "source_hash": "0xF4113BCD",
+      "source": "I need to find a way into the Intrados facility.",
+      "target": "Intrados tesisine girmenin bir yolunu bulmam gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_inquisition_QuestDescription",
+      "source_hash": "0x0E43D13B",
+      "source": "I need to find a way to permanently resist the chill of Residence Sector. Hasta Tria claims the Sun Disk held in The Praetorium will do exactly that.",
+      "target": "Konut Sektörünün dondurucu soğuğuna kalıcı olarak direnmenin bir yolunu bulmam gerekiyor. Hasta Tria, Praetorium'da tutulan Güneş Diskinin tam olarak bunu yapacağını iddia ediyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_smashcrate_QuestDescription",
+      "source_hash": "0xA4F87969",
+      "source": "I need to find something to smash the crate that's blocking the other end of the vent.",
+      "target": "Havalandırmanın diğer ucunu tıkayan sandığı parçalamak için bir şey bulmam gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_elevator_QuestDescription",
+      "source_hash": "0x7AC2EB58",
+      "source": "I need to go through the gate and get in the elevator. There's a button to activate it.",
+      "target": "Kapıdan geçip asansöre binmem gerekiyor. Çalıştırmak için bir düğme var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_stomppest_QuestDescription",
+      "source_hash": "0xA7E2D798",
+      "source": "I need to go up to the dummy and stomp on it.",
+      "target": "Mankenin yanına gidip üzerine basmam gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_redeployheater_QuestDescription",
+      "source_hash": "0x408792D4",
+      "source": "I need to package up this Heater, and then re-deploy it by the power socket, then build it... and then plug it in!",
+      "target": "Bu Isıtıcıyı paketlemem, prizin yanına yeniden yerleştirmem, kurmam... ve sonra fişe takmam gerekiyor!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_EndSG_QuestDescription",
+      "source_hash": "0xA26C0C6B",
+      "source": "I need to put an end to the Gatekeepers' siphoning of that creature and get the hell out of here.",
+      "target": "Geçit Bekçilerinin o yaratıktan enerji çekmesine son verip buradan defolup gitmem gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_equiphardhat_QuestDescription",
+      "source_hash": "0x18127EBC",
+      "source": "I need to put the hard hat on.",
+      "target": "Bareti takmam gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_res_obj1_QuestDescription",
+      "source_hash": "0x6B64A241",
+      "source": "I need to search the upper floor of Residence Sector. First, I'll need to suppress the icey storm.",
+      "target": "Konut Sektörünün üst katını aramam gerekiyor. Önce buz fırtınasını bastırmalıyım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_cafeteriadoor_QuestDescription",
+      "source_hash": "0xFB4CF9A9",
+      "source": "I should probably let Dr. Jager into the Cafeteria.",
+      "target": "Dr. Jager'i Kafeteryaya alsam iyi olacak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_talktoguard2_QuestDescription",
+      "source_hash": "0x8A45AABD",
+      "source": "I should talk to the Guard standing by the hat rack.",
+      "target": "Şapka askısının yanında duran Güvenlik Görevlisiyle konuşmalıyım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_gothroughvent_QuestDescription",
+      "source_hash": "0x0FEE9D54",
+      "source": "I'm crawling through a vent. Seriously?",
+      "target": "Bir havalandırmanın içinde sürünüyorum. Cidden mi?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_nextroom_QuestDescription",
+      "source_hash": "0x3F29CE43",
+      "source": "I'm done with this part, and need to head into the next room.",
+      "target": "Bu kısmı bitirdim ve bir sonraki odaya geçmem gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_RES_EndInterlude_QuestDescription",
+      "source_hash": "0x8D2664E8",
+      "source": "I'm not sure what just happened, but I suspect I'm not going to like the answer, if I can get one at all.",
+      "target": "Az önce ne olduğundan emin değilim ama cevabı pek sevmeyeceğimden şüpheleniyorum; tabii bir cevap bulabilirsem.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_EnterFusion_QuestDescription",
+      "source_hash": "0xEA39B78F",
+      "source": "I've opened the way to the Reactors, I hope that was the right thing to do ...",
+      "target": "Reaktörlere giden yolu açtım, umarım doğru şeyi yapmışımdır...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_inquisition_B_QuestText",
+      "source_hash": "0xFFDFAC6B",
+      "source": "IS-0101",
+      "target": "IS-0101",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_entersecurity_QuestDescription",
+      "source_hash": "0x293DBDD5",
+      "source": "If I can break into the Security Sector, I should be able to make my way to the Large Surface Elevator.",
+      "target": "Güvenlik Sektörüne sızabilirsem Büyük Yüzey Asansörüne ulaşabilmeliyim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_gothroughwarehouse_QuestDescription",
+      "source_hash": "0xAB0200B3",
+      "source": "If I can get through the Warehouse alive, it may take me to another part of the Labs ... hopefully.",
+      "target": "Depodan sağ çıkabilirsem, beni Laboratuvarların başka bir bölümüne götürebilir... umarım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_gettothecommandcenter_QuestDescription",
+      "source_hash": "0x10E425C6",
+      "source": "If I can get to the Control Center, I can deactivate the turrets and free Dr. Cahn. Cahn believes Helmholtz Wing has the answer.",
+      "target": "Kontrol Merkezine ulaşabilirsem taretleri devre dışı bırakıp Dr. Cahn'ı kurtarabilirim. Cahn, çözümün Helmholtz Kanadında olduğuna inanıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_deactivateturrets_QuestDescription",
+      "source_hash": "0x4C34C430",
+      "source": "If I can get to the Control Center, I can reset the security system, free Dr. Cahn and deactivate the turrets guarding the Containment Block.",
+      "target": "Kontrol Merkezine ulaşabilirsem güvenlik sistemini sıfırlayabilir, Dr. Cahn'ı kurtarabilir ve Muhafaza Bloğunu koruyan taretleri devre dışı bırakabilirim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DestroyMushroom_QuestDescription",
+      "source_hash": "0x052A2C52",
+      "source": "If there's a way out of this sector, it's through the Reactors, but the path ahead looks blocked by an explosion of fungal growth.",
+      "target": "Bu sektörden bir çıkış yolu varsa o da Reaktörlerden geçiyor ama önümüzdeki yol bir mantar patlamasıyla kapanmış gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_entersecurity_QuestText",
+      "source_hash": "0xC67F6E1A",
+      "source": "Infiltrate the Security Sector",
+      "target": "Güvenlik Sektörüne Sız",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_KylieHint_Lab_QuestText",
+      "source_hash": "0xB615FD16",
+      "source": "Investigate Stewart's Lab",
+      "target": "Stewart'ın Laboratuvarını İncele",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_enterdams_QuestDescription",
+      "source_hash": "0xE74F10D2",
+      "source": "It looks like there's only one way forward.",
+      "target": "Görünüşe göre ileri giden tek bir yol var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_opensilo3_QuestDescription",
+      "source_hash": "0xBF6AE6F1",
+      "source": "It seems the energy research team has taken Power Cells into Silo 3 and were using them for experiments.",
+      "target": "Görünüşe göre enerji araştırma ekibi Güç Hücrelerini Silo 3'e götürmüş ve deneyler için kullanıyormuş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_evacuateoffices_QuestDescription",
+      "source_hash": "0xFA42251E",
+      "source": "It seems the main way out of the Office Sector is through Manufacturing West.",
+      "target": "Ofis Sektöründen ana çıkış yolu Batı İmalat üzerinden geçiyor gibi görünüyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_finderwin_QuestDescription",
+      "source_hash": "0xFE491E96",
+      "source": "It's a long shot, but the survivors in the Electrical Station may be the best chance of finding a way forward.",
+      "target": "Düşük bir ihtimal ama Elektrik İstasyonundaki hayatta kalanlar ileri giden bir yol bulmak için en iyi şansımız olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_KylieHint_Lab_QuestDescription",
+      "source_hash": "0x34331BAA",
+      "source": "Kylie called out a familiar lab in the Botanical Wing. It's a small detour, but could be worth investigating.",
+      "target": "Kylie, Botanik Kanadında tanıdık bir laboratuvardan bahsetti. Küçük bir sapma ama incelemeye değer olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_Kylie_FindBody_QuestDescription",
+      "source_hash": "0x53AA4CCD",
+      "source": "Kylie needs a new body, if I ever locate something suitable. I should keep her with me, just in case.",
+      "target": "Uygun bir şey bulabilirsem Kylie'nin yeni bir bedene ihtiyacı var. Her ihtimale karşı onu yanımda tutmalıyım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_RES_ExitFacility_QuestText",
+      "source_hash": "0x255EBB37",
+      "source": "Leave the Facility",
+      "target": "Tesisten Ayrıl",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_flathill_QuestText",
+      "source_hash": "0x0ECD9090",
+      "source": "Locate Power Cells in Silo 3",
+      "target": "Silo 3'te Güç Hücrelerini Bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_FindtheBlacksmith_QuestDescription",
+      "source_hash": "0x885059CD",
+      "source": "Locate the Blacksmith for information about getting out of here.",
+      "target": "Buradan çıkma hakkında bilgi almak için Demirciyi bul.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_inquisition_QuestText",
+      "source_hash": "0x64D62BE2",
+      "source": "Locate the Sun Disk",
+      "target": "Güneş Diskini Bul",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_gothroughwarehouse_QuestText",
+      "source_hash": "0x6E0A4E24",
+      "source": "Make it through the Furniture Store",
+      "target": "Mobilya Mağazasından Sağ Çık",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_openthespillway_QuestDescription",
+      "source_hash": "0xA7A73A6B",
+      "source": "Now the spillway's back online, it's time to open that sucker up.",
+      "target": "Savak tekrar devreye girdiğine göre şu kapağı açma zamanı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_reachsurfaceelevator_QuestDescription",
+      "source_hash": "0x688CEA62",
+      "source": "One of the facility's most secure exits, the Large Surface Elevator, is in the centre of this sector.",
+      "target": "Tesisin en güvenli çıkışlarından biri olan Büyük Yüzey Asansörü bu sektörün merkezinde yer alıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_dampump3_QuestText",
+      "source_hash": "0xC3AD34A7",
+      "source": "Open Flow Valves in the Reservoir",
+      "target": "Rezervuardaki Akış Vanalarını Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_opensilo3_QuestText",
+      "source_hash": "0x3B47FA50",
+      "source": "Open Silo 3 to retrieve Power Cells",
+      "target": "Güç Hücrelerini geri almak için Silo 3'ü aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_cafeteriadoor_QuestText",
+      "source_hash": "0x7E79AC3C",
+      "source": "Open the Cafeteria door",
+      "target": "Kafeterya kapısını aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_security_finalgate_QuestText",
+      "source_hash": "0x559CC6C4",
+      "source": "Open the Remaining Gates in Security Sector",
+      "target": "Güvenlik Sektöründeki Kalan Kapıları Aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_openvacdoor_QuestText",
+      "source_hash": "0xEEB4E8C5",
+      "source": "Open the Vacuum Chamber door",
+      "target": "Vakum Odası kapısını aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_openthespillway_QuestText",
+      "source_hash": "0xE55F840C",
+      "source": "Open the spillway",
+      "target": "Savağı aç",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_overload_QuestText",
+      "source_hash": "0x203728FF",
+      "source": "Overload the Synchrotron",
+      "target": "Senkrotronu Aşırı Yükle",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_elevator_QuestText",
+      "source_hash": "0x6E3953F3",
+      "source": "Proceed to Elevator",
+      "target": "Asansöre İlerle",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_enterreactors_QuestText",
+      "source_hash": "0xC0ACE68D",
+      "source": "Reach The Reactors",
+      "target": "Reaktörlere Ulaş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_reachsurfaceelevator_QuestText",
+      "source_hash": "0x2F4152D3",
+      "source": "Reach the Surface Elevator",
+      "target": "Yüzey Asansörüne Ulaş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_dampump1_QuestText",
+      "source_hash": "0x43642E4F",
+      "source": "Reactivate Electrical Station",
+      "target": "Elektrik İstasyonunu Yeniden Etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_activatewaterway_QuestDescription",
+      "source_hash": "0xFA8B904F",
+      "source": "Reactivate the four control systems and open the spillway to Reactor Sector.",
+      "target": "Dört kontrol sistemini yeniden etkinleştir ve Reaktör Sektörüne giden savağı aç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_activatewaterway_QuestText",
+      "source_hash": "0xE5EBB512",
+      "source": "Reactivate the spillway systems",
+      "target": "Savak sistemlerini yeniden etkinleştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_dampump2_QuestText",
+      "source_hash": "0x956956A4",
+      "source": "Reboot Spillway Computer",
+      "target": "Savak Bilgisayarını Yeniden Başlat",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_redeployheater_QuestText",
+      "source_hash": "0x2FB89410",
+      "source": "Redeploy Heater and Plug It In",
+      "target": "Isıtıcıyı Yeniden Yerleştir ve Fişe Tak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_findofficer_QuestText",
+      "source_hash": "0x73518E40",
+      "source": "Report to sector Security Officer",
+      "target": "Sektör Güvenlik Görevlisine Bildir",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_deactivateturrets_QuestText",
+      "source_hash": "0xAC434FF8",
+      "source": "Reset the Security System",
+      "target": "Güvenlik Sistemini Sıfırla",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_smashcrate_QuestText",
+      "source_hash": "0xEF977E75",
+      "source": "Smash the crate with a Wrench",
+      "target": "Sandığı İngiliz Anahtarıyla Parçala",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_RES_darklens_QuestDescription",
+      "source_hash": "0x6C0CAFA4",
+      "source": "Somewhere up ahead is the Dark Lens, a device that can get us out of here, once and for all.",
+      "target": "İleride bir yerlerde bizi buradan sonsuza dek çıkarabilecek bir cihaz olan Karanlık Mercek var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_talktocahn_QuestText",
+      "source_hash": "0xA71E908A",
+      "source": "Speak to Dr. Cahn",
+      "target": "Dr. Cahn ile Konuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_stomppest_QuestText",
+      "source_hash": "0x7A93F628",
+      "source": "Stomp the target",
+      "target": "Hedefi ez",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_res_obj1_QuestText",
+      "source_hash": "0xDDB6E421",
+      "source": "Suppress the Storm",
+      "target": "Fırtınayı Bastır",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_EndInterlude_C_QuestText",
+      "source_hash": "0x44993CEA",
+      "source": "Talk to \"Dr. Cahn\"",
+      "target": "\"Dr. Cahn\" ile Konuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_Reactor1_Complete_QuestText",
+      "source_hash": "0x07127765",
+      "source": "Talk to Dr. Cahn",
+      "target": "Dr. Cahn ile Konuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_EndInterlude_R_QuestText",
+      "source_hash": "0x7871C78C",
+      "source": "Talk to Dr. Riggs",
+      "target": "Dr. Riggs ile Konuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_EndInterlude_J_QuestText",
+      "source_hash": "0x8DEAE9A4",
+      "source": "Talk to Janet",
+      "target": "Janet ile Konuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_talktoguard_QuestText",
+      "source_hash": "0xB8A4FBEB",
+      "source": "Talk to the Guard",
+      "target": "Güvenlik Görevlisiyle Konuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "subquest_EndInterlude_W_QuestText",
+      "source_hash": "0xD77F1124",
+      "source": "Talk to the Sister of the Unlost",
+      "target": "Kaybolmayanlar Rahibesiyle Konuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_talktoguard2_QuestText",
+      "source_hash": "0x77EC0F76",
+      "source": "Talk to the next Guard",
+      "target": "Sonraki Güvenlik Görevlisiyle Konuş",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_findblacksmith_QuestDescription",
+      "source_hash": "0x9E30C993",
+      "source": "The Blacksmith can help make parts to fix the electron pumps, and overload the synchrotron.",
+      "target": "Demirci, elektron pompalarını onarmak ve Senkrotronu aşırı yüklemek için parça yapmaya yardım edebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_RES_EndInterlude_QuestText",
+      "source_hash": "0x15ABEB32",
+      "source": "The End?",
+      "target": "Son mu?",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_Intrados_QuestDescription",
+      "source_hash": "0x26878312",
+      "source": "The Fusion Generator powers a waygate, allegedly. I need to find a way inside.",
+      "target": "Söylentilere göre Füzyon Jeneratörü bir yol geçidine güç veriyor. İçeri girmenin bir yolunu bulmalıyım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_headin_QuestDescription",
+      "source_hash": "0x62935B18",
+      "source": "The Guard told me to head downstairs to the elevator.",
+      "target": "Güvenlik Görevlisi alt kattaki asansöre inmemi söyledi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_escapesecuritysector_QuestDescription",
+      "source_hash": "0x8F89044D",
+      "source": "The Large Surface Elevator crashed. I need to find a way out of this hellish labyrinth.",
+      "target": "Büyük Yüzey Asansörü düştü. Bu cehennem labirentinden çıkmanın bir yolunu bulmalıyım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_findanotherroute_QuestDescription",
+      "source_hash": "0x6C144D24",
+      "source": "The Surface Tunnel is blocked, but Frake may know how to get out of here, if I can find her.",
+      "target": "Yüzey Tüneli kapalı ama onu bulabilirsem Frake buradan nasıl çıkacağımızı biliyor olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_surfaceexit_QuestDescription",
+      "source_hash": "0x82AB1CEE",
+      "source": "The Surface Tunnel is the main route for heavy traffic in and out of Manufacturing.",
+      "target": "Yüzey Tüneli, İmalata giren ve çıkan ağır trafiğin ana güzergâhıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_ExitSG_QuestDescription",
+      "source_hash": "0xFC960AF7",
+      "source": "The creature has fled, leaving a massive rift behind. It looks like the only way out of here ...",
+      "target": "Yaratık kaçtı ve arkasında devasa bir yarık bıraktı. Buradan tek çıkış yolu gibi görünüyor...",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_end_QuestDescription",
+      "source_hash": "0x79707680",
+      "source": "The elevator to Residences is now opened up to me. Time to get to work!",
+      "target": "Konutlara giden asansör artık bana açık. İşe koyulma vakti!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_RES_ActivateHenge_QuestDescription",
+      "source_hash": "0x7C84CBC1",
+      "source": "The island's altar will supposedly bring us anywhere we want to go.",
+      "target": "Söylentilere göre adadaki sunak bizi gitmek istediğimiz her yere götürebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_RES_ExitFacility_QuestDescription",
+      "source_hash": "0x375F14B9",
+      "source": "The way is open at last.",
+      "target": "Yol nihayet açık.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_enterMF_QuestDescription",
+      "source_hash": "0x762B5031",
+      "source": "There's a tunnel out of here located somewhere in Manufacturing Sector.",
+      "target": "İmalat Sektöründe bir yerlerde buradan dışarı çıkan bir tünel var.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_enterreactors_QuestDescription",
+      "source_hash": "0x9AEE1723",
+      "source": "There's only one way out of here, and it's ... wet.",
+      "target": "Buradan tek bir çıkış yolu var ve o da... ıslak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_Intermission_QuestDescription",
+      "source_hash": "0x21F033FF",
+      "source": "This place feels immense ... and old. Perhaps I can find some guidance up ahead.",
+      "target": "Burası devasa... ve eski hissettiriyor. Belki ileride bir rehberlik bulabilirim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_ActivateReactors_QuestDescription",
+      "source_hash": "0xC4119888",
+      "source": "To access the waygate at the center of this complex, I need to activate all four reactors.",
+      "target": "Bu kompleksin merkezindeki yol geçidine erişmek için dört reaktörün tamamını etkinleştirmem gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_DF_Reactor1_QuestDescription",
+      "source_hash": "0x0A94E605",
+      "source": "To activate the Gatekeeper's exit waygate, I need to get four reactors back online first.",
+      "target": "Geçit Bekçisinin çıkış yol geçidini etkinleştirmek için önce dört reaktörü tekrar devreye almam gerekiyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "tutorial_traptarget_QuestText",
+      "source_hash": "0xF466306E",
+      "source": "Trap the target with a Throw Net",
+      "target": "Hedefi bir Fırlatma Ağı ile yakala",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_mall_QuestDescription",
+      "source_hash": "0x140BAD2B",
+      "source": "Unless I can devise a source of intense heat to get through the frozen ice wall, I'm stuck in Residence Sector.",
+      "target": "Donmuş buz duvarını aşacak yoğun bir ısı kaynağı icat edemediğim sürece Konut Sektöründe mahsur kaldım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_Kylie_UploadToBody_QuestText",
+      "source_hash": "0x32C556D7",
+      "source": "Upload Kylie to the Bot",
+      "target": "Kylie'yi Robota Yükle",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_activateMFforklift_QuestText",
+      "source_hash": "0x1D590540",
+      "source": "Use Power Cell to access Manufacturing Sector",
+      "target": "İmalat Sektörüne erişmek için Güç Hücresi kullan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_openvacdoor_QuestDescription",
+      "source_hash": "0xB07E9C2F",
+      "source": "Use chemicals from the 'Shroom' zone of Anteverse 2 to open the Vacuum Chamber door.",
+      "target": "Vakum Odası kapısını açmak için Anteverse 2'nin 'Mantar' bölgesindeki kimyasalları kullan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_RES_ExploreSouthIsland_QuestDescription",
+      "source_hash": "0x75D82FFE",
+      "source": "Wherever I am, I should look around.",
+      "target": "Neredeysem etrafıma bir bakmalıyım.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_residences_QuestDescription",
+      "source_hash": "0x298F27FE",
+      "source": "With whatever this is that the Sun Disk has given me, I can finally enter Residence Sector without succumbing to the effects of the chill.",
+      "target": "Güneş Diskinin bana verdiği bu şey neyse, onun sayesinde sonunda soğuğun etkilerine yenik düşmeden Konut Sektörüne girebilirim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_Quests",
+      "key": "quest_findofficer_QuestDescription",
+      "source_hash": "0xB232E480",
+      "source": "You need to find the Security Officer for your sector. They'll know what to do.",
+      "target": "Sektörünün Güvenlik Görevlisini bulman gerekiyor. Ne yapılacağını bilecektir.",
+      "status": "translated"
+    }
+  ]
+}

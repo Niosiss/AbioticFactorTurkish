@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_VideoSettings",
+  "namespace": "DT_VideoSettings",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "MaxFPS_Options_Index3_Label",
+      "source_hash": "0xC39A10A5",
+      "source": "120",
+      "target": "120",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "MaxFPS_Options_Index4_Label",
+      "source_hash": "0x8A978E75",
+      "source": "144",
+      "target": "144",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "MaxFPS_Options_Index1_Label",
+      "source_hash": "0x9E4B7356",
+      "source": "30",
+      "target": "30",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "MaxFPS_Options_Index2_Label",
+      "source_hash": "0xD6AB7D32",
+      "source": "60",
+      "target": "60",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Resolution_DisplayDescription",
+      "source_hash": "0x65E0C194",
+      "source": "Adjust the pixel dimensions of the game. This should typically match your monitor resolution.",
+      "target": "Oyunun piksel boyutlarını ayarlar. Genellikle monitörünün çözünürlüğüyle eşleşmelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "AntiAliasing_DisplayName",
+      "source_hash": "0x06EB6417",
+      "source": "Anti Aliasing",
+      "target": "Kenar Yumuşatma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "AntiAliasingMethod_DisplayName",
+      "source_hash": "0x802F127E",
+      "source": "Anti Aliasing Type",
+      "target": "Kenar Yumuşatma Türü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "WindowMode_Options_Index1_Label",
+      "source_hash": "0xDF4EAD14",
+      "source": "BORDERLESS",
+      "target": "ÇERÇEVESİZ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Bloom_DisplayName",
+      "source_hash": "0xF4C17DE8",
+      "source": "Bloom",
+      "target": "Parlama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Gameplay_DisplayName",
+      "source_hash": "0xB722AA24",
+      "source": "CPU Usage",
+      "target": "CPU Kullanımı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "WeatherDistance_DisplayDescription",
+      "source_hash": "0x2CD90AC8",
+      "source": "Determines how far away the weather will show. Lower settings will save performance, but can cause visual issues with weather effects like rain and snow.",
+      "target": "Hava durumu efektlerinin ne kadar uzaktan görüneceğini belirler. Düşük ayarlar performans kazandırır ancak yağmur ve kar gibi efektlerde görsel sorunlara yol açabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Effects_DisplayName",
+      "source_hash": "0x64397CE6",
+      "source": "Effects",
+      "target": "Efektler",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "WindowMode_Options_Index2_Label",
+      "source_hash": "0x41E6F56D",
+      "source": "FULLSCREEN",
+      "target": "TAM EKRAN",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "AntiAliasingMethod_Options_Index1_Label",
+      "source_hash": "0x8CB3950F",
+      "source": "Fast Approximate Anti-Aliasing (FXAA)",
+      "target": "Hızlı Yaklaşık Kenar Yumuşatma (FXAA)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Foliage_DisplayName",
+      "source_hash": "0xAE85F1BA",
+      "source": "Foliage",
+      "target": "Bitki Örtüsü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Gamma_DisplayName",
+      "source_hash": "0x32C9C9F4",
+      "source": "Gamma",
+      "target": "Gama",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "GlobalIllumination_DisplayName",
+      "source_hash": "0xE3BF1C04",
+      "source": "Global Illumination",
+      "target": "Küresel Aydınlatma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Shadows_SubCategory",
+      "source_hash": "0xD9A4E53D",
+      "source": "Graphics",
+      "target": "Grafikler",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "MaxFPS_DisplayName",
+      "source_hash": "0xA80B07AD",
+      "source": "Max FPS",
+      "target": "Maksimum FPS",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "AntiAliasingMethod_Options_Index3_Label",
+      "source_hash": "0x9A03E679",
+      "source": "Multisample Anti-Aliasing (MSAA)",
+      "target": "Çoklu Örneklemeli Kenar Yumuşatma (MSAA)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "MaxFPS_Options_Index0_Label",
+      "source_hash": "0x68AF2265",
+      "source": "OFF",
+      "target": "KAPALI",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "AntiAliasingMethod_Options_Index0_Label",
+      "source_hash": "0x31EBEF0D",
+      "source": "Off",
+      "target": "Kapalı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "PostProcessing_DisplayName",
+      "source_hash": "0x518F7CAC",
+      "source": "Post Processing",
+      "target": "Ardıl İşleme",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Reflections_DisplayName",
+      "source_hash": "0xDBD3B341",
+      "source": "Reflections",
+      "target": "Yansımalar",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Resolution_DisplayName",
+      "source_hash": "0x58999DA1",
+      "source": "Resolution",
+      "target": "Çözünürlük",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "ResolutionScale_DisplayName",
+      "source_hash": "0x7EFE142B",
+      "source": "Resolution Scale",
+      "target": "Çözünürlük Ölçeği",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "WindowMode_DisplayDescription",
+      "source_hash": "0x2E11F801",
+      "source": "Selected which window mode you want the game to run in. Fullscreen will give the best performance, but may be more uncomfortable with dual-monitor setups.",
+      "target": "Oyunun hangi pencere modunda çalışacağını seçer. Tam ekran en iyi performansı verir ancak çift monitör kurulumlarında daha kullanışsız olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Shadows_DisplayName",
+      "source_hash": "0xDC43B0F6",
+      "source": "Shadows",
+      "target": "Gölgeler",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "ShowFPS_DisplayName",
+      "source_hash": "0xBF204C1D",
+      "source": "Show FPS",
+      "target": "FPS Göster",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "AntiAliasingMethod_Options_Index2_Label",
+      "source_hash": "0x240C2A9A",
+      "source": "Temporal Anti-Aliasing (TAA)",
+      "target": "Zamansal Kenar Yumuşatma (TAA)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "AntiAliasingMethod_Options_Index4_Label",
+      "source_hash": "0x239FE77E",
+      "source": "Temporal Super-Resolution (TSR)",
+      "target": "Zamansal Süper Çözünürlük (TSR)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Textures_DisplayName",
+      "source_hash": "0x249250A7",
+      "source": "Textures",
+      "target": "Dokular",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "MaxFPS_DisplayDescription",
+      "source_hash": "0xEBA37C1C",
+      "source": "This value will force the game to run at a specific locked framerate. Lower locked framerate may help with performance.",
+      "target": "Bu değer oyunu belirli bir kilitli kare hızında çalışmaya zorlar. Daha düşük bir kilitli kare hızı performansa yardımcı olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Gameplay_DisplayDescription",
+      "source_hash": "0x565EF03E",
+      "source": "This will adjust how aggressive CPU-based gameplay optimizations are activated.  Lowering this can help performance but may cause characters to appear to move with slight hitching or other visual defects.",
+      "target": "CPU tabanlı oynanış optimizasyonlarının ne kadar agresif uygulanacağını ayarlar. Bunu düşürmek performansa yardımcı olabilir ancak karakterlerin hafif takılmalarla hareket etmesine veya başka görsel kusurlara yol açabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "ViewDistance_DisplayDescription",
+      "source_hash": "0x6EB8BFBB",
+      "source": "This will adjust how close to the camera objects will hide or lower their level of detail.",
+      "target": "Nesnelerin kameraya ne kadar yakındayken gizleneceğini veya ayrıntı düzeyinin düşürüleceğini ayarlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "PostProcessing_DisplayDescription",
+      "source_hash": "0x02340026",
+      "source": "This will adjust how detailed certain post-process effects appear. The quality of refraction and particles may be affected.",
+      "target": "Belirli ardıl işleme efektlerinin ne kadar ayrıntılı görüneceğini ayarlar. Kırılma ve parçacık kalitesi etkilenebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "AntiAliasing_DisplayDescription",
+      "source_hash": "0x436E7537",
+      "source": "This will adjust how sharp, jagged or blurry edges of objects appear. Lower values or off will increase performance but create a rougher look.",
+      "target": "Nesne kenarlarının ne kadar keskin, tırtıklı veya bulanık görüneceğini ayarlar. Düşük değerler veya kapalı ayarı performansı artırır ancak daha pürüzlü bir görünüm oluşturur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Gamma_DisplayDescription",
+      "source_hash": "0x7F8FA9BE",
+      "source": "This will adjust the overall brightness of the game, but brighter values may wash out the intended look.",
+      "target": "Oyunun genel parlaklığını ayarlar; ancak yüksek değerler hedeflenen görünümü soldurabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Textures_DisplayDescription",
+      "source_hash": "0x9E3B501E",
+      "source": "This will adjust the quality of textures. Higher values may use more video memory, and lower values will reduce that usage.",
+      "target": "Dokuların kalitesini ayarlar. Yüksek değerler daha fazla ekran kartı belleği kullanabilir, düşük değerler ise bu kullanımı azaltır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "ResolutionScale_DisplayDescription",
+      "source_hash": "0x2F07944F",
+      "source": "This will adjust the rendering scale of the game. Lowering this will make things appear more pixelated but may boost performance.",
+      "target": "Oyunun işleme ölçeğini ayarlar. Bunu düşürmek görüntüyü daha pikselli yapar ancak performansı artırabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Foliage_DisplayDescription",
+      "source_hash": "0x5C72AE7D",
+      "source": "This will affect the detail of foliage in the scene, when you manage to find the one patch of grass in the entire underground Facility.",
+      "target": "Koca yeraltı Tesisindeki o tek çim öbeğini bulmayı başardığında, sahnedeki bitki örtüsünün ayrıntı düzeyini etkiler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Bloom_DisplayDescription",
+      "source_hash": "0x443FE45A",
+      "source": "This will determine how much bloom is around bright light sources. If you prefer less bloom, turning this down may also darken the scene a bit.",
+      "target": "Parlak ışık kaynaklarının etrafındaki parlama miktarını belirler. Daha az parlama tercih edersen bunu kısmak sahneyi biraz karartabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Reflections_DisplayDescription",
+      "source_hash": "0x2A90D303",
+      "source": "This will determine the quality of reflective surfaces in the world.",
+      "target": "Dünyadaki yansıtıcı yüzeylerin kalitesini belirler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Shadows_DisplayDescription",
+      "source_hash": "0x4C183640",
+      "source": "This will determine the quality of shadows present in the world. Lowering this will help performance, but may cause the scene to look brighter than desired.",
+      "target": "Dünyadaki gölgelerin kalitesini belirler. Bunu düşürmek performansa yardımcı olur ancak sahnenin istenenden daha parlak görünmesine neden olabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "AntiAliasingMethod_DisplayDescription",
+      "source_hash": "0x08996823",
+      "source": "This will determine what method is used for anti-aliasing if it is active. Some anti-aliasing modes may look smoother, but could also add ghosting effects, and some methods are more processor-heavy than others.",
+      "target": "Kenar yumuşatma etkinken hangi yöntemin kullanılacağını belirler. Bazı modlar daha pürüzsüz görünebilir ancak hayaletlenme (ghosting) efektine yol açabilir; ayrıca bazı yöntemler işlemciyi diğerlerinden daha fazla zorlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "Effects_DisplayDescription",
+      "source_hash": "0x5F9C1466",
+      "source": "This will effect the quality of particles and some other details in the scene.",
+      "target": "Sahnedeki parçacıkların ve diğer bazı ayrıntıların kalitesini etkiler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "GlobalIllumination_DisplayDescription",
+      "source_hash": "0x214AA148",
+      "source": "This will greatly affect the quality of lighting. Setting this too low will completely remove shadows and lighting and is not recommended, but may increase performance.",
+      "target": "Aydınlatma kalitesini büyük ölçüde etkiler. Çok düşük ayarlamak gölgeleri ve aydınlatmayı tamamen kaldırır ve önerilmez, ancak performansı artırabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "VerticalSync_DisplayDescription",
+      "source_hash": "0xC6D0CEFE",
+      "source": "This will lock the game to the refresh rate of your monitor. If you experience screen-tearing, this may correct that issue.",
+      "target": "Oyunu monitörünün yenileme hızına kilitler. Ekranda yırtılma yaşıyorsan bu ayar sorunu giderebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "ShowFPS_DisplayDescription",
+      "source_hash": "0x4A161BF3",
+      "source": "This will show the framerate on your screen when active.",
+      "target": "Etkinleştirildiğinde ekranda kare hızını (FPS) gösterir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "VerticalSync_DisplayName",
+      "source_hash": "0x657F6E01",
+      "source": "Vertical Sync",
+      "target": "Dikey Eşitleme (V-Sync)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "ViewDistance_DisplayName",
+      "source_hash": "0x78765513",
+      "source": "View Distance",
+      "target": "Görüş Mesafesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "WindowMode_Options_Index0_Label",
+      "source_hash": "0x0A433E74",
+      "source": "WINDOWED",
+      "target": "PENCERELİ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "WeatherDistance_DisplayName",
+      "source_hash": "0x890070F8",
+      "source": "Weather Distance",
+      "target": "Hava Durumu Mesafesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_VideoSettings",
+      "key": "WindowMode_DisplayName",
+      "source_hash": "0xC4DB1D5A",
+      "source": "Window Mode",
+      "target": "Pencere Modu",
+      "status": "translated"
+    }
+  ]
+}

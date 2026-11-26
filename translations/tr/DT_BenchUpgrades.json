@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_BenchUpgrades",
+  "namespace": "DT_BenchUpgrades",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "Cheffigy_DisplayDescription",
+      "source_hash": "0x9026B837",
+      "source": "A little chef full of stuffing, capable of attracting a particularly culinary trader.",
+      "target": "Dolgu malzemesiyle dolu küçük bir şef; özellikle mutfağa meraklı bir tüccarı kendine çekebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "BenchTurret_DisplayDescription",
+      "source_hash": "0x9A6E1E9F",
+      "source": "A self-defense turret for your favorite bench.",
+      "target": "En sevdiğin tezgâh için bir öz savunma tareti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "ItemTransporter_ChefStation_DisplayDescription",
+      "source_hash": "0xD6F4B526",
+      "source": "Allows the bench to automatically access nearby containers when crafting recipes.",
+      "target": "Tarifleri üretirken tezgâhın yakındaki kaplara otomatik olarak erişmesini sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "ItemTransporter_DisplayDescription",
+      "source_hash": "0xD6F4B526",
+      "source": "Allows the bench to automatically access nearby containers when crafting recipes.",
+      "target": "Tarifleri üretirken tezgâhın yakındaki kaplara otomatik olarak erişmesini sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "ItemTransporter_UpgradeBench_DisplayDescription",
+      "source_hash": "0xD6F4B526",
+      "source": "Allows the bench to automatically access nearby containers when crafting recipes.",
+      "target": "Tarifleri üretirken tezgâhın yakındaki kaplara otomatik olarak erişmesini sağlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "Dioxohealer_DisplayDescription",
+      "source_hash": "0x7C892306",
+      "source": "Allows the bench to passively heal nearby players. The more farmable plants nearby, the faster the healing, up to 6 plants.",
+      "target": "Tezgâhın yakındaki oyuncuları pasif olarak iyileştirmesini sağlar. Yakında ne kadar çok ekilebilir bitki varsa iyileştirme o kadar hızlı olur (en fazla 6 bitki).",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "BenchTurret_DisplayName",
+      "source_hash": "0x3C4A3FAD",
+      "source": "Bench Turret",
+      "target": "Tezgâh Tareti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "BenchWarmer_DisplayName",
+      "source_hash": "0x9198FBA8",
+      "source": "Bench Warmer",
+      "target": "Tezgâh Isıtıcısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "Cheffigy_DisplayName",
+      "source_hash": "0x7B238C8F",
+      "source": "Cheffigy",
+      "target": "Şef Heykelciği",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "Dioxohealer_DisplayName",
+      "source_hash": "0x2BEF5C1D",
+      "source": "Dioxohealer",
+      "target": "Diokso-Şifacı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "MetabolicField_DisplayDescription",
+      "source_hash": "0x9941423E",
+      "source": "Hunger, Thirst, Continence, all decrease at a much slower rate in bench radius.",
+      "target": "Tezgâh menzili içinde Açlık, Susuzluk ve Boşaltım ihtiyaçları çok daha yavaş azalır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "ItemTransporter_ChefStation_DisplayName",
+      "source_hash": "0x3D9B0C90",
+      "source": "Item Transporter",
+      "target": "Eşya Aktarıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "ItemTransporter_DisplayName",
+      "source_hash": "0x3D9B0C90",
+      "source": "Item Transporter",
+      "target": "Eşya Aktarıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "ItemTransporter_UpgradeBench_DisplayName",
+      "source_hash": "0x3D9B0C90",
+      "source": "Item Transporter",
+      "target": "Eşya Aktarıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "MetabolicField_DisplayName",
+      "source_hash": "0x7D6AFA0C",
+      "source": "Metabolic Temporal Field",
+      "target": "Metabolik Zamansal Alan",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "MatterSynthesizer_DisplayDescription",
+      "source_hash": "0xBB918A0C",
+      "source": "Over time the bench will fill a small container with random useful scrap and sometimes other items.",
+      "target": "Zamanla tezgâh, küçük bir kabı rastgele faydalı hurdalar ve bazen başka eşyalarla doldurur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "PortalSuppression_DisplayName",
+      "source_hash": "0x8F1B9872",
+      "source": "Portal Suppression Field",
+      "target": "Portal Bastırma Alanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "TougherBench_DisplayName",
+      "source_hash": "0x10CF122F",
+      "source": "Reinforced Bench",
+      "target": "Güçlendirilmiş Tezgâh",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "MatterSynthesizer_DisplayName",
+      "source_hash": "0x73996242",
+      "source": "Spontaneous Matter Synthesizer",
+      "target": "Kendiliğinden Madde Sentezleyici",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "BenchWarmer_DisplayDescription",
+      "source_hash": "0x04A68547",
+      "source": "The bench will emit a cozy heat in all directions.",
+      "target": "Tezgâh her yöne sıcak ve rahatlatıcı bir ısı yayar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "PortalSuppression_DisplayDescription",
+      "source_hash": "0x12639D79",
+      "source": "The bench will suppress all Portal Storms and no longer allow them to occur near it. Non-portal assaults may still occur.",
+      "target": "Tezgâh tüm Portal Fırtınalarını bastırır ve yakınında oluşmalarını engeller. Portal dışı saldırılar yine de gerçekleşebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_BenchUpgrades",
+      "key": "TougherBench_DisplayDescription",
+      "source_hash": "0x83CDEED2",
+      "source": "The bench will take 30% less damage.",
+      "target": "Tezgâh %30 daha az hasar alır.",
+      "status": "translated"
+    }
+  ]
+}

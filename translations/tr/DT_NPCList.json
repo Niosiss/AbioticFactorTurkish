@@ -1,0 +1,976 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_NPCList",
+  "namespace": "DT_NPCList",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_NPCList",
+      "key": "AnteverseBird_DisplayName",
+      "source_hash": "0x38053385",
+      "source": "Anteverse Bird",
+      "target": "Anteverse Kuşu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Exor_Armored_DisplayName",
+      "source_hash": "0x80FD233C",
+      "source": "Armored Exor",
+      "target": "Zırhlı Exor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Behemoth_DisplayName",
+      "source_hash": "0xBAC46AC7",
+      "source": "Behemoth",
+      "target": "Behemoth",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Larva_Big_Hive_DisplayName",
+      "source_hash": "0xF7449D73",
+      "source": "Big Hive Larva",
+      "target": "Büyük Kovan Larvası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Larva_Big_DisplayName",
+      "source_hash": "0x04F4B0FC",
+      "source": "Big Larva",
+      "target": "Büyük Larva",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Bigfoot_DisplayName",
+      "source_hash": "0x7686538D",
+      "source": "Bigfoot",
+      "target": "Kocaayak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "WinterSprite_BOSS_DisplayName",
+      "source_hash": "0x89E076D3",
+      "source": "Bigogi",
+      "target": "Kocamanogi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "BogMan_DisplayName",
+      "source_hash": "0x24C3891C",
+      "source": "Bog Monster",
+      "target": "Bataklık Canavarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "WinterSprite_Bomb_DisplayName",
+      "source_hash": "0x34097993",
+      "source": "Bombogi",
+      "target": "Bombogi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Boss_Shadow_DisplayName",
+      "source_hash": "0x78E8CFCC",
+      "source": "Boss Shadow",
+      "target": "Gölge Patron",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Boss_Tentacle_DisplayName",
+      "source_hash": "0x54609187",
+      "source": "Boss Tentacle",
+      "target": "Dokunaç Patron",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pest_Carbonated_DisplayName",
+      "source_hash": "0x0BE311E2",
+      "source": "Carbonated Pest",
+      "target": "Gazlı Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Carbuncle_DisplayName",
+      "source_hash": "0xE882D4F9",
+      "source": "Carbuncle",
+      "target": "Karbünkül",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Clericus_DisplayName",
+      "source_hash": "0xE62161EE",
+      "source": "Clericus",
+      "target": "Clericus",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Composer_DisplayName",
+      "source_hash": "0x67B2FEAD",
+      "source": "Composer",
+      "target": "Besteci",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Robot_Containment_DisplayName",
+      "source_hash": "0x5FA9314F",
+      "source": "Containment Robot",
+      "target": "Muhafaza Robotu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "VOTV_Corpsewalker_DisplayName",
+      "source_hash": "0x23FCF519",
+      "source": "Corpsewalker",
+      "target": "Ceset Gezgini",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Robot_Corrupt_DisplayName",
+      "source_hash": "0xC6AB22E1",
+      "source": "Corrupted Robot",
+      "target": "Bozulmuş Robot",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Coworker_DisplayName",
+      "source_hash": "0x6ACF4DE0",
+      "source": "Coworker",
+      "target": "Mesai Arkadaşı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Assassin_DisplayName",
+      "source_hash": "0xE203F173",
+      "source": "Crystallisk",
+      "target": "Kristalisk",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Waterbeast_DisplayName",
+      "source_hash": "0x4188E384",
+      "source": "Darkwater Beast",
+      "target": "Karanlıksu Canavarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Robot_Defense_DisplayName",
+      "source_hash": "0x55BEC929",
+      "source": "Defense Robot",
+      "target": "Savunma Robotu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Peccary_Electro_DisplayName",
+      "source_hash": "0x9F5797AB",
+      "source": "Electro Peccary",
+      "target": "Elektro Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pest_Electro_DisplayName",
+      "source_hash": "0x9784F251",
+      "source": "Electro-Pest",
+      "target": "Elektro-Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pest_Electro_Shield_DisplayName",
+      "source_hash": "0x9784F251",
+      "source": "Electro-Pest",
+      "target": "Elektro-Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pest_Enlightened_DisplayName",
+      "source_hash": "0x36EA6F3B",
+      "source": "Enlightened Pest",
+      "target": "Aydınlanmış Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Exor_DisplayName",
+      "source_hash": "0x52274DB3",
+      "source": "Exor",
+      "target": "Exor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Exor_Pikeman_DisplayName",
+      "source_hash": "0x4F4A3BF6",
+      "source": "Exor Cha",
+      "target": "Exor Cha",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Exor_Monk_DisplayName",
+      "source_hash": "0x279F1A12",
+      "source": "Exor Monk",
+      "target": "Exor Keşişi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Exor_Pikeman_Ally_DisplayName",
+      "source_hash": "0xC17014A9",
+      "source": "Exor Spirit",
+      "target": "Exor Ruhu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pillager_Farmer_DisplayName",
+      "source_hash": "0xC84594CA",
+      "source": "Farmer",
+      "target": "Çiftçi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Grunt_FlameRat_DisplayName",
+      "source_hash": "0xCE645A25",
+      "source": "Flame Rat",
+      "target": "Alev Faresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Peccary_Fog_DisplayName",
+      "source_hash": "0xF375B598",
+      "source": "Fog Peccary",
+      "target": "Sis Pekarisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "VOTV_Furfur_DisplayName",
+      "source_hash": "0x6B474193",
+      "source": "Furfur",
+      "target": "Furfur",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Grunt_LabRat_Mechanic_DisplayName",
+      "source_hash": "0x2B0A79CF",
+      "source": "Garage Rat",
+      "target": "Garaj Faresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Gatekeeper_Chieftain_DisplayName",
+      "source_hash": "0x9713CEC9",
+      "source": "Gatekeeper Chieftain",
+      "target": "Geçit Bekçisi Şefi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Gatekeeper_Heavy_BANNER_DisplayName",
+      "source_hash": "0xAC6FE20F",
+      "source": "Gatekeeper Jotun",
+      "target": "Geçit Bekçisi Jotun",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Gatekeeper_Heavy_DisplayName",
+      "source_hash": "0xAC6FE20F",
+      "source": "Gatekeeper Jotun",
+      "target": "Geçit Bekçisi Jotun",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Gatekeeper_Mage_DisplayName",
+      "source_hash": "0xA300718D",
+      "source": "Gatekeeper Mystagogue",
+      "target": "Geçit Bekçisi Mistagogu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "DarkLens_Phyter_DisplayName",
+      "source_hash": "0x75EE0047",
+      "source": "Gatekeeper Phyter",
+      "target": "Geçit Bekçisi Phyter",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Gatekeeper_Phyter_DisplayName",
+      "source_hash": "0x75EE0047",
+      "source": "Gatekeeper Phyter",
+      "target": "Geçit Bekçisi Phyter",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Gatekeeper_Witch_DisplayName",
+      "source_hash": "0x36D64113",
+      "source": "Gatekeeper Witch",
+      "target": "Geçit Bekçisi Cadısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Groupe_Shotgun_DisplayName",
+      "source_hash": "0xFCC17A48",
+      "source": "Groupe CQC",
+      "target": "Groupe Yakın Çatışma",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Groupe_Grunt_DisplayName",
+      "source_hash": "0x57B6D71F",
+      "source": "Groupe Mountaineer",
+      "target": "Groupe Dağcısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Groupe_Rook_DisplayName",
+      "source_hash": "0xB7C1577E",
+      "source": "Groupe Rook",
+      "target": "Groupe Kale",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pillager_Musketeer_DisplayName",
+      "source_hash": "0x979025D9",
+      "source": "Guard",
+      "target": "Muhafız",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pillager_Musketeer_GUARD_DisplayName",
+      "source_hash": "0x979025D9",
+      "source": "Guard",
+      "target": "Muhafız",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "DarkLens_Mage_DisplayName",
+      "source_hash": "0xCB89646B",
+      "source": "Guardian of the Fallow",
+      "target": "Nadasın Koruyucusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Larva_Hive_DisplayName",
+      "source_hash": "0xD0A30726",
+      "source": "Hive Larva",
+      "target": "Kovan Larvası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Zombie_Dam_DisplayName",
+      "source_hash": "0xA275D1D6",
+      "source": "Hydroplant Zombie",
+      "target": "Hidro Santral Zombisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Boxy_DisplayName",
+      "source_hash": "0x29602FBD",
+      "source": "IS-0247",
+      "target": "IS-0247",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "DarkLens_Heavy_DisplayName",
+      "source_hash": "0xDCC790A6",
+      "source": "Jotun of the Fallow",
+      "target": "Nadasın Jotun'u",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Krasue_DisplayName",
+      "source_hash": "0x26B75F60",
+      "source": "Krasue",
+      "target": "Krasue",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Grunt_LabRat_DisplayName",
+      "source_hash": "0x65F1E34C",
+      "source": "Lab Rat",
+      "target": "Lab Faresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "WinterSprite_DisplayName",
+      "source_hash": "0x82B874A3",
+      "source": "Lamogi",
+      "target": "Lamogi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Larva_DisplayName",
+      "source_hash": "0x5FE60D7C",
+      "source": "Larva",
+      "target": "Larva",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Leyak_DisplayName",
+      "source_hash": "0xE3863DA3",
+      "source": "Leyak",
+      "target": "Leyak",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pest_Leyak_DisplayName",
+      "source_hash": "0x4DAEA4E8",
+      "source": "Leyak Pest",
+      "target": "Leyak Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pillager_Preacher_DisplayName",
+      "source_hash": "0x6E80A624",
+      "source": "Lodeite",
+      "target": "Mıknatısçı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pest_Magma_DisplayName",
+      "source_hash": "0x6DF6CF97",
+      "source": "Magma Pest",
+      "target": "Magma Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Skink_Magma_Crafted_DisplayName",
+      "source_hash": "0x829D6FBF",
+      "source": "Magma Skink",
+      "target": "Magma Skink",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Skink_Magma_DisplayName",
+      "source_hash": "0x829D6FBF",
+      "source": "Magma Skink",
+      "target": "Magma Skink",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "DarkLens_Witch_DisplayName",
+      "source_hash": "0x3CAB25A5",
+      "source": "Mother of the Fallow",
+      "target": "Nadasın Anası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Carbuncle_Mushroom_DisplayName",
+      "source_hash": "0xE2ED2C07",
+      "source": "Mushroom Carbuncle",
+      "target": "Mantarlı Karbünkül",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Peccary_Mushroom_DisplayName",
+      "source_hash": "0x93C1D705",
+      "source": "Mushroom Peccary",
+      "target": "Mantarlı Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Gatekeeper_MageEye_DisplayName",
+      "source_hash": "0xA07388C2",
+      "source": "Mystagogue Eye",
+      "target": "Mistagog Gözü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "MageEye_Ally_DisplayName",
+      "source_hash": "0xA07388C2",
+      "source": "Mystagogue Eye",
+      "target": "Mistagog Gözü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pillager_Preacher_Niketas_DisplayName",
+      "source_hash": "0x72D7A571",
+      "source": "Niketas",
+      "target": "Niketas",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Larva_BOSS_DisplayName",
+      "source_hash": "0x11A04D5E",
+      "source": "Nyth the Gluttonous",
+      "target": "Obur Nyth",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Grunt_Shotgun_DisplayName",
+      "source_hash": "0x43EBC82C",
+      "source": "Order Breacher",
+      "target": "Düzen Yarması",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Grunt_Captain_DisplayName",
+      "source_hash": "0xE0242D05",
+      "source": "Order Captain",
+      "target": "Düzen Yüzbaşısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Grunt_DisplayName",
+      "source_hash": "0x02FCA2D8",
+      "source": "Order Grunt",
+      "target": "Düzen Piyadesi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Grunt_Guard_DisplayName",
+      "source_hash": "0x8B16FFD5",
+      "source": "Order Guard",
+      "target": "Düzen Muhafızı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Grunt_Guard_Offduty_DisplayName",
+      "source_hash": "0x556B2186",
+      "source": "Order Guard (Off Duty)",
+      "target": "Düzen Muhafızı (İzinli)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Interfector_DisplayName",
+      "source_hash": "0x255B390A",
+      "source": "Order Interfector",
+      "target": "Düzen Interfector'ı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Grunt_Medic_DisplayName",
+      "source_hash": "0x1E8103A1",
+      "source": "Order Medic",
+      "target": "Düzen Sıhhiyecisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Trooper_Shield_DisplayName",
+      "source_hash": "0x7C795D06",
+      "source": "Order Opprimo",
+      "target": "Düzen Opprimo'su",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Trooper_Shotgun_DisplayName",
+      "source_hash": "0xC980ECC8",
+      "source": "Order Shock Trooper",
+      "target": "Düzen Şok Askeri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Grunt_Sniper_DisplayName",
+      "source_hash": "0xBEC9F543",
+      "source": "Order Sniper",
+      "target": "Düzen Keskin Nişancısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Trooper_DisplayName",
+      "source_hash": "0x227F4B4F",
+      "source": "Order Trooper",
+      "target": "Düzen Askeri",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "DarkLens_Chieftain_DisplayName",
+      "source_hash": "0x90EA03CA",
+      "source": "Patriarch of the Fallow",
+      "target": "Nadasın Patriği",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Peccary_DisplayName",
+      "source_hash": "0x1DE8C3F0",
+      "source": "Peccary",
+      "target": "Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Peccary_Alpha_DisplayName",
+      "source_hash": "0xF21C8D58",
+      "source": "Peccary Alpha",
+      "target": "Alfa Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Sow_DisplayName",
+      "source_hash": "0x960495ED",
+      "source": "Peccary Sow",
+      "target": "Dişi Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pest_DisplayName",
+      "source_hash": "0x52913991",
+      "source": "Pest",
+      "target": "Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "PowerLeech_BOSS_DisplayName",
+      "source_hash": "0x418A45E6",
+      "source": "Power Leech",
+      "target": "Güç Sülüğü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "PowerLeech_DisplayName",
+      "source_hash": "0x418A45E6",
+      "source": "Power Leech",
+      "target": "Güç Sülüğü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pest_Rat_DisplayName",
+      "source_hash": "0x3CA092A3",
+      "source": "Rattus Pestis",
+      "target": "Rattus Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Reaper_DisplayName",
+      "source_hash": "0xCD9DF88F",
+      "source": "Reaper",
+      "target": "Biçici",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "ReaperScout_DisplayName",
+      "source_hash": "0xB4AD88DE",
+      "source": "Reaper Scout",
+      "target": "Biçici Gözcüsü",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Grunt_Sapper_DisplayName",
+      "source_hash": "0x4A1AD9FE",
+      "source": "Sapper",
+      "target": "İstihkâmcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Robot_Security_DisplayName",
+      "source_hash": "0x9D6F61EF",
+      "source": "Security Robot",
+      "target": "Güvenlik Robotu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Lamogi_Plated_DisplayName",
+      "source_hash": "0xB368D46B",
+      "source": "Sir Ogi",
+      "target": "Sör Ogi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Skink_Crafted_DisplayName",
+      "source_hash": "0x8A65EF5C",
+      "source": "Skink",
+      "target": "Skink",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Skink_DisplayName",
+      "source_hash": "0x8A65EF5C",
+      "source": "Skink",
+      "target": "Skink",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Peccary_Snow_DisplayName",
+      "source_hash": "0xEB542FF4",
+      "source": "Snow Peccary",
+      "target": "Kar Pekarisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pest_Snow_DisplayName",
+      "source_hash": "0x59B5FA89",
+      "source": "Snow Pest",
+      "target": "Kar Haşeresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Snowman_DisplayName",
+      "source_hash": "0x4EF50ADC",
+      "source": "Snowman",
+      "target": "Kardan Adam",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Lamogi_Speedy_DisplayName",
+      "source_hash": "0xE7A74188",
+      "source": "Speedogi",
+      "target": "Hızogi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Symph_DisplayName",
+      "source_hash": "0x23668183",
+      "source": "Symphonist",
+      "target": "Senfonist",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Carbuncle_Tainted_DisplayName",
+      "source_hash": "0x380F0CE5",
+      "source": "Tainted Carbuncle",
+      "target": "Kirli Karbünkül",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Tarasque_DisplayName",
+      "source_hash": "0xCFF9AD24",
+      "source": "Tarasque",
+      "target": "Tarasque",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Peccary_Armored_DisplayName",
+      "source_hash": "0x960183B3",
+      "source": "Tareccary",
+      "target": "Taraspekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Thespian_DisplayName",
+      "source_hash": "0xABB4BA12",
+      "source": "Thespian",
+      "target": "Thespian",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pillager_Torchbearer_DisplayName",
+      "source_hash": "0x5003819C",
+      "source": "Torchbearer",
+      "target": "Meşaleci",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "TutorialPest_DisplayName",
+      "source_hash": "0x8871152C",
+      "source": "Training Dummy",
+      "target": "Eğitim Kuklası",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "VOTV_UFO_02_DisplayName",
+      "source_hash": "0xF3886872",
+      "source": "UFO",
+      "target": "UFO",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "VOTV_UFO_DisplayName",
+      "source_hash": "0xF3886872",
+      "source": "UFO",
+      "target": "UFO",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "PlayerDecoyHologram_DisplayName",
+      "source_hash": "0xAB445CD5",
+      "source": "UnknownNPC",
+      "target": "BilinmeyenNPC",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Skink_Mushroom_Crafted_DisplayName",
+      "source_hash": "0x285A7EA5",
+      "source": "Verdant Skink",
+      "target": "Yeşil Skink",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Skink_Mushroom_DisplayName",
+      "source_hash": "0x285A7EA5",
+      "source": "Verdant Skink",
+      "target": "Yeşil Skink",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Exor_Volatile_DisplayName",
+      "source_hash": "0xAEF928D8",
+      "source": "Volatile Exor",
+      "target": "Uçucu Exor",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Peccary_Volatile_DisplayName",
+      "source_hash": "0x54B1BEF8",
+      "source": "Volatile Peccary",
+      "target": "Uçucu Pekari",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pest_Volatile_DisplayName",
+      "source_hash": "0xAE4F5CFA",
+      "source": "Volatile Pest",
+      "target": "Uçucu Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "VOTV_Wisp_Blue_DisplayName",
+      "source_hash": "0x2AAB52A1",
+      "source": "Wisp Blue",
+      "target": "Mavi Işık Küresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "VOTV_Wisp_Green_DisplayName",
+      "source_hash": "0x172D82B0",
+      "source": "Wisp Green",
+      "target": "Yeşil Işık Küresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "VOTV_Wisp_Red_DisplayName",
+      "source_hash": "0x45F49BE7",
+      "source": "Wisp Red",
+      "target": "Kırmızı Işık Küresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Pillager_Woodsman_DisplayName",
+      "source_hash": "0x46D83374",
+      "source": "Woodsman",
+      "target": "Oduncu",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Yeti_DisplayName",
+      "source_hash": "0x275CB114",
+      "source": "Yeti",
+      "target": "Yeti",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Zombie_DisplayName",
+      "source_hash": "0x95E5BECD",
+      "source": "Zombie",
+      "target": "Zombi",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_NPCList",
+      "key": "Zombie_Sci_DisplayName",
+      "source_hash": "0x44609A71",
+      "source": "Zombie Scientist",
+      "target": "Zombi Bilim İnsanı",
+      "status": "translated"
+    }
+  ]
+}

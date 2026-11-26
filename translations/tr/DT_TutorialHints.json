@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_TutorialHints",
+  "namespace": "DT_TutorialHints",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_MakeBandage_HintLongText",
+      "source_hash": "0xEB962688",
+      "source": "Craft a bandage to stop the bleeding!",
+      "target": "Kanamayı durdurmak için bir bandaj üret!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_HealthWheel_HintLongText",
+      "source_hash": "0x5498E0BF",
+      "source": "Hold the medical button to quick-use a bandage!",
+      "target": "Bandajı hızlı kullanmak için tıbbi müdahale tuşuna basılı tut!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_Emote_HintLongText",
+      "source_hash": "0x77203183",
+      "source": "Hold to open the emote wheel and wave or page to the guard.",
+      "target": "İfade çarkını açmak için basılı tut ve güvenlik görevlisine el salla ya da çağrı gönder.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_Journal_HintLongText",
+      "source_hash": "0xD56573EF",
+      "source": "Open your Inventory and navigate to your Journal to view objectives and notes.",
+      "target": "Görevleri ve notları görmek için Envanterini açıp Günlük sekmesine geç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_Inventory_HintLongText",
+      "source_hash": "0x7772B273",
+      "source": "Pick up hard hat, then open your inventory to equip it.",
+      "target": "Baretini yerden al, ardından kuşanmak için envanterini aç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_FishPull_HintLongText",
+      "source_hash": "0x7760679C",
+      "source": "Pull the opposite direction of the catch to tire it out, then reel it in!",
+      "target": "Avı yormak için gittiği yönün tersine çek, ardından makarayı sar!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_InvincibleEnemies_HintLongText",
+      "source_hash": "0xC221CCB5",
+      "source": "Some entities can not be killed by your weaponry and should be avoided at all costs.",
+      "target": "Bazı varlıklar silahlarınla öldürülemez ve ne pahasına olursa olsun onlardan kaçınılmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_LookAround_HintLongText",
+      "source_hash": "0x062E5B03",
+      "source": "Take a look around, if you want to.",
+      "target": "İstersen etrafına bir göz at.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_Crouch_HintLongText",
+      "source_hash": "0x1F5154E6",
+      "source": "You can crouch to access vents and sneak about.",
+      "target": "Havalandırmalara girmek ve gizlice ilerlemek için çömelebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_DismantlePipes_HintLongText",
+      "source_hash": "0x14542423",
+      "source": "You can dismantle certain objects in order to find more crafting supplies. ",
+      "target": "Daha fazla üretim malzemesi bulmak için bazı nesneleri sökebilirsin. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_ExitVehicle_HintLongText",
+      "source_hash": "0x3559582F",
+      "source": "You can exit vehicles and chairs by pressing Jump.",
+      "target": "Zıplama tuşuna basarak araçlardan ve sandalyelerden inebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_Jump_HintLongText",
+      "source_hash": "0x36F90609",
+      "source": "You can jump over small obstacles.",
+      "target": "Küçük engellerin üzerinden zıplayabilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_Sneaking_HintLongText",
+      "source_hash": "0x01381888",
+      "source": "You can sneak past certain enemies, or you can tackle them head on.",
+      "target": "Bazı düşmanların yanından gizlice geçebilir ya da onlarla doğrudan yüzleşebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_Waterways_HintLongText",
+      "source_hash": "0x8B819105",
+      "source": "You can use the waterways to travel the Facility. Jump on in!",
+      "target": "Tesiste seyahat etmek için su yollarını kullanabilirsin. Atla içine!",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_TutorialHints",
+      "key": "Tutorial_MakeNets_HintLongText",
+      "source_hash": "0x6DCEAD90",
+      "source": "You may want to craft some Throw Nets for self-defense.",
+      "target": "Kendini savunmak için birkaç Fırlatma Ağı üretmek isteyebilirsin.",
+      "status": "translated"
+    }
+  ]
+}

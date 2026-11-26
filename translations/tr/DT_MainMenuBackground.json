@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_MainMenuBackground",
+  "namespace": "DT_MainMenuBackground",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_MainMenuBackground",
+      "key": "MainMenu_Intro_DisplayName",
+      "source_hash": "0x712E6670",
+      "source": "Intro",
+      "target": "Giriş",
+      "status": "translated"
+    }
+  ]
+}

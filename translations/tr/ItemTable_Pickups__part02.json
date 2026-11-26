@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Pickups__part02",
+  "namespace": "ItemTable_Pickups",
+  "part": 2,
+  "entries": [
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "book_ItemName",
+      "source_hash": "0xFA4FA9A0",
+      "source": "Book",
+      "target": "Kitap",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "screws_ItemName",
+      "source_hash": "0xBFA90A4B",
+      "source": "Box of Screws",
+      "target": "Vida Kutusu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "briefcase_ItemName",
+      "source_hash": "0x830776FC",
+      "source": "Briefcase",
+      "target": "Evrak Çantası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "lodestone_fragment_ItemFlavorText",
+      "source_hash": "0x0CB679B7",
+      "source": "Broken open the interior of the Lodestone reveals itself to be a melding of a rigid, porous substance and what appears to be flesh, as though some part was alive. Whether it is injured or not is beyond your ability to assess at present.",
+      "target": "Kırılıp açıldığında Mıknatıs Taşı'nın içi, sert ve gözenekli bir madde ile ete benzeyen bir şeyin karışımı olduğunu ortaya çıkarıyor; sanki bir parçası canlıymış gibi. Yaralı olup olmadığı şu an için değerlendirme yeteneğinin ötesinde.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "alienwheat_ItemFlavorText",
+      "source_hash": "0x902D2E61",
+      "source": "Calling this a grain is stretching the definition.",
+      "target": "Buna tahıl demek tanımı epey zorlamak olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "bucket_metal_ItemDescription",
+      "source_hash": "0x77F39B5B",
+      "source": "Can be filled with many types of liquids, including molten material.",
+      "target": "Erimiş maddeler dahil pek çok sıvı türüyle doldurulabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "bucket_plastic_ItemDescription",
+      "source_hash": "0x44656A64",
+      "source": "Can be filled with many types of liquids.",
+      "target": "Pek çok sıvı türüyle doldurulabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "waterbottle_ItemDescription",
+      "source_hash": "0x8CE869A9",
+      "source": "Can be filled with water and used in crafting.",
+      "target": "Suyla doldurulabilir ve üretimde kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_rice_ItemDescription",
+      "source_hash": "0xEC71D619",
+      "source": "Can be planted in a Garden Plot to grow Xanterium Rice.",
+      "target": "Xanterium Pirinci yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_ItemDescription",
+      "source_hash": "0xFA8805BA",
+      "source": "Can be planted in a Garden Plot to grow a glowy Antelight.",
+      "target": "Parlayan bir Antefener yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_RGB_ItemDescription",
+      "source_hash": "0x1AB8F183",
+      "source": "Can be planted in a Garden Plot to grow a glowy and color-changing Antelight.",
+      "target": "Parlayan ve renk değiştiren bir Antefener yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_space_ItemDescription",
+      "source_hash": "0x02AA7DD1",
+      "source": "Can be planted in a Garden Plot to grow a glowy and mesmeric Antelight.",
+      "target": "Parlayan ve büyüleyici bir Antefener yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_blue_ItemDescription",
+      "source_hash": "0x7844E005",
+      "source": "Can be planted in a Garden Plot to grow a glowy blue Antelight.",
+      "target": "Parlayan mavi bir Antefener yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_GRN_ItemDescription",
+      "source_hash": "0x73A0907F",
+      "source": "Can be planted in a Garden Plot to grow a glowy green Antelight.",
+      "target": "Parlayan yeşil bir Antefener yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_orange_ItemDescription",
+      "source_hash": "0x53E17FAC",
+      "source": "Can be planted in a Garden Plot to grow a glowy orange Antelight.",
+      "target": "Parlayan turuncu bir Antefener yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_pink_ItemDescription",
+      "source_hash": "0x95804AEB",
+      "source": "Can be planted in a Garden Plot to grow a glowy pink Antelight.",
+      "target": "Parlayan pembe bir Antefener yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_red_ItemDescription",
+      "source_hash": "0x5FA307F4",
+      "source": "Can be planted in a Garden Plot to grow a glowy red Antelight.",
+      "target": "Parlayan kırmızı bir Antefener yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_glowtulip_ItemDescription",
+      "source_hash": "0xA5D3D955",
+      "source": "Can be planted in a Garden Plot to grow a luminescent subterranean flower.",
+      "target": "Işıldayan bir yeraltı çiçeği yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_supertomato_ItemDescription",
+      "source_hash": "0x86C506D0",
+      "source": "Can be planted in a Garden Plot to grow a plant with large, tomato-like fruit.",
+      "target": "Büyük, domates benzeri meyveleri olan bir bitki yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_vine_ItemDescription",
+      "source_hash": "0xB854A4E8",
+      "source": "Can be planted in a Garden Plot to grow a protective Snag Vine plant.",
+      "target": "Koruyucu bir Kapan Sarmaşığı bitkisi yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_greyeb_ItemDescription",
+      "source_hash": "0x42D5ECAF",
+      "source": "Can be planted in a Garden Plot to grow an attractive Greyeb plant.",
+      "target": "Çekici bir Greyeb bitkisi yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_eggplant_ItemDescription",
+      "source_hash": "0xECF53B7F",
+      "source": "Can be planted in a Garden Plot to grow an interesting and edible \"egg\" plant.",
+      "target": "İlginç ve yenebilir bir \"yumurta\" bitkisi yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_pumpkin_ItemDescription",
+      "source_hash": "0xFA5CF436",
+      "source": "Can be planted in a Garden Plot to grow bountiful pumpkins.",
+      "target": "Bereketli balkabakları yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_tomato_ItemDescription",
+      "source_hash": "0x95AF089A",
+      "source": "Can be planted in a Garden Plot to grow hearty tomatoes.",
+      "target": "Doyurucu domatesler yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_wheat_ItemDescription",
+      "source_hash": "0x3CF49D78",
+      "source": "Can be planted in a Garden Plot to grow rejuvenating Anteverse Wheat.",
+      "target": "Canlandırıcı Anteverse Buğdayı yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_shadowberry_ItemDescription",
+      "source_hash": "0xB0129700",
+      "source": "Can be planted in a Garden Plot to grow succulent shadowberries.",
+      "target": "Sulu gölge böğürtlenleri yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_corn_ItemDescription",
+      "source_hash": "0xC621560B",
+      "source": "Can be planted in a Garden Plot to grow tasty corn.",
+      "target": "Lezzetli mısır yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_nyxshade_ItemDescription",
+      "source_hash": "0x0450D558",
+      "source": "Can be planted in a Garden Plot to grow the terrifying Nyxshade plant.",
+      "target": "Korkutucu Nyxshade bitkisini yetiştirmek için Bahçe Yatağı'na ekilebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "aircanister_ItemName",
+      "source_hash": "0x1A58F32B",
+      "source": "Canister",
+      "target": "Tüp",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "canteen_ItemName",
+      "source_hash": "0x78562775",
+      "source": "Canteen",
+      "target": "Matara",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "capacitor_ItemName",
+      "source_hash": "0x112A25D8",
+      "source": "Capacitor",
+      "target": "Kondansatör",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "batterycharger_ItemName",
+      "source_hash": "0x20C975A9",
+      "source": "Car Battery Charger",
+      "target": "Araba Aküsü Şarj Cihazı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "carapace_ItemName",
+      "source_hash": "0xF531B0FA",
+      "source": "Carapace",
+      "target": "Kabuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "carbonplating_ItemName",
+      "source_hash": "0xAF560A48",
+      "source": "Carbon Plating",
+      "target": "Karbon Kaplama",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "casefan_ItemName",
+      "source_hash": "0x0B2D44EB",
+      "source": "Case Fan",
+      "target": "Kasa Fanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cementbag_ItemName",
+      "source_hash": "0x1BE902AC",
+      "source": "Cement Bag",
+      "target": "Çimento Torbası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "chains_ItemName",
+      "source_hash": "0x787C7F5E",
+      "source": "Chain",
+      "target": "Zincir",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "circuitboard_ItemName",
+      "source_hash": "0x68C53DB8",
+      "source": "Circuit Board",
+      "target": "Devre Kartı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_cloth_ItemName",
+      "source_hash": "0xD2678486",
+      "source": "Cloth Scrap",
+      "target": "Kumaş Hurdası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cog_ItemName",
+      "source_hash": "0x9312DEC2",
+      "source": "Cog",
+      "target": "Çark",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "coil_ItemName",
+      "source_hash": "0x0F9F090F",
+      "source": "Coil",
+      "target": "Bobin",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "coil_v2_ItemName",
+      "source_hash": "0x658CC214",
+      "source": "Coil Winding",
+      "target": "Bobin Sargısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "brick_cpu_ItemName",
+      "source_hash": "0x9BD14E2E",
+      "source": "Computation Brick",
+      "target": "Hesaplama Tuğlası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "controller_ItemName",
+      "source_hash": "0xC4295199",
+      "source": "Controller",
+      "target": "Kontrolcü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cookingpot_ItemName",
+      "source_hash": "0x26D9871D",
+      "source": "Cooking Pot",
+      "target": "Tencere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "core_fragment_ItemName",
+      "source_hash": "0xC235DAF0",
+      "source": "Core Fragment",
+      "target": "Çekirdek Parçası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_corn_ItemName",
+      "source_hash": "0xB7FA504B",
+      "source": "Corn Seed",
+      "target": "Mısır Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "crackedlight_ItemName",
+      "source_hash": "0x8E0BF5A3",
+      "source": "Cracked Shoulder Light",
+      "target": "Çatlak Omuz Lambası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "shieldgen_broken_ItemName",
+      "source_hash": "0x805C73C9",
+      "source": "Defunct Shield Generator",
+      "target": "Bozuk Kalkan Jeneratörü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "phone_ItemName",
+      "source_hash": "0xE6E21C52",
+      "source": "Desk Phone",
+      "target": "Masa Telefonu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "digital_gold_ItemName",
+      "source_hash": "0xDFD0D80D",
+      "source": "Digital Gold",
+      "target": "Dijital Altın",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "digital_ore_ItemName",
+      "source_hash": "0x5C7F3575",
+      "source": "Digital Ore",
+      "target": "Dijital Cevher",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_space_ItemName",
+      "source_hash": "0x53618129",
+      "source": "Digital Space Antelight Seed",
+      "target": "Dijital Uzay Antefener Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "diode_ItemName",
+      "source_hash": "0x92650992",
+      "source": "Diode",
+      "target": "Diyot",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "powderedcrystal_ItemFlavorText",
+      "source_hash": "0x3961F167",
+      "source": "Don't sneeze.",
+      "target": "Sakın hapşırma.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "votv_journal_01_ItemName",
+      "source_hash": "0x51DAD3B1",
+      "source": "Dr. Sun's Journal",
+      "target": "Dr. Sun'ın Günlüğü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ducttape_ItemName",
+      "source_hash": "0x316D1CEB",
+      "source": "Duct Tape",
+      "target": "Tamir Bandı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "transcendium_ItemFlavorText",
+      "source_hash": "0x42359D9D",
+      "source": "Durable, dense, conductive... And perhaps something more?",
+      "target": "Dayanıklı, yoğun, iletken... Ve belki daha fazlası?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "eel_fat_ItemName",
+      "source_hash": "0x160BF502",
+      "source": "Eel Fat",
+      "target": "Yılanbalığı Yağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_eggplant_ItemFlavorText",
+      "source_hash": "0x3932EFA8",
+      "source": "Eggish.",
+      "target": "Yumurtamsı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "eel_organ_ItemName",
+      "source_hash": "0x96961200",
+      "source": "Electrical Organ",
+      "target": "Elektrikli Organ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "censer_ItemName",
+      "source_hash": "0x18D0EF6A",
+      "source": "Embellished Censer",
+      "target": "Süslü Buhurdan",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "emptymug_ItemName",
+      "source_hash": "0x9AD60DFB",
+      "source": "Empty Mug",
+      "target": "Boş Kupa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "brick_power_ItemName",
+      "source_hash": "0x1BD4A9F8",
+      "source": "Energy Brick",
+      "target": "Enerji Tuğlası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "enethiol_ItemName",
+      "source_hash": "0x897802E4",
+      "source": "Enethiol",
+      "target": "Enethiol",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "briefcase_ItemDescription",
+      "source_hash": "0x8BDB5217",
+      "source": "Essential business accessory.",
+      "target": "Olmazsa olmaz iş aksesuarı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "exorquill_ItemName",
+      "source_hash": "0xB7FFFF41",
+      "source": "Exor Quill",
+      "target": "Exor Tüyü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "silverchain_ItemName",
+      "source_hash": "0xAD9C1811",
+      "source": "Exquisite Chain",
+      "target": "Zarif Zincir",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_02_ItemFlavorText",
+      "source_hash": "0x7D22D091",
+      "source": "Faithday 41 - In pursuing our pious ends, some dalliance with the outer world is unavoidable. As such, I have authorized the exploitation of silver veins in the hills of the village. We must keep our encounters with Outsiders to an absolute minimum, but a small trade in that damnable coin is, I fear, the price of sustaining our pursuit of Paradise.",
+      "target": "İnanç Günü 41 - Dindar amaçlarımızın peşinden giderken dış dünyayla bir miktar temas kaçınılmaz. Bu nedenle köyün tepelerindeki gümüş damarlarının işletilmesine izin verdim. Dışarıdakilerle karşılaşmalarımızı mutlak asgaride tutmalıyız; ancak korkarım ki o lanet olası sikkelerle küçük bir ticaret yapmak, Cennet arayışımızı sürdürmenin bedelidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cable_fibre_ItemName",
+      "source_hash": "0x44E9C11A",
+      "source": "Fibre Optic Cable",
+      "target": "Fiber Optik Kablo",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "fireextinguisher_ItemName",
+      "source_hash": "0x66BF3228",
+      "source": "Fire Extinguisher",
+      "target": "Yangın Söndürücü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "fishbones_ItemName",
+      "source_hash": "0x4D78ADA5",
+      "source": "Fish Bones",
+      "target": "Balık Kılçığı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "oil_fish_ItemName",
+      "source_hash": "0xD4C65C81",
+      "source": "Fish Oil",
+      "target": "Balık Yağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "fishglue_ItemName",
+      "source_hash": "0x498B0622",
+      "source": "Fisherman's Glue",
+      "target": "Balıkçı Tutkalı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "flashlight_basic_ItemName",
+      "source_hash": "0xEED5DF3E",
+      "source": "Flashlight",
+      "target": "El Feneri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "mage_eye_ItemName",
+      "source_hash": "0x2B9A999F",
+      "source": "Flickering Eye",
+      "target": "Titreşen Göz",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "essence_frozen_ItemName",
+      "source_hash": "0xD9F773B2",
+      "source": "Frozen Essence",
+      "target": "Donmuş Öz",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "fryingpan_ItemName",
+      "source_hash": "0x6C322058",
+      "source": "Frying Pan",
+      "target": "Kızartma Tavası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "FULLWATERPOT_ItemName",
+      "source_hash": "0x718CCEE0",
+      "source": "Full Pot of Water",
+      "target": "Su Dolu Tencere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "key_gatekeeper_ItemName",
+      "source_hash": "0x70CB1053",
+      "source": "GATE Defense Rune",
+      "target": "GATE Savunma Rünü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "glowshard_ItemFlavorText",
+      "source_hash": "0xFA476F4C",
+      "source": "GATE Immurement Registration: IS-0010: Sanc (HL/LC)",
+      "target": "GATE Tecrit Kaydı: IS-0010: Sanc (HL/LC)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gravitycube_ItemFlavorText",
+      "source_hash": "0x4CF683D7",
+      "source": "GATE Immurement Registration: IS-0052: Sanc (HL/LC/R)",
+      "target": "GATE Tecrit Kaydı: IS-0052: Sanc (HL/LC/R)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "carapace_ItemFlavorText",
+      "source_hash": "0x9AAEE3D5",
+      "source": "GATE Immurement Registration: IS-0088: Ordo (HL/EN)",
+      "target": "GATE Tecrit Kaydı: IS-0088: Ordo (HL/EN)",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "growth_ItemFlavorText",
+      "source_hash": "0xEBC87ADF",
+      "source": "GATE Immurement Registration: IS-0142",
+      "target": "GATE Tecrit Kaydı: IS-0142",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_lettuce_ItemFlavorText",
+      "source_hash": "0xB58A8A3C",
+      "source": "GATE Immurement Registration: IS-0333",
+      "target": "GATE Tecrit Kaydı: IS-0333",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "key_security_ItemName",
+      "source_hash": "0x984D1C98",
+      "source": "GATE Security Key",
+      "target": "GATE Güvenlik Anahtarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "composer_tablet_ItemFlavorText",
+      "source_hash": "0xEFE6F12B",
+      "source": "Gazing at this tablet, you sense meanings embedded in the inscriptions on its surface, but cannot quite grasp them. Images of light and shadow flicker to mind, of bodies connected by immaterial threads, mist and distress, and behind or perhaps above it all, a sense of intention and desire, and of anger suppressed. For some reason, in spite of it all, two words materialize clearly in your mind: The Puppeteer.",
+      "target": "Bu tablete baktığında yüzeyindeki yazıtlara gömülü anlamları seziyorsun ama tam olarak kavrayamıyorsun. Zihninde ışık ve gölge imgeleri, maddi olmayan ipliklerle birbirine bağlanmış bedenler, sis ve ıstırap, ve her şeyin arkasında ya da belki üstünde bir niyet, bir arzu ve bastırılmış bir öfke hissi beliriyor. Nedense tüm bunlara rağmen zihninde iki kelime net biçimde şekilleniyor: Kuklacı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "geigercounter_ItemName",
+      "source_hash": "0x39183A21",
+      "source": "Geiger Counter",
+      "target": "Geiger Sayacı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gigaglue_ItemName",
+      "source_hash": "0x5275D255",
+      "source": "Giga Glue",
+      "target": "Giga Yapıştırıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_glass_ItemName",
+      "source_hash": "0x6F1C0F56",
+      "source": "Glass Scrap",
+      "target": "Cam Hurdası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gloweye_ItemName",
+      "source_hash": "0x91C3C05A",
+      "source": "Glow Eye",
+      "target": "Parlayan Göz",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_glowtulip_ItemName",
+      "source_hash": "0x660AF6CD",
+      "source": "Glow Tulip Seed",
+      "target": "Parlayan Lale Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "glowshard_ItemName",
+      "source_hash": "0x4CC26389",
+      "source": "Glowing Shard",
+      "target": "Parlayan Parça",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gravitycube_ItemName",
+      "source_hash": "0xCFB35EC4",
+      "source": "Gravity Dampener",
+      "target": "Yerçekimi Sönümleyici",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_GRN_ItemName",
+      "source_hash": "0x29A8A120",
+      "source": "Green Antelight Seed",
+      "target": "Yeşil Antefener Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_greyeb_ItemName",
+      "source_hash": "0x04B6FDE5",
+      "source": "Greyeb Seed",
+      "target": "Greyeb Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_disc_ItemName",
+      "source_hash": "0x298CAE99",
+      "source": "Grinder Disc",
+      "target": "Disk Atar Diski",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gunpowder_ItemName",
+      "source_hash": "0x20E0200A",
+      "source": "Gunpowder",
+      "target": "Barut",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "harddrive_ItemName",
+      "source_hash": "0x70E0D344",
+      "source": "Hard Drive",
+      "target": "Sabit Disk",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "petrock_ItemDescription",
+      "source_hash": "0x106E7F0B",
+      "source": "He's your best friend.",
+      "target": "O senin en iyi dostun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cpu_red_ItemName",
+      "source_hash": "0x41EC6158",
+      "source": "Heart of Corruption",
+      "target": "Bozulmanın Kalbi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "hexwood_ItemName",
+      "source_hash": "0x4746C02A",
+      "source": "Hexwood",
+      "target": "Efsunlu Odun",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "powercell_ItemDescription",
+      "source_hash": "0x03829745",
+      "source": "High tech nonsense. Probably very useful.",
+      "target": "Yüksek teknolojili zırva. Muhtemelen çok işe yarar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "hose_ItemName",
+      "source_hash": "0xC53740DB",
+      "source": "Hose",
+      "target": "Hortum",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "pipe_hydro_ItemName",
+      "source_hash": "0x59241BDF",
+      "source": "Hydro Pipe",
+      "target": "Hidro Boru",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "acid_ItemName",
+      "source_hash": "0x91E18E56",
+      "source": "Hydrochloric Acid",
+      "target": "Hidroklorik Asit",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "storagechip_ItemName",
+      "source_hash": "0xC206ACBC",
+      "source": "Hyper-Dense Neural Chip",
+      "target": "Aşırı Yoğun Sinir Çipi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sydyk_book_02_ItemFlavorText",
+      "source_hash": "0x6DAC97C2",
+      "source": "I acknowledge that my use of riftwork in pursuit of Lodestone XVII to this realm was unlicensed. The deceit torments me, yet I am close to locating the artifact. I feel almost that it calls me, that it wishes to be located and, if I pause, I will be pinned by imperatives I cannot resolve. As such, I continue in secrecy until this task is fulfilled, though my animus suffers. Yet I cannot let our Order's tenets interfere with their own purpose - the securement of our world.",
+      "target": "Mıknatıs Taşı XVII'nin peşinde bu diyara yaptığım yarık çalışmasının izinsiz olduğunu kabul ediyorum. Bu aldatmaca bana azap veriyor, yine de eseri bulmaya çok yaklaştım. Neredeyse beni çağırdığını, bulunmak istediğini ve duraksarsam çözemeyeceğim buyruklarla kıskıvrak yakalanacağımı hissediyorum. Bu yüzden ruhum acı çekse de görevim tamamlanana kadar gizlilik içinde devam ediyorum. Yine de Düzen'imizin ilkelerinin kendi amaçlarına — dünyamızın güvence altına alınmasına — engel olmasına izin veremem.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ITEM_MISSING_ItemName",
+      "source_hash": "0xA865DB92",
+      "source": "ITEM MISSING",
+      "target": "EŞYA EKSİK",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "crackedlight_ItemFlavorText",
+      "source_hash": "0x2494E274",
+      "source": "If only you had new lenses...",
+      "target": "Keşke yeni merceklerin olsaydı...",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "infrared_emitter_ItemName",
+      "source_hash": "0x94ECEC63",
+      "source": "Infrared Emitter",
+      "target": "Kızılötesi Verici",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "key_inq_ItemName",
+      "source_hash": "0x67B51164",
+      "source": "Inquisitor's Key",
+      "target": "Engizisyoncu Anahtarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "feces_donotspawn_ItemName",
+      "source_hash": "0xDE553AF9",
+      "source": "Interdimensional Feces",
+      "target": "Boyutlararası Dışkı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gunrepairkit_t2_ItemName",
+      "source_hash": "0x78B01D5D",
+      "source": "Intermediate Gun Repair Kit",
+      "target": "Orta Seviye Silah Onarım Kiti",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "iodinetablets_ItemName",
+      "source_hash": "0xB1F05032",
+      "source": "Iodine Tablets",
+      "target": "İyot Tabletleri",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "iodinetablets_ItemDescription",
+      "source_hash": "0x5305CA97",
+      "source": "Iodine tablets that can reduce radiation someone receives, as well as reduce radiation they currently have.",
+      "target": "Bir kişinin aldığı radyasyonu azaltabilen ve aynı zamanda mevcut radyasyonunu düşüren iyot tabletleri.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sydyk_book_01_ItemFlavorText",
+      "source_hash": "0xBA655379",
+      "source": "It being among my prime negotiae to assist the securement of Lodestones, I make these notes as record, and apologia: I have not made the existence of Lodestone XVII known to my Legate. Yet it is among the most powerful my brethren have discovered. Its retrieval is essential, and I act in accordance with this dictum, in summa commitment.",
+      "target": "Mıknatıs Taşları'nın güvence altına alınmasına yardımcı olmak başlıca negotiae'lerimden biri olduğundan, bu notları hem kayıt hem de özür olarak düşüyorum: Mıknatıs Taşı XVII'nin varlığını Legate'ime bildirmedim. Oysa kardeşlerimin keşfettikleri arasında en güçlülerinden biri. Ele geçirilmesi elzem ve bu buyruğa uygun olarak, in summa bağlılıkla hareket ediyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "eel_organ_ItemFlavorText",
+      "source_hash": "0xFE02372C",
+      "source": "It tingles to the touch. Perhaps some energy is still stored within?",
+      "target": "Dokununca karıncalandırıyor. Belki içinde hâlâ bir miktar enerji depoludur?",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "mage_eye_ItemFlavorText",
+      "source_hash": "0x519E0864",
+      "source": "It's almost as if something is alive in there, but it's probably a mere projection.",
+      "target": "Sanki içeride canlı bir şey varmış gibi ama muhtemelen yalnızca bir yansıma.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "essence_reaper_ItemFlavorText",
+      "source_hash": "0xBB735D88",
+      "source": "It's cold to the touch, like a stone left out in the autumn dark.",
+      "target": "Dokununca soğuk, tıpkı sonbahar karanlığında dışarıda bırakılmış bir taş gibi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "keyboard_ItemFlavorText",
+      "source_hash": "0xA2BBAFDA",
+      "source": "It's fairly beige.",
+      "target": "Oldukça bej.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "votv_throwable_trash_ItemDescription",
+      "source_hash": "0xFCD531FA",
+      "source": "It's just a bunch of trash.",
+      "target": "Sadece bir yığın çöp.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "money_ItemFlavorText",
+      "source_hash": "0x66889500",
+      "source": "It's only money.",
+      "target": "Sadece para.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "money_stack_ItemFlavorText",
+      "source_hash": "0x66889500",
+      "source": "It's only money.",
+      "target": "Sadece para.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "feces_donotspawn_ItemDescription",
+      "source_hash": "0xA91326DF",
+      "source": "It's pretty much what you think it is.",
+      "target": "Tam olarak düşündüğün şey.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "refinedcarbon_ItemFlavorText",
+      "source_hash": "0x8373930E",
+      "source": "It's quite heavy for its size.",
+      "target": "Boyutuna göre epey ağır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "anvil_ItemFlavorText",
+      "source_hash": "0xEAEA0A6C",
+      "source": "It's quite heavy.",
+      "target": "Epey ağır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cementbag_ItemFlavorText",
+      "source_hash": "0xEAEA0A6C",
+      "source": "It's quite heavy.",
+      "target": "Epey ağır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "cpu_purple_ItemName",
+      "source_hash": "0x9EB57342",
+      "source": "Jailbroken CPU",
+      "target": "Kilidi Kırılmış İşlemci",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "book_journal_ItemName",
+      "source_hash": "0xC88867A8",
+      "source": "Journal",
+      "target": "Günlük",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "bandage_ItemFlavorText",
+      "source_hash": "0x98F84F07",
+      "source": "Just some rags, but it'll do.",
+      "target": "Sadece birkaç bez parçası ama iş görür.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "petn_ItemFlavorText",
+      "source_hash": "0xF18F1C13",
+      "source": "Keep away from open flames.",
+      "target": "Açık alevlerden uzak tutun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_kevlar_ItemName",
+      "source_hash": "0xE1DBE013",
+      "source": "Kevlar Scrap",
+      "target": "Kevlar Hurdası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "keyboard_ItemName",
+      "source_hash": "0x5528A7F2",
+      "source": "Keyboard",
+      "target": "Klavye",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "lcd_screen_ItemName",
+      "source_hash": "0x69F63233",
+      "source": "LCD Screen",
+      "target": "LCD Ekran",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "burner_ItemName",
+      "source_hash": "0x039EF58F",
+      "source": "Lab Burner",
+      "target": "Laboratuvar Beki",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_leather_ItemName",
+      "source_hash": "0xF67531EA",
+      "source": "Leather Scrap",
+      "target": "Deri Hurdası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "essence_leyak_ItemName",
+      "source_hash": "0xE47FE125",
+      "source": "Leyak Essence",
+      "target": "Leyak Özü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "gunrepairkit_t1_ItemName",
+      "source_hash": "0x1103D707",
+      "source": "Light Gun Repair Kit",
+      "target": "Hafif Silah Onarım Kiti",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "chains_ItemDescription",
+      "source_hash": "0x02044A84",
+      "source": "Links of metal. Useable in crafting.",
+      "target": "Metal halkalar. Üretimde kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "liquidcrystal_ItemName",
+      "source_hash": "0x786B57BA",
+      "source": "Liquid Crystal",
+      "target": "Sıvı Kristal",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sydyk_book_02_ItemDescription",
+      "source_hash": "0x41B70B01",
+      "source": "Little more than a scuffed bundle of papers.",
+      "target": "Yıpranmış bir kâğıt destesinden biraz daha fazlası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "lodestone_ItemName",
+      "source_hash": "0x90AADEA7",
+      "source": "Lodestone",
+      "target": "Mıknatıs Taşı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "lodestone_fragment_ItemName",
+      "source_hash": "0x0DE3EB05",
+      "source": "Lodestone Fragment",
+      "target": "Mıknatıs Taşı Parçası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "coal_ItemName",
+      "source_hash": "0x6FA71C88",
+      "source": "Lump of Coal",
+      "target": "Kömür Parçası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "magazines_ItemName",
+      "source_hash": "0x60357968",
+      "source": "Magazines",
+      "target": "Dergiler",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "magalloy_ItemName",
+      "source_hash": "0xAB2598BD",
+      "source": "Magnetic Alloy",
+      "target": "Manyetik Alaşım",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_bolt_ItemName",
+      "source_hash": "0xD60D766D",
+      "source": "Makeshift Bolt",
+      "target": "El Yapımı Ok",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "ammo_scrapshot_ItemDescription",
+      "source_hash": "0x5000149E",
+      "source": "Makeshift ammo for makeshift weapons.",
+      "target": "El yapımı silahlar için el yapımı cephane.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_arcane_ItemFlavorText",
+      "source_hash": "0x85ACAD9E",
+      "source": "Many of the items resemble symbolic defenses or rites, and some are even etched with runes and prayers. Their exact use - or efficacy - remains in question.",
+      "target": "Eşyaların çoğu sembolik savunmalara veya ayinlere benziyor ve bazılarının üzerine rünler ile dualar bile kazınmış. Tam kullanımları — ya da etkinlikleri — hâlâ belirsiz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "brick_memory_ItemName",
+      "source_hash": "0x02D9EB48",
+      "source": "Memory Brick",
+      "target": "Bellek Tuğlası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "bucket_metal_ItemName",
+      "source_hash": "0x277F9998",
+      "source": "Metal Bucket",
+      "target": "Metal Kova",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "pipe_metal_ItemName",
+      "source_hash": "0xD3965094",
+      "source": "Metal Pipe",
+      "target": "Metal Boru",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_metal_ItemName",
+      "source_hash": "0x1F4FEEB2",
+      "source": "Metal Scrap",
+      "target": "Metal Hurdası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_military_ItemName",
+      "source_hash": "0x90C5E5EA",
+      "source": "Military Electronics",
+      "target": "Askerî Elektronikler",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "money_ItemName",
+      "source_hash": "0x74882954",
+      "source": "Money",
+      "target": "Para",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "money_stack_ItemName",
+      "source_hash": "0x74882954",
+      "source": "Money",
+      "target": "Para",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "motionmod_ItemName",
+      "source_hash": "0xD396A70C",
+      "source": "Motion Module",
+      "target": "Hareket Modülü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "motor_ItemName",
+      "source_hash": "0xD466B700",
+      "source": "Motor",
+      "target": "Motor",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "yetifur_ItemDescription",
+      "source_hash": "0x44F1B16E",
+      "source": "Natural fibers with an exceedingly high insulation value.",
+      "target": "Son derece yüksek yalıtım değerine sahip doğal lifler.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "neutrinomapper_ItemName",
+      "source_hash": "0x413E836B",
+      "source": "Neutrino Mapper",
+      "target": "Nötrino Haritacı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "essence_reaper_ItemName",
+      "source_hash": "0x5669F1B3",
+      "source": "Night Essence",
+      "target": "Gece Özü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "oil_robot_ItemFlavorText",
+      "source_hash": "0xB1CCE693",
+      "source": "Not food-safe.",
+      "target": "Gıdaya uygun değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "infrared_emitter_ItemFlavorText",
+      "source_hash": "0xD54D0F42",
+      "source": "Not just your average TV remote.",
+      "target": "Sıradan bir TV kumandasından fazlası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "oil_black_ItemFlavorText",
+      "source_hash": "0xCA0DE75D",
+      "source": "Not recommended for drinking.",
+      "target": "İçilmesi önerilmez.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "receptor_ItemFlavorText",
+      "source_hash": "0x595E05E7",
+      "source": "Not that different to the human eye, really.",
+      "target": "Aslında insan gözünden o kadar da farklı değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_bio_ItemFlavorText",
+      "source_hash": "0x076A5E7C",
+      "source": "Not to be confused for actual food.",
+      "target": "Gerçek yiyecekle karıştırılmamalı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "petrock_ItemFlavorText",
+      "source_hash": "0x449E8F85",
+      "source": "Not weird at all.",
+      "target": "Hiç de tuhaf değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_nyxshade_ItemName",
+      "source_hash": "0x0E4804CD",
+      "source": "Nyxshade Seed",
+      "target": "Nyxshade Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "yetifur_ItemFlavorText",
+      "source_hash": "0x54CDF091",
+      "source": "Obtained from IS-0134",
+      "target": "IS-0134'ten elde edilmiştir",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "coil_v2_ItemDescription",
+      "source_hash": "0x26CCA22E",
+      "source": "Often used for conducting high amounts of electricial energy, this coiled enamel wire greatly increases the output of electrical devices. Useable in crafting.",
+      "target": "Genellikle yüksek miktarda elektrik enerjisi iletmek için kullanılan bu sarılı emaye tel, elektrikli cihazların çıkış gücünü büyük ölçüde artırır. Üretimde kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "oil_ItemName",
+      "source_hash": "0x87761DC5",
+      "source": "Oil",
+      "target": "Yağ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "lens_ItemName",
+      "source_hash": "0xACF9F4A9",
+      "source": "Optic Lens",
+      "target": "Optik Mercek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_orange_ItemName",
+      "source_hash": "0x232E93EA",
+      "source": "Orange Antelight Seed",
+      "target": "Turuncu Antefener Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "organ_ItemName",
+      "source_hash": "0x85067852",
+      "source": "Organ",
+      "target": "Organ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "key_ornate_ItemName",
+      "source_hash": "0x9BFB765A",
+      "source": "Ornate Key",
+      "target": "Süslü Anahtar",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "petn_ItemName",
+      "source_hash": "0x268591E3",
+      "source": "PETN",
+      "target": "PETN",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_paper_ItemName",
+      "source_hash": "0x52F048FE",
+      "source": "Paper Scrap",
+      "target": "Kâğıt Hurdası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "organ_partial_ItemName",
+      "source_hash": "0xB713F99D",
+      "source": "Partial Organ",
+      "target": "Kısmi Organ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "pens_ItemName",
+      "source_hash": "0x28F825D2",
+      "source": "Pens",
+      "target": "Kalemler",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "petn_ItemDescription",
+      "source_hash": "0x67BFBC76",
+      "source": "Pentaerythritol tetranitrate, the basis for any effective military-grade explosive.",
+      "target": "Pentaeritritol tetranitrat; her etkili askerî sınıf patlayıcının temeli.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sg_book_03_ItemFlavorText",
+      "source_hash": "0xDF658646",
+      "source": "Perhaps most critically, they also inherited several research staff, including Sukov, Verenkov and Janek, whose work in Flathill went some way to redeeming their earlier, failed foray into rift technology.",
+      "target": "Belki de en önemlisi, Flathill'deki çalışmaları önceki başarısız yarık teknolojisi girişimlerini bir nebze telafi eden Sukov, Verenkov ve Janek dahil birkaç araştırma personelini de devraldılar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "petrock_ItemName",
+      "source_hash": "0x5E7311EB",
+      "source": "Pet Rock",
+      "target": "Evcil Taş",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "receptor_ItemName",
+      "source_hash": "0x362C3649",
+      "source": "Photon Receptor",
+      "target": "Foton Alıcısı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "votv_throwable_trash_ItemName",
+      "source_hash": "0x374AFDBC",
+      "source": "Pile of Trash",
+      "target": "Çöp Yığını",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "seed_antelight_pink_ItemName",
+      "source_hash": "0x3247EC54",
+      "source": "Pink Antelight Seed",
+      "target": "Pembe Antefener Tohumu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "bucket_plastic_ItemName",
+      "source_hash": "0x76475845",
+      "source": "Plastic Bucket",
+      "target": "Plastik Kova",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_plastic_ItemName",
+      "source_hash": "0x887F029C",
+      "source": "Plastic Scrap",
+      "target": "Plastik Hurdası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "blood_plutonic_ItemName",
+      "source_hash": "0x213669F0",
+      "source": "Plutonic Blood",
+      "target": "Plütonik Kan",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "carapace_plutonic_ItemName",
+      "source_hash": "0x907101F9",
+      "source": "Plutonic Carapace",
+      "target": "Plütonik Kabuk",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "pocketwatch_ItemName",
+      "source_hash": "0x703737BD",
+      "source": "Pocket Watch",
+      "target": "Cep Saati",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "key_porcelain_ItemName",
+      "source_hash": "0x32C3F272",
+      "source": "Porcelain Key",
+      "target": "Porselen Anahtar",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "scrap_composer_ItemName",
+      "source_hash": "0x9A1D00F8",
+      "source": "Porcelain Shards",
+      "target": "Porselen Parçaları",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "composer_tablet_ItemName",
+      "source_hash": "0xCE25684C",
+      "source": "Porcelain Tablet",
+      "target": "Porselen Tablet",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "sydyk_book_03_ItemFlavorText",
+      "source_hash": "0x26B6F903",
+      "source": "Postremo, I have Lodestone XVII in my possession, but doubts churn, ceaseless, sleepless. I must return to the Praetorium, yet I have not yet divined the Lodestone's intentions here. I am negligent, but every moment I delay increases the likelihood of my annulment. If I am condemned, does not further study of the Flesh redeem my sacrifice? I know not how to serve my brethren.",
+      "target": "Postremo, Mıknatıs Taşı XVII elimde ama şüpheler durmaksızın, uykusuzca içimi kemiriyor. Praetorium'a dönmeliyim, ancak Mıknatıs Taşı'nın buradaki niyetini henüz çözemedim. İhmalkârım, fakat geciktiğim her an hükümsüz kılınma ihtimalimi artırıyor. Mahkûm edilirsem, Et üzerine yapılacak daha derin bir inceleme fedakârlığımı telafi etmez mi? Kardeşlerime nasıl hizmet edeceğimi bilmiyorum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "powderedcrystal_ItemName",
+      "source_hash": "0x31488F9A",
+      "source": "Powdered Crystal",
+      "target": "Toz Kristal",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "powercell_ItemName",
+      "source_hash": "0xED9D5C53",
+      "source": "Power Cell",
+      "target": "Güç Hücresi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "powersupply_ItemName",
+      "source_hash": "0xE4AF90C3",
+      "source": "Power Supply Unit",
+      "target": "Güç Kaynağı Birimi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "salem_book_03_ItemFlavorText",
+      "source_hash": "0x664427C5",
+      "source": "Prayerday 11 - Ye the truth was revealed in a tavern, and deceit fell like shales from my eyes as I heard the words of Petrae from the mouth of this drunken, self-pitying apostate. Snivelling like a rat, he told me of his Order's faith, which had proven too demanding for his spirit. He had been an Inquisitor, he said, and was now nothing. Yet just as he foreswore his fealty, I felt the truth of his Order's creed take root in my soul.",
+      "target": "Dua Günü 11 - Evet, hakikat bir meyhanede açığa çıktı ve bu sarhoş, kendine acıyan döneğin ağzından Petrae'nin sözlerini duyduğumda aldatmaca gözlerimden pul pul döküldü. Bir fare gibi sızlanarak bana Düzen'inin inancından, ruhuna fazla ağır gelen o inançtan söz etti. Bir Engizisyoncu olduğunu, şimdi ise bir hiç olduğunu söyledi. Yine de tam bağlılığını inkâr ettiği anda, Düzen'inin öğretisindeki hakikatin ruhuma kök saldığını hissettim.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Pickups",
+      "key": "pressuregauge_ItemName",
+      "source_hash": "0xD17AE299",
+      "source": "Pressure Gauge",
+      "target": "Basınç Göstergesi",
+      "status": "translated"
+    }
+  ]
+}

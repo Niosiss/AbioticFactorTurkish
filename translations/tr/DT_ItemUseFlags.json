@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "file_id": "DT_ItemUseFlags",
+  "namespace": "DT_ItemUseFlags",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_biometric_t3_DisabledItemTooltipText",
+      "source_hash": "0x77E616DB",
+      "source": "BIO-FUSION LOCK: This weapon seems to have some kind of arcane security system installed. (Requires Bio-Fusion Imitator)",
+      "target": "BİYO-FÜZYON KİLİDİ: Bu silahta bir tür gizemli güvenlik sistemi kurulu gibi görünüyor. (Biyo-Füzyon Taklitçisi gerekir)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_biometric_DisabledItemTooltipText",
+      "source_hash": "0xCCFDCA06",
+      "source": "BIO-METRIC LOCK: This weapon seems to have some kind of basic security system installed. (Requires Biometric Armwraps)",
+      "target": "BİYOMETRİK KİLİT: Bu silahta bir tür temel güvenlik sistemi kurulu gibi görünüyor. (Biyometrik Kol Sargıları gerekir)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_biometric_t2_DisabledItemTooltipText",
+      "source_hash": "0xF6C267F6",
+      "source": "BIO-MIMIC LOCK: This weapon seems to have some kind of advanced security system installed. (Requires Biomimic Armwraps)",
+      "target": "BİYO-TAKLİT KİLİDİ: Bu silahta bir tür gelişmiş güvenlik sistemi kurulu gibi görünüyor. (Biyomimetik Kol Sargıları gerekir)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_heavymeleeweapon_DisabledItemTooltipText",
+      "source_hash": "0x412A6069",
+      "source": "HEAVY WEAPON: You aren't strong enough to use this weapon effectively.",
+      "target": "AĞIR SİLAH: Bu silahı etkili biçimde kullanacak kadar güçlü değilsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_milspec_DisabledItemTooltipText",
+      "source_hash": "0xF4237FD2",
+      "source": "MIL-SPEC: This weapon feels far too dangerous in your scrawny hands. (Requires Accuracy 7)",
+      "target": "ASKERİ STANDART: Bu silah cılız ellerin için fazla tehlikeli hissettiriyor. (İsabet 7 gerekir)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_biometric_PopupText",
+      "source_hash": "0x599B65FC",
+      "source": "Something is preventing the weapon from firing. (Biometric Lock)",
+      "target": "Silahın ateşlenmesini engelleyen bir şey var. (Biyometrik Kilit)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_biometric_t2_PopupText",
+      "source_hash": "0x599B65FC",
+      "source": "Something is preventing the weapon from firing. (Biometric Lock)",
+      "target": "Silahın ateşlenmesini engelleyen bir şey var. (Biyometrik Kilit)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_biometric_t3_PopupText",
+      "source_hash": "0x599B65FC",
+      "source": "Something is preventing the weapon from firing. (Biometric Lock)",
+      "target": "Silahın ateşlenmesini engelleyen bir şey var. (Biyometrik Kilit)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_brokenbone_PopupText_SecondaryUse",
+      "source_hash": "0x59DAB78A",
+      "source": "Target doesn't have any broken bones.",
+      "target": "Hedefte kırık kemik yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_bleeding_PopupText_SecondaryUse",
+      "source_hash": "0x993B2E18",
+      "source": "Target is not bleeding.",
+      "target": "Hedefte kanama yok.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_damaged_PopupText_SecondaryUse",
+      "source_hash": "0xFAE9CAE6",
+      "source": "Target is not injured.",
+      "target": "Hedef yaralı değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_damaged_PopupText",
+      "source_hash": "0xED81735D",
+      "source": "You are not injured.",
+      "target": "Yaralı değilsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_milspec_PopupText",
+      "source_hash": "0x7FC3F434",
+      "source": "You aren't confident enough to use this item. (Accuracy Skill)",
+      "target": "Bu eşyayı kullanacak kadar kendinden emin değilsin. (İsabet Yeteneği)",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_bleeding_PopupText",
+      "source_hash": "0x372C6839",
+      "source": "You aren't losing blood.",
+      "target": "Kan kaybetmiyorsun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "DT_ItemUseFlags",
+      "key": "useflag_brokenbone_PopupText",
+      "source_hash": "0x698AAAE2",
+      "source": "Your bones are fine.",
+      "target": "Kemiklerin sağlam.",
+      "status": "translated"
+    }
+  ]
+}

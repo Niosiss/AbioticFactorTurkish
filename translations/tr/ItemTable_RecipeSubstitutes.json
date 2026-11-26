@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_RecipeSubstitutes",
+  "namespace": "ItemTable_RecipeSubstitutes",
+  "part": null,
+  "entries": [
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyCookedPest_ItemTypeName",
+      "source_hash": "0x9BE1B817",
+      "source": "Any (Cooked) Pest",
+      "target": "Herhangi Bir (Pişmiş) Haşere",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyOfficeCouch_ItemTypeName",
+      "source_hash": "0xE98D93D8",
+      "source": "Any (Packaged) Couch",
+      "target": "Herhangi Bir (Paketli) Kanepe",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyDesk_ItemTypeName",
+      "source_hash": "0x4F5DB07F",
+      "source": "Any (Packaged) Desk",
+      "target": "Herhangi Bir (Paketli) Masa",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyFilingCabinet_ItemTypeName",
+      "source_hash": "0xB2008C05",
+      "source": "Any (Packaged) Filing Cabinet",
+      "target": "Herhangi Bir (Paketli) Dosya Dolabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyBarrel_ItemTypeName",
+      "source_hash": "0x0A95A500",
+      "source": "Any Barrel",
+      "target": "Herhangi Bir Varil",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyBiocleanser_ItemTypeName",
+      "source_hash": "0x779E604F",
+      "source": "Any Biocleanser",
+      "target": "Herhangi Bir Biyotemizleyici",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyBucket_ItemTypeName",
+      "source_hash": "0xE8EDE26E",
+      "source": "Any Bucket",
+      "target": "Herhangi Bir Kova",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyPoop_ItemTypeName",
+      "source_hash": "0xD7700A17",
+      "source": "Any Feces",
+      "target": "Herhangi Bir Dışkı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyGlue_ItemTypeName",
+      "source_hash": "0x36442C46",
+      "source": "Any Glue",
+      "target": "Herhangi Bir Yapıştırıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyOil_ItemTypeName",
+      "source_hash": "0x8A62B18E",
+      "source": "Any Oil",
+      "target": "Herhangi Bir Yağ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyPipe_ItemTypeName",
+      "source_hash": "0xFDD993D9",
+      "source": "Any Pipe",
+      "target": "Herhangi Bir Boru",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyBasicScrewdriver_ItemTypeName",
+      "source_hash": "0xA79D0D03",
+      "source": "Any Screwdriver",
+      "target": "Herhangi Bir Tornavida",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyStandardRawFilet_ItemTypeName",
+      "source_hash": "0xB23C518E",
+      "source": "Any Standard (Raw) Fish Filet",
+      "target": "Herhangi Bir Standart (Çiğ) Balık Filetosu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyTomato_ItemTypeName",
+      "source_hash": "0x6DD43BF9",
+      "source": "Any Tomato",
+      "target": "Herhangi Bir Domates",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "BigOfficeCouches_ItemTypeDescription",
+      "source_hash": "0xCD036D7A",
+      "source": "Any basic medium-to-large couches. Must be packaged version.",
+      "target": "Herhangi bir temel orta veya büyük boy kanepe. Paketlenmiş sürümü olmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyCookedPest_ItemTypeDescription",
+      "source_hash": "0xC9690266",
+      "source": "Any cooked portion of a Pest.",
+      "target": "Bir Haşerenin pişmiş herhangi bir parçası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyOil_ItemTypeDescription",
+      "source_hash": "0x31F1A046",
+      "source": "Any kind of oil.",
+      "target": "Herhangi bir türde yağ.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyStandardRawFilet_ItemTypeDescription",
+      "source_hash": "0x68BA36E6",
+      "source": "Any kind of standard-sized fish filet. Must be uncooked.",
+      "target": "Herhangi bir türde standart boy balık filetosu. Pişmemiş olmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyFilingCabinet_ItemTypeDescription",
+      "source_hash": "0x34100F1D",
+      "source": "Any of the many available filing cabinets. Must be packaged version.",
+      "target": "Mevcut birçok dosya dolabından herhangi biri. Paketlenmiş sürümü olmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyDesk_ItemTypeDescription",
+      "source_hash": "0xAA33AD3E",
+      "source": "Any of the many available office desks. Must be packaged version.",
+      "target": "Mevcut birçok ofis masasından herhangi biri. Paketlenmiş sürümü olmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyOfficeCouch_ItemTypeDescription",
+      "source_hash": "0x3F6B1EE0",
+      "source": "Any office couches. Must be packaged version.",
+      "target": "Herhangi bir ofis kanepesi. Paketlenmiş sürümü olmalıdır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyTomato_ItemTypeDescription",
+      "source_hash": "0x58DCFAEF",
+      "source": "Any sort of Tomato, super or otherwise.",
+      "target": "Süper ya da normal, herhangi bir türde Domates.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyBucket_ItemTypeDescription",
+      "source_hash": "0x8A84DFC6",
+      "source": "Any sort of bucket, regardless of material.",
+      "target": "Malzemesinden bağımsız olarak herhangi bir türde kova.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyBarrel_ItemTypeDescription",
+      "source_hash": "0x0E51F461",
+      "source": "Any sort of drum or barrel that can hold liquid.",
+      "target": "Sıvı tutabilen herhangi bir varil veya fıçı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyGlue_ItemTypeDescription",
+      "source_hash": "0x1E2F7D57",
+      "source": "Any sort of glue.",
+      "target": "Herhangi bir türde yapıştırıcı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyPipe_ItemTypeDescription",
+      "source_hash": "0x4548AEA8",
+      "source": "Any sort of small or medium pipe.",
+      "target": "Herhangi bir türde küçük veya orta boy boru.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyPoop_ItemTypeDescription",
+      "source_hash": "0x22CCE542",
+      "source": "Any type of excrement, regardless of... origin.",
+      "target": "Kökeni... ne olursa olsun, herhangi bir türde dışkı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyBasicScrewdriver_ItemTypeDescription",
+      "source_hash": "0x05B7F972",
+      "source": "Any type of low-grade screwdriver.",
+      "target": "Herhangi bir türde basit tornavida.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "AnyBiocleanser_ItemTypeDescription",
+      "source_hash": "0x870565AB",
+      "source": "Anything that can act as a gel or liquid while applying some sort of anti-microbial effect.",
+      "target": "Bir tür antimikrobiyal etki gösterirken jel veya sıvı işlevi görebilen her şey.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_RecipeSubstitutes",
+      "key": "BigOfficeCouches_ItemTypeName",
+      "source_hash": "0x1D4076A4",
+      "source": "Big (Packaged) Couches",
+      "target": "Büyük (Paketli) Kanepeler",
+      "status": "translated"
+    }
+  ]
+}

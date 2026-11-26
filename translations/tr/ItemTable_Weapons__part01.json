@@ -1,0 +1,1608 @@
+{
+  "schema_version": 1,
+  "file_id": "ItemTable_Weapons__part01",
+  "namespace": "ItemTable_Weapons",
+  "part": 1,
+  "entries": [
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "smg_military_U1_ItemDescription",
+      "source_hash": "0x75BCBC85",
+      "source": "A 9mm SMG augmented to coat rounds in a flammable gel that ignites targets, with biometric locks removed.",
+      "target": "Mermileri hedefleri tutuşturan yanıcı bir jelle kaplayacak şekilde geliştirilmiş, biyometrik kilitleri kaldırılmış 9 mm'lik bir hafif makineli tüfek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_energy_ItemDescription",
+      "source_hash": "0x6DD19AA9",
+      "source": "A battery-charged laser pistol that can also be recharged manually.",
+      "target": "Elle de şarj edilebilen, pil şarjlı bir lazer tabancası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "laserkatana_ItemDescription",
+      "source_hash": "0x899A4426",
+      "source": "A blade that unleashes deadly laser energy when swung.",
+      "target": "Savrulduğunda ölümcül lazer enerjisi açığa çıkaran bir kılıç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "knife_ItemDescription",
+      "source_hash": "0xC6A55226",
+      "source": "A blade used in cooking.",
+      "target": "Yemek yapımında kullanılan bir bıçak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "scrapshot_U1_ItemDescription",
+      "source_hash": "0x518EE6F7",
+      "source": "A break-action coil gun refitted with extended magazine capacity and rapid-charge ultracapacitors for micro-detonation on impact.",
+      "target": "Genişletilmiş şarjör kapasitesi ve çarpma anında mikro patlama için hızlı şarjlı süper kondansatörlerle yenilenmiş, kırma namlulu bobin silahı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_pipe_U1_ItemDescription",
+      "source_hash": "0x824EC65E",
+      "source": "A break-action coil pistol retro-fitted with Lodestone technology for rapid charging and micro-detonating rounds.",
+      "target": "Hızlı şarj ve mikro patlamalı mermiler için Mıknatıs Taşı teknolojisiyle güçlendirilmiş, kırma namlulu bobin tabancası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_doublebarrel_ItemDescription",
+      "source_hash": "0x79EF89F7",
+      "source": "A break-action double barrel shotgun of a rather old make.",
+      "target": "Oldukça eski bir yapıma sahip, kırma namlulu çifte av tüfeği.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_doublebarrel_U1_ItemDescription",
+      "source_hash": "0x4986C37F",
+      "source": "A break-action double barrel shotgun of a rather old make. ... And something more.",
+      "target": "Oldukça eski bir yapıma sahip, kırma namlulu çifte av tüfeği. ... Ve dahası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_groupe_ItemDescription",
+      "source_hash": "0xC49F86AD",
+      "source": "A burst-fire assault rifle designed to deliver exceptional damage to anything down range.",
+      "target": "Menzildeki her şeye olağanüstü hasar vermek üzere tasarlanmış, seri atışlı bir taarruz tüfeği.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "canesword_ItemDescription",
+      "source_hash": "0xC5550B3E",
+      "source": "A cane containing a hidden blade",
+      "target": "İçinde gizli bir bıçak barındıran baston",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "net_launcher_ItemDescription",
+      "source_hash": "0x8DFE9BF0",
+      "source": "A compact cannon that launches electrified nets at high velocity and over greater distances. Stuns larger beasts than thrown nets and deals some electrical damage.",
+      "target": "Elektrikli ağları yüksek hızda ve daha uzak mesafelere fırlatan kompakt bir top. Fırlatılan ağlardan daha büyük yaratıkları sersemletir ve bir miktar elektrik hasarı verir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "mace_acid_ItemDescription",
+      "source_hash": "0x9D890D56",
+      "source": "A crude weapon fashioned from mutated carapace. Deals bonus acid damage so long as it's regularly dipped in radioactive sludge.",
+      "target": "Mutasyona uğramış kabuktan yapılmış kaba bir silah. Düzenli olarak radyoaktif çamura batırıldığı sürece fazladan asit hasarı verir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_magbow_U1_ItemDescription",
+      "source_hash": "0x5C9E82A6",
+      "source": "A fast, flat, near-silent and extremely powerful magnetic projectile launcher with dual bolt compartments.",
+      "target": "Çift ok bölmeli, hızlı, düz atışlı, neredeyse sessiz ve son derece güçlü manyetik mermi fırlatıcı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "magnum_military_ItemFlavorText",
+      "source_hash": "0xD30CA199",
+      "source": "A few shots from this should put down most things on Earth. However...",
+      "target": "Bundan çıkacak birkaç atış Dünya'daki çoğu şeyi yere serer. Ancak...",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "club_fire_U1_ItemDescription",
+      "source_hash": "0x55CFCCB4",
+      "source": "A fire-dealing warhammer enhanced with Lodestone energy transmission technology.",
+      "target": "Mıknatıs Taşı enerji aktarım teknolojisiyle geliştirilmiş, ateş saçan bir savaş çekici.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_fire_U1_ItemDescription",
+      "source_hash": "0x88079CBF",
+      "source": "A fire-spreading spear with the amplified lethality of Lodestone technology.",
+      "target": "Mıknatıs Taşı teknolojisinin artırılmış ölümcüllüğüne sahip, ateş yayan bir mızrak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_hardlight_ItemDescription",
+      "source_hash": "0x6A746B46",
+      "source": "A firm thrusting weapon, fueled by plasma and light, with a projectile-hurling mechanism for those capable of throwing weaponry.",
+      "target": "Silah fırlatabilenler için mermi fırlatma mekanizmasına sahip, plazma ve ışıkla beslenen sağlam bir dürtme silahı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "keresphere_ItemDescription",
+      "source_hash": "0x947F4D53",
+      "source": "A grenade that causes those within its yield to flee in terror.",
+      "target": "Etki alanındakilerin dehşet içinde kaçmasına neden olan bir el bombası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "clustergrenade_ItemDescription",
+      "source_hash": "0x4AC42013",
+      "source": "A grenade that contains many individual incendiaries.",
+      "target": "İçinde birçok ayrı yanıcı madde barındıran bir el bombası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "handdrill_ItemDescription",
+      "source_hash": "0x16DDD0BE",
+      "source": "A hand-made power tool for construction. Can be used to package like a screwdriver.",
+      "target": "İnşaat için el yapımı bir elektrikli alet. Tornavida gibi paketlemek için kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "powerdrill_ItemDescription",
+      "source_hash": "0x16DDD0BE",
+      "source": "A hand-made power tool for construction. Can be used to package like a screwdriver.",
+      "target": "İnşaat için el yapımı bir elektrikli alet. Tornavida gibi paketlemek için kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "screwdriver_ItemDescription",
+      "source_hash": "0x6B0520C6",
+      "source": "A handy tool for building furniture and a few other things. Required for construction and packaging of certain objects.",
+      "target": "Mobilya ve birkaç başka şey yapmak için kullanışlı bir alet. Belirli nesnelerin inşası ve paketlenmesi için gereklidir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "cafeteriatray_ItemDescription",
+      "source_hash": "0x8D8C9F9A",
+      "source": "A hard, durable plastic food tray. Could be used to create some defensive items.",
+      "target": "Sert, dayanıklı plastik bir yemek tepsisi. Bazı savunma eşyaları yapmak için kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_harpoon_ItemDescription",
+      "source_hash": "0x682A46AA",
+      "source": "A hardy maritime spear capable of dragging targets towards you.",
+      "target": "Hedefleri kendine doğru çekebilen dayanıklı bir denizci mızrağı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shiv_ItemDescription",
+      "source_hash": "0x91C3E382",
+      "source": "A hastily-made blade for stabbing things. Don't expect it to last.",
+      "target": "Bir şeyleri bıçaklamak için aceleyle yapılmış bir bıçak. Uzun süre dayanmasını bekleme.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "heatershield_U1_ItemDescription",
+      "source_hash": "0x60FDE752",
+      "source": "A heat-emitting shield that leverages lodestone technology to defend and deal otherworldly damage to enemies.",
+      "target": "Düşmanlara karşı savunma yapmak ve uhrevi hasar vermek için mıknatıs taşı teknolojisinden yararlanan, ısı yayan bir kalkan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "smg_military_U2_ItemDescription",
+      "source_hash": "0x548C79BF",
+      "source": "A heavily retooled SMG that ionizes projectiles for greater damage against bodyshields, with biometric locks removed. ",
+      "target": "Vücut kalkanlarına karşı daha fazla hasar vermek üzere mermileri iyonize edecek şekilde ağır biçimde elden geçirilmiş, biyometrik kilitleri kaldırılmış hafif makineli tüfek. ",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pipewrench_ItemDescription",
+      "source_hash": "0xA01967BF",
+      "source": "A heavy duty wrench.",
+      "target": "Ağır hizmet tipi bir boru anahtarı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hammer_hardlight_ItemDescription",
+      "source_hash": "0x916F7AED",
+      "source": "A heavy hardlight projection system that creates a dense bludgeoning field. Alternatively it can project a forward-facing barrier to deflect incoming attacks.",
+      "target": "Yoğun bir ezici alan oluşturan ağır bir sert ışık projeksiyon sistemi. Alternatif olarak, gelen saldırıları saptırmak için öne bakan bir bariyer yansıtabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_military_U2_ItemDescription",
+      "source_hash": "0xF698D9BB",
+      "source": "A heavy shotgun, cryogenically refitted to fire ricocheting rounds that freeze enemies.",
+      "target": "Düşmanları donduran seken mermiler ateşleyecek şekilde kriyojenik olarak yenilenmiş ağır bir pompalı tüfek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "riotshield_ItemDescription",
+      "source_hash": "0x9677A1C9",
+      "source": "A heavy-duty shield originally designed for crowd-control.",
+      "target": "Aslen kalabalık kontrolü için tasarlanmış ağır hizmet tipi bir kalkan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "disc_launcher_U1_ItemDescription",
+      "source_hash": "0xB4AF9079",
+      "source": "A heavy-hitting carbon alloy blade launcher with a twin-tier accelator.",
+      "target": "İkiz kademeli hızlandırıcıya sahip, ağır vuran bir karbon alaşım bıçak fırlatıcı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "magnum_military_U1_ItemDescription",
+      "source_hash": "0x9E671298",
+      "source": "A heavy-hitting magnum revolver lubricated with the black oil of night.",
+      "target": "Gecenin kara yağıyla yağlanmış, ağır vuran bir magnum altıpatlar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "woodaxe_ItemDescription",
+      "source_hash": "0xB4B9667E",
+      "source": "A hefty axe for felling the strongest trees. Or foes.",
+      "target": "En güçlü ağaçları devirmek için iri bir balta. Ya da düşmanları.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "heavy_laser_ItemDescription",
+      "source_hash": "0xFD6A5787",
+      "source": "A hefty laser cannon for sustained firing and an alternate mode for massive output.",
+      "target": "Sürekli ateş için ağır bir lazer topu ve devasa çıkış gücü için alternatif bir mod.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_gk_ItemDescription",
+      "source_hash": "0x22AD6459",
+      "source": "A hefty magnum that has been defaced -- or enhanced.",
+      "target": "Bozulmuş — veya geliştirilmiş — iri bir magnum.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "weapon_pipe_ItemDescription",
+      "source_hash": "0x5C726261",
+      "source": "A hefty pipe with a gauge on the end for added weight.",
+      "target": "Ağırlık katması için ucunda basınç göstergesi bulunan iri bir boru.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_military_U1_ItemDescription",
+      "source_hash": "0xD8A84A71",
+      "source": "A hefty shotgun that launches acidic, ricocheting rounds, with biometric locks removed.",
+      "target": "Asitli, seken mermiler fırlatan, biyometrik kilitleri kaldırılmış iri bir pompalı tüfek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "magnum_military_ItemDescription",
+      "source_hash": "0x727F9A13",
+      "source": "A high-powered handcannon capable of neutralizing large foes and completely obliterating smaller ones.",
+      "target": "Büyük düşmanları etkisiz hâle getirebilen ve küçük olanları tamamen paramparça edebilen yüksek güçlü bir el topu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_sniper_ItemDescription",
+      "source_hash": "0xD2D40350",
+      "source": "A high-powered, bolt-action, military-grade sniper rifle.",
+      "target": "Yüksek güçlü, sürgülü mekanizmalı, askerî sınıf bir keskin nişancı tüfeği.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "flamethrower_ItemDescription",
+      "source_hash": "0xE01F5115",
+      "source": "A high-pressure, lodestone-fueled fire-spewer.",
+      "target": "Yüksek basınçlı, mıknatıs taşı yakıtlı bir alev püskürtücü.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "constructiongauntlet_ItemDescription",
+      "source_hash": "0x0E816383",
+      "source": "A high-tech construction implement capable of building, repairing, dismantling and packaging.",
+      "target": "İnşa etme, onarma, sökme ve paketleme yapabilen yüksek teknolojili bir inşaat aracı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "scrapshot_ItemFlavorText",
+      "source_hash": "0xD61AD623",
+      "source": "A high-tech way to fling a bunch of screws in something's face.",
+      "target": "Bir şeyin suratına bir sürü vida fırlatmanın yüksek teknolojili yolu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "scrapshot_flashlight_ItemFlavorText",
+      "source_hash": "0xD61AD623",
+      "source": "A high-tech way to fling a bunch of screws in something's face.",
+      "target": "Bir şeyin suratına bir sürü vida fırlatmanın yüksek teknolojili yolu.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_sniper_U2_ItemDescription",
+      "source_hash": "0xFDD74117",
+      "source": "A highly experimental sniper rifle, cryogenically retrofitted for hyper-velocity ice projectiles that briefly freeze targets.",
+      "target": "Hedefleri kısa süreliğine donduran hiper hızlı buz mermileri için kriyojenik olarak uyarlanmış, son derece deneysel bir keskin nişancı tüfeği.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "teethclub_ItemDescription",
+      "source_hash": "0xF02AD355",
+      "source": "A huge, heavy club armed with sharp teeth from an alien lifeform.",
+      "target": "Uzaylı bir yaşam formunun keskin dişleriyle donatılmış devasa, ağır bir sopa.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hammer_impact_ItemDescription",
+      "source_hash": "0xB09442CF",
+      "source": "A hydraulic sledgehammer with a secondary blow on weakened targets.",
+      "target": "Zayıflamış hedeflere ikincil bir darbe vuran hidrolik bir balyoz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "knife_ornate_ItemDescription",
+      "source_hash": "0xA80B67A4",
+      "source": "A knife that is as ornate and balanced as it is sturdy and delicate.",
+      "target": "Hem süslü ve dengeli hem de sağlam ve zarif bir bıçak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "knife_groupe_ItemDescription",
+      "source_hash": "0xDF52B935",
+      "source": "A knife with only one purpose.",
+      "target": "Tek bir amacı olan bir bıçak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_energy_U1_ItemDescription",
+      "source_hash": "0xD7DE76E1",
+      "source": "A laser-powered sidearm that can also be recharged manually.",
+      "target": "Elle de şarj edilebilen, lazer enerjili bir tabanca.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "disc_launcher_ItemDescription",
+      "source_hash": "0xA0FFC59A",
+      "source": "A launcher that propels grinder discs at high velocity.",
+      "target": "Taşlama disklerini yüksek hızda fırlatan bir silah.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "weapon_deskleg_ItemDescription",
+      "source_hash": "0xEFE02F07",
+      "source": "A leg from a desk.",
+      "target": "Bir masadan kopmuş bacak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "throwing_shard_ItemDescription",
+      "source_hash": "0x51B5DE37",
+      "source": "A lethally sharp and strong blade of super-hardened ice.",
+      "target": "Süper sertleştirilmiş buzdan yapılmış, ölümcül derecede keskin ve güçlü bir bıçak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_science_ItemDescription",
+      "source_hash": "0xABD9FFFE",
+      "source": "A magnetically accelerated crossbow.",
+      "target": "Manyetik olarak hızlandırılmış bir arbalet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_sniper_U1_ItemDescription",
+      "source_hash": "0xC49625B9",
+      "source": "A magnetically extended and rechambered hyper-projectile sniper rifle.",
+      "target": "Manyetik olarak uzatılmış ve haznesi yenilenmiş hiper mermili bir keskin nişancı tüfeği.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shield_hardlight_ItemDescription",
+      "source_hash": "0xA5B8513F",
+      "source": "A magnificent and anti-material shield of dazzling hardlight, able to deflect most types of projectiles -- if it's got charge.",
+      "target": "Göz kamaştırıcı sert ışıktan yapılmış, şarjı olduğu sürece çoğu mermi türünü saptırabilen muhteşem bir anti-materyal kalkan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pickaxe_ItemDescription",
+      "source_hash": "0x9F271394",
+      "source": "A massive digging tool, albeit a touch out of date for the circumstances.",
+      "target": "Koşullara göre biraz modası geçmiş olsa da devasa bir kazı aleti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "weapon_flail_ItemDescription",
+      "source_hash": "0xC8C2525C",
+      "source": "A massive flail, made from bits and pieces of other worlds. A blunt weapon with a chance to cause bleeding.",
+      "target": "Başka dünyaların parçalarından yapılmış devasa bir gürz. Kanama olasılığı olan ezici bir silah.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "frag_ItemDescription",
+      "source_hash": "0xE258D473",
+      "source": "A military-grade fragmentation grenade.",
+      "target": "Askerî sınıf bir parça tesirli el bombası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "knife_ornate_dual_ItemDescription",
+      "source_hash": "0xF9F3733A",
+      "source": "A pair of deadly and beautiful daggers for close range engagements.",
+      "target": "Yakın mesafe çatışmaları için bir çift ölümcül ve zarif hançer.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "throwing_crystal_ItemDescription",
+      "source_hash": "0x0C3C9B6B",
+      "source": "A pellucid blade made from the knapped crystal remains of IS-0139, fragile but expertly balanced for throwing.",
+      "target": "IS-0139'un yontulmuş kristal kalıntılarından yapılmış yarı saydam bir bıçak; kırılgan ama fırlatmak için ustalıkla dengelenmiş.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hardlightsaber_ItemDescription",
+      "source_hash": "0x7A295AD4",
+      "source": "A plasma-fueled, two-handed melee weapon that deals extra damage to shields and is able to deflect most types of projectiles.",
+      "target": "Kalkanlara ekstra hasar veren ve çoğu mermi türünü saptırabilen, plazma yakıtlı, iki elli bir yakın dövüş silahı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "sceptre_tech_U1_ItemDescription",
+      "source_hash": "0x8D0B9CFA",
+      "source": "A powerful electrical mace with an extended capacitor bank for heavier shocks.",
+      "target": "Daha ağır şoklar için genişletilmiş kondansatör bankasına sahip güçlü bir elektrikli gürz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "smg_military_ItemDescription",
+      "source_hash": "0xA2C0AFCB",
+      "source": "A rapid-fire sub-machine gun of an unusual make, brought here by a paramilitary force.",
+      "target": "Paramiliter bir güç tarafından buraya getirilmiş, alışılmadık bir yapıma sahip seri atışlı hafif makineli tüfek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "quillrifle_ItemDescription",
+      "source_hash": "0xB60CCAA9",
+      "source": "A re-engineered bioweapon, turning Exor quills into deadly homing bolts that stick into targets and coat them with acidic residue.",
+      "target": "Exor dikenlerini hedeflere saplanıp üzerlerini asitli bir kalıntıyla kaplayan ölümcül güdümlü oklara dönüştüren, yeniden tasarlanmış bir biyolojik silah.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "grenade_laser_ItemDescription",
+      "source_hash": "0xBF0D2227",
+      "source": "A re-useable and rechargeble display of dazzling lights that may cause extreme harm to anything in the path.",
+      "target": "Yoluna çıkan her şeye aşırı zarar verebilen, yeniden kullanılabilir ve şarj edilebilir göz kamaştırıcı ışık bombası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_lode_ItemDescription",
+      "source_hash": "0xE6547023",
+      "source": "A repeating crossbow crafted from a hybrid of medieval, modern and distinctly otherworldly elements.",
+      "target": "Orta Çağ, modern ve belirgin biçimde öte dünyalı unsurların birleşiminden üretilmiş seri atışlı bir arbalet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "oar_ItemDescription",
+      "source_hash": "0x540F4571",
+      "source": "A rickety old oar, somehow heavier than it looks.",
+      "target": "Gıcırdayan eski bir kürek, nedense göründüğünden daha ağır.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_groupe_U1_ItemDescription",
+      "source_hash": "0x8C960858",
+      "source": "A rifle retooled to ionize projectiles that deal increased damage against bodyshields, with all pre-installed biometric locks now removed.",
+      "target": "Vücut kalkanlarına karşı artırılmış hasar veren iyonize mermiler atacak şekilde elden geçirilmiş, önceden yüklü tüm biyometrik kilitleri kaldırılmış bir tüfek.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_U1_ItemDescription",
+      "source_hash": "0x04769B83",
+      "source": "A robust, reinforced crossbow with short range scope.",
+      "target": "Kısa menzilli dürbüne sahip sağlam, güçlendirilmiş bir arbalet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "fishingrod_insulated_ItemDescription",
+      "source_hash": "0xC934427A",
+      "source": "A rod capable of withstanding high electrical currents, and currents of the other kind too.",
+      "target": "Yüksek elektrik akımlarına — ve diğer türden akıntılara da — dayanabilen bir olta.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pitchfork_ItemDescription",
+      "source_hash": "0x8612ADFE",
+      "source": "A rusty old pitchfork, equally suitable for shoveling hay or rabble-rousing.",
+      "target": "Paslı eski bir dirgen; saman küremek için de ortalığı karıştırmak için de aynı derecede uygun.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_ItemDescription",
+      "source_hash": "0x85E11F5A",
+      "source": "A scrappy crossbow made from office supplies.",
+      "target": "Ofis malzemelerinden yapılmış derme çatma bir arbalet.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "plasticshield_ItemDescription",
+      "source_hash": "0x6C7915D7",
+      "source": "A shield made from a plastic tray, reinforced with some duct tape.",
+      "target": "Plastik bir tepsiden yapılmış, biraz tamir bandıyla güçlendirilmiş bir kalkan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "techshield_ItemDescription",
+      "source_hash": "0x12CEE1EA",
+      "source": "A shield that delivers an electric discharge when struck.",
+      "target": "Darbe aldığında elektrik boşalması sağlayan bir kalkan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shield_tech_U1_ItemDescription",
+      "source_hash": "0x054CD8A8",
+      "source": "A shield that projects a rapid-flux vacuum field to temporarily freeze attackers.",
+      "target": "Saldırganları geçici olarak dondurmak için hızlı akışlı bir vakum alanı yansıtan bir kalkan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "throwing_dart_ItemDescription",
+      "source_hash": "0x27EE44CF",
+      "source": "A simple, throwable blade, but unlikely to survive the journey.",
+      "target": "Basit, fırlatılabilir bir bıçak; ancak yolculuktan sağ çıkması pek olası değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "trowel_ItemDescription",
+      "source_hash": "0x9FA4157D",
+      "source": "A small garden trowel. Can be used to retrieve plants after Farming.",
+      "target": "Küçük bir bahçe malası. Tarım sonrası bitkileri geri almak için kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hammer_endothermic_ItemDescription",
+      "source_hash": "0x03CA9A23",
+      "source": "A solid maul made of digital gold infused with frozen essence. Has a chance to freeze enemies on hit.",
+      "target": "Donmuş özle aşılanmış dijital altından yapılmış sağlam bir tokmak. İsabet ettiğinde düşmanları dondurma şansına sahiptir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crowbar_ItemDescription",
+      "source_hash": "0xDA283C8D",
+      "source": "A solid piece of steel, but not something you could just swing about with one hand.",
+      "target": "Sağlam bir çelik parçası, ama öyle tek elle savurabileceğin bir şey değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_makeshift_ItemDescription",
+      "source_hash": "0x4B913872",
+      "source": "A spear assembled from office and kitchen supplies.",
+      "target": "Ofis ve mutfak malzemelerinden bir araya getirilmiş bir mızrak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_quill_ItemDescription",
+      "source_hash": "0xA815D37C",
+      "source": "A spear based loosely on existing Exor designs, capable of loading and firing a barrage of deadly quills.",
+      "target": "Mevcut Exor tasarımlarına kabaca dayanan, ölümcül bir diken yaylımı yükleyip ateşleyebilen bir mızrak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_exor_ItemDescription",
+      "source_hash": "0x0005DF04",
+      "source": "A spear that no human hands have ever touched, present company excluded.",
+      "target": "Mevcut olanlar hariç, hiçbir insan elinin dokunmadığı bir mızrak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_tech_ItemDescription",
+      "source_hash": "0x32B0F3B8",
+      "source": "A spear with high electrical discharge, capable of sending bolts of lightning towards additional targets.",
+      "target": "Yakındaki ek hedeflere şimşek çakabilen, yüksek elektrik boşalmalı bir mızrak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "weapon_flail_plasma_ItemDescription",
+      "source_hash": "0x72F16E9E",
+      "source": "A sphere of hot plasma suspended in an advanced magnet array, swung wildly from a precarious braid of wires and gizmos.",
+      "target": "Gelişmiş bir mıknatıs dizisinde asılı duran, tel ve ıvır zıvırdan oluşan tehlikeli bir örgüyle çılgınca savrulan sıcak plazma küresi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "weapon_pipe_t2_ItemDescription",
+      "source_hash": "0x1304DAAF",
+      "source": "A strong, sturdy pipe, but nothing you haven't seen before.",
+      "target": "Güçlü, sağlam bir boru, ama daha önce görmediğin bir şey değil.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "club_fire_ItemDescription",
+      "source_hash": "0xB447A26B",
+      "source": "A sturdy hammer capable of leaving scorching fire at the location it hits.",
+      "target": "Vurduğu yerde kavurucu ateş bırakabilen sağlam bir çekiç.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hammer_ItemDescription",
+      "source_hash": "0x1DFF91DB",
+      "source": "A sturdy hammer. Can be used to repair constructed objects and furniture.",
+      "target": "Sağlam bir çekiç. İnşa edilmiş nesneleri ve mobilyaları onarmak için kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hammer_hex_ItemDescription",
+      "source_hash": "0x829DBFE0",
+      "source": "A sturdy repair hammer. Can be used to repair constructed objects and furniture.",
+      "target": "Sağlam bir onarım çekici. İnşa edilmiş nesneleri ve mobilyaları onarmak için kullanılabilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "electrothrower_ItemDescription",
+      "source_hash": "0xDB9221E0",
+      "source": "A supercharged electricity-throwing short-range cannon.",
+      "target": "Aşırı yüklenmiş, elektrik fırlatan kısa menzilli bir top.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_fire_ItemDescription",
+      "source_hash": "0x2BA2974C",
+      "source": "A superheated spear capable of dealing explosive fire damage to targets.",
+      "target": "Hedeflere patlayıcı ateş hasarı verebilen aşırı ısıtılmış bir mızrak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "fishingrod_t1_ItemDescription",
+      "source_hash": "0x3737024E",
+      "source": "A surprisingly effective device for collecting fish.",
+      "target": "Balık yakalamak için şaşırtıcı derecede etkili bir cihaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_assault_ItemDescription",
+      "source_hash": "0xA399C1C8",
+      "source": "A thoroughly serviceable assault rifle, with an arcane edge.",
+      "target": "Gizemli bir dokunuşa sahip, son derece iş görür bir taarruz tüfeği.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "quantum_pick_ItemDescription",
+      "source_hash": "0x38E800DB",
+      "source": "A throwable pick that returns automatically to the hand.",
+      "target": "Ele otomatik olarak geri dönen fırlatılabilir bir kazma.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "throwing_quill_ItemDescription",
+      "source_hash": "0x2944D4D3",
+      "source": "A throwable, acidic quill derived from IS-0184 and its kin. Not particularly durable, but particularly deadly.",
+      "target": "IS-0184 ve akrabalarından elde edilen, fırlatılabilir asitli bir diken. Pek dayanıklı değil ama son derece ölümcül.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "nuke_ItemDescription",
+      "source_hash": "0x28A6F5AF",
+      "source": "A very big boom in a very small package.",
+      "target": "Çok küçük bir pakette çok büyük bir patlama.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "offhand_mageglove_ItemDescription",
+      "source_hash": "0xDA10E155",
+      "source": "A weighty Gatekeeper's gauntlet that allows the wielder to hurl nacreous fire from their left hand.",
+      "target": "Kullananın sol elinden sedefli ateş fırlatmasını sağlayan ağır bir Geçit Bekçisi eldiveni.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "mace_acid_ItemName",
+      "source_hash": "0x709C8258",
+      "source": "Acid Mace",
+      "target": "Asitli Gürz",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "keresphere_ItemFlavorText",
+      "source_hash": "0x972924E1",
+      "source": "Although the properties of entities and items from Anteverse 39 are still poorly understood, their effects are obvious.",
+      "target": "Anteverse 39'daki varlıkların ve eşyaların özellikleri hâlâ yeterince anlaşılabilmiş olmasa da, etkileri apaçık ortada.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "weapon_flail_plasma_ItemFlavorText",
+      "source_hash": "0x310F47AB",
+      "source": "An absurd weapon for an uncivilized decade.",
+      "target": "Medeniyetten uzak bir on yıl için absürt bir silah.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_tech_U1_ItemDescription",
+      "source_hash": "0x21A9C318",
+      "source": "An advanced electrical melee weapon delivering a devastating initial charge that arcs to nearby enemies.",
+      "target": "Yakındaki düşmanlara sıçrayan yıkıcı bir ilk şarja sahip gelişmiş bir elektrikli yakın dövüş silahı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "nullgrenade_ItemDescription",
+      "source_hash": "0xD5D794E8",
+      "source": "An anti-hardlight grenade that will neutralize most shields, for a period of time.",
+      "target": "Çoğu kalkanı bir süreliğine etkisiz hâle getiren, sert ışık karşıtı bir el bombası.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_military_ItemDescription",
+      "source_hash": "0x32AF6831",
+      "source": "An assault shotgun, coated in black.",
+      "target": "Siyah kaplamalı bir taarruz pompalısı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_voltstaff_ItemDescription",
+      "source_hash": "0x26C8F888",
+      "source": "An augmented Exor staff that condenses and discharges bioelectric energy. Charges by striking foes.",
+      "target": "Biyoelektrik enerjiyi yoğunlaştırıp boşaltan geliştirilmiş bir Exor asası. Düşmanlara vurarak şarj olur.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "sword_ItemDescription",
+      "source_hash": "0xA9AFABF8",
+      "source": "An edged, bladed weapon intended for cutting",
+      "target": "Kesmek için tasarlanmış, keskin kenarlı bir kılıç",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "sceptre_tech_ItemDescription",
+      "source_hash": "0x5446E09E",
+      "source": "An electrically charged mace. Requires a charge to deal electrical damage and knock back enemies.",
+      "target": "Elektrik yüklü bir gürz. Elektrik hasarı vermek ve düşmanları geri savurmak için şarj gerektirir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "baton_U1_ItemDescription",
+      "source_hash": "0x427C3C39",
+      "source": "An electrified baton that briefly immobilizes enemies.",
+      "target": "Düşmanları kısa süreliğine hareketsiz bırakan elektrikli bir cop.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_pipe_ItemDescription",
+      "source_hash": "0x61C121C1",
+      "source": "An electromagnetically charged projectile launcher. It's sort of like a pistol.",
+      "target": "Elektromanyetik olarak yüklenmiş bir mermi fırlatıcı. Bir nevi tabanca gibi.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_security_U1_ItemDescription",
+      "source_hash": "0xD85051AE",
+      "source": "An enhanced 9mm semi-automatic pistol with extra magazine capacity and a built-in muzzle brake to reduce recoil.",
+      "target": "Ekstra şarjör kapasitesine ve geri tepmeyi azaltan dahili namlu frenine sahip geliştirilmiş 9 mm yarı otomatik tabanca.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "sledgehammer_ItemDescription",
+      "source_hash": "0xECAA1C24",
+      "source": "An exceptionally heavy hammer for pounding things into the ground.",
+      "target": "Bir şeyleri yere çakmak için olağanüstü ağır bir balyoz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_security_U2_ItemDescription",
+      "source_hash": "0x6C4DE7F7",
+      "source": "An exceptionally well-engineered and balanced semi-automatic sidearm with integrated supressor, weighted for high velocity and low recoil.",
+      "target": "Yüksek hız ve düşük tepme için dengelenmiş, entegre susturuculu, olağanüstü iyi tasarlanmış ve dengeli yarı otomatik tabanca.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "knife_super_ItemDescription",
+      "source_hash": "0x671A3C50",
+      "source": "An exquisitely balanced and honed all-purpose knife, perfect for wasteless meat preparation.",
+      "target": "İsrafsız et hazırlığı için mükemmel, kusursuz biçimde dengelenmiş ve bilenmiş çok amaçlı bir bıçak.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rocketlauncher_ItemDescription",
+      "source_hash": "0x193C66F8",
+      "source": "An extremely capable explosive-hurtling device with a homing mechanism implemented in the scope. Rockets can be manually detonated mid-flight when guided. Depending on the ammunition used, the function of this launcher can vary.",
+      "target": "Dürbününde güdüm mekanizması bulunan, son derece yetenekli bir patlayıcı fırlatma cihazı. Roketler güdümlüyken havada elle patlatılabilir. Kullanılan mühimmata bağlı olarak bu fırlatıcının işlevi değişebilir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crowbar20_ItemDescription",
+      "source_hash": "0x5A5428FB",
+      "source": "An iconic close-quarters heavy weapon that drags enemies towards you.",
+      "target": "Düşmanları kendine doğru çeken ikonik, yakın mesafe ağır silahı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "offhand_ornate_knife_ItemDescription",
+      "source_hash": "0xA766218E",
+      "source": "An offhand knife for quick stabs and parrying.",
+      "target": "Hızlı saplamalar ve savuşturmalar için sol el bıçağı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "magnum_military_U1_ItemFlavorText",
+      "source_hash": "0x197FB4CC",
+      "source": "An often-overlooked quality of unctions from the Night Realm is their capacity to disperse friction from this realm into numberless others.",
+      "target": "Gece Diyarından gelen merhemlerin sıkça gözden kaçan bir özelliği, sürtünmeyi bu diyardan sayısız başka diyara dağıtabilme kapasiteleridir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "kiteshield_ItemDescription",
+      "source_hash": "0xA2C85E9D",
+      "source": "An old shield from a bygone age.",
+      "target": "Geçmiş bir çağdan kalma eski bir kalkan.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "ratscanner_ItemDescription",
+      "source_hash": "0xEDBA9AA9",
+      "source": "An ornamented device built for scanning something in the environment that isn't immediately clear. Should make a decent whacking stick, though.",
+      "target": "Çevrede hemen fark edilmeyen bir şeyi taramak için yapılmış süslü bir cihaz. Yine de vurmak için fena sayılmaz.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "heatershield_U2_ItemDescription",
+      "source_hash": "0xDC5A80C0",
+      "source": "An unusual but highly effective application of plasmification technology to a defensive device.",
+      "target": "Plazmalaştırma teknolojisinin bir savunma cihazına alışılmadık ama son derece etkili bir uygulaması.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_doublebarrel_ItemName",
+      "source_hash": "0x1651D0FC",
+      "source": "Antique Shotgun",
+      "target": "Antika Pompalı Tüfek",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_tech_U1_ItemName",
+      "source_hash": "0x65FDD849",
+      "source": "Arcbolt Spear",
+      "target": "Ark Yıldırım Mızrağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_security_U1_ItemName",
+      "source_hash": "0x34016758",
+      "source": "Auto 10",
+      "target": "Auto 10",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "baton_starter_ItemName",
+      "source_hash": "0x6D54EFEA",
+      "source": "Basic Baton",
+      "target": "Basit Cop",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "baton_ItemName",
+      "source_hash": "0x92B4D9AD",
+      "source": "Baton",
+      "target": "Cop",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "heavy_laser_ItemFlavorText",
+      "source_hash": "0xAFE84586",
+      "source": "Behold! Science!",
+      "target": "İşte! Bilim!",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shield_hexwood_ItemFlavorText",
+      "source_hash": "0x998ADA3A",
+      "source": "Being cleaved from its origins has not undone whatever force corrupted this Canaanite wood.",
+      "target": "Kökeninden koparılmış olması, bu Canaan ahşabını bozan gücü ortadan kaldırmamış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "scrapshot_flashlight_ItemDescription",
+      "source_hash": "0x4D011D24",
+      "source": "Break action electromagnetic scrap shotgun with a flashlight attached to it.",
+      "target": "Üzerine el feneri takılı, kırma namlulu elektromanyetik hurda pompalısı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "scrapshot_ItemDescription",
+      "source_hash": "0xF422E843",
+      "source": "Break action electromagnetic scrap shotgun.",
+      "target": "Kırma namlulu elektromanyetik hurda pompalısı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "cafeteriatray_ItemName",
+      "source_hash": "0x4A3CCAC9",
+      "source": "Cafeteria Tray",
+      "target": "Kafeterya Tepsisi",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "canesword_ItemName",
+      "source_hash": "0x064D4366",
+      "source": "Cane Sword",
+      "target": "Baston Kılıç",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pickaxe_carbon_ItemName",
+      "source_hash": "0xF3A758C1",
+      "source": "Carbon Pickaxe",
+      "target": "Karbon Kazma",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "techshield_ItemName",
+      "source_hash": "0xC6375658",
+      "source": "Charge Shield",
+      "target": "Şarj Kalkanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "knife_super_ItemName",
+      "source_hash": "0xD9B6B834",
+      "source": "Chef's Knife",
+      "target": "Şef Bıçağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shield_tech_U1_ItemName",
+      "source_hash": "0x8A25879E",
+      "source": "Clamp Shield",
+      "target": "Kıskaç Kalkan",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "clustergrenade_ItemName",
+      "source_hash": "0x45E76E8A",
+      "source": "Cluster Grenade",
+      "target": "Misket Bombası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "knife_groupe_ItemName",
+      "source_hash": "0x756E97BA",
+      "source": "Combat Knife",
+      "target": "Savaş Bıçağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "constructiongauntlet_ItemName",
+      "source_hash": "0x963E3A27",
+      "source": "Construction Gauntlet",
+      "target": "İnşaat Eldiveni",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crowbar_ItemName",
+      "source_hash": "0xF9917186",
+      "source": "Crowbar",
+      "target": "Levye",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crowbar20_ItemName",
+      "source_hash": "0x4A4FF4A1",
+      "source": "Crowbar 2.0",
+      "target": "Levye 2.0",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "heavy_laser_ItemName",
+      "source_hash": "0xF252C137",
+      "source": "Deatomizer",
+      "target": "Atomlaştırıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "weapon_deskleg_ItemName",
+      "source_hash": "0xBFE2407C",
+      "source": "Desk Leg",
+      "target": "Masa Bacağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "fishingrod_insulated_ItemFlavorText",
+      "source_hash": "0xBEE6F0F6",
+      "source": "Don't tempt eels without it.",
+      "target": "O olmadan yılan balıklarına bulaşma.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_military_U2_ItemFlavorText",
+      "source_hash": "0x4F4B5865",
+      "source": "Dr. Stern doesn't often dabble in weaponry, but when he does, he always wraps it in a warm scarf of poetry. This concerns Dr. Ross.",
+      "target": "Dr. Stern silahlara pek el atmaz, ama attığında da onu her zaman sıcak bir şiir atkısına sarar. Bu durum Dr. Ross'u endişelendiriyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "heatershield_U2_ItemFlavorText",
+      "source_hash": "0x9B28B5ED",
+      "source": "Dr. Verenkov would be proud, probably.",
+      "target": "Dr. Verenkov muhtemelen gurur duyardı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "smg_military_U2_ItemFlavorText",
+      "source_hash": "0xAD5EA87B",
+      "source": "Dr. Verenkov's experimental 'plasmification' technology was originally intended for rapid ignition of fuel pellets.",
+      "target": "Dr. Verenkov'un deneysel 'plazmalaştırma' teknolojisi aslen yakıt peletlerinin hızlı ateşlenmesi için tasarlanmıştı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "electrothrower_ItemName",
+      "source_hash": "0xA0333B49",
+      "source": "Electro-Thrower",
+      "target": "Elektro-Atar",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hammer_endothermic_ItemName",
+      "source_hash": "0x7251B0B6",
+      "source": "Endothermic Hammer",
+      "target": "Endotermik Çekiç",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_energy_ItemName",
+      "source_hash": "0x30440BA3",
+      "source": "Energy Pistol",
+      "target": "Enerji Tabancası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "weapon_flail_ItemName",
+      "source_hash": "0xC3CDBA2D",
+      "source": "Exor Flail",
+      "target": "Exor Gürzü",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_exor_ItemName",
+      "source_hash": "0x29A12C27",
+      "source": "Exor Spear",
+      "target": "Exor Mızrağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "explosive_sledgehammer_ItemName",
+      "source_hash": "0x1C7ADB7C",
+      "source": "Explosive Sledge",
+      "target": "Patlayıcı Balyoz",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "fishingrod_t1_ItemName",
+      "source_hash": "0x2DA475BD",
+      "source": "Fishing Rod",
+      "target": "Olta",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "nuke_ItemFlavorText",
+      "source_hash": "0x06863B6E",
+      "source": "Fission-flavored fun.",
+      "target": "Fisyon aromalı eğlence.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "flamethrower_ItemName",
+      "source_hash": "0xC95FDD9A",
+      "source": "Flamethrower",
+      "target": "Alev Silahı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "frag_ItemName",
+      "source_hash": "0x1242FE5D",
+      "source": "Frag Grenade",
+      "target": "Parça Tesirli Bomba",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_ItemFlavorText",
+      "source_hash": "0x312A7A9F",
+      "source": "Functionally, it's perfect. Aesthethically, well...",
+      "target": "İşlevsel olarak kusursuz. Estetik olarak, eh...",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_doublebarrel_ItemFlavorText",
+      "source_hash": "0x570697FE",
+      "source": "GATE Immurement Registry: IS-0099",
+      "target": "GATE Tecrit Kaydı: IS-0099",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shotgun_doublebarrel_U1_ItemFlavorText",
+      "source_hash": "0x570697FE",
+      "source": "GATE Immurement Registry: IS-0099",
+      "target": "GATE Tecrit Kaydı: IS-0099",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_groupe_U1_ItemFlavorText",
+      "source_hash": "0xECBACE6B",
+      "source": "GATE's Risk Assessment Committee isn't renowned for being restrictive, but it would have asked some serious questions about this weapon.",
+      "target": "GATE'in Risk Değerlendirme Komitesi kısıtlayıcı olmasıyla tanınmaz ama bu silah hakkında bazı ciddi sorular sorardı.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "trowel_ItemName",
+      "source_hash": "0x95D50C54",
+      "source": "Garden Trowel",
+      "target": "Bahçe Malası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "disc_launcher_ItemName",
+      "source_hash": "0x2B4E837D",
+      "source": "Grinder",
+      "target": "Disk Atar",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_assault_ItemName",
+      "source_hash": "0x016CCF89",
+      "source": "Gutnic Rifle",
+      "target": "Gutnic Tüfeği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hammer_ItemName",
+      "source_hash": "0xC2B8A380",
+      "source": "Hammer",
+      "target": "Çekiç",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "handdrill_ItemName",
+      "source_hash": "0x6F54F1BA",
+      "source": "Hand Drill",
+      "target": "El Matkabı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hardlightsaber_ItemName",
+      "source_hash": "0xA1258D05",
+      "source": "Hardlight Saber",
+      "target": "Sert Işık Kılıcı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shield_hardlight_ItemName",
+      "source_hash": "0xC9476160",
+      "source": "Hardlight Shield",
+      "target": "Sert Işık Kalkanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hammer_hardlight_ItemName",
+      "source_hash": "0x5EFB6EAD",
+      "source": "Hardlight Sledge",
+      "target": "Sert Işık Balyozu",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_hardlight_ItemName",
+      "source_hash": "0x19B8C57F",
+      "source": "Hardlight Spear",
+      "target": "Sert Işık Mızrağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_harpoon_ItemName",
+      "source_hash": "0x97396285",
+      "source": "Harpoon Spear",
+      "target": "Zıpkın Mızrak",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "heatershield_ItemName",
+      "source_hash": "0x784A33AF",
+      "source": "Heater Shield",
+      "target": "Isı Kalkanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rocketlauncher_ItemFlavorText",
+      "source_hash": "0x38328F15",
+      "source": "Hell, it's about time.",
+      "target": "Nihayet, zamanı gelmişti.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hammer_hex_ItemName",
+      "source_hash": "0x5D212A26",
+      "source": "Hexwood Hammer",
+      "target": "Lanetli Ahşap Çekiç",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "shield_hexwood_ItemName",
+      "source_hash": "0xE8E50468",
+      "source": "Hexwood Shield",
+      "target": "Lanetli Ahşap Kalkan",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_magbow_U1_ItemName",
+      "source_hash": "0x17A7E000",
+      "source": "Hypercross Magbow",
+      "target": "Hiper-Manyetik Arbalet",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_sniper_U2_ItemName",
+      "source_hash": "0x5B27057C",
+      "source": "Ice X Rifle",
+      "target": "Buz X Tüfeği",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "rifle_sniper_U1_ItemFlavorText",
+      "source_hash": "0x4151D6DA",
+      "source": "If you can see it, you can probably kill it.",
+      "target": "Görebiliyorsan, muhtemelen öldürebilirsin.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "quillrifle_ItemFlavorText",
+      "source_hash": "0xBE3884CE",
+      "source": "If you can't beat them, repurpose them.",
+      "target": "Yenemediklerini yeniden değerlendir.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "hammer_impact_ItemName",
+      "source_hash": "0x7C290769",
+      "source": "Impact Hammer",
+      "target": "Darbe Çekici",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "explosive_sledgehammer_ItemDescription",
+      "source_hash": "0xB2F79FF8",
+      "source": "Incredible tech meets incredible heft, with this large sledgehammer that uses Explosive Cartridges as ammunition.",
+      "target": "İnanılmaz teknoloji, mühimmat olarak Patlayıcı Kartuşlar kullanan bu büyük balyozda inanılmaz bir ağırlıkla buluşuyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_U1_ItemName",
+      "source_hash": "0x22EA287E",
+      "source": "Industrial Crossbow",
+      "target": "Endüstriyel Arbalet",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "fishingrod_insulated_ItemName",
+      "source_hash": "0xEB425BBE",
+      "source": "Insulated Rod",
+      "target": "Yalıtımlı Olta",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "offhand_ornate_knife_ItemName",
+      "source_hash": "0x3B7F9C0E",
+      "source": "Interfection Katar",
+      "target": "İnfaz Katarı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "votv_plunger_ItemDescription",
+      "source_hash": "0xA5188CCD",
+      "source": "It sort of speaks for itself.",
+      "target": "Bir bakıma kendini anlatıyor.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "baton_starter_ItemFlavorText",
+      "source_hash": "0x77A65F8F",
+      "source": "It's a bit worse for wear.",
+      "target": "Biraz yıpranmış.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "throwing_dart_ItemFlavorText",
+      "source_hash": "0xC0AA66FB",
+      "source": "It's all in the wrist.",
+      "target": "Her şey bilekte biter.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "keresphere_ItemName",
+      "source_hash": "0x45133D58",
+      "source": "Keresphere",
+      "target": "Keresfer",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "knife_ItemName",
+      "source_hash": "0xC7E1A03D",
+      "source": "Kitchen Knife",
+      "target": "Mutfak Bıçağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "kiteshield_ItemName",
+      "source_hash": "0xA1BA25E2",
+      "source": "Kite Shield",
+      "target": "Uçurtma Kalkan",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "grenade_laser_ItemName",
+      "source_hash": "0xDCE9B7C0",
+      "source": "Laser Grenade",
+      "target": "Lazer Bombası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "laserkatana_ItemName",
+      "source_hash": "0xF146FE1A",
+      "source": "Laser Katana",
+      "target": "Lazer Katana",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_energy_U1_ItemName",
+      "source_hash": "0xCE6778D9",
+      "source": "Laser Pistol",
+      "target": "Lazer Tabancası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pickaxe_carbon_ItemDescription",
+      "source_hash": "0xA5330D04",
+      "source": "Lighter than a normal pickaxe, consuming less stamina when swung.",
+      "target": "Normal bir kazmadan daha hafiftir, savrulurken daha az kondisyon harcar.",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_tech_ItemName",
+      "source_hash": "0xC1C256BA",
+      "source": "Lightning Spear",
+      "target": "Yıldırım Mızrağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "pistol_pipe_U1_ItemName",
+      "source_hash": "0x303117C3",
+      "source": "Lode Pistol",
+      "target": "Mıknatıs Tabancası",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "club_fire_U1_ItemName",
+      "source_hash": "0xDD342FA8",
+      "source": "Lodehammer",
+      "target": "Mıknatıs Çekici",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "spear_fire_U1_ItemName",
+      "source_hash": "0xBA4207CB",
+      "source": "Lodespear",
+      "target": "Mıknatıs Mızrağı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_lode_ItemName",
+      "source_hash": "0x2D8A54DD",
+      "source": "Lodestone Crossbow",
+      "target": "Mıknatıs Taşı Arbaleti",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "heatershield_U1_ItemName",
+      "source_hash": "0xFE4E9E0A",
+      "source": "Lodestone Shield",
+      "target": "Mıknatıs Taşı Kalkanı",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_science_ItemName",
+      "source_hash": "0x0AA2915F",
+      "source": "Magbow",
+      "target": "Manyetik Arbalet",
+      "status": "translated"
+    },
+    {
+      "namespace": "ItemTable_Weapons",
+      "key": "crossbow_ItemName",
+      "source_hash": "0xD21FD23B",
+      "source": "Makeshift Crossbow",
+      "target": "Derme Çatma Arbalet",
+      "status": "translated"
+    }
+  ]
+}
